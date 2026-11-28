@@ -181,23 +181,25 @@ def _linea_txt(linea):
     return ("%.1f" % float(linea)).rstrip("0").rstrip(".")
 
 
-def _color_por_prob_ev(prob, ev):
-    """Color del semáforo por riesgo/ganancia (calibre final de Luis,
-    28 nov 11:37-11:39, con el ejemplo Inter–Genoa):
-    - VERDE: poco (o muy poco) riesgo y buena ganancia: prob ≥ 60% y
-      EV ≥ +5%.
-    - AMARILLO: un 50/50 (la zona incierta, donde puede pasar o no):
-      30% ≤ prob < 60% y EV ≥ +5%.
-    - ROJO: los dos extremos: (a) mucho riesgo pero mucha ganancia
-      (prob < 30%, longshot, aunque tenga el EV más alto) o (b) muy
-      poco riesgo APARENTE y poca ganancia (EV < +5%, como el favorito
-      a momio bajo: se arriesga mucho para ganar poco y el EV es
-      negativo; Luis: las de poco riesgo son las de mayor riesgo)."""
-    if ev < 0.05:
-        return "rojo"
-    if prob >= 60:
+def _color_por_prob_ev(prob, momio=None):
+    """Color del semáforo por la base de Luis (28 nov 2026, regla v3,
+    ejemplo PSV/Excelsior):
+    - VERDE: muy muy seguras y que pagan bien: prob >= 60% Y momio >= 2.0.
+    - AMARILLO: pagan lo que equivale su riesgo: 25% <= prob < 60% Y
+      2.0 <= momio < 8.0.
+    - ROJO: todo lo demás: seguras que pagan muy poco (prob >= 60% y
+      momio < 2.0, como el PSV 80% @1.20) o muy difíciles que pagan muy
+      bien (momio >= 8.0, como la Visita del Genoa @11.0) o prob < 25%.
+    El color es solo probabilidad + momio (ya NO usa el EV). El verde se
+    evalúa primero. Misma regla que semaforo() en calcular_ev.py y
+    evColor en partido.html; mantener las tres sincronizadas. prob en %,
+    momio decimal. Sin prob o sin momio no hay color (None), como en
+    semaforo()."""
+    if momio is None or prob is None:
+        return None
+    if prob >= 60 and momio >= 2.0:
         return "verde"
-    if prob >= 30:
+    if 25 <= prob < 60 and 2.0 <= momio < 8.0:
         return "amarillo"
     return "rojo"
 
@@ -386,7 +388,8 @@ def main():
                            if picks else None)
             if con_valor:
                 elegido = max(con_valor, key=lambda c: c["prob"])
-                color = _color_por_prob_ev(elegido["prob"], elegido["ev"])
+                color = _color_por_prob_ev(elegido["prob"],
+                                           elegido["momio"])
                 cumple = True
             elif picks:
                 elegido = max(picks, key=lambda c: c["ev"])
@@ -396,13 +399,14 @@ def main():
                 elegido = None
             if elegido is not None:
                 # ALTERNATIVA AMARILLA (Luis 11:33, corregida 11:35 y
-                # 11:37): el pick arriesgado que vale la pena por lo que
-                # se gana: mayor EV entre los de EV ≥ +5% y 30% ≤ prob <
-                # 60%, distinto de la recomendación y con EV ≥ +50%.
+                # 11:37; regla v3 28 nov 16:37): el pick arriesgado que
+                # vale la pena por lo que se gana: mayor EV entre los picks
+                # AMARILLOS (25% <= prob < 60% y 2.0 <= momio < 8.0),
+                # distinto de la recomendación y con EV >= +50%.
                 alternativa = None
                 amarillos = [c for c in picks
-                             if c["ev"] >= 0.05
-                             and 30 <= c["prob"] < 60]
+                             if _color_por_prob_ev(c["prob"],
+                                                   c["momio"]) == "amarillo"]
                 if amarillos:
                     alt = max(amarillos, key=lambda c: c["ev"])
                     if alt["pick"] != elegido["pick"] and alt["ev"] >= 0.50:
@@ -414,13 +418,14 @@ def main():
                             "ev": alt["ev"],
                         }
                 # MEJOR VERDE (E1, 28 nov 2026; ejemplo del jefe:
-                # Hamburg/empate): de los picks verdes (prob ≥ 60% y
-                # EV ≥ +5%), el de mayor EV. Es la pierna que usa el
-                # parlay del día: el combinado quiere el mayor EV
-                # entre picks equilibrados, no el EV máximo sin más
+                # Hamburg/empate): de los picks verdes (prob >= 60% y
+                # momio >= 2.0, regla v3), el de mayor EV. Es la pierna
+                # que usa el parlay del día: el combinado quiere el mayor
+                # EV entre picks equilibrados, no el EV máximo sin más
                 # (que era un rojo como el Local @8.00 del Hamburg).
                 verdes = [c for c in picks
-                          if _color_por_prob_ev(c["prob"], c["ev"]) == "verde"]
+                          if _color_por_prob_ev(c["prob"],
+                                                c["momio"]) == "verde"]
                 mejor_verde = (max(verdes, key=lambda c: c["ev"])
                                if verdes else None)
                 recomendacion = {
@@ -440,7 +445,7 @@ def main():
                         "prob": round(mejor_valor["prob"], 1),
                         "ev": mejor_valor["ev"],
                         "color": _color_por_prob_ev(mejor_valor["prob"],
-                                                     mejor_valor["ev"]),
+                                                     mejor_valor["momio"]),
                     } if mejor_valor is not None else None),
                     "mejor_verde": ({
                         "pick": mejor_verde["pick"],
