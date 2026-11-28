@@ -2750,6 +2750,7 @@ function celdaMomio(label, momio, ev, prob, sinEtiqueta){
     var key = norm(home) + "-vs-" + norm(away);
     var li = ligaInfo(m.liga);
     var di = dayInfo(m.fecha);
+var sem = semaforoDe(m);
     
      /* Tarea 2 (28 nov 2026): el semáforo de la tarjeta usa el color de la recomendación publicada. */
   var colRec = colorRec(key);
@@ -3015,6 +3016,7 @@ function celdaMomio(label, momio, ev, prob, sinEtiqueta){
     var total = 0, verdes = 0, conValor = 0, totMW = 0, verMW = 0, totFS = 0, verFS = 0;
     partidos.forEach(function(m){
       var sem = semaforoDe(m); /* Tarea 2 (28 nov 2026): el semáforo de la tarjeta usa el color de la recomendación publicada. */
+var key = norm(m.home) + "-vs-" + norm(m.away);
   var colRec = colorRec(key);
   if (colRec && sem){
     if (colRec === "verde"){ sem.color = "Verde"; sem.cls = "ev"; }
