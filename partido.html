@@ -1509,25 +1509,26 @@ function nombreEquipo(n){ var mapa = {"Hapoel Be'er": "Hapoel Be'er Sheva"}; ret
     return {color: "Rojo", cls: "ev-bad", value: "0", ev: evPct};
   }
 /* Color de cada celda de mercado por la base de Luis (28 nov 2026,
-   regla v3, ejemplo PSV/Excelsior): verde = muy muy seguras y que pagan
-   bien (prob >= 60% y momio >= 2.0); amarillo = pagan lo que equivale su
-   riesgo (25% <= prob < 60% y 2.0 <= momio < 8.0); rojo = todo lo demás:
-   seguras que pagan muy poco (prob >= 60% y momio < 2.0, como el PSV 80%
-   @1.20) o muy difíciles que pagan muy bien (momio >= 8.0, como la Visita
-   del Genoa @11.0) o prob < 25%. El color es solo probabilidad + momio
-   (ya NO usa el EV). El verde se evalúa primero. Misma regla que
-   semaforo() en calcular_ev.py y _color_por_prob_ev en
+   regla v4, ejemplo PSV/Excelsior + Más 3.5 del Roma 92% @1.83 +
+   BTTS No del Sunderland–Tottenham 60.8% @1.96): verde = muy muy
+   seguras y que pagan bien (prob >= 60% y momio >= 2.0); amarillo =
+   pagan lo que equivale su riesgo (prob >= 25% y 1.5 <= momio < 8.0);
+   rojo = todo lo demás: prob < 25%, o momio < 1.5 (seguras que pagan
+   MUY poco, como el PSV 80% @1.20), o momio >= 8.0 (muy difíciles que
+   pagan muy bien, como la Visita del Genoa @11.0). El color es solo
+   probabilidad + momio (ya NO usa el EV). El verde se evalúa primero.
+   Misma regla que semaforo() en calcular_ev.py y _color_por_prob_ev en
    generar_resultados.py. probPct va en porcentaje (ej. 29.6); momio es
    decimal (ej. 4.0). Si no hay probabilidad (probPct null), el color se
-   decide solo por el momio (2.0 <= momio < 8.0 amarillo, si no rojo),
+   decide solo por el momio (1.5 <= momio < 8.0 amarillo, si no rojo),
    porque no hay con qué aplicar la regla completa. */
 function evColor(probPct, momio){
     if (typeof probPct === "number" && isFinite(probPct)){
       if (probPct >= 60 && typeof momio === "number" && isFinite(momio) && momio >= 2.0) return "var(--accent-strong)";
-      if (probPct >= 25 && probPct < 60 && typeof momio === "number" && isFinite(momio) && momio >= 2.0 && momio < 8.0) return "var(--amber)";
+      if (probPct >= 25 && typeof momio === "number" && isFinite(momio) && momio >= 1.5 && momio < 8.0) return "var(--amber)";
       return "var(--live)";
     }
-    if (typeof momio === "number" && isFinite(momio) && momio >= 2.0 && momio < 8.0) return "var(--amber)";
+    if (typeof momio === "number" && isFinite(momio) && momio >= 1.5 && momio < 8.0) return "var(--amber)";
     return "var(--live)";
   }
 /* ---------- Mercados BSD (Bzzoiro, segunda fuente) · Séptima ronda, Tarea 1 ----------
