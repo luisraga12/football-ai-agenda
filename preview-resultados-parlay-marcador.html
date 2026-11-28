@@ -229,6 +229,21 @@ function renderResultado(){
   document.getElementById('tablaResWrap').innerHTML = h;
 }
 
+// Evalúa una pierna 1X2 (Local/Empate/Visita) contra el marcador final de resultados.json.
+// La pierna es una apuesta propia (p. ej. Local @8.00), distinta de la recomendación del partido:
+// no se decide por p.recomendacion.pick === leg.pick (Hamburg: la recomendación es "AH visitante -1.5"
+// y la pierna es "Local" — por eso quedaba "sin datos" aunque el 0-0 ya estaba terminado).
+// Devuelve true/false si el partido está terminado y el pick es 1X2; null en cualquier otro caso.
+function evaluarPierna(leg, p){
+  if(!p || p.estado !== 'post' || !p.marcador) return null;
+  var L = p.marcador.local, V = p.marcador.visita;
+  if(typeof L !== 'number' || typeof V !== 'number') return null;
+  var pick = (leg.pick || '').trim();
+  if(pick === 'Local') return L > V;
+  if(pick === 'Empate') return L === V;
+  if(pick === 'Visita') return V > L;
+  return null;
+}
 function renderParlay(){
   var el = document.getElementById('parlayCard');
   if(!PARLAY || !PARLAY.piernas){ el.innerHTML = '<p class="error">Sin datos: no se pudo cargar data/parlay-del-dia.json.</p>'; return; }
@@ -236,10 +251,14 @@ function renderParlay(){
   var filas = legs.map(function(leg){
     var p = null;
     for(var k = 0; k < RES.partidos.length; k++){ if(slugPartido(RES.partidos[k]) === leg.slug){ p = RES.partidos[k]; break; } }
+      if(!p && leg.partido){ for(var k2 = 0; k2 < RES.partidos.length; k2++){ if(slugPartido(RES.partidos[k2]) === slug(leg.partido)){ p = RES.partidos[k2]; break; } } }
     var estado = 'sin datos', cls = 'pend';
     if(p){
       if(p.estado === 'post'){
-        if(p.recomendacion && p.recomendacion.pick === leg.pick){
+        var ev = evaluarPierna(leg, p);
+          if(ev === true){ estado = 'Acertó'; cls = 'ok'; }
+          else if(ev === false){ estado = 'Falló'; cls = 'bad'; }
+          else if(p.recomendacion && p.recomendacion.pick === leg.pick){
           if(p.acierto === true){ estado = 'Acertó'; cls = 'ok'; }
           else if(p.acierto === false){ estado = 'Falló'; cls = 'bad'; }
           else { estado = 'Sin recomendación'; cls = 'pend'; }
@@ -251,7 +270,8 @@ function renderParlay(){
   var decididas = filas.filter(function(f){ return f.estado === 'Acertó' || f.estado === 'Falló'; }).length;
   var fallidas = filas.filter(function(f){ return f.estado === 'Falló'; });
   var general = '', gcls = 'pend';
-  if(filas.length && decididas === filas.length){
+  if(fallidas.length){ general = '❌ Falló'; gcls = 'bad'; } // una pierna perdida ya pierde el parlay
+  else if(filas.length && decididas === filas.length){
     if(fallidas.length === 0){ general = '✅ Acertó'; gcls = 'ok'; }
     else { general = '❌ Falló'; gcls = 'bad'; }
   } else {
