@@ -1027,6 +1027,8 @@ function __initPagina(){
     });
   });
 
+     
+
   /* ---------- Filters: status tabs + leagues ---------- */
   var currentStatus = "all";
   var currentLeague = "all";
@@ -1038,6 +1040,28 @@ function __initPagina(){
   var DIA_LABEL = {mar:"Martes · 24 nov", mie:"Miércoles · 25 nov", jue:"Jueves · 26 nov", vie:"Viernes · 27 nov", sab:"Sábado · 28 nov", dom:"Domingo · 29 nov"};
   var MW_DAYS = ["mar", "mie", "jue"];
   var FS_DAYS = ["vie", "sab", "dom"];
+  /* Tarea 6 (28 nov 2026): día de hoy por defecto al abrir la página; si hoy no está en la semana, quedarse en «Todos». «Todos» sigue funcionando al tocarlo. */
+  function diaHoyIdx(){
+    var diaSem = null;
+    try {
+      var wd = new Intl.DateTimeFormat("es-MX", {timeZone: "America/Mexico_City", weekday: "short"}).format(new Date()).toLowerCase();
+      if (wd.indexOf("dom") === 0) diaSem = "dom";
+      else if (wd.indexOf("lun") === 0) diaSem = "lun";
+      else if (wd.indexOf("mar") === 0) diaSem = "mar";
+      else if (wd.indexOf("mi") === 0) diaSem = "mie";
+      else if (wd.indexOf("jue") === 0) diaSem = "jue";
+      else if (wd.indexOf("vie") === 0) diaSem = "vie";
+      else if (wd.indexOf("s") === 0) diaSem = "sab";
+    } catch (e) { diaSem = ["dom", "lun", "mar", "mie", "jue", "vie", "sab"][new Date().getDay()]; }
+    if (diaSem && (MW_DAYS.indexOf(diaSem) !== -1 || FS_DAYS.indexOf(diaSem) !== -1)) return diaSem;
+    return "all";
+  }
+  var hoyIdx = diaHoyIdx();
+  if (hoyIdx !== "all"){
+    currentDay = hoyIdx;
+    applyFilters();
+    days.forEach(function(x){ x.setAttribute("aria-pressed", x.getAttribute("data-day") === hoyIdx ? "true" : "false"); });
+  }
   var mwHead = document.querySelector("#mwHead");
   var fsHead = document.querySelector("#fsHead");
   var mwDaysRow = document.querySelector("#mwDays");
@@ -2701,16 +2725,43 @@ function celdaMomio(label, momio, ev, prob, sinEtiqueta){
   }
 
   /* ---------- Tarjeta (misma maquetación que la base) ---------- */
+  /* ---------- Port 28 nov 2026 (tareas 2/4): ajuste 1X2 por XI oficial y color de la recomendación ---------- */
+  /* Ajuste 1X2 por XI oficial (tope ±12, k=1.0; la r ya viene topada en fuerza_xi.json): multiplica la prob. local por r.local y la visita por r.visita, renormaliza a 100%; el empate no se toca. Sin alineación oficial (r null) no cambia nada. */
+  function ajustar1X2XI(p12, key){
+    if (!p12 || typeof p12.p1 !== "number" || typeof p12.px !== "number" || typeof p12.p2 !== "number") return null;
+    var fx = (typeof window !== "undefined" && window.FUERZA_XI) ? window.FUERZA_XI : null;
+    var f = fx ? fx[key] : null;
+    if (!f || !f.local || !f.visita) return null;
+    var rH = f.local.r, rA = f.visita.r;
+    if (typeof rH !== "number" || typeof rA !== "number" || !isFinite(rH) || !isFinite(rA) || rH <= 0 || rA <= 0) return null;
+    var p1 = p12.p1 * rH, px = p12.px, p2 = p12.p2 * rA;
+    var s = p1 + px + p2;
+    if (!isFinite(s) || s <= 0) return null;
+    return {p1: p1 / s * 100, px: px / s * 100, p2: p2 / s * 100, ajustado: true};
+  }
+  /* Color de la recomendación publicada (resultados.json): el semáforo de la tarjeta usa el color de E1 (verde/amarillo/rojo). */
+  function colorRec(key){
+    var rx = (typeof window !== "undefined" && window.RES_BY_SLUG) ? window.RES_BY_SLUG : null;
+    var r = rx ? rx[key] : null;
+    return (r && r.recomendacion && r.recomendacion.color) ? r.recomendacion.color : null;
+  }
   function nombreEquipo(n){ var mapa = {"Hapoel Be'er": "Hapoel Be'er Sheva"}; return mapa[n] || n; } /* Novena ronda P1-9: nombre completo en pantalla (el dato trae "Hapoel Be'er"). */ function cardHTML(m, cfg, ventana){
     var home = m.home, away = m.away;
     var key = norm(home) + "-vs-" + norm(away);
     var li = ligaInfo(m.liga);
     var di = dayInfo(m.fecha);
-    var sem = semaforoDe(m);
-    var p12 = derivar1X2(m); var terminado = (m.estado_partido === "post"); var enDescuento = (m.estado_partido === "in" && typeof m._minuto === "string" && /^90/.test(m._minuto.trim())); /* Novena ronda P0-1: terminado o en descuento (90'+) no muestra picks pre-partido. */
+    
+     /* Tarea 2 (28 nov 2026): el semáforo de la tarjeta usa el color de la recomendación publicada. */
+  var colRec = colorRec(key);
+  if (colRec && sem){
+    if (colRec === "verde"){ sem.color = "Verde"; sem.cls = "ev"; }
+    else if (colRec === "amarillo"){ sem.color = "Amarillo"; sem.cls = "ev-mid"; }
+    else if (colRec === "rojo"){ sem.color = "Rojo"; sem.cls = "ev-bad"; }
+  }
+    var p12 = derivar1X2(m); var aj12 = ajustar1X2XI(p12, key); if (aj12 && aj12.ajustado) p12 = aj12; /* Tarea 4 (28 nov 2026): 1X2 de la tarjeta con el mismo ajuste por XI oficial que el detalle. */ var terminado = (m.estado_partido === "post"); var enDescuento = (m.estado_partido === "in" && typeof m._minuto === "string" && /^90/.test(m._minuto.trim())); /* Novena ronda P0-1: terminado o en descuento (90'+) no muestra picks pre-partido. */
     var dnb = p12 ? derivarDNB(p12) : null;
     var mk12 = m.mercados && m.mercados["1X2"] ? m.mercados["1X2"] : null;
-    var tot = m.mercados && m.mercados.total ? m.mercados.total : null;
+    var tot = m.mercados && m.mercados.total ? m.mercados.total : null; var sinTotal = !!(m.mercados && !m.mercados.total); /* Tarea 21 (28 nov 2026): si el mercado total no existe, la tarjeta dice «Sin total», no «pendiente». */
     var mom = m.momios || null;
     var prov = m.proveedor || (mom && mom.proveedor) || null;
     var cr = crestFor(key, home, away);
@@ -2728,7 +2779,7 @@ function celdaMomio(label, momio, ev, prob, sinEtiqueta){
     else if (m.estado_partido === "post" && m.marcador && typeof m.marcador.local === "number" && typeof m.marcador.visita === "number") h += '<span class="chip">Final: ' + m.marcador.local + ' – ' + m.marcador.visita + '</span>';
     else h += '<span class="chip pending">Momios pendientes</span>';
     h += '</div>';
-    var btts = m.mercados && m.mercados.btts ? m.mercados.btts : null; h += '<div class="fifa-probs">' + (p12 ? '<div class="fifa-prob"><b class="num">' + fmt1(p12.p1) + '%</b><span>Local</span><span class="fifa-bar"><i style="width:' + Math.max(0, Math.min(100, Math.round(p12.p1))) + '%"></i></span></div><div class="fifa-prob"><b class="num">' + fmt1(p12.px) + '%</b><span>Empate</span><span class="fifa-bar"><i style="width:' + Math.max(0, Math.min(100, Math.round(p12.px))) + '%"></i></span></div><div class="fifa-prob"><b class="num">' + fmt1(p12.p2) + '%</b><span>Visita</span><span class="fifa-bar"><i style="width:' + Math.max(0, Math.min(100, Math.round(p12.p2))) + '%"></i></span></div>' : '<div class="fifa-prob"><b class="num">—</b><span>Local</span><span class="fifa-bar"><i style="width:0%"></i></span></div><div class="fifa-prob"><b class="num">—</b><span>Empate</span><span class="fifa-bar"><i style="width:0%"></i></span></div><div class="fifa-prob"><b class="num">—</b><span>Visita</span><span class="fifa-bar"><i style="width:0%"></i></span></div>') + '</div>'; h += '<div class="fifa-markets"><div class="fifa-mkt"><span class="fifa-mkt-t">BTTS</span><b class="num">' + (btts && typeof btts.p_btts === "number" ? fmt1(btts.p_btts) + '%' : '—') + '</b><span class="fifa-mkt-s">' + (tot && typeof tot.p_over === "number" && typeof tot.linea === "number" ? fmtLinea(tot.linea) + ' goles: ' + fmt1(tot.p_over) + '%' : (tot && typeof tot.linea === "number" ? fmtLinea(tot.linea) + ' goles: pendiente' : 'Total: pendiente')) + '</span></div><div class="fifa-mkt"><span class="fifa-mkt-t">' + (terminado ? 'Sin pick' : (sem ? esc(m.mejor_pick) : 'Sin pick')) + '</span><b class="num">' + (terminado ? '—' : (sem ? fmtEvPct(sem.ev) : 'Sin EV')) + '</b><span class="fifa-mkt-s">' + (terminado ? 'Partido terminado' : (sem ? ('Semáforo ' + sem.color) : 'Momios pendientes')) + '</span></div></div>'; /*
+    var btts = m.mercados && m.mercados.btts ? m.mercados.btts : null; h += '<div class="fifa-probs">' + (p12 ? '<div class="fifa-prob"><b class="num">' + fmt1(p12.p1) + '%</b><span>Local</span><span class="fifa-bar"><i style="width:' + Math.max(0, Math.min(100, Math.round(p12.p1))) + '%"></i></span></div><div class="fifa-prob"><b class="num">' + fmt1(p12.px) + '%</b><span>Empate</span><span class="fifa-bar"><i style="width:' + Math.max(0, Math.min(100, Math.round(p12.px))) + '%"></i></span></div><div class="fifa-prob"><b class="num">' + fmt1(p12.p2) + '%</b><span>Visita</span><span class="fifa-bar"><i style="width:' + Math.max(0, Math.min(100, Math.round(p12.p2))) + '%"></i></span></div>' : '<div class="fifa-prob"><b class="num">—</b><span>Local</span><span class="fifa-bar"><i style="width:0%"></i></span></div><div class="fifa-prob"><b class="num">—</b><span>Empate</span><span class="fifa-bar"><i style="width:0%"></i></span></div><div class="fifa-prob"><b class="num">—</b><span>Visita</span><span class="fifa-bar"><i style="width:0%"></i></span></div>') + '</div>'; h += '<div class="fifa-markets"><div class="fifa-mkt"><span class="fifa-mkt-t">BTTS</span><b class="num">' + (btts && typeof btts.p_btts === "number" ? fmt1(btts.p_btts) + '%' : '—') + '</b><span class="fifa-mkt-s">' + (tot && typeof tot.p_over === "number" && typeof tot.linea === "number" ? fmtLinea(tot.linea) + ' goles: ' + fmt1(tot.p_over) + '%' : (tot && typeof tot.linea === "number" ? fmtLinea(tot.linea) + ' goles: pendiente' : (sinTotal ? 'Sin total' : 'Total: pendiente'))) + '</span></div><div class="fifa-mkt"><span class="fifa-mkt-t">' + (terminado ? 'Sin pick' : (sem ? esc(m.mejor_pick) : 'Sin pick')) + '</span><b class="num">' + (terminado ? '—' : (sem ? fmtEvPct(sem.ev) : 'Sin EV')) + '</b><span class="fifa-mkt-s">' + (terminado ? 'Partido terminado' : (sem ? ('Semáforo ' + sem.color) : 'Momios pendientes')) + '</span></div></div>'; /*
     if (p12) h += '<span class="chip">1X2: ' + fmt1(p12.p1) + '% · ' + fmt1(p12.px) + '% · ' + fmt1(p12.p2) + '%</span>';
     else h += '<span class="chip pending">1X2: pendiente</span>';
     if (tot && typeof tot.p_over === "number" && typeof tot.linea === "number"){
@@ -2736,7 +2787,7 @@ function celdaMomio(label, momio, ev, prob, sinEtiqueta){
     } else if (tot && typeof tot.linea === "number"){
       h += '<span class="chip pending">+' + fmtLinea(tot.linea) + ' goles: pendiente</span>';
     } else {
-      h += '<span class="chip pending">Total: pendiente</span>';
+      h += '<span class="chip pending">' + (sinTotal ? 'Sin total' : 'Total: pendiente') + '</span>';
     }
     var btts = m.mercados && m.mercados.btts ? m.mercados.btts : null;
     if (btts && typeof btts.p_btts === "number"){
@@ -2963,7 +3014,13 @@ function celdaMomio(label, momio, ev, prob, sinEtiqueta){
     if (!b || !p || !Array.isArray(partidos) || partidos.length === 0) return;
     var total = 0, verdes = 0, conValor = 0, totMW = 0, verMW = 0, totFS = 0, verFS = 0;
     partidos.forEach(function(m){
-      var sem = semaforoDe(m); var terminado = (m.estado_partido === "post"); var enDescuento = (m.estado_partido === "in" && typeof m._minuto === "string" && /^90/.test(m._minuto.trim())); // Novena ronda P0-1: terminado o en descuento (90'+) no muestra picks pre-partido.
+      var sem = semaforoDe(m); /* Tarea 2 (28 nov 2026): el semáforo de la tarjeta usa el color de la recomendación publicada. */
+  var colRec = colorRec(key);
+  if (colRec && sem){
+    if (colRec === "verde"){ sem.color = "Verde"; sem.cls = "ev"; }
+    else if (colRec === "amarillo"){ sem.color = "Amarillo"; sem.cls = "ev-mid"; }
+    else if (colRec === "rojo"){ sem.color = "Rojo"; sem.cls = "ev-bad"; }
+  } var terminado = (m.estado_partido === "post"); var enDescuento = (m.estado_partido === "in" && typeof m._minuto === "string" && /^90/.test(m._minuto.trim())); // Novena ronda P0-1: terminado o en descuento (90'+) no muestra picks pre-partido.
       var esVerde = !!(sem && sem.color === "Verde");
       total++;
       if (esVerde) verdes++; if (sem && sem.ev > 0) conValor++;
@@ -3008,8 +3065,9 @@ function celdaMomio(label, momio, ev, prob, sinEtiqueta){
     var rawP = Promise.all([fetchJSON(URLS.raw.mw), fetchJSON(URLS.raw.fs)]);
     var tenP = Promise.all([fetchJSON(URLS.tendencias.mw), fetchJSON(URLS.tendencias.fs)]);
     var mapasP = fetchJSON(URLS.mapas);
+    var resP = fetchJSON("data/resultados.json"); var parlayP = fetchJSON("data/parlay-del-dia.json"); var fuerzaP = fetchJSON("data/fuerza_xi.json"); /* 28 nov 2026, port tareas 2/4/13/14/16: resultados, parlay y fuerza del XI (en vivo). */
   var bsdP = cargarBSD(); var vivoP = fetchJSON("data/vivo.json"); /* Novena ronda P0-1: vivo.json para marcar terminados y en descuento al renderizar. */
-    Promise.all([evP, xiP, rawP, tenP, mapasP, bsdP, vivoP]).then(function(res){
+    Promise.all([evP, xiP, rawP, tenP, mapasP, bsdP, vivoP, resP, parlayP, fuerzaP]).then(function(res){
       /* data/mapas.json (55 partidos) se fusiona sobre los mapas embebidos (28):
          PARTIDOS_VIVO se completa (ya no se embebe a mano) y DETAIL solo suma
          las claves que le faltan; el DETAIL embebido se conserva intacto.
@@ -3019,7 +3077,21 @@ function celdaMomio(label, momio, ev, prob, sinEtiqueta){
         if (mp.partidos_vivo){ Object.keys(mp.partidos_vivo).forEach(function(k){ PARTIDOS_VIVO[k] = mp.partidos_vivo[k]; }); }
         if (mp.detalle && window.DETAIL){ Object.keys(mp.detalle).forEach(function(k){ if (!window.DETAIL[k]) window.DETAIL[k] = mp.detalle[k]; }); }
       }
-      var evMW = res[0][0], evFS = res[0][1];
+      /* 28 nov 2026, port tareas 2/4/13/14/16: resultados publicados, parlay del día y fuerza del XI oficial (en vivo, nunca horneados). */
+    var RES_DOC = res[7] || null;
+    var PARLAY_DOC = res[8] || null;
+    var FUERZA_XI = (res[9] && res[9].partidos) ? res[9].partidos : {};
+    var RES_BY_SLUG = {};
+    if (RES_DOC && Array.isArray(RES_DOC.partidos)){
+      RES_DOC.partidos.forEach(function(rp){
+        if (!rp || !rp.home || !rp.away) return;
+        RES_BY_SLUG[norm(rp.home) + "-vs-" + norm(rp.away)] = rp;
+      });
+    }
+    window.RES_BY_SLUG = RES_BY_SLUG;
+    window.PARLAY_DOC = PARLAY_DOC;
+    window.FUERZA_XI = FUERZA_XI;
+    var evMW = res[0][0], evFS = res[0][1];
       var partidos = [];
       var errores = [];
       if (evMW && Array.isArray(evMW.partidos)){
@@ -3057,7 +3129,174 @@ function celdaMomio(label, momio, ev, prob, sinEtiqueta){
       if (window.__setRADIO) window.__setRADIO(radioMap);
       window.__partidosListos = true;
       window.__integracion = {listo: true, partidos: partidos.length, errores: errores};
-      document.dispatchEvent(new Event("partidos-listos"));
+          /* Tareas 13 y 14 (28 nov 2026): secciones Parlay del día y Marcador en la portada, leyendo data/parlay-del-dia.json y data/resultados.json en vivo (nunca datos horneados). */
+    function fmtNumPort(x, n){ var v = Number(x); if (!isFinite(v)) return "—"; return v.toFixed(n).replace(".", ","); }
+    function fmtEvPort(x){ var v = Number(x); if (!isFinite(v)) return "—"; var pc = v * 100; return (pc >= 0 ? "+" : "") + pc.toFixed(1).replace(".", ",") + "%"; }
+    function evaluarPiernaPort(leg, p){
+      if (!p || p.estado !== "post" || !p.marcador) return null;
+      var L = p.marcador.local, V = p.marcador.visita;
+      if (typeof L !== "number" || typeof V !== "number") return null;
+      var pick = (leg.pick || "").trim();
+      if (pick === "Local") return L > V;
+      if (pick === "Empate") return L === V;
+      if (pick === "Visita") return V > L;
+      return null;
+    }
+    function buscarResPort(leg){
+      if (!leg || !RES_BY_SLUG) return null;
+      if (leg.slug && RES_BY_SLUG[leg.slug]) return RES_BY_SLUG[leg.slug];
+      if (leg.partido){
+        var s = norm(leg.partido);
+        if (RES_BY_SLUG[s]) return RES_BY_SLUG[s];
+        var partes = leg.partido.split(" vs ");
+        if (partes.length === 2){
+          var s2 = norm(partes[0]) + "-vs-" + norm(partes[1]);
+          if (RES_BY_SLUG[s2]) return RES_BY_SLUG[s2];
+        }
+      }
+      return null;
+    }
+    function renderParlayMarcadorPortada(){
+      var anchor = document.getElementById("semanaEntreSemana");
+      if (!anchor || document.getElementById("parlayDiaSec")) return;
+      var html = "";
+      if (PARLAY_DOC && PARLAY_DOC.piernas && PARLAY_DOC.piernas.length){
+        var piernas = PARLAY_DOC.piernas;
+        var filas = piernas.map(function(leg){
+          var p = buscarResPort(leg);
+          var estado = "sin datos", cls = "pend";
+          if (p){
+            if (p.estado === "post"){
+              var ev = evaluarPiernaPort(leg, p);
+              if (ev === true){ estado = "Acertó"; cls = "ok"; }
+              else if (ev === false){ estado = "Falló"; cls = "bad"; }
+              else if (p.recomendacion && p.recomendacion.pick === leg.pick){
+                if (p.acierto === true){ estado = "Acertó"; cls = "ok"; }
+                else if (p.acierto === false){ estado = "Falló"; cls = "bad"; }
+              }
+            } else { estado = "Pendiente"; cls = "pend"; }
+          }
+          return {leg: leg, p: p, estado: estado, cls: cls};
+        });
+        var decididas = 0, fallidas = 0;
+        filas.forEach(function(f){ if (f.estado === "Acertó" || f.estado === "Falló"){ decididas++; if (f.estado === "Falló") fallidas++; } });
+        var estadoGeneral;
+        if (fallidas > 0) estadoGeneral = "❌ Falló";
+        else if (decididas === filas.length) estadoGeneral = "✅ Acertó";
+        else estadoGeneral = "⏳ Pendiente — " + decididas + " de " + filas.length + " decididas";
+        var piernasHtml = filas.map(function(f){
+          var leg = f.leg;
+          var marcador = (f.p && f.p.marcador && typeof f.p.marcador.local === "number") ? (" · " + f.p.marcador.local + "-" + f.p.marcador.visita) : "";
+          var badge = f.cls === "ok" ? ' <b class="h-ok">Acertó</b>' : f.cls === "bad" ? ' <b class="h-no">Falló</b>' : " · " + f.estado;
+          return "<li>" + esc(leg.partido || "") + " — <b>" + esc(leg.pick || "") + "</b> · momio " + fmtNumPort(leg.momio, 2) + " · prob. " + fmtNumPort(leg.prob, 1) + "% · EV " + fmtEvPort(leg.ev) + marcador + badge + "</li>";
+        }).join("");
+        html += '<section class="historial" id="parlayDiaSec"><h2>Parlay del día — ' + estadoGeneral + "</h2><ul>" + piernasHtml + "</ul>";
+        html += '<p class="historial-fecha">Momio combinado ' + fmtNumPort(PARLAY_DOC.momio_combinado, 2) + " · prob. combinada " + fmtNumPort(PARLAY_DOC.prob_combinada, 2) + "% · EV combinado " + fmtEvPort(PARLAY_DOC.ev_combinado) + " · fecha " + esc(PARLAY_DOC.fecha || "") + " · datos: data/parlay-del-dia.json y data/resultados.json.</p></section>";
+      } else {
+        html += '<section class="historial" id="parlayDiaSec"><h2>Parlay del día</h2><p class="historial-fecha">Sin datos: no se pudo cargar data/parlay-del-dia.json.</p></section>';
+      }
+      if (RES_DOC && RES_DOC.partidos){
+        var rp = (RES_DOC.resumen && RES_DOC.resumen.pre_partido) || {};
+        var rv = (RES_DOC.resumen && RES_DOC.resumen.en_vivo) || {};
+        var nPre = 0, nIn = 0, nPost = 0;
+        RES_DOC.partidos.forEach(function(p){ if (p.estado === "pre") nPre++; else if (p.estado === "in") nIn++; else if (p.estado === "post") nPost++; });
+        var preTxt = (rp.con_resultado > 0) ? (rp.aciertos + "/" + rp.con_resultado + " · " + fmtNumPort(rp.pct_acierto, 1) + "%") : "sin datos";
+        var vivoTxt = (rv.con_resultado > 0) ? (rv.aciertos + "/" + rv.con_resultado + " · " + fmtNumPort(rv.pct_acierto, 1) + "%") : "sin datos";
+        html += '<section class="historial" id="marcadorSec"><h2>Marcador</h2>';
+        html += '<p class="historial-resumen"><span class="h-chip">Pre-partido: <strong>' + preTxt + '</strong></span> <span class="h-chip">En vivo: <strong>' + vivoTxt + '</strong></span></p>';
+        html += '<p class="historial-fecha">' + RES_DOC.partidos.length + " partidos · " + nPre + " pre · " + nIn + " en vivo · " + nPost + " terminados · fecha de cálculo " + esc(RES_DOC.fecha_calculo || "—") + " · generado " + esc(RES_DOC.generado_en_mx || RES_DOC.generado_en || "—") + " · datos: data/resultados.json.</p></section>";
+      } else {
+        html += '<section class="historial" id="marcadorSec"><h2>Marcador</h2><p class="historial-fecha">Sin datos: no se pudo cargar data/resultados.json.</p></section>';
+      }
+      if (html) anchor.insertAdjacentHTML("beforebegin", html);
+    }
+        /* Tarea 16 (28 nov 2026): la tabla Semana-2 refleja data/resultados.json en vivo: resultado y acierto/fallo por mercado en las filas ya terminadas, resumen y fecha de cálculo actualizados. */
+    function buscarResFila(hTxt, aTxt){
+      var key = norm(hTxt) + "-vs-" + norm(aTxt);
+      if (RES_BY_SLUG[key]) return RES_BY_SLUG[key];
+      var nh = norm(hTxt), na = norm(aTxt), i, p;
+      for (i = 0; i < RES_DOC.partidos.length; i++){
+        p = RES_DOC.partidos[i];
+        var ph = norm(p.home), pa = norm(p.away);
+        if ((ph.indexOf(nh) !== -1 || nh.indexOf(ph) !== -1) && (pa.indexOf(na) !== -1 || na.indexOf(pa) !== -1)) return p;
+      }
+      return null;
+    }
+    function renderHistorialSemana2(){
+      if (!RES_DOC || !RES_DOC.partidos || !RES_BY_SLUG) return;
+      var secs = document.querySelectorAll("section.historial");
+      var sec = null, i, h2;
+      for (i = 0; i < secs.length; i++){
+        h2 = secs[i].querySelector("h2");
+        if (h2 && /semana-2/i.test(h2.textContent)){ sec = secs[i]; break; }
+      }
+      if (!sec) return;
+      var tabla = sec.querySelector("table.historial-tabla");
+      if (!tabla) return;
+      var evBySlug = {};
+      partidos.forEach(function(m){ evBySlug[norm(m.home) + "-vs-" + norm(m.away)] = m; });
+      var nFin = 0, nFav = 0, nMas = 0, nMasTot = 0, nMenos = 0, nMenosTot = 0, nBtts = 0, nBttsTot = 0, nNoBtts = 0, nNoBttsTot = 0, nEmp = 0;
+      var filas = tabla.querySelectorAll("tbody tr");
+      filas.forEach(function(tr){
+        var celdas = tr.querySelectorAll("td");
+        if (celdas.length < 7) return;
+        var txtPartido = (celdas[2].textContent || "").trim();
+        var partes = txtPartido.split(" vs ");
+        if (partes.length !== 2) return;
+        var rp = buscarResFila(partes[0].trim(), partes[1].trim());
+        if (!rp) return;
+        if (rp.estado !== "post" || !rp.marcador || typeof rp.marcador.local !== "number") return;
+        var L = rp.marcador.local, V = rp.marcador.visita;
+        var cod = L > V ? "1" : L === V ? "X" : "2";
+        celdas[3].textContent = L + "-" + V + " (" + cod + ")";
+        nFin++;
+        if (cod === "X") nEmp++;
+        var m = evBySlug[norm(partes[0].trim()) + "-vs-" + norm(partes[1].trim())] || null;
+        var fav = null;
+        if (m){
+          var p12 = null;
+          try { p12 = derivar1X2(m); } catch (e) { p12 = null; }
+          if (p12 && typeof p12.p1 === "number") fav = (p12.p1 >= p12.px && p12.p1 >= p12.p2) ? "1" : (p12.p2 >= p12.px ? "2" : "X");
+          if (!fav && m.mercados && m.mercados["1X2"] && m.mercados["1X2"].momios){
+            var mo = m.mercados["1X2"].momios;
+            if (typeof mo.home === "number" && typeof mo.draw === "number" && typeof mo.away === "number") fav = (mo.home <= mo.draw && mo.home <= mo.away) ? "1" : (mo.away <= mo.draw ? "2" : "X");
+          }
+        }
+        if (fav){
+          celdas[4].textContent = (fav === cod) ? "✓" : "✗";
+          if (fav === cod) nFav++;
+        } else celdas[4].textContent = "—";
+        var tot = m && m.mercados ? m.mercados.total : null;
+        if (tot && typeof tot.p_over === "number" && typeof tot.linea === "number"){
+          var totPick = tot.p_over >= 50 ? "over" : "under";
+          var goles = L + V;
+          var totOk = null;
+          if (goles > tot.linea) totOk = (totPick === "over");
+          else if (goles < tot.linea) totOk = (totPick === "under");
+          if (totOk === true){ celdas[5].textContent = "acierto"; if (totPick === "over"){ nMas++; nMasTot++; } else { nMenos++; nMenosTot++; } }
+          else if (totOk === false){ celdas[5].textContent = "fallo"; if (totPick === "over") nMasTot++; else nMenosTot++; }
+          else celdas[5].textContent = "—";
+        } else celdas[5].textContent = "—";
+        var bt = m && m.mercados ? m.mercados.btts : null;
+        if (bt && typeof bt.p_btts === "number"){
+          var bttsPick = bt.p_btts >= 50 ? "si" : "no";
+          var ambos = L > 0 && V > 0;
+          var bttsOk = (bttsPick === "si") ? ambos : !ambos;
+          celdas[6].textContent = bttsOk ? "acierto" : "fallo";
+          if (bttsOk){ if (bttsPick === "si"){ nBtts++; nBttsTot++; } else { nNoBtts++; nNoBttsTot++; } }
+          else { if (bttsPick === "si") nBttsTot++; else nNoBttsTot++; }
+        } else celdas[6].textContent = "—";
+      });
+      if (nFin > 0){
+        var resumen = sec.querySelector("p:not(.historial-fecha)");
+        if (resumen) resumen.innerHTML = "Favorito 1X2: <strong>" + nFav + "/" + nFin + " (" + fmtNumPort(nFav / nFin * 100, 1) + "%)</strong> · Más 2.5: " + nMas + "/" + nMasTot + " · Menos 2.5: " + nMenos + "/" + nMenosTot + " · BTTS: " + nBtts + "/" + nBttsTot + " · No-BTTS: " + nNoBtts + "/" + nNoBttsTot + " · Empates: " + nEmp + " de " + nFin;
+      }
+      var fechaEl = sec.querySelector("p.historial-fecha");
+      if (fechaEl && RES_DOC.fecha_calculo) fechaEl.textContent = "Revisión del lunes, fecha de cálculo " + RES_DOC.fecha_calculo + " (México).";
+    }
+    renderParlayMarcadorPortada();
+    renderHistorialSemana2();
+    document.dispatchEvent(new Event("partidos-listos"));
     });
   }
   cargar();
