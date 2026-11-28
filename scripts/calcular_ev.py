@@ -224,8 +224,29 @@ def main():
                         and round(linea_ah * 2) % 2 != 0)
             if (es_media and momio_ah_local is not None
                     and momio_ah_visitante is not None):
-                p_cubre_ah = cal(p_spread_cover(r['xgh'], r['xga'], linea_ah),
-                                 BASE_AH)
+                # CONSISTENCIA CON EL 1X2 (E1, 28 nov 2026, auditoría de
+                # mercados pedida por Luis): la probabilidad de cubrir
+                # DEBE coincidir con el 1X2 calibrado (p1c/pxc/p2c). Una
+                # línea ±0.5 ES el 1X2: local +0.5 cubre con ganar o
+                # empatar (100 − p2c), local −0.5 cubre solo ganando
+                # (p1c). Antes se calibraba con BASE_AH = 36.4 (promedio
+                # global de líneas) y quedaba 24.3 puntos por debajo del
+                # 1X2 en TODOS los partidos (ej. Celta–Villarreal: el AH
+                # visitante −0.5 decía 61.5% y el 1X2 37.2% para el mismo
+                # evento). Para otras líneas .5 se acota al intervalo
+                # válido: local +L cubre al menos con ganar/empatar
+                # (≥ 100 − p2c) y local −L cubre a lo más ganando (≤ p1c).
+                if abs(abs(linea_ah) - 0.5) < 1e-9:
+                    p_cubre_ah = (100 - p2c) if linea_ah > 0 else p1c
+                else:
+                    p_cubre_ah = cal(p_spread_cover(r['xgh'], r['xga'],
+                                                    linea_ah),
+                                     BASE_AH)
+                    if linea_ah > 0:
+                        p_cubre_ah = max(p_cubre_ah, 100 - p2c)
+                    else:
+                        p_cubre_ah = min(p_cubre_ah, p1c)
+                    p_cubre_ah = min(max(p_cubre_ah, 0.0), 100.0)
                 fila['mercados']['asian_handicap'] = {
                     'linea': linea_ah,
                     'momios': {'local': float(momio_ah_local),
@@ -295,9 +316,24 @@ def main():
         # Spread
         spr = mm['spread']
         if spr:
-            p_cubre_local = cal(p_spread_cover(r['xgh'], r['xga'],
-                                              spr['home_linea']),
-                                BASE_SPREAD)
+            # CONSISTENCIA CON EL 1X2 (igual que el AH, auditoría 28 nov
+            # 2026): la línea ±0.5 ES el 1X2 (local +0.5 cubre con ganar
+            # o empatar, local −0.5 solo ganando); antes se calibraba con
+            # BASE_SPREAD = 38.6 y quedaba 22.9 puntos por debajo del 1X2
+            # en TODOS los partidos. Otras líneas .5 se acotan al
+            # intervalo válido (ver bloque del AH).
+            linea_spr = spr['home_linea']
+            if abs(abs(linea_spr) - 0.5) < 1e-9:
+                p_cubre_local = (100 - p2c) if linea_spr > 0 else p1c
+            else:
+                p_cubre_local = cal(p_spread_cover(r['xgh'], r['xga'],
+                                                   linea_spr),
+                                    BASE_SPREAD)
+                if linea_spr > 0:
+                    p_cubre_local = max(p_cubre_local, 100 - p2c)
+                else:
+                    p_cubre_local = min(p_cubre_local, p1c)
+                p_cubre_local = min(max(p_cubre_local, 0.0), 100.0)
             ev_spr_local = ev(p_cubre_local, spr['home'])
             ev_spr_away = ev(100 - p_cubre_local, spr['away'])
             fila['mercados']['spread'] = {
