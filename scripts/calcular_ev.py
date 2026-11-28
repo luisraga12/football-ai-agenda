@@ -60,12 +60,17 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from poisson_core import p_over, p_spread_cover  # noqa: E402
 
 
-def semaforo(ev):
-    if ev is None:
+def semaforo(prob_pct, ev):
+    """Color por la regla de Luis (28 nov 2026): el verde es solo para
+    poco riesgo + buena ganancia (prob >= 60% y EV >= +5%); amarillo es
+    la zona 50/50 (30% <= prob < 60% y EV >= +5%); rojo es el resto
+    (prob < 30% o EV < +5%). Misma regla que _color_por_prob_ev en
+    generar_resultados.py; mantener ambas sincronizadas."""
+    if ev is None or prob_pct is None:
         return None
-    if ev >= 0.05:
+    if prob_pct >= 60.0 and ev >= 0.05:
         return 'verde'
-    if ev >= 0.0:
+    if prob_pct >= 30.0 and ev >= 0.05:
         return 'amarillo'
     return 'rojo'
 
@@ -355,7 +360,7 @@ def main():
         else:
             fila['mejor_decimal'] = None
             fila['mejor_prob'] = None
-        fila['semaforo'] = semaforo(mejor_ev)
+        fila['semaforo'] = semaforo(fila['mejor_prob'], mejor_ev)
         icono = {'verde': '🟢', 'amarillo': '🟡', 'rojo': '🔴'}[fila['semaforo']]
         print(f"{icono} {home} vs {away}: mejor pick {mejor_nombre} "
               f"{mejor_ev * 100:+.1f}% ({fila['semaforo']})")
