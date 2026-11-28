@@ -304,6 +304,12 @@
 #vivoLine .pendiente{background:#fff4e5;color:#5b3a00}
 .detail-pending{background:var(--amber-soft);border:1px dashed var(--amber);border-radius:12px;padding:12px;font-weight:700;font-size:.9rem}
   .detail-note{color:var(--muted);font-size:.78rem;margin-top:16px}
+.tag{display:inline-block;padding:2px 8px;border-radius:999px;font-size:.8em;font-weight:700}
+.tag.ok{background:#e6f4ea;color:#137333}
+.tag.warn{background:#fef3c7;color:#92400e}
+.tag.bad{background:#fde8e8;color:#b91c1c}
+.tag.pend{background:#eee;color:#444}
+.rec-block{border:1px solid var(--line);border-radius:12px;padding:12px;margin:12px 0}
   /* ---------- Fuerza del XI (Empleado 2, 23 nov 2026) ---------- */
   .fxi-badge{display:inline-block;font-size:.68rem;font-weight:800;color:var(--amber);background:var(--amber-soft);border-radius:999px;padding:4px 10px;margin-left:8px;vertical-align:middle;letter-spacing:0;text-transform:none}
   .fxi-formula{color:var(--muted);font-size:.82rem;margin:10px 0 0}
@@ -1345,6 +1351,7 @@ var URLS = {
     tendencias: { mw: "data/semana-2-entresemana/tendencias.json", fs: "data/semana-2/tendencias.json" },
     est: { mw: "data/semana-2-entresemana/estadisticas.json", fs: "data/semana-2/estadisticas.json" }, mapas: "data/mapas.json",
     fuerza: "data/fuerza_xi.json", /* Fuerza del XI oficial (27 nov 2026): F_of/F_prob/r por partido. */
+    res: "data/resultados.json", /* 28 nov 2026, port tareas 1/15: recomendación publicada + ACIERTO/FALLO. */
   momios: { mw: "data/semana-2-entresemana/raw/momios.json", fs: "data/semana-2/raw/momios.json" }
   };
 var CREST_MAP = {"galatasaray-vs-aston-villa": {"h": "GAL", "a": "AVL"}, "arsenal-vs-borussia-dortmund": {"h": "ARS", "a": "BVB"}, "manchester-city-vs-napoli": {"h": "MCI", "a": "NAP"}, "real-madrid-vs-psv-eindhoven": {"h": "RMA", "a": "PSV"}, "club-brugge-vs-liverpool": {"h": "BRU", "a": "LIV"}, "internazionale-vs-vfb-stuttgart": {"h": "INT", "a": "VFB"}, "lille-vs-bayern-munich": {"h": "LIL", "a": "BAY"}, "paris-saint-germain-vs-as-roma": {"h": "PSG", "a": "ROM"}, "sporting-cp-vs-manchester-united": {"h": "SCP", "a": "MUN"}, "celta-vigo-vs-afc-bournemouth": {"h": "CEL", "a": "BOU"}, "dinamo-zagreb-vs-bayer-leverkusen": {"h": "DIN", "a": "LEV"}, "olympiacos-vs-ac-milan": {"h": "OLY", "a": "MIL"}, "werder-bremen-vs-borussia-monchengladbach": {"h": "WER", "a": "BMG"}, "venezia-vs-bologna": {"h": "VEN", "a": "BOL"}, "nottingham-forest-vs-chelsea": {"h": "NFO", "a": "CHE"}, "levante-vs-racing-santander": {"h": "LEV", "a": "RAC"}, "hamburg-sv-vs-bayern-munich": {"h": "HAM", "a": "BAY"}, "manchester-united-vs-brentford": {"h": "MUN", "a": "BRE"}, "elche-vs-atletico-madrid": {"h": "ELC", "a": "ATM"}, "vfb-stuttgart-vs-eintracht-frankfurt": {"h": "STU", "a": "EIN"}, "internazionale-vs-genoa": {"h": "INT", "a": "GEN"}, "real-madrid-vs-alaves": {"h": "RMA", "a": "ALA"}, "everton-vs-liverpool": {"h": "EVE", "a": "LIV"}, "sassuolo-vs-napoli": {"h": "SAS", "a": "NAP"}, "deportivo-vs-barcelona": {"h": "DEP", "a": "BAR"}, "arsenal-vs-manchester-city": {"h": "ARS", "a": "MCI"}, "borussia-dortmund-vs-bayer-leverkusen": {"h": "DOR", "a": "B04"}, "como-vs-juventus": {"h": "COM", "a": "JUV"}, "toluca-vs-atlas": {"h": "TOL", "a": "ATL"}, "monterrey-vs-america": {"h": "MON", "a": "AME"}, "pachuca-vs-guadalajara": {"h": "PAC", "a": "GUA"}, "leon-vs-cruz-azul": {"h": "LEO", "a": "CRU"}, "sabah-fk-vs-barcelona": {"h": "SAB", "a": "BAR"}, "slavia-prague-vs-villarreal": {"h": "SLA", "a": "VIL"}, "atletico-madrid-vs-viking-fk": {"h": "ATM", "a": "VIK"}, "shakhtar-donetsk-vs-fenerbahce": {"h": "SHA", "a": "FEN"}, "besiktas-vs-hapoel-be-er": {"h": "BES", "a": "HAP"}, "marseille-vs-levski-sofia": {"h": "MAR", "a": "SOF"}, "rb-salzburg-vs-ararat-armenia": {"h": "SAL", "a": "ARA"}, "union-st-gilloise-vs-lech-poznan": {"h": "USG", "a": "LEC"}, "viktoria-plzen-vs-benfica": {"h": "PLZ", "a": "BEN"}, "crystal-palace-vs-real-sociedad": {"h": "CRY", "a": "RSO"}, "ferencvaros-vs-nk-celje": {"h": "FER", "a": "NCE"}, "juventus-vs-omonia-nicosia": {"h": "JUV", "a": "OMO"}, "lyon-vs-lillestrom": {"h": "LYO", "a": "LST"}, "nec-nijmegen-vs-stade-rennais": {"h": "NEC", "a": "REN"}, "ofi-crete-vs-anderlecht": {"h": "OFI", "a": "AND"}, "sparta-prague-vs-az-alkmaar": {"h": "SPA", "a": "AZ"}, "sunderland-vs-jagiellonia-bialystok": {"h": "SUN", "a": "JAG"}, "torreense-vs-celtic": {"h": "TOR", "a": "GLA"}, "tsg-hoffenheim-vs-sk-sturm-graz": {"h": "HOF", "a": "STG"}, "atlas-vs-toluca": {"h": "ATL", "a": "TOL"}, "america-vs-monterrey": {"h": "AME", "a": "MON"}, "guadalajara-vs-pachuca": {"h": "GUA", "a": "PAC"}, "cruz-azul-vs-leon": {"h": "CRU", "a": "LEO"}};
@@ -1812,6 +1819,9 @@ function buildRADIOMap(rawData, tenData, partidos){
   var slug = (params.get("partido") || "").trim().toLowerCase();
   var statsState = "pendiente";
   var LIVE_M = null, LIVE_ESTADO = {min: null, gh: null, ga: null}, LIVE_XG = null, LIVE_P12 = null;
+  var DETALLE_M = null; /* Partido del detalle (ev.json), para refrescar la cabecera en vivo (tarea 11, 28 nov 2026). */
+  var VIVO_DOC = null; /* vivo.json (res[12]), para las stats en vivo y el respaldo (tareas 3/19, 28 nov 2026). */
+  var EST_DOCS = null; /* Docs de estadisticas.json del detalle, para volver a ellos al terminar (tarea 3, 28 nov 2026). */
 
   window.__detalle = {slug: slug, ok: false};
 
@@ -1898,6 +1908,14 @@ function buildRADIOMap(rawData, tenData, partidos){
           var labelMenosF = (tLinF == null) ? "Menos" : "Menos " + fmtLinea(tLinF);
           hF += celdaMomio(labelMasF, tMomF ? tMomF.over : null, tEvF ? tEvF.mas : null, (tF && typeof tF.p_over === "number") ? tF.p_over : null);
           hF += celdaMomio(labelMenosF, tMomF ? tMomF.under : null, tEvF ? tEvF.menos : null, (tF && typeof tF.p_over === "number") ? 100 - tF.p_over : null);
+    /* Tarea 22 (28 nov 2026): hándicap asiático de ev.json (mercados.asian_handicap); si ev.json no lo trae, no se muestra nada. */
+    var ah22F = (m.mercados && m.mercados.asian_handicap) ? m.mercados.asian_handicap : null;
+    if (ah22F && typeof ah22F.linea === "number" && typeof ah22F.p_cubre_local === "number"){
+      var ahMoF = ah22F.momios || null;
+      var ahEvF = ah22F.ev || null;
+      hF += celdaMomio("AH local " + fmtLinea(ah22F.linea), ahMoF ? ahMoF.local : null, ahEvF ? ahEvF.local : null, ah22F.p_cubre_local);
+      hF += celdaMomio("AH visita " + fmtLinea(-ah22F.linea), ahMoF ? ahMoF.visitante : null, ahEvF ? ahEvF.visitante : null, 100 - ah22F.p_cubre_local);
+    }
         }
         hF += '</div></div>';
       } else {
@@ -1978,9 +1996,25 @@ function buildRADIOMap(rawData, tenData, partidos){
       var labelMenos = (tLin == null) ? "Menos" : "Menos " + fmtLinea(tLin);
       h += celdaMomio(labelMas, tMom ? tMom.over : null, tEv ? tEv.mas : null, (tot && typeof tot.p_over === "number") ? tot.p_over : null);
       h += celdaMomio(labelMenos, tMom ? tMom.under : null, tEv ? tEv.menos : null, (tot && typeof tot.p_over === "number") ? 100 - tot.p_over : null);
+    /* Tarea 22 (28 nov 2026): hándicap asiático de ev.json (mercados.asian_handicap); si ev.json no lo trae, no se muestra nada. */
+    var ah22 = (m.mercados && m.mercados.asian_handicap) ? m.mercados.asian_handicap : null;
+    if (ah22 && typeof ah22.linea === "number" && typeof ah22.p_cubre_local === "number"){
+      var ahMo = ah22.momios || null;
+      var ahEv = ah22.ev || null;
+      h += celdaMomio("AH local " + fmtLinea(ah22.linea), ahMo ? ahMo.local : null, ahEv ? ahEv.local : null, ah22.p_cubre_local);
+      h += celdaMomio("AH visita " + fmtLinea(-ah22.linea), ahMo ? ahMo.visitante : null, ahEv ? ahEv.visitante : null, 100 - ah22.p_cubre_local);
+    }
     }
     h += '</div>';
-    if (sem && sem.value === "1"){
+    /* Tarea 23 (28 nov 2026): el botón solo si el partido está pre o en vivo con minuto < 89; minuto de vivo.json en vivo (respaldo: m._minuto horneado). Oculto al terminar. */
+    var v23 = vivoStatsDe(slug);
+    var est23 = (v23 && v23.estado) ? v23.estado : m.estado_partido;
+    var min23 = null;
+    if (v23 && v23.estado === "in" && typeof v23.minuto === "string"){ var mm23 = parseInt(v23.minuto, 10); if (isFinite(mm23)) min23 = mm23; }
+    if (min23 === null && typeof m.minuto === "string"){ var mm23b = parseInt(m.minuto, 10); if (isFinite(mm23b)) min23 = mm23b; }
+    if (min23 === null && typeof m._minuto === "string"){ var mm23c = parseInt(m._minuto, 10); if (isFinite(mm23c)) min23 = mm23c; }
+    var btn23 = (est23 !== "post") && !(est23 === "in" && min23 !== null && min23 >= 89);
+    if (sem && sem.value === "1" && btn23){
       h += '<div class="odds-add"><button class="add-btn" type="button" data-pick="' + esc(m.home) + ' vs ' + esc(m.away) + ' · ' + esc(m.mejor_pick) + '" data-odds="' + esc(String(m.mejor_decimal)) + '" data-prob="' + fmt1(m.mejor_prob) + '">Sumar al parlay</button></div>';
     }
     h += '</div>';
@@ -2150,15 +2184,75 @@ function buildRADIOMap(rawData, tenData, partidos){
     return found;
   }
 
+  /* Stats en vivo y respaldo con vivo.json (28 nov 2026, port tareas 3 y 19).
+     Solo posesión, tiros, tiros a puerta y córners de vivo.json; si falta un
+     dato, "pendiente", nunca un cero inventado. Campos de vivo.json:
+     stats.pos_h/pos_a, tiros_h/tiros_a, tda_h/tda_a, corn_h/corn_a. */
+  function vivoStatsDe(slug){
+    if (typeof VIVO_DOC === "undefined" || !VIVO_DOC || !Array.isArray(VIVO_DOC.partidos)) return null;
+    var found = null;
+    VIVO_DOC.partidos.forEach(function(v){
+      if (!v || !v.home || !v.away) return;
+      var key = v.slug ? String(v.slug).toLowerCase() : (norm(v.home) + "-vs-" + norm(v.away));
+      if (key === slug) found = v;
+    });
+    return found;
+  }
+  function statsVivoHTML(slug, home, away, enVivo){
+    var v = vivoStatsDe(slug);
+    var st = v ? v.stats : null;
+    if (!st) return "";
+    var filas = [
+      {etiqueta: "Posesión", local: st.pos_h, visita: st.pos_a, pct: true},
+      {etiqueta: "Tiros", local: st.tiros_h, visita: st.tiros_a, pct: false},
+      {etiqueta: "Tiros a puerta", local: st.tda_h, visita: st.tda_a, pct: false},
+      {etiqueta: "Córners", local: st.corn_h, visita: st.corn_a, pct: false}
+    ];
+    var h = '<div id="statsVivo">';
+    if (enVivo) h += "<h4>Estadísticas en vivo" + ((v && v.minuto) ? " · minuto " + esc(String(v.minuto)) : "") + "</h4>";
+    else h += "<h4>Estadísticas del partido</h4>";
+    h += '<div class="radio-head"><span>' + esc(home) + '</span><span class="radio-vs">vs</span><span>' + esc(away) + '</span></div>';
+    filas.forEach(function(f){
+      var lok = (typeof f.local === "number" && isFinite(f.local));
+      var vok = (typeof f.visita === "number" && isFinite(f.visita));
+      var lt = lok ? (f.pct ? (Math.round(f.local * 10) / 10 + "%") : String(f.local)) : "pendiente";
+      var vt = vok ? (f.pct ? (Math.round(f.visita * 10) / 10 + "%") : String(f.visita)) : "pendiente";
+      var hw = 0, aw = 0;
+      if (f.pct){
+        hw = lok ? Math.max(0, Math.min(100, Math.round(f.local))) : 0;
+        aw = vok ? Math.max(0, Math.min(100, Math.round(f.visita))) : 0;
+      } else {
+        var mx = Math.max(lok ? f.local : 0, vok ? f.visita : 0);
+        hw = mx ? Math.round((lok ? f.local : 0) / mx * 100) : 0;
+        aw = mx ? Math.round((vok ? f.visita : 0) / mx * 100) : 0;
+      }
+      h += radioRow(f.etiqueta, lt, vt, hw, aw);
+    });
+    if (enVivo) h += '<p class="detail-note">Estadísticas en vivo según vivo.json (ESPN); se actualizan cada 60 s. Si falta un dato, se muestra «pendiente», nunca un cero inventado.</p>';
+    else h += '<p class="detail-note">Estadísticas según vivo.json — el archivo de estadísticas aún no trae este partido.</p>';
+    h += '</div>';
+    return h;
+  }
   function statsBlock(estDocs, slug, home, away){
     var h = "<h4>Estadísticas del partido</h4>";
+    /* Tarea 3 (28 nov 2026): en vivo, las stats son las de vivo.json. */
+    var enVivo = (typeof DETALLE_M !== "undefined" && DETALLE_M && DETALLE_M.estado_partido === "in");
+    if (enVivo){
+      var hv = statsVivoHTML(slug, home, away, true);
+      if (hv){ statsState = "vivo"; return hv; }
+    }
     var p = buscarStats(estDocs, slug);
     if (!p || !p.estadisticas){
+      /* Tarea 19 (28 nov 2026): terminado sin estadísticas.json, usar vivo.json. */
+      var hv19 = statsVivoHTML(slug, home, away, false);
+      if (hv19){ statsState = "vivo"; return hv19; }
       statsState = "pendiente";
       return h + '<div class="detail-pending">Estadísticas pendientes — aún no hay estadísticas publicadas para este partido. Cuando llegue, esta sección muestra posesión, tiros, tiros a puerta, córners y el resto en barras comparadas.</div>';
     }
     var lista = normalizarStats(p.estadisticas);
     if (!lista.length){
+      var hv19b = statsVivoHTML(slug, home, away, false);
+      if (hv19b){ statsState = "vivo"; return hv19b; }
       statsState = "sin-datos";
       return h + '<div class="detail-pending">Estadísticas pendientes — el archivo de estadísticas no trae datos para este partido.</div>';
     }
@@ -2188,11 +2282,59 @@ function buildRADIOMap(rawData, tenData, partidos){
   var p12d = (typeof derivar1X2 === "function") ? derivar1X2(m) : null;
   /* Ajuste 1X2 por XI oficial (piloto topado, 27 nov 2026): las
      barras FIFA usan la probabilidad ajustada cuando hay alineación
-     oficial; el EV% del héroe sigue siendo el publicado (semáforo). */
+     oficial; el EV% del héroe ya no es solo el publicado (semáforo). */
   var ajD = (typeof ajustar1X2XI === "function") ? ajustar1X2XI(p12d, slug) : null;
   if (ajD && ajD.ajustado) p12d = ajD;
   var evD = (semD && typeof semD.ev === "number") ? semD.ev : null;
-  var termD = (m.estado_partido === "post");
+    /* 28 nov 2026, port tarea 7: el EV de cabecera usa la probabilidad ajustada por el XI cuando el pick es 1X2 y hay ajuste; si el pick es de otro mercado (total, BTTS, spread, AH), se conserva el EV publicado. */
+    var mk12 = (m && m.mercados) ? m.mercados["1X2"] : null;
+    if (semD && ajD && ajD.ajustado && mk12 && mk12.momios && mk12.ev && typeof m.mejor_ev === "number"){
+      var pk7 = String(m.mejor_pick || "");
+      var lado7 = (pk7 === "Local") ? "1" : (pk7 === "Empate") ? "X" : (pk7 === "Visita") ? "2" : null;
+      if (!lado7){
+        var tol7 = 0.0005;
+        if (typeof mk12.ev["1"] === "number" && Math.abs(mk12.ev["1"] - m.mejor_ev) <= tol7) lado7 = "1";
+        else if (typeof mk12.ev["X"] === "number" && Math.abs(mk12.ev["X"] - m.mejor_ev) <= tol7) lado7 = "X";
+        else if (typeof mk12.ev["2"] === "number" && Math.abs(mk12.ev["2"] - m.mejor_ev) <= tol7) lado7 = "2";
+      }
+      if (lado7){
+        var mom7 = (lado7 === "1") ? mk12.momios.home : (lado7 === "X") ? mk12.momios.draw : mk12.momios.away;
+        var pAj7 = (lado7 === "1") ? ajD.p1 : (lado7 === "X") ? ajD.px : ajD.p2;
+        if (typeof mom7 === "number" && mom7 > 0 && typeof pAj7 === "number"){
+          var evAj7 = ((pAj7 / 100) * mom7 - 1) * 100;
+          if (isFinite(evAj7)) evD = evAj7;
+        }
+      }
+    }
+  /* 28 nov 2026, port tarea 11: en vivo, la cabecera muestra el EV en vivo del pick (prob. en vivo × momio pre-partido − 1, igual que el panel) cuando el panel ya calculó las probabilidades en vivo; si no, queda el EV pre-partido (o el ajustado por XI de la tarea 7). */
+    if (typeof liveEstadoActual === "function" && typeof liveCalc === "function" && typeof liveEv === "function" && LIVE_XG && LIVE_P12){
+      var st11 = liveEstadoActual();
+      if (st11 && st11.tipo === "in"){
+        var tot11 = (m.mercados && m.mercados.total) ? m.mercados.total : null;
+        var lin11 = (tot11 && typeof tot11.linea === "number") ? tot11.linea : 2.5;
+        var pOv11 = (tot11 && typeof tot11.p_over === "number") ? tot11.p_over : null;
+        var bk11 = (m.mercados && m.mercados.btts) ? m.mercados.btts : null;
+        var pBt11 = (bk11 && typeof bk11.p_btts === "number") ? bk11.p_btts : null;
+        var r11 = liveCalc(LIVE_XG, LIVE_P12, pOv11, pBt11, lin11, st11.min, st11.gh, st11.ga, 0, 0);
+        if (r11){
+          var pk11 = String(m.mejor_pick || "");
+          var lado11 = (pk11 === "Local") ? "1" : (pk11 === "Empate") ? "X" : (pk11 === "Visita") ? "2" : null;
+          if (!lado11 && mk12 && mk12.ev && typeof m.mejor_ev === "number"){
+            var tol11 = 0.0005;
+            if (typeof mk12.ev["1"] === "number" && Math.abs(mk12.ev["1"] - m.mejor_ev) <= tol11) lado11 = "1";
+            else if (typeof mk12.ev["X"] === "number" && Math.abs(mk12.ev["X"] - m.mejor_ev) <= tol11) lado11 = "X";
+            else if (typeof mk12.ev["2"] === "number" && Math.abs(mk12.ev["2"] - m.mejor_ev) <= tol11) lado11 = "2";
+          }
+          if (lado11 && mk12 && mk12.momios){
+            var mom11 = (lado11 === "1") ? mk12.momios.home : (lado11 === "X") ? mk12.momios.draw : mk12.momios.away;
+            var pV11 = (lado11 === "1") ? r11.p1 : (lado11 === "X") ? r11.px : r11.p2;
+            var evV11 = (typeof mom11 === "number" && mom11 > 0 && typeof pV11 === "number") ? liveEv(pV11, mom11) : null;
+            if (typeof evV11 === "number" && isFinite(evV11)) evD = evV11 * 100;
+          }
+        }
+      }
+    }
+    var termD = (m.estado_partido === "post");
   var numD = termD ? "—" : (evD === null ? "—" : ((evD >= 0 ? "+" : "") + Math.round(evD)));
   var clsD = termD ? "ev-none" : (semD ? semD.cls : "ev-none");
   var pickD = termD ? "Final" : (semD && m.mejor_pick ? m.mejor_pick : "Sin EV");
@@ -2252,7 +2394,7 @@ function buildRADIOMap(rawData, tenData, partidos){
       h += celdaMomio("No", (b && b.btts) ? b.btts.no : null, (b && b.btts) ? liveEv(r.noBtts, b.btts.no) : null, r.noBtts);
       h += '</div>';
     }
-    h += '<p class="detail-note">Sin posesión: no predice goles. TDA: sin datos aún (vivo.json no trae tiros a puerta). EV en vivo = prob. en vivo × momio pre-partido − 1.</p>';
+    h += '<p class="detail-note">Sin posesión: no predice goles. TDA = tiros a puerta; vivo.json sí trae los tiros a puerta (tda_h y tda_a). EV en vivo = prob. en vivo × momio pre-partido − 1.</p>';
     return h;
   }
   function actualizarPanelVivo(){
@@ -2261,6 +2403,12 @@ function buildRADIOMap(rawData, tenData, partidos){
     var inner = livePanelInner();
     el.innerHTML = inner;
     el.style.display = inner ? "" : "none";
+  /* Tarea 11 (28 nov 2026): la cabecera muestra el EV en vivo; se refresca con cada actualización en vivo. */
+  var hero = document.querySelector(".fifa-hero.det-fifa");
+  if (hero && DETALLE_M && typeof fifaDetailHead === "function"){
+    if (LIVE_M && LIVE_M.estado_partido) DETALLE_M.estado_partido = LIVE_M.estado_partido;
+    hero.outerHTML = fifaDetailHead(DETALLE_M);
+  }
   }
   function onVivoUpdate(estado, terminal){
     if (!LIVE_M) return;
@@ -2276,7 +2424,37 @@ function buildRADIOMap(rawData, tenData, partidos){
     }
     actualizarPanelVivo();
   }
+/* Recomendación publicada con color + ACIERTO/FALLO (28 nov 2026, port tareas 1 y 15).
+   Lee data/resultados.json (RES_BY_SLUG, cargado en main): la recomendación va SOLO en el
+   detalle, nunca en las tarjetas. El color es el que publica E1 (verde/amarillo/rojo); el
+   rojo lleva "No cumple la regla". El pick AH se renderiza tal cual viene (tarea 22). */
+function recBlock(m){
+  var r = (typeof window !== "undefined" && window.RES_BY_SLUG) ? window.RES_BY_SLUG[slug] : null;
+  if (!r || !r.recomendacion) return '<p class="detail-note">Recomendación: pendiente — aún no hay recomendación publicada para este partido en data/resultados.json.</p>';
+  var rec = r.recomendacion;
+  var cls = (rec.color === "verde") ? "ok" : (rec.color === "amarillo") ? "warn" : (rec.color === "rojo") ? "bad" : "pend";
+  function f1(x){ return (typeof x === "number" && isFinite(x)) ? x.toFixed(1) : "—"; }
+  function f2(x){ return (typeof x === "number" && isFinite(x)) ? x.toFixed(2) : "—"; }
+  function fEv(x){ if (typeof x !== "number" || !isFinite(x)) return "—"; var p = x * 100; return (p >= 0 ? "+" : "") + p.toFixed(1) + "%"; }
+  var h = '<div class="rec-block"><h4>Recomendación</h4>';
+  h += '<p><span class="tag ' + cls + '">' + esc(rec.color || "sin color") + '</span> <b>' + esc(rec.pick) + '</b> · momio ' + f2(rec.momio) + ' · prob. ' + f1(rec.prob) + '% · EV ' + fEv(rec.ev) + '</p>';
+  if (rec.color === "rojo") h += '<p class="detail-note">No cumple la regla (prob. &lt; 30% o EV &lt; +5%): mucho riesgo y mucha ganancia, o poco riesgo aparente y poca ganancia.</p>';
+  if (rec.alternativa_amarilla) h += '<p>Alternativa amarilla: <b>' + esc(rec.alternativa_amarilla.pick) + '</b> · momio ' + f2(rec.alternativa_amarilla.momio) + ' · prob. ' + f1(rec.alternativa_amarilla.prob) + '% · EV ' + fEv(rec.alternativa_amarilla.ev) + '</p>';
+  if (rec.mejor_valor) h += '<p>Mejor valor: <b>' + esc(rec.mejor_valor.pick) + '</b> · momio ' + f2(rec.mejor_valor.momio) + ' · prob. ' + f1(rec.mejor_valor.prob) + '% · EV ' + fEv(rec.mejor_valor.ev) + '</p>';
+  if (r.estado === "post"){
+    var marc = (r.marcador && typeof r.marcador.local === "number" && typeof r.marcador.visita === "number") ? (" (" + r.marcador.local + "–" + r.marcador.visita + ")") : "";
+    if (r.acierto === true) h += '<p><span class="tag ok">✅ ACIERTO</span> La recomendación acertó' + marc + '.</p>';
+    else if (r.acierto === false) h += '<p><span class="tag bad">❌ FALLO</span> La recomendación falló' + marc + '.</p>';
+    else h += '<p>Resultado: sin recomendación decidida.</p>';
+  } else if (r.estado === "in" && r.en_vivo && r.en_vivo.pick){
+    h += '<p>En vivo: <b>' + esc(r.en_vivo.pick) + '</b> · prob. ' + f1(r.en_vivo.prob) + '% · EV ' + fEv(r.en_vivo.ev) + '</p>';
+  }
+  h += '</div>';
+  return h;
+}
 function renderDetalle(m, estDocs){
+  DETALLE_M = m; /* Tarea 11 (28 nov 2026): la cabecera se refresca en vivo. */
+  EST_DOCS = estDocs; /* Tarea 3 (28 nov 2026): para volver a estadisticas.json al terminar. */
     var li = ligaInfo(m.liga);
     var di = dayInfo(m.fecha);
     document.title = m.home + " vs " + m.away + " — Football AI Agenda";
@@ -2296,7 +2474,7 @@ function renderDetalle(m, estDocs){
     LIVE_XG = (p12live) ? liveInvertirXG(p12live.p1, p12live.px, p12live.p2) : null;
     LIVE_P12 = p12live;
     var h = "";
-    h += headerHTML(m, di, li); h += fifaDetailHead(m);
+    h += headerHTML(m, di, li); h += fifaDetailHead(m); h += recBlock(m);
     h += '<div class="detail-body">';
     var lp = livePanelInner();
     if (lp) h += '<div class="odds" id="livePanel">' + lp + '</div>';
@@ -2316,6 +2494,24 @@ function renderDetalle(m, estDocs){
     root.innerHTML = h;
     wireParlay();
     initVivo(m);
+  /* Tareas 3 y 19 (28 nov 2026): en vivo, las stats se refrescan cada 60 s; al terminar, la sección vuelve a estadisticas.json (o al respaldo vivo.json si aún no lo trae). */
+  if (m.estado_partido === "in" && typeof setInterval === "function" && typeof fetchJSON === "function"){
+    var tVivo = setInterval(function(){
+      fetchJSON("data/vivo.json").then(function(vd){
+        if (vd) VIVO_DOC = vd;
+        var caja = document.getElementById("statsVivo");
+        if (!caja){ clearInterval(tVivo); return; }
+        var v = vivoStatsDe(slug);
+        if (v && v.estado === "post"){
+          clearInterval(tVivo);
+          caja.outerHTML = statsBlock(EST_DOCS, slug, m.home, m.away);
+          return;
+        }
+        var nv = statsVivoHTML(slug, m.home, m.away, true);
+        if (nv) caja.outerHTML = nv;
+      }).catch(function(){ /* Sin conexión: se conserva la última lectura. */ });
+    }, 60000);
+  }
     window.__detalle = {
       slug: slug, ok: true, home: m.home, away: m.away,
       liga: m.liga, fecha: m.fecha, estado: m.estado,
@@ -2338,7 +2534,8 @@ function renderDetalle(m, estDocs){
       fetchJSON(URLS.raw.mw), fetchJSON(URLS.raw.fs),
       fetchJSON(URLS.tendencias.mw), fetchJSON(URLS.tendencias.fs),
       fetchJSON(URLS.est.mw), fetchJSON(URLS.est.fs), fetchJSON(URLS.mapas), cargarBSD(), fetchJSON("data/vivo.json"), /* Novena ronda P0-1: vivo.json para marcar terminados y en descuento al renderizar la ficha. */
-      fetchJSON(URLS.fuerza) /* Fuerza del XI oficial (27 nov 2026): res[13]. */
+      fetchJSON(URLS.fuerza), /* Fuerza del XI oficial (27 nov 2026): res[13]. */
+    fetchJSON(URLS.res) /* res[14]: resultados.json, port tareas 1/15 */
     ]).then(function(res){
       var partidos = [];
       [[res[0], "mw"], [res[1], "fs"]].forEach(function(pair){
@@ -2352,7 +2549,18 @@ function renderDetalle(m, estDocs){
           });
         }
       });
-      var m = null;
+      /* Resultados publicados (28 nov 2026, port tareas 1/15): índice por slug para recBlock. */
+    var RES_BY_SLUG = {};
+    var RES_DOC = res[14] || null;
+    if (RES_DOC && Array.isArray(RES_DOC.partidos)){
+      RES_DOC.partidos.forEach(function(rp){
+        if (!rp || !rp.home || !rp.away) return;
+        RES_BY_SLUG[norm(rp.home) + "-vs-" + norm(rp.away)] = rp;
+      });
+    }
+    window.RES_BY_SLUG = RES_BY_SLUG;
+    VIVO_DOC = res[12] || null; /* vivo.json, para las stats en vivo y el respaldo (tareas 3/19, 28 nov 2026). */
+    var m = null;
       partidos.forEach(function(p){
         if (norm(p.home) + "-vs-" + norm(p.away) === slug) m = p;
       });
