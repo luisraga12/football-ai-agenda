@@ -192,7 +192,10 @@ def extraer_estado_marcador(comp):
 # Segunda fuente de momios: Bzzoiro Sports Data (BSD), plan gratis.
 # Verificado con datos reales (26 nov 2026, semana 2, 55 partidos):
 # - IDs BSD confirmados por pais + temporada vigente: eng.1=1, esp.1=3,
-#   ger.1=5, ita.1=4, mex.1=19 (Apertura), UCL=7, UEL=8.
+#   ger.1=5, ita.1=4, mex.1=19 (Apertura), UCL=7, UEL=8, ned.1=10
+#   (Eredivisie 26/27), tur.1=11 (Trendyol Super Lig 26/27), usa.1=18
+#   (MLS 2026, en playoffs Round 1). Verificados contra /leagues/ de BSD
+#   (110 ligas) el 28 nov 2026.
 #   (OJO: Serie A NO es 9, Bundesliga NO es 96, UCL NO es 29: esos son
 #   Brasil, Austria y CAF. La lista de /leagues/ tiene 110 ligas.)
 # - Eventos: 55/55 partidos tienen evento BSD (ventana de fechas ampliada
@@ -213,7 +216,8 @@ def extraer_estado_marcador(comp):
 
 BSD_BASE = "https://sports.bzzoiro.com/api/v2"
 BSD_LEAGUE_IDS = {"eng.1": 1, "esp.1": 3, "ger.1": 5, "ita.1": 4,
-                  "mex.1": 19, "uefa.champions": 7, "uefa.europa": 8}
+                  "mex.1": 19, "uefa.champions": 7, "uefa.europa": 8,
+                  "ned.1": 10, "tur.1": 11, "usa.1": 18}
 BSD_MARKETS = ["btts", "asian_handicap", "total_corners"]
 BSD_DIAS_COBERTURA = 7  # updated_after = hoy - 7 dias
 
@@ -683,3 +687,4 @@ def main():
 
 if __name__ == '__main__':
     main()
+

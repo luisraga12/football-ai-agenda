@@ -15,7 +15,12 @@ Reglas (orden del jefe, 22 nov 2026):
     usa el P(+2.5) con momios de linea 3.5.
   - El spread usa p_spread_cover (distribucion completa). P(visitante
     cubre) = 1 - P(local cubre).
-  - Semaforo por mejor pick: verde EV >= +5%, amarillo 0-5%, rojo < 0%.
+  - Semaforo por mejor pick (base de Luis, regla v5, 28 nov 2026):
+    verde prob >= 60% y momio >= 2.0; amarillo EV >= 0 y prob >= 25%
+    y momio < 8.0 (conviene pero no llega a verde, como el BTTS No del
+    Sunderland–Tottenham 60.8% @1.96); rojo todo lo demás: EV < 0
+    (como la Visita de la Juve 25.4% @3.65 EV −7.2%), prob < 25% o
+    momio >= 8.0. El color usa prob + momio + EV (EV = prob x momio − 1).
   - Mejor pick = el mercado con mayor EV de la tarjeta.
   - Si un partido no tiene momio ("pendiente"), NO se le inventa EV:
     queda pendiente, sin semaforo.
@@ -60,17 +65,28 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from poisson_core import p_over, p_spread_cover  # noqa: E402
 
 
-def semaforo(prob_pct, ev):
-    """Color por la regla de Luis (28 nov 2026): el verde es solo para
-    poco riesgo + buena ganancia (prob >= 60% y EV >= +5%); amarillo es
-    la zona 50/50 (30% <= prob < 60% y EV >= +5%); rojo es el resto
-    (prob < 30% o EV < +5%). Misma regla que _color_por_prob_ev en
-    generar_resultados.py; mantener ambas sincronizadas."""
-    if ev is None or prob_pct is None:
+def semaforo(prob_pct, momio=None):
+    """Color por la base de Luis (28 nov 2026, regla v5, ejemplo
+    PSV/Excelsior + Más 3.5 del Roma 92% @1.83 + BTTS No del
+    Sunderland–Tottenham 60.8% @1.96 + Visita de la Juve 25.4% @3.65
+    EV −7.2%):
+    - VERDE: muy muy seguras y que pagan bien: prob >= 60% Y momio >= 2.0.
+    - AMARILLO: conviene pero no llega a verde: EV >= 0 Y prob >= 25% Y
+      momio < 8.0 (y no es verde).
+    - ROJO: todo lo demás: EV < 0 (no conviene, como la Visita de la
+      Juve 25.4% @3.65 EV −7.2% o el PSV 80% @1.20 EV −4%), o
+      prob < 25%, o momio >= 8.0 (muy difíciles que pagan muy bien,
+      como la Visita del Genoa @11.0).
+    El color usa prob + momio + EV (el EV se calcula de prob y momio:
+    EV = prob/100 x momio − 1). El verde se evalúa primero. Misma regla
+    que _color_por_prob_ev en generar_resultados.py y evColor en
+    partido.html; mantener las tres sincronizadas."""
+    if momio is None or prob_pct is None:
         return None
-    if prob_pct >= 60.0 and ev >= 0.05:
+    if prob_pct >= 60.0 and momio >= 2.0:
         return 'verde'
-    if prob_pct >= 30.0 and ev >= 0.05:
+    ev = prob_pct / 100.0 * momio - 1.0
+    if ev >= 0.0 and prob_pct >= 25.0 and momio < 8.0:
         return 'amarillo'
     return 'rojo'
 
@@ -208,8 +224,29 @@ def main():
                         and round(linea_ah * 2) % 2 != 0)
             if (es_media and momio_ah_local is not None
                     and momio_ah_visitante is not None):
-                p_cubre_ah = cal(p_spread_cover(r['xgh'], r['xga'], linea_ah),
-                                 BASE_AH)
+                # CONSISTENCIA CON EL 1X2 (E1, 28 nov 2026, auditoría de
+                # mercados pedida por Luis): la probabilidad de cubrir
+                # DEBE coincidir con el 1X2 calibrado (p1c/pxc/p2c). Una
+                # línea ±0.5 ES el 1X2: local +0.5 cubre con ganar o
+                # empatar (100 − p2c), local −0.5 cubre solo ganando
+                # (p1c). Antes se calibraba con BASE_AH = 36.4 (promedio
+                # global de líneas) y quedaba 24.3 puntos por debajo del
+                # 1X2 en TODOS los partidos (ej. Celta–Villarreal: el AH
+                # visitante −0.5 decía 61.5% y el 1X2 37.2% para el mismo
+                # evento). Para otras líneas .5 se acota al intervalo
+                # válido: local +L cubre al menos con ganar/empatar
+                # (≥ 100 − p2c) y local −L cubre a lo más ganando (≤ p1c).
+                if abs(abs(linea_ah) - 0.5) < 1e-9:
+                    p_cubre_ah = (100 - p2c) if linea_ah > 0 else p1c
+                else:
+                    p_cubre_ah = cal(p_spread_cover(r['xgh'], r['xga'],
+                                                    linea_ah),
+                                     BASE_AH)
+                    if linea_ah > 0:
+                        p_cubre_ah = max(p_cubre_ah, 100 - p2c)
+                    else:
+                        p_cubre_ah = min(p_cubre_ah, p1c)
+                    p_cubre_ah = min(max(p_cubre_ah, 0.0), 100.0)
                 fila['mercados']['asian_handicap'] = {
                     'linea': linea_ah,
                     'momios': {'local': float(momio_ah_local),
@@ -279,9 +316,24 @@ def main():
         # Spread
         spr = mm['spread']
         if spr:
-            p_cubre_local = cal(p_spread_cover(r['xgh'], r['xga'],
-                                              spr['home_linea']),
-                                BASE_SPREAD)
+            # CONSISTENCIA CON EL 1X2 (igual que el AH, auditoría 28 nov
+            # 2026): la línea ±0.5 ES el 1X2 (local +0.5 cubre con ganar
+            # o empatar, local −0.5 solo ganando); antes se calibraba con
+            # BASE_SPREAD = 38.6 y quedaba 22.9 puntos por debajo del 1X2
+            # en TODOS los partidos. Otras líneas .5 se acotan al
+            # intervalo válido (ver bloque del AH).
+            linea_spr = spr['home_linea']
+            if abs(abs(linea_spr) - 0.5) < 1e-9:
+                p_cubre_local = (100 - p2c) if linea_spr > 0 else p1c
+            else:
+                p_cubre_local = cal(p_spread_cover(r['xgh'], r['xga'],
+                                                   linea_spr),
+                                    BASE_SPREAD)
+                if linea_spr > 0:
+                    p_cubre_local = max(p_cubre_local, 100 - p2c)
+                else:
+                    p_cubre_local = min(p_cubre_local, p1c)
+                p_cubre_local = min(max(p_cubre_local, 0.0), 100.0)
             ev_spr_local = ev(p_cubre_local, spr['home'])
             ev_spr_away = ev(100 - p_cubre_local, spr['away'])
             fila['mercados']['spread'] = {
@@ -360,7 +412,8 @@ def main():
         else:
             fila['mejor_decimal'] = None
             fila['mejor_prob'] = None
-        fila['semaforo'] = semaforo(fila['mejor_prob'], mejor_ev)
+        fila['semaforo'] = semaforo(fila['mejor_prob'],
+                                    fila['mejor_decimal'])
         icono = {'verde': '🟢', 'amarillo': '🟡', 'rojo': '🔴'}[fila['semaforo']]
         print(f"{icono} {home} vs {away}: mejor pick {mejor_nombre} "
               f"{mejor_ev * 100:+.1f}% ({fila['semaforo']})")
@@ -406,7 +459,9 @@ def main():
              "Probabilidades calibradas (28 nov 2026): se encogen hacia las "
              "tasas base reales (α=0.35) antes de calcular el EV; la "
              "probabilidad cruda queda en prob_cruda de ev.json. "
-             "Semáforo: verde EV ≥ +5%, amarillo 0–+5%, rojo < 0%. La línea "
+             "Semáforo (base de Luis, regla v5): verde prob ≥ 60% y momio "
+             "≥ 2.0; amarillo EV ≥ 0 y prob ≥ 25% y momio < 8.0; rojo todo "
+             "lo demás (EV < 0, prob < 25% o momio ≥ 8.0). La línea "
              "del total varía por partido (la publicada por DraftKings: "
              "2.5, 3.5 o 4.5); el P(over) se calculó para esa línea desde los "
              "xG. BTTS: probabilidad Poisson completa (ambos anotan); el EV se "

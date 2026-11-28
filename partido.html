@@ -1515,8 +1515,29 @@ function nombreEquipo(n){ var mapa = {"Hapoel Be'er": "Hapoel Be'er Sheva"}; ret
     if (evPct >= 0) return {color: "Amarillo", cls: "ev-mid", value: "0", ev: evPct};
     return {color: "Rojo", cls: "ev-bad", value: "0", ev: evPct};
   }
-function evColor(ev){
-    return (typeof ev === "number" && ev < 0) ? "var(--live)" : "var(--accent-strong)";
+/* Color de cada celda de mercado por la base de Luis (28 nov 2026,
+   regla v5, ejemplo PSV/Excelsior + Más 3.5 del Roma 92% @1.83 +
+   BTTS No del Sunderland–Tottenham 60.8% @1.96 + Visita de la Juve
+   25.4% @3.65 EV −7.2%): verde = muy muy seguras y que pagan bien
+   (prob >= 60% y momio >= 2.0); amarillo = conviene pero no llega a
+   verde (EV >= 0 y prob >= 25% y momio < 8.0); rojo = todo lo demás:
+   EV < 0 (no conviene), prob < 25%, o momio >= 8.0 (muy difíciles que
+   pagan muy bien, como la Visita del Genoa @11.0). El color usa prob +
+   momio + EV (EV = prob/100 x momio − 1, el mismo que muestra la
+   celda). El verde se evalúa primero. Misma regla que semaforo() en
+   calcular_ev.py y _color_por_prob_ev en generar_resultados.py.
+   probPct va en porcentaje (ej. 29.6); momio es decimal (ej. 4.0). Si
+   no hay probabilidad (probPct null), el EV no se puede calcular y el
+   color se decide solo por el momio (1.5 <= momio < 8.0 amarillo, si
+   no rojo), porque no hay con qué aplicar la regla completa. */
+function evColor(probPct, momio){
+    if (typeof probPct === "number" && isFinite(probPct)){
+      if (probPct >= 60 && typeof momio === "number" && isFinite(momio) && momio >= 2.0) return "var(--accent-strong)";
+      if (typeof momio === "number" && isFinite(momio) && probPct / 100 * momio - 1 >= 0 && probPct >= 25 && momio < 8.0) return "var(--amber)";
+      return "var(--live)";
+    }
+    if (typeof momio === "number" && isFinite(momio) && momio >= 1.5 && momio < 8.0) return "var(--amber)";
+    return "var(--live)";
   }
 /* ---------- Mercados BSD (Bzzoiro, segunda fuente) · Séptima ronda, Tarea 1 ----------
    Fuente: momios.json (misma ruta relativa que ev.json). Solo se muestra un mercado
@@ -1620,9 +1641,9 @@ function celdaMomio(label, momio, ev, prob, sinEtiqueta){ if (typeof prob === "n
     var evPct100 = ev * 100;
     var veredicto = (evPct100 > 0) ? " · Conviene" : (evPct100 < 0) ? " · No conviene" : " · Sin valor";
     if (typeof prob === "number" && isFinite(prob)){
-      return '<div class="dcell"><span>' + esc(label) + ' ' + fmtMomio(momio) + '</span><b class="num">' + fmt1(prob) + '%</b><span class="ev-sub" style="color:' + evColor(evPct100) + '">EV ' + fmtEvPct(evPct100) + veredicto + '</span></div>';
+      return '<div class="dcell"><span>' + esc(label) + ' ' + fmtMomio(momio) + '</span><b class="num">' + fmt1(prob) + '%</b><span class="ev-sub" style="color:' + evColor(prob, momio) + '">EV ' + fmtEvPct(evPct100) + veredicto + '</span></div>';
     }
-    return '<div class="dcell"><span>' + esc(label) + ' ' + fmtMomio(momio) + '</span><b class="num" style="color:' + evColor(evPct100) + '">' + fmtEvPct(evPct100) + '</b></div>';
+    return '<div class="dcell"><span>' + esc(label) + ' ' + fmtMomio(momio) + '</span><b class="num" style="color:' + evColor(null, momio) + '">' + fmtEvPct(evPct100) + '</b></div>';
   }
 function xiEmbebido(xi){
     if (!xi || !xi.fuerza) return null;
