@@ -8,19 +8,21 @@ Lee los dos ev.json (semana-2 y entresemana) + vivo.json + el log en vivo
 - REGLA DE RECOMENDACIÓN (Luis, 28 nov 11:16, corregida 11:21): el pick
   con MÁS PROBABILIDAD entre los que tienen VALOR (EV ≥ +5%), buscando
   en TODOS los mercados (1X2, Más/Menos X.5, Spread, BTTS). Color del
-  semáforo (Luis 11:20, 11:35, 11:37-11:39, calibre final): VERDE =
-  poco (o muy poco) riesgo y buena ganancia (prob ≥ 60% y EV ≥ +5%);
-  AMARILLO = un 50/50 (30% ≤ prob < 60% y EV ≥ +5%); ROJO = los dos
-  extremos: mucho riesgo pero mucha ganancia (prob < 30%, aunque tenga
-  el EV más alto) o muy poco riesgo aparente y poca ganancia (EV < +5%,
-  como el favorito a momio bajo con EV negativo). Si ningún pick llega
-  a EV +5%, la recomendación NO desaparece: es el pick de mayor EV
-  disponible en ROJO marcado "No cumple la regla", y Luis decide si
-  apuesta. El mejor valor (EV+ máximo) queda como señal aparte, con
-  su color por riesgo/ganancia. ALTERNATIVA AMARILLA (Luis 11:33,
-  corregida 11:35): además se publica el pick arriesgado que vale la
-  pena por lo que se gana: mayor EV entre los de EV ≥ +5% y 30% ≤ prob
-  < 60%, distinto de la recomendación y con EV ≥ +50% (el premio debe
+  semáforo (base de Luis, regla v3, 28 nov 16:37, ejemplo PSV/Excelsior):
+  VERDE = muy muy seguras y que pagan bien (prob ≥ 60% y momio ≥ 2.0);
+  AMARILLO = pagan lo que equivale su riesgo (25% ≤ prob < 60% y
+  2.0 ≤ momio < 8.0); ROJO = todo lo demás: seguras que pagan muy poco
+  (prob ≥ 60% y momio < 2.0, como el PSV 80% @1.20) o muy difíciles que
+  pagan muy bien (momio ≥ 8.0, como la Visita del Genoa @11.0) o
+  prob < 25%. El color es solo probabilidad + momio (ya NO usa el EV).
+  Si ningún pick llega a EV +5%, la recomendación NO desaparece: es el
+  pick de mayor EV disponible en ROJO marcado "No cumple la regla", y
+  Luis decide si apuesta. El mejor valor (EV+ máximo) queda como señal
+  aparte, con su color por riesgo/ganancia. ALTERNATIVA AMARILLA
+  (Luis 11:33, corregida 11:35; regla v3 28 nov 16:37): además se
+  publica el pick arriesgado que vale la pena por lo que se gana: mayor
+  EV entre los picks AMARILLOS (25% ≤ prob < 60% y 2.0 ≤ momio < 8.0),
+  distinto de la recomendación y con EV ≥ +50% (el premio debe
   justificar el riesgo). En el Inter–Genoa la amarilla es el EMPATE
   (30.7% @5.5, EV +68.8%), no la Visita @9.0 (22.6%: rojo); la doble
   oportunidad a favor del Genoa sería otra amarilla, pero hoy no hay
@@ -365,15 +367,18 @@ def main():
                 ga = p["marcador"].get("visita")
             final = estado == "post" and gl is not None and ga is not None
 
-            # REGLA FINAL (Luis 11:16 + 11:20 + 11:21, calibre final
-            # 11:37-11:39): la recomendación es el pick con MÁS
-            # PROBABILIDAD entre los que tienen VALOR (EV ≥ +5%), en
-            # TODOS los mercados. Color por riesgo/ganancia: VERDE poco
-            # riesgo y buena ganancia (prob ≥ 60% y EV ≥ +5%); AMARILLO
-            # un 50/50 (30% ≤ prob < 60% y EV ≥ +5%); ROJO los dos
-            # extremos (prob < 30% o EV < +5%). Si ningún pick llega a
-            # +5%, la recomendación NO desaparece: es el pick de mayor
-            # EV disponible en ROJO ("No cumple la regla"). El mejor
+            # REGLA FINAL (Luis 11:16 + 11:20 + 11:21; color por la base
+            # de Luis, regla v3 28 nov 16:37, ejemplo PSV/Excelsior): la
+            # recomendación es el pick con MÁS PROBABILIDAD entre los que
+            # tienen VALOR (EV ≥ +5%), en TODOS los mercados. Color: VERDE
+            # muy muy seguras y que pagan bien (prob ≥ 60% y momio ≥ 2.0);
+            # AMARILLO pagan lo que equivale su riesgo (25% ≤ prob < 60%
+            # y 2.0 ≤ momio < 8.0); ROJO todo lo demás (seguras que pagan
+            # muy poco, prob ≥ 60% y momio < 2.0, como el PSV 80% @1.20;
+            # o muy difíciles, momio ≥ 8.0; o prob < 25%). El color es
+            # solo prob + momio. Si ningún pick llega a +5%, la
+            # recomendación NO desaparece: es el pick de mayor EV
+            # disponible en ROJO ("No cumple la regla"). El mejor
             # valor (EV+ máximo) queda como señal aparte, con su color.
             picks = _candidatos(p)
             if not picks and p.get("mejor_pick") and p.get("mejor_ev") is not None \
@@ -548,13 +553,13 @@ def main():
         "fecha_calculo": datetime.now(MX).strftime("%Y-%m-%d"),
         "generado_en_mx": datetime.now(MX).isoformat(timespec="seconds"),
         "nota": ("Recomendación: el pick con más probabilidad entre los "
-                 "de EV ≥ +5% en todos los mercados; color por "
-                 "riesgo/ganancia: verde (prob ≥ 60% y EV ≥ +5%), "
-                 "amarillo (30% ≤ prob < 60% y EV ≥ +5%, un 50/50) o "
-                 "rojo (prob < 30% o EV < +5%: mucho riesgo y mucha "
-                 "ganancia, o poco riesgo aparente y poca ganancia). "
-                 "Alternativa amarilla: mayor EV entre EV ≥ +5% y 30% ≤ "
-                 "prob < 60%, distinto de la recomendación y con EV ≥ "
+                 "de EV ≥ +5% en todos los mercados; color por la base de "
+                 "Luis (regla v3): verde (prob ≥ 60% y momio ≥ 2.0), "
+                 "amarillo (25% ≤ prob < 60% y 2.0 ≤ momio < 8.0) o "
+                 "rojo (todo lo demás: seguras que pagan muy poco, muy "
+                 "difíciles que pagan muy bien, o prob < 25%). "
+                 "Alternativa amarilla: mayor EV entre los picks "
+                 "amarillos, distinto de la recomendación y con EV ≥ "
                  "+50%. La columna en vivo usa el último snapshot del log "
                  "(data/live-log); sin snapshots es 'sin datos', nunca "
                  "inventada. La predicción en vivo invierte el xG de las "
