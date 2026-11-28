@@ -1508,8 +1508,21 @@ function nombreEquipo(n){ var mapa = {"Hapoel Be'er": "Hapoel Be'er Sheva"}; ret
     if (evPct >= 0) return {color: "Amarillo", cls: "ev-mid", value: "0", ev: evPct};
     return {color: "Rojo", cls: "ev-bad", value: "0", ev: evPct};
   }
-function evColor(ev){
-    return (typeof ev === "number" && ev < 0) ? "var(--live)" : "var(--accent-strong)";
+/* Color de cada celda de mercado por la regla de Luis (28 nov 2026):
+   el verde es solo para poco riesgo + buena ganancia (prob >= 60% y
+   EV >= +5%); amarillo es la zona 50/50 (30% <= prob < 60% y EV >= +5%);
+   rojo es el resto (prob < 30% o EV < +5%). Misma regla que semaforo()
+   en calcular_ev.py y _color_por_prob_ev en generar_resultados.py.
+   probPct y evPct van en porcentaje (ej. 29.6, 18.4). Si no hay
+   probabilidad (probPct null), se conserva el criterio viejo por signo
+   del EV, porque no hay con qué aplicar la regla. */
+function evColor(probPct, evPct){
+    if (typeof probPct === "number" && typeof evPct === "number" && isFinite(probPct) && isFinite(evPct)){
+      if (probPct >= 60 && evPct >= 5) return "var(--accent-strong)";
+      if (probPct >= 30 && evPct >= 5) return "var(--amber)";
+      return "var(--live)";
+    }
+    return (typeof evPct === "number" && evPct < 0) ? "var(--live)" : "var(--accent-strong)";
   }
 /* ---------- Mercados BSD (Bzzoiro, segunda fuente) · Séptima ronda, Tarea 1 ----------
    Fuente: momios.json (misma ruta relativa que ev.json). Solo se muestra un mercado
@@ -1613,9 +1626,9 @@ function celdaMomio(label, momio, ev, prob, sinEtiqueta){ if (typeof prob === "n
     var evPct100 = ev * 100;
     var veredicto = (evPct100 > 0) ? " · Conviene" : (evPct100 < 0) ? " · No conviene" : " · Sin valor";
     if (typeof prob === "number" && isFinite(prob)){
-      return '<div class="dcell"><span>' + esc(label) + ' ' + fmtMomio(momio) + '</span><b class="num">' + fmt1(prob) + '%</b><span class="ev-sub" style="color:' + evColor(evPct100) + '">EV ' + fmtEvPct(evPct100) + veredicto + '</span></div>';
+      return '<div class="dcell"><span>' + esc(label) + ' ' + fmtMomio(momio) + '</span><b class="num">' + fmt1(prob) + '%</b><span class="ev-sub" style="color:' + evColor(prob, evPct100) + '">EV ' + fmtEvPct(evPct100) + veredicto + '</span></div>';
     }
-    return '<div class="dcell"><span>' + esc(label) + ' ' + fmtMomio(momio) + '</span><b class="num" style="color:' + evColor(evPct100) + '">' + fmtEvPct(evPct100) + '</b></div>';
+    return '<div class="dcell"><span>' + esc(label) + ' ' + fmtMomio(momio) + '</span><b class="num" style="color:' + evColor(null, evPct100) + '">' + fmtEvPct(evPct100) + '</b></div>';
   }
 function xiEmbebido(xi){
     if (!xi || !xi.fuerza) return null;
