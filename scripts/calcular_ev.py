@@ -15,7 +15,9 @@ Reglas (orden del jefe, 22 nov 2026):
     usa el P(+2.5) con momios de linea 3.5.
   - El spread usa p_spread_cover (distribucion completa). P(visitante
     cubre) = 1 - P(local cubre).
-  - Semaforo por mejor pick: verde EV >= +5%, amarillo 0-5%, rojo < 0%.
+  - Semaforo por mejor pick (base de Luis, regla v3, 28 nov 2026):
+    verde prob >= 60% y momio >= 2.0; amarillo 25% <= prob < 60% y
+    2.0 <= momio < 8.0; rojo todo lo demás. El color es solo prob + momio.
   - Mejor pick = el mercado con mayor EV de la tarjeta.
   - Si un partido no tiene momio ("pendiente"), NO se le inventa EV:
     queda pendiente, sin semaforo.
@@ -60,17 +62,24 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from poisson_core import p_over, p_spread_cover  # noqa: E402
 
 
-def semaforo(prob_pct, ev):
-    """Color por la regla de Luis (28 nov 2026): el verde es solo para
-    poco riesgo + buena ganancia (prob >= 60% y EV >= +5%); amarillo es
-    la zona 50/50 (30% <= prob < 60% y EV >= +5%); rojo es el resto
-    (prob < 30% o EV < +5%). Misma regla que _color_por_prob_ev en
-    generar_resultados.py; mantener ambas sincronizadas."""
-    if ev is None or prob_pct is None:
+def semaforo(prob_pct, momio=None):
+    """Color por la base de Luis (28 nov 2026, regla v3, ejemplo
+    PSV/Excelsior):
+    - VERDE: muy muy seguras y que pagan bien: prob >= 60% Y momio >= 2.0.
+    - AMARILLO: pagan lo que equivale su riesgo: 25% <= prob < 60% Y
+      2.0 <= momio < 8.0.
+    - ROJO: todo lo demás: seguras que pagan muy poco (prob >= 60% y
+      momio < 2.0, como el PSV 80% @1.20) o muy difíciles que pagan muy
+      bien (momio >= 8.0, como la Visita del Genoa @11.0) o prob < 25%.
+    El color es solo probabilidad + momio (ya NO usa el EV). El verde se
+    evalúa primero. Misma regla que _color_por_prob_ev en
+    generar_resultados.py y evColor en partido.html; mantener las tres
+    sincronizadas."""
+    if momio is None or prob_pct is None:
         return None
-    if prob_pct >= 60.0 and ev >= 0.05:
+    if prob_pct >= 60.0 and momio >= 2.0:
         return 'verde'
-    if prob_pct >= 30.0 and ev >= 0.05:
+    if 25.0 <= prob_pct < 60.0 and 2.0 <= momio < 8.0:
         return 'amarillo'
     return 'rojo'
 
@@ -360,7 +369,8 @@ def main():
         else:
             fila['mejor_decimal'] = None
             fila['mejor_prob'] = None
-        fila['semaforo'] = semaforo(fila['mejor_prob'], mejor_ev)
+        fila['semaforo'] = semaforo(fila['mejor_prob'],
+                                    fila['mejor_decimal'])
         icono = {'verde': '🟢', 'amarillo': '🟡', 'rojo': '🔴'}[fila['semaforo']]
         print(f"{icono} {home} vs {away}: mejor pick {mejor_nombre} "
               f"{mejor_ev * 100:+.1f}% ({fila['semaforo']})")
@@ -406,7 +416,8 @@ def main():
              "Probabilidades calibradas (28 nov 2026): se encogen hacia las "
              "tasas base reales (α=0.35) antes de calcular el EV; la "
              "probabilidad cruda queda en prob_cruda de ev.json. "
-             "Semáforo: verde EV ≥ +5%, amarillo 0–+5%, rojo < 0%. La línea "
+             "Semáforo (base de Luis, regla v3): verde prob ≥ 60% y momio "
+             "≥ 2.0; amarillo 25% ≤ prob < 60% y 2.0 ≤ momio < 8.0; rojo todo lo demás. La línea "
              "del total varía por partido (la publicada por DraftKings: "
              "2.5, 3.5 o 4.5); el P(over) se calculó para esa línea desde los "
              "xG. BTTS: probabilidad Poisson completa (ambos anotan); el EV se "
