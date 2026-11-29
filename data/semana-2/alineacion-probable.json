@@ -1,7 +1,7 @@
 {
  "semana": "Semana 2",
  "config": "semana-actual.json",
- "fecha_calculo": "2026-11-28",
+ "fecha_calculo": "2026-11-29",
  "metodo": "XI más frecuente por posición de los últimos partidos + formación más usada; siempre PROBABLE (ESPN no publica XI probable). Ventana: últimos 5 de liga doméstica (fin de semana) o últimos 4 de la competición UEFA (entre semana), antes de la fecha del partido. Fuerza por XI: 0.40·goles+asistencias + 0.30·minutos + 0.30·puntos, cada componente en % vs el mejor XI posible en ese componente con la misma formación del XI probable (corrección 25 nov 2026: antes era un solo mejor XI 1-4-4-2 por minutos y el XI podía superarlo, p. ej. Atlas 65/63), con fracciones; calculada con nombres ESPN antes del MAPEO.",
  "verificacion_nombres": "Los ~50 nombres señalados por el jefe el 24 nov 2026 fueron verificados uno por uno: los 60 son jugadores reales del equipo asignado (fichajes del verano 2026, con fuentes en EMPLEADO-1.md). No se añadió ningún reemplazo al MAPEO.",
  "partidos": [
@@ -14391,6 +14391,852 @@
       "goles_asist": 20.0,
       "minutos": 4454,
       "puntos": 107
+     }
+    },
+    "revisiones": [],
+    "fallos_summary": [],
+    "probable": true
+   }
+  },
+  {
+   "fecha": "2026-11-29",
+   "liga": "fra.1",
+   "local": "AJ Auxerre",
+   "visita": "Marseille",
+   "local_xi": {
+    "equipo": "AJ Auxerre",
+    "liga": "fra.1",
+    "ventana_partidos": 5,
+    "ventana": [
+     {
+      "fecha": "2026-11-21",
+      "event_id": "401876399",
+      "rivales": [
+       "AS Monaco",
+       "AJ Auxerre"
+      ],
+      "formacion": "3-4-3"
+     },
+     {
+      "fecha": "2026-11-07",
+      "event_id": "401876411",
+      "rivales": [
+       "AJ Auxerre",
+       "Paris FC"
+      ],
+      "formacion": "5-4-1"
+     },
+     {
+      "fecha": "2026-11-01",
+      "event_id": "401876414",
+      "rivales": [
+       "Strasbourg",
+       "AJ Auxerre"
+      ],
+      "formacion": "3-4-3"
+     },
+     {
+      "fecha": "2026-10-25",
+      "event_id": "401876429",
+      "rivales": [
+       "AJ Auxerre",
+       "Le Mans"
+      ],
+      "formacion": "3-4-3"
+     },
+     {
+      "fecha": "2026-10-18",
+      "event_id": "401876438",
+      "rivales": [
+       "Le Havre AC",
+       "AJ Auxerre"
+      ],
+      "formacion": "3-4-3"
+     }
+    ],
+    "formacion": "3-4-3",
+    "jugadores": [
+     {
+      "jugador": "Paul Nardi",
+      "pos": "G",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Axel Tuanzebe",
+      "pos": "D",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Clément Akpa",
+      "pos": "D",
+      "titularidades": 3,
+      "minutos": 270
+     },
+     {
+      "jugador": "Christ Makosso",
+      "pos": "D",
+      "titularidades": 3,
+      "minutos": 243
+     },
+     {
+      "jugador": "Fredrik Oppegard",
+      "pos": "M",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Naouirou Ahamada",
+      "pos": "M",
+      "titularidades": 5,
+      "minutos": 409
+     },
+     {
+      "jugador": "Kévin Danois",
+      "pos": "M",
+      "titularidades": 3,
+      "minutos": 239
+     },
+     {
+      "jugador": "Lamine Sy",
+      "pos": "M",
+      "titularidades": 3,
+      "minutos": 225
+     },
+     {
+      "jugador": "Cameron Archer",
+      "pos": "F",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Romain Faivre",
+      "pos": "F",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Danny Namaso",
+      "pos": "F",
+      "titularidades": 4,
+      "minutos": 313
+     }
+    ],
+    "fuerza": {
+     "valor": 96.4,
+     "A_goles": 90.9,
+     "B_minutos": 100,
+     "C_puntos": 100,
+     "goles_asist": 10.0,
+     "minutos": 4065,
+     "puntos": 53,
+     "mejor": {
+      "goles_asist": 11.0,
+      "minutos": 4065,
+      "puntos": 53
+     }
+    },
+    "revisiones": [],
+    "fallos_summary": [],
+    "probable": true
+   },
+   "visita_xi": {
+    "equipo": "Marseille",
+    "liga": "fra.1",
+    "ventana_partidos": 5,
+    "ventana": [
+     {
+      "fecha": "2026-11-22",
+      "event_id": "401876400",
+      "rivales": [
+       "Marseille",
+       "Le Mans"
+      ],
+      "formacion": "4-5-1"
+     },
+     {
+      "fecha": "2026-11-08",
+      "event_id": "401876404",
+      "rivales": [
+       "Lens",
+       "Marseille"
+      ],
+      "formacion": "4-5-1"
+     },
+     {
+      "fecha": "2026-11-01",
+      "event_id": "401876417",
+      "rivales": [
+       "Marseille",
+       "Toulouse"
+      ],
+      "formacion": "5-4-1"
+     },
+     {
+      "fecha": "2026-10-25",
+      "event_id": "401876426",
+      "rivales": [
+       "Marseille",
+       "Le Havre AC"
+      ],
+      "formacion": "4-5-1"
+     },
+     {
+      "fecha": "2026-10-18",
+      "event_id": "401876439",
+      "rivales": [
+       "Angers",
+       "Marseille"
+      ],
+      "formacion": "4-5-1"
+     }
+    ],
+    "formacion": "4-5-1",
+    "jugadores": [
+     {
+      "jugador": "Jeffrey de Lange",
+      "pos": "G",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "CJ Egan-Riley",
+      "pos": "D",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Timothy Weah",
+      "pos": "D",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Nayef Aguerd",
+      "pos": "D",
+      "titularidades": 4,
+      "minutos": 360
+     },
+     {
+      "jugador": "Emerson",
+      "pos": "D",
+      "titularidades": 3,
+      "minutos": 270
+     },
+     {
+      "jugador": "Igor Paixão",
+      "pos": "M",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Tochukwu Nnadi",
+      "pos": "M",
+      "titularidades": 5,
+      "minutos": 431
+     },
+     {
+      "jugador": "Amine Harit",
+      "pos": "M",
+      "titularidades": 5,
+      "minutos": 424
+     },
+     {
+      "jugador": "Himad Abdelli",
+      "pos": "M",
+      "titularidades": 5,
+      "minutos": 405
+     },
+     {
+      "jugador": "Pierre-Emile Højbjerg",
+      "pos": "M",
+      "titularidades": 3,
+      "minutos": 264
+     },
+     {
+      "jugador": "Amine Gouiri",
+      "pos": "F",
+      "titularidades": 5,
+      "minutos": 435
+     }
+    ],
+    "fuerza": {
+     "valor": 100.0,
+     "A_goles": 100,
+     "B_minutos": 100,
+     "C_puntos": 100,
+     "goles_asist": 23.0,
+     "minutos": 4419,
+     "puntos": 126,
+     "mejor": {
+      "goles_asist": 23.0,
+      "minutos": 4419,
+      "puntos": 126
+     }
+    },
+    "revisiones": [],
+    "fallos_summary": [],
+    "probable": true
+   }
+  },
+  {
+   "fecha": "2026-11-29",
+   "liga": "fra.1",
+   "local": "Toulouse",
+   "visita": "Stade Rennais",
+   "local_xi": {
+    "equipo": "Toulouse",
+    "liga": "fra.1",
+    "ventana_partidos": 5,
+    "ventana": [
+     {
+      "fecha": "2026-11-21",
+      "event_id": "401876403",
+      "rivales": [
+       "Lens",
+       "Toulouse"
+      ],
+      "formacion": "4-4-2"
+     },
+     {
+      "fecha": "2026-11-06",
+      "event_id": "401876405",
+      "rivales": [
+       "Toulouse",
+       "Strasbourg"
+      ],
+      "formacion": "4-4-2"
+     },
+     {
+      "fecha": "2026-11-01",
+      "event_id": "401876417",
+      "rivales": [
+       "Marseille",
+       "Toulouse"
+      ],
+      "formacion": "4-4-2"
+     },
+     {
+      "fecha": "2026-10-25",
+      "event_id": "401876423",
+      "rivales": [
+       "Toulouse",
+       "Troyes"
+      ],
+      "formacion": "4-4-2"
+     },
+     {
+      "fecha": "2026-10-16",
+      "event_id": "401876437",
+      "rivales": [
+       "Le Mans",
+       "Toulouse"
+      ],
+      "formacion": "4-4-2"
+     }
+    ],
+    "formacion": "4-4-2",
+    "jugadores": [
+     {
+      "jugador": "Guillaume Restes",
+      "pos": "G",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Christ Tapé",
+      "pos": "D",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Rasmus Nicolaisen",
+      "pos": "D",
+      "titularidades": 5,
+      "minutos": 444
+     },
+     {
+      "jugador": "Mark McKenzie",
+      "pos": "D",
+      "titularidades": 5,
+      "minutos": 405
+     },
+     {
+      "jugador": "Ismail Diallo",
+      "pos": "D",
+      "titularidades": 3,
+      "minutos": 270
+     },
+     {
+      "jugador": "Cristian Cásseres Jr.",
+      "pos": "M",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Niko Sigur",
+      "pos": "M",
+      "titularidades": 5,
+      "minutos": 449
+     },
+     {
+      "jugador": "Thomas Jørgensen",
+      "pos": "M",
+      "titularidades": 5,
+      "minutos": 444
+     },
+     {
+      "jugador": "Aron Donnum",
+      "pos": "M",
+      "titularidades": 3,
+      "minutos": 270
+     },
+     {
+      "jugador": "Casper Tengstedt",
+      "pos": "F",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Jacen Russell-Rowe",
+      "pos": "F",
+      "titularidades": 4,
+      "minutos": 298
+     }
+    ],
+    "fuerza": {
+     "valor": 100.0,
+     "A_goles": 100,
+     "B_minutos": 100,
+     "C_puntos": 100,
+     "goles_asist": 10.0,
+     "minutos": 4403,
+     "puntos": 80,
+     "mejor": {
+      "goles_asist": 10.0,
+      "minutos": 4403,
+      "puntos": 80
+     }
+    },
+    "revisiones": [],
+    "fallos_summary": [],
+    "probable": true
+   },
+   "visita_xi": {
+    "equipo": "Stade Rennais",
+    "liga": "fra.1",
+    "ventana_partidos": 5,
+    "ventana": [
+     {
+      "fecha": "2026-11-22",
+      "event_id": "401876401",
+      "rivales": [
+       "Lorient",
+       "Stade Rennais"
+      ],
+      "formacion": "5-3-2"
+     },
+     {
+      "fecha": "2026-11-08",
+      "event_id": "401876406",
+      "rivales": [
+       "Stade Rennais",
+       "Lille"
+      ],
+      "formacion": "3-5-2"
+     },
+     {
+      "fecha": "2026-10-30",
+      "event_id": "401876416",
+      "rivales": [
+       "Nice",
+       "Stade Rennais"
+      ],
+      "formacion": "3-5-2"
+     },
+     {
+      "fecha": "2026-10-25",
+      "event_id": "401876424",
+      "rivales": [
+       "Stade Rennais",
+       "Strasbourg"
+      ],
+      "formacion": "5-3-2"
+     },
+     {
+      "fecha": "2026-10-18",
+      "event_id": "401876433",
+      "rivales": [
+       "Paris FC",
+       "Stade Rennais"
+      ],
+      "formacion": "4-3-3"
+     }
+    ],
+    "formacion": "5-3-2",
+    "jugadores": [
+     {
+      "jugador": "Brice Samba",
+      "pos": "G",
+      "titularidades": 4,
+      "minutos": 360
+     },
+     {
+      "jugador": "Charlie Cresswell",
+      "pos": "D",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Anthony Rouault",
+      "pos": "D",
+      "titularidades": 4,
+      "minutos": 360
+     },
+     {
+      "jugador": "Mahamadou Nagida",
+      "pos": "D",
+      "titularidades": 4,
+      "minutos": 360
+     },
+     {
+      "jugador": "Bryan Reynolds",
+      "pos": "D",
+      "titularidades": 3,
+      "minutos": 270
+     },
+     {
+      "jugador": "Abdelhamid Aït Boudlal",
+      "pos": "D",
+      "titularidades": 3,
+      "minutos": 270
+     },
+     {
+      "jugador": "Valentin Rongier",
+      "pos": "M",
+      "titularidades": 4,
+      "minutos": 338
+     },
+     {
+      "jugador": "Sebastian Szymanski",
+      "pos": "M",
+      "titularidades": 4,
+      "minutos": 329
+     },
+     {
+      "jugador": "Mahdi Camara",
+      "pos": "M",
+      "titularidades": 3,
+      "minutos": 243
+     },
+     {
+      "jugador": "Boulaye Dia",
+      "pos": "F",
+      "titularidades": 4,
+      "minutos": 277
+     },
+     {
+      "jugador": "Mousa Al-Tamari",
+      "pos": "F",
+      "titularidades": 3,
+      "minutos": 270
+     }
+    ],
+    "fuerza": {
+     "valor": 92.9,
+     "A_goles": 85.7,
+     "B_minutos": 100,
+     "C_puntos": 95.2,
+     "goles_asist": 12.0,
+     "minutos": 3709,
+     "puntos": 40,
+     "mejor": {
+      "goles_asist": 14.0,
+      "minutos": 3709,
+      "puntos": 42
+     }
+    },
+    "revisiones": [],
+    "fallos_summary": [],
+    "probable": true
+   }
+  },
+  {
+   "fecha": "2026-11-29",
+   "liga": "fra.1",
+   "local": "Lyon",
+   "visita": "AS Monaco",
+   "local_xi": {
+    "equipo": "Lyon",
+    "liga": "fra.1",
+    "ventana_partidos": 5,
+    "ventana": [
+     {
+      "fecha": "2026-11-21",
+      "event_id": "401876402",
+      "rivales": [
+       "Lille",
+       "Lyon"
+      ],
+      "formacion": "4-3-3"
+     },
+     {
+      "fecha": "2026-11-08",
+      "event_id": "401876410",
+      "rivales": [
+       "Brest",
+       "Lyon"
+      ],
+      "formacion": "4-3-3"
+     },
+     {
+      "fecha": "2026-11-01",
+      "event_id": "401876418",
+      "rivales": [
+       "Lyon",
+       "Angers"
+      ],
+      "formacion": "4-3-3"
+     },
+     {
+      "fecha": "2026-10-26",
+      "event_id": "401876422",
+      "rivales": [
+       "Paris Saint-Germain",
+       "Lyon"
+      ],
+      "formacion": "4-3-3"
+     },
+     {
+      "fecha": "2026-10-18",
+      "event_id": "401876434",
+      "rivales": [
+       "Lyon",
+       "Nice"
+      ],
+      "formacion": "4-5-1"
+     }
+    ],
+    "formacion": "4-3-3",
+    "jugadores": [
+     {
+      "jugador": "Dominik Greif",
+      "pos": "G",
+      "titularidades": 4,
+      "minutos": 360
+     },
+     {
+      "jugador": "Moussa Niakhaté",
+      "pos": "D",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Zachary Athekame",
+      "pos": "D",
+      "titularidades": 5,
+      "minutos": 434
+     },
+     {
+      "jugador": "Abner",
+      "pos": "D",
+      "titularidades": 4,
+      "minutos": 360
+     },
+     {
+      "jugador": "Felix Bacher",
+      "pos": "D",
+      "titularidades": 3,
+      "minutos": 270
+     },
+     {
+      "jugador": "Tanner Tessmann",
+      "pos": "M",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Corentin Tolisso",
+      "pos": "M",
+      "titularidades": 4,
+      "minutos": 344
+     },
+     {
+      "jugador": "Mads Bidstrup",
+      "pos": "M",
+      "titularidades": 3,
+      "minutos": 255
+     },
+     {
+      "jugador": "Keito Nakamura",
+      "pos": "F",
+      "titularidades": 3,
+      "minutos": 250
+     },
+     {
+      "jugador": "Ernest Nuamah",
+      "pos": "F",
+      "titularidades": 3,
+      "minutos": 247
+     },
+     {
+      "jugador": "Khalis Merah",
+      "pos": "F",
+      "titularidades": 3,
+      "minutos": 245
+     }
+    ],
+    "fuerza": {
+     "valor": 95.0,
+     "A_goles": 87.5,
+     "B_minutos": 100,
+     "C_puntos": 100,
+     "goles_asist": 7.0,
+     "minutos": 3817,
+     "puntos": 93,
+     "mejor": {
+      "goles_asist": 8.0,
+      "minutos": 3817,
+      "puntos": 93
+     }
+    },
+    "revisiones": [],
+    "fallos_summary": [],
+    "probable": true
+   },
+   "visita_xi": {
+    "equipo": "AS Monaco",
+    "liga": "fra.1",
+    "ventana_partidos": 5,
+    "ventana": [
+     {
+      "fecha": "2026-11-21",
+      "event_id": "401876399",
+      "rivales": [
+       "AS Monaco",
+       "AJ Auxerre"
+      ],
+      "formacion": "3-4-3"
+     },
+     {
+      "fecha": "2026-11-08",
+      "event_id": "401876408",
+      "rivales": [
+       "Le Mans",
+       "AS Monaco"
+      ],
+      "formacion": "4-5-1"
+     },
+     {
+      "fecha": "2026-11-01",
+      "event_id": "401876415",
+      "rivales": [
+       "Paris FC",
+       "AS Monaco"
+      ],
+      "formacion": "4-5-1"
+     },
+     {
+      "fecha": "2026-10-25",
+      "event_id": "401876425",
+      "rivales": [
+       "AS Monaco",
+       "Lille"
+      ],
+      "formacion": "4-5-1"
+     },
+     {
+      "fecha": "2026-10-18",
+      "event_id": "401876435",
+      "rivales": [
+       "Lorient",
+       "AS Monaco"
+      ],
+      "formacion": "4-5-1"
+     }
+    ],
+    "formacion": "4-5-1",
+    "jugadores": [
+     {
+      "jugador": "Lukas Hradecky",
+      "pos": "G",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Názinho",
+      "pos": "D",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Vanderson",
+      "pos": "D",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Sadibou Sané",
+      "pos": "D",
+      "titularidades": 5,
+      "minutos": 435
+     },
+     {
+      "jugador": "Eric Dier",
+      "pos": "D",
+      "titularidades": 3,
+      "minutos": 270
+     },
+     {
+      "jugador": "Lamine Camara",
+      "pos": "M",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Denis Zakaria",
+      "pos": "M",
+      "titularidades": 5,
+      "minutos": 325
+     },
+     {
+      "jugador": "Aleksandr Golovin",
+      "pos": "M",
+      "titularidades": 4,
+      "minutos": 360
+     },
+     {
+      "jugador": "Ansu Fati",
+      "pos": "M",
+      "titularidades": 2,
+      "minutos": 156
+     },
+     {
+      "jugador": "Mamadou Coulibaly",
+      "pos": "M",
+      "titularidades": 2,
+      "minutos": 112
+     },
+     {
+      "jugador": "Matthis Abline",
+      "pos": "F",
+      "titularidades": 4,
+      "minutos": 299
+     }
+    ],
+    "fuerza": {
+     "valor": 89.0,
+     "A_goles": 75.0,
+     "B_minutos": 100,
+     "C_puntos": 96.6,
+     "goles_asist": 3.0,
+     "minutos": 3802,
+     "puntos": 28,
+     "mejor": {
+      "goles_asist": 4.0,
+      "minutos": 3802,
+      "puntos": 29
      }
     },
     "revisiones": [],

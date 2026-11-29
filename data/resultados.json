@@ -1,6 +1,6 @@
 {
- "fecha_calculo": "2026-11-28",
- "generado_en_mx": "2026-11-28T18:35:11-06:00",
+ "fecha_calculo": "2026-11-29",
+ "generado_en_mx": "2026-11-29T00:40:25-06:00",
  "nota": "Recomendación: el pick con más probabilidad entre los de EV ≥ +5% en todos los mercados; color por la base de Luis (regla v5): verde (prob ≥ 60% y momio ≥ 2.0), amarillo (EV ≥ 0 y prob ≥ 25% y momio < 8.0) o rojo (todo lo demás: EV < 0, prob < 25% o momio ≥ 8.0). Alternativa amarilla: mayor EV entre los picks amarillos, distinto de la recomendación y con EV ≥ +50%. La columna en vivo usa el último snapshot del log (data/live-log); sin snapshots es 'sin datos', nunca inventada. La predicción en vivo invierte el xG de las probabilidades publicadas (no las ajustadas por XI).",
  "partidos": [
   {
@@ -537,9 +537,9 @@
     "mejor_valor": {
      "pick": "Local",
      "mercado": "1X2",
-     "momio": 4.5,
+     "momio": 4.7,
      "prob": 30.3,
-     "ev": 0.36309979510895607,
+     "ev": 0.42368200822490953,
      "color": "amarillo"
     },
     "mejor_verde": null
@@ -568,9 +568,9 @@
    "recomendacion": {
     "pick": "Spread local +0.5",
     "mercado": "Spread",
-    "momio": 2.2,
+    "momio": 2.05,
     "prob": 53.6,
-    "ev": 0.17971775523144062,
+    "ev": 0.09928245373838762,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
@@ -578,9 +578,9 @@
     "mejor_valor": {
      "pick": "Local",
      "mercado": "1X2",
-     "momio": 4.4,
+     "momio": 4.2,
      "prob": 29.8,
-     "ev": 0.3103752535830915,
+     "ev": 0.2508127420565873,
      "color": "amarillo"
     },
     "mejor_verde": null
@@ -619,9 +619,9 @@
     "mejor_valor": {
      "pick": "Local",
      "mercado": "1X2",
-     "momio": 10.5,
+     "momio": 11.0,
      "prob": 29.8,
-     "ev": 2.134233765864416,
+     "ev": 2.283482992810341,
      "color": "rojo"
     },
     "mejor_verde": null
@@ -650,9 +650,9 @@
    "recomendacion": {
     "pick": "Local",
     "mercado": "1X2",
-    "momio": 2.0,
+    "momio": 1.9523809523809523,
     "prob": 57.8,
-    "ev": 0.1563394094936521,
+    "ev": 0.12880751879142216,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
@@ -660,9 +660,9 @@
     "mejor_valor": {
      "pick": "BTTS No",
      "mercado": "BTTS",
-     "momio": 2.306,
+     "momio": 2.297,
      "prob": 56.8,
-     "ev": 0.3105064187127393,
+     "ev": 0.30539169288081647,
      "color": "amarillo"
     },
     "mejor_verde": null
@@ -701,9 +701,9 @@
     "mejor_valor": {
      "pick": "BTTS No",
      "mercado": "BTTS",
-     "momio": 2.716,
+     "momio": 2.71,
      "prob": 50.1,
-     "ev": 0.36002691960428446,
+     "ev": 0.35702244187319976,
      "color": "amarillo"
     },
     "mejor_verde": null
@@ -730,11 +730,11 @@
     "visita": 0
    },
    "recomendacion": {
-    "pick": "AH visitante +0.5",
-    "mercado": "AH",
-    "momio": 1.815,
+    "pick": "Spread visitante +0.5",
+    "mercado": "Spread",
+    "momio": 1.8333333333333335,
     "prob": 57.9,
-    "ev": 0.051471302486934434,
+    "ev": 0.062092224734277446,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
@@ -742,9 +742,9 @@
     "mejor_valor": {
      "pick": "BTTS No",
      "mercado": "BTTS",
-     "momio": 2.106,
+     "momio": 2.109,
      "prob": 53.8,
-     "ev": 0.1321531126048019,
+     "ev": 0.13376586632646115,
      "color": "amarillo"
     },
     "mejor_verde": null
@@ -765,10 +765,10 @@
    "liga": "Liga MX",
    "home": "Atlas",
    "away": "Toluca",
-   "estado": "pre",
+   "estado": "post",
    "marcador": {
-    "local": 0,
-    "visita": 0
+    "local": 2,
+    "visita": 2
    },
    "recomendacion": {
     "pick": "Más 3.5",
@@ -797,14 +797,31 @@
      "color": "verde"
     }
    },
-   "acierto": null,
-   "acierto_texto": "Pendiente",
+   "acierto": true,
+   "acierto_texto": "Acertó",
    "vivo": {
-    "tiene_datos": false,
-    "motivo": "sin snapshots en data/live-log",
-    "ultimo_snapshot": null,
-    "prediccion": null,
-    "acierto": null
+    "tiene_datos": true,
+    "motivo": null,
+    "ultimo_snapshot": {
+     "cuando": "2026-11-29T02:05:13Z",
+     "minuto": "45'+6'",
+     "marcador": [
+      2,
+      0
+     ],
+     "tda": [
+      4,
+      3
+     ],
+     "rojas": []
+    },
+    "prediccion": {
+     "favorito": "Local",
+     "p1": 89.9,
+     "px": 7.8,
+     "p2": 2.3
+    },
+    "acierto": false
    }
   },
   {
@@ -813,10 +830,10 @@
    "liga": "Liga MX",
    "home": "América",
    "away": "Monterrey",
-   "estado": "pre",
+   "estado": "post",
    "marcador": {
     "local": 0,
-    "visita": 0
+    "visita": 2
    },
    "recomendacion": {
     "pick": "Spread visitante +0.5",
@@ -838,14 +855,31 @@
     },
     "mejor_verde": null
    },
-   "acierto": null,
-   "acierto_texto": "Pendiente",
+   "acierto": true,
+   "acierto_texto": "Acertó",
    "vivo": {
-    "tiene_datos": false,
-    "motivo": "sin snapshots en data/live-log",
-    "ultimo_snapshot": null,
-    "prediccion": null,
-    "acierto": null
+    "tiene_datos": true,
+    "motivo": null,
+    "ultimo_snapshot": {
+     "cuando": "2026-11-29T04:48:35Z",
+     "minuto": "74'",
+     "marcador": [
+      0,
+      1
+     ],
+     "tda": [
+      2,
+      4
+     ],
+     "rojas": []
+    },
+    "prediccion": {
+     "favorito": "Visita",
+     "p1": 1.2,
+     "px": 12.4,
+     "p2": 86.4
+    },
+    "acierto": true
    }
   },
   {
@@ -868,21 +902,27 @@
     "color": "verde",
     "semaforo": "verde",
     "cumple_regla": true,
-    "alternativa_amarilla": null,
+    "alternativa_amarilla": {
+     "pick": "Visita",
+     "mercado": "1X2",
+     "momio": 5.0,
+     "prob": 30.4,
+     "ev": 0.5179713845474208
+    },
     "mejor_valor": {
      "pick": "Visita",
      "mercado": "1X2",
-     "momio": 4.9,
+     "momio": 5.0,
      "prob": 30.4,
-     "ev": 0.4876119568564725,
+     "ev": 0.5179713845474208,
      "color": "amarillo"
     },
     "mejor_verde": {
-     "pick": "Spread visitante +0.5",
-     "mercado": "Spread",
-     "momio": 2.15,
+     "pick": "AH visitante +0.5",
+     "mercado": "AH",
+     "momio": 2.209,
      "prob": 60.6,
-     "ev": 0.30248882525866394,
+     "ev": 0.33823154185878557,
      "color": "verde"
     }
    },
@@ -908,22 +948,22 @@
     "visita": 0
    },
    "recomendacion": {
-    "pick": "BTTS No",
-    "mercado": "BTTS",
-    "momio": 2.3,
-    "prob": 42.4,
-    "ev": -0.025400758118351963,
-    "color": "rojo",
-    "semaforo": "rojo",
-    "cumple_regla": false,
+    "pick": "Spread visitante +0.5",
+    "mercado": "Spread",
+    "momio": 2.1,
+    "prob": 56.5,
+    "ev": 0.18567091111267664,
+    "color": "amarillo",
+    "semaforo": "amarillo",
+    "cumple_regla": true,
     "alternativa_amarilla": null,
     "mejor_valor": {
-     "pick": "BTTS No",
-     "mercado": "BTTS",
-     "momio": 2.3,
-     "prob": 42.4,
-     "ev": -0.025400758118351963,
-     "color": "rojo"
+     "pick": "Visita",
+     "mercado": "1X2",
+     "momio": 4.4,
+     "prob": 28.0,
+     "ev": 0.23059104821203857,
+     "color": "amarillo"
     },
     "mejor_verde": null
    },
@@ -1460,9 +1500,9 @@
    "recomendacion": {
     "pick": "Menos 3.5",
     "mercado": "Total",
-    "momio": 1.606060606060606,
+    "momio": 1.625,
     "prob": 86.4,
-    "ev": 0.3878749633865799,
+    "ev": 0.404241413426516,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
@@ -1470,9 +1510,9 @@
     "mejor_valor": {
      "pick": "Menos 3.5",
      "mercado": "Total",
-     "momio": 1.606060606060606,
+     "momio": 1.625,
      "prob": 86.4,
-     "ev": 0.3878749633865799,
+     "ev": 0.404241413426516,
      "color": "amarillo"
     },
     "mejor_verde": null
@@ -1508,9 +1548,9 @@
     "mejor_valor": {
      "pick": "Visita",
      "mercado": "1X2",
-     "momio": 3.85,
+     "momio": 3.75,
      "prob": 38.3,
-     "ev": 0.4741331900052348,
+     "ev": 0.43584401623886504,
      "color": "amarillo"
     },
     "mejor_verde": null
@@ -1534,29 +1574,29 @@
    "estado": "pre",
    "marcador": null,
    "recomendacion": {
-    "pick": "BTTS No",
-    "mercado": "BTTS",
-    "momio": 2.233,
-    "prob": 60.8,
-    "ev": 0.3568646631454535,
-    "color": "verde",
-    "semaforo": "verde",
+    "pick": "Spread local +0.5",
+    "mercado": "Spread",
+    "momio": 1.5555555555555556,
+    "prob": 67.9,
+    "ev": 0.05686126974296157,
+    "color": "amarillo",
+    "semaforo": "amarillo",
     "cumple_regla": true,
     "alternativa_amarilla": null,
     "mejor_valor": {
      "pick": "BTTS No",
      "mercado": "BTTS",
-     "momio": 2.233,
+     "momio": 2.217,
      "prob": 60.8,
-     "ev": 0.3568646631454535,
+     "ev": 0.34714239059268714,
      "color": "verde"
     },
     "mejor_verde": {
      "pick": "BTTS No",
      "mercado": "BTTS",
-     "momio": 2.233,
+     "momio": 2.217,
      "prob": 60.8,
-     "ev": 0.3568646631454535,
+     "ev": 0.34714239059268714,
      "color": "verde"
     }
    },
@@ -1589,11 +1629,11 @@
     "cumple_regla": true,
     "alternativa_amarilla": null,
     "mejor_valor": {
-     "pick": "AH local +0.5",
-     "mercado": "AH",
-     "momio": 1.873,
-     "prob": 63.8,
-     "ev": 0.19457131181128018,
+     "pick": "Local",
+     "mercado": "1X2",
+     "momio": 4.1,
+     "prob": 29.9,
+     "ev": 0.2239447287069225,
      "color": "amarillo"
     },
     "mejor_verde": null
@@ -1619,9 +1659,9 @@
    "recomendacion": {
     "pick": "Spread visitante +0.5",
     "mercado": "Spread",
-    "momio": 1.6896551724137931,
+    "momio": 1.6666666666666665,
     "prob": 65.6,
-    "ev": 0.10823150496754153,
+    "ev": 0.09315352530811905,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
@@ -1657,9 +1697,9 @@
    "recomendacion": {
     "pick": "BTTS No",
     "mercado": "BTTS",
-    "momio": 2.244,
+    "momio": 2.252,
     "prob": 53.7,
-    "ev": 0.20477560747211765,
+    "ev": 0.20907070767700908,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
@@ -1667,9 +1707,9 @@
     "mejor_valor": {
      "pick": "BTTS No",
      "mercado": "BTTS",
-     "momio": 2.244,
+     "momio": 2.252,
      "prob": 53.7,
-     "ev": 0.20477560747211765,
+     "ev": 0.20907070767700908,
      "color": "amarillo"
     },
     "mejor_verde": null
@@ -1695,9 +1735,9 @@
    "recomendacion": {
     "pick": "Más 2.5",
     "mercado": "Total",
-    "momio": 1.7692307692307692,
+    "momio": 1.7407407407407407,
     "prob": 66.4,
-    "ev": 0.1752251013351558,
+    "ev": 0.1563003815068924,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
@@ -1705,9 +1745,9 @@
     "mejor_valor": {
      "pick": "Más 2.5",
      "mercado": "Total",
-     "momio": 1.7692307692307692,
+     "momio": 1.7407407407407407,
      "prob": 66.4,
-     "ev": 0.1752251013351558,
+     "ev": 0.1563003815068924,
      "color": "amarillo"
     },
     "mejor_verde": null
@@ -1731,11 +1771,11 @@
    "estado": "pre",
    "marcador": null,
    "recomendacion": {
-    "pick": "Spread local +0.5",
-    "mercado": "Spread",
-    "momio": 1.5882352941176472,
+    "pick": "AH local +0.5",
+    "mercado": "AH",
+    "momio": 1.58,
     "prob": 67.5,
-    "ev": 0.07161530341795497,
+    "ev": 0.06605877962245432,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
@@ -1816,9 +1856,9 @@
    "recomendacion": {
     "pick": "Spread local +0.5",
     "mercado": "Spread",
-    "momio": 1.6451612903225805,
+    "momio": 1.625,
     "prob": 64.7,
-    "ev": 0.0647268152048619,
+    "ev": 0.05167869246950829,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
@@ -1826,9 +1866,9 @@
     "mejor_valor": {
      "pick": "Local",
      "mercado": "1X2",
-     "momio": 3.0,
+     "momio": 3.1,
      "prob": 36.7,
-     "ev": 0.10089610778386793,
+     "ev": 0.13759264470999688,
      "color": "amarillo"
     },
     "mejor_verde": null
@@ -1887,9 +1927,9 @@
    "liga": "MLS",
    "home": "FC Cincinnati",
    "away": "Nashville SC",
-   "estado": "in",
+   "estado": "post",
    "marcador": {
-    "local": 0,
+    "local": 1,
     "visita": 0
    },
    "recomendacion": {
@@ -1903,23 +1943,40 @@
     "cumple_regla": true,
     "alternativa_amarilla": null,
     "mejor_valor": {
-     "pick": "BTTS No",
-     "mercado": "BTTS",
-     "momio": 2.558,
-     "prob": 55.6,
-     "ev": 0.4216940201883854,
+     "pick": "Menos 2.5",
+     "mercado": "Total",
+     "momio": 2.4,
+     "prob": 56.8,
+     "ev": 0.3639120391891357,
      "color": "amarillo"
     },
     "mejor_verde": null
    },
-   "acierto": null,
-   "acierto_texto": "Pendiente",
+   "acierto": true,
+   "acierto_texto": "Acertó",
    "vivo": {
-    "tiene_datos": false,
-    "motivo": "sin snapshots en data/live-log",
-    "ultimo_snapshot": null,
-    "prediccion": null,
-    "acierto": null
+    "tiene_datos": true,
+    "motivo": null,
+    "ultimo_snapshot": {
+     "cuando": "2026-11-29T00:49:47Z",
+     "minuto": "50'",
+     "marcador": [
+      0,
+      0
+     ],
+     "tda": [
+      1,
+      0
+     ],
+     "rojas": []
+    },
+    "prediccion": {
+     "favorito": "Empate",
+     "p1": 27.8,
+     "px": 53.8,
+     "p2": 18.4
+    },
+    "acierto": false
    }
   },
   {
@@ -1928,8 +1985,11 @@
    "liga": "MLS",
    "home": "LAFC",
    "away": "St. Louis CITY SC",
-   "estado": "pre",
-   "marcador": null,
+   "estado": "post",
+   "marcador": {
+    "local": 4,
+    "visita": 1
+   },
    "recomendacion": {
     "pick": "Empate",
     "mercado": "1X2",
@@ -1950,14 +2010,31 @@
     },
     "mejor_verde": null
    },
-   "acierto": null,
-   "acierto_texto": "Pendiente",
+   "acierto": false,
+   "acierto_texto": "Falló",
    "vivo": {
-    "tiene_datos": false,
-    "motivo": "sin snapshots en data/live-log",
-    "ultimo_snapshot": null,
-    "prediccion": null,
-    "acierto": null
+    "tiene_datos": true,
+    "motivo": null,
+    "ultimo_snapshot": {
+     "cuando": "2026-11-29T03:25:17Z",
+     "minuto": "85'",
+     "marcador": [
+      3,
+      1
+     ],
+     "tda": [
+      8,
+      2
+     ],
+     "rojas": []
+    },
+    "prediccion": {
+     "favorito": "Local",
+     "p1": 100.0,
+     "px": 0.0,
+     "p2": 0.0
+    },
+    "acierto": true
    }
   },
   {
@@ -1966,8 +2043,11 @@
    "liga": "MLS",
    "home": "Portland Timbers",
    "away": "FC Dallas",
-   "estado": "pre",
-   "marcador": null,
+   "estado": "in",
+   "marcador": {
+    "local": 1,
+    "visita": 2
+   },
    "recomendacion": {
     "pick": "Menos 3.5",
     "mercado": "Total",
@@ -1981,9 +2061,9 @@
     "mejor_valor": {
      "pick": "BTTS No",
      "mercado": "BTTS",
-     "momio": 2.684,
+     "momio": 2.739,
      "prob": 43.4,
-     "ev": 0.16524381276255307,
+     "ev": 0.18912175974539225,
      "color": "amarillo"
     },
     "mejor_verde": null
@@ -1991,10 +2071,27 @@
    "acierto": null,
    "acierto_texto": "Pendiente",
    "vivo": {
-    "tiene_datos": false,
-    "motivo": "sin snapshots en data/live-log",
-    "ultimo_snapshot": null,
-    "prediccion": null,
+    "tiene_datos": true,
+    "motivo": null,
+    "ultimo_snapshot": {
+     "cuando": "2026-11-29T05:36:22Z",
+     "minuto": "80'",
+     "marcador": [
+      1,
+      2
+     ],
+     "tda": [
+      4,
+      5
+     ],
+     "rojas": []
+    },
+    "prediccion": {
+     "favorito": "Visita",
+     "p1": 0.6,
+     "px": 9.6,
+     "p2": 89.8
+    },
     "acierto": null
    }
   },
@@ -2009,9 +2106,9 @@
    "recomendacion": {
     "pick": "Spread visitante +0.5",
     "mercado": "Spread",
-    "momio": 1.8,
+    "momio": 1.7407407407407407,
     "prob": 66.8,
-    "ev": 0.20191521598657225,
+    "ev": 0.16234599076890732,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
@@ -2019,9 +2116,9 @@
     "mejor_valor": {
      "pick": "Visita",
      "mercado": "1X2",
-     "momio": 3.8,
+     "momio": 3.65,
      "prob": 39.4,
-     "ev": 0.4969711145196105,
+     "ev": 0.437880149472784,
      "color": "amarillo"
     },
     "mejor_verde": null
@@ -2047,25 +2144,25 @@
    "recomendacion": {
     "pick": "BTTS No",
     "mercado": "BTTS",
-    "momio": 1.978,
+    "momio": 1.973,
     "prob": 57.5,
-    "ev": 0.1376113158461263,
+    "ev": 0.134735655290398,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
     "alternativa_amarilla": {
      "pick": "Local",
      "mercado": "1X2",
-     "momio": 6.5,
+     "momio": 7.0,
      "prob": 28.1,
-     "ev": 0.8241866428610063
+     "ev": 0.9645086923118531
     },
     "mejor_valor": {
      "pick": "Local",
      "mercado": "1X2",
-     "momio": 6.5,
+     "momio": 7.0,
      "prob": 28.1,
-     "ev": 0.8241866428610063,
+     "ev": 0.9645086923118531,
      "color": "amarillo"
     },
     "mejor_verde": null
@@ -2091,9 +2188,9 @@
    "recomendacion": {
     "pick": "AH visitante +1.5",
     "mercado": "AH",
-    "momio": 2.088,
+    "momio": 2.075,
     "prob": 61.7,
-    "ev": 0.2878724303287672,
+    "ev": 0.2798540674962604,
     "color": "verde",
     "semaforo": "verde",
     "cumple_regla": true,
@@ -2107,17 +2204,17 @@
     "mejor_valor": {
      "pick": "Visita",
      "mercado": "1X2",
-     "momio": 12.0,
+     "momio": 11.0,
      "prob": 22.4,
-     "ev": 1.6847700338365703,
+     "ev": 1.4610391976835229,
      "color": "rojo"
     },
     "mejor_verde": {
      "pick": "AH visitante +1.5",
      "mercado": "AH",
-     "momio": 2.088,
+     "momio": 2.075,
      "prob": 61.7,
-     "ev": 0.2878724303287672,
+     "ev": 0.2798540674962604,
      "color": "verde"
     }
    },
@@ -2142,19 +2239,19 @@
    "recomendacion": {
     "pick": "Spread local +0.5",
     "mercado": "Spread",
-    "momio": 1.5555555555555556,
+    "momio": 1.5714285714285714,
     "prob": 67.8,
-    "ev": 0.054906191960887085,
+    "ev": 0.06567054085844704,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
     "alternativa_amarilla": null,
     "mejor_valor": {
-     "pick": "Spread local +0.5",
-     "mercado": "Spread",
-     "momio": 1.5555555555555556,
-     "prob": 67.8,
-     "ev": 0.054906191960887085,
+     "pick": "Local",
+     "mercado": "1X2",
+     "momio": 2.75,
+     "prob": 39.6,
+     "ev": 0.08808199835892694,
      "color": "amarillo"
     },
     "mejor_verde": null
@@ -2216,21 +2313,21 @@
    "estado": "pre",
    "marcador": null,
    "recomendacion": {
-    "pick": "Menos 3.5",
-    "mercado": "Total",
-    "momio": 1.5714285714285714,
-    "prob": 75.6,
-    "ev": 0.18874834135074559,
+    "pick": "Spread local +0.5",
+    "mercado": "Spread",
+    "momio": 1.8333333333333335,
+    "prob": 61.8,
+    "ev": 0.1323479376789367,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
     "alternativa_amarilla": null,
     "mejor_valor": {
-     "pick": "Menos 3.5",
-     "mercado": "Total",
-     "momio": 1.5714285714285714,
-     "prob": 75.6,
-     "ev": 0.18874834135074559,
+     "pick": "Local",
+     "mercado": "1X2",
+     "momio": 3.65,
+     "prob": 33.4,
+     "ev": 0.21846260319049904,
      "color": "amarillo"
     },
     "mejor_verde": null
@@ -2256,25 +2353,25 @@
    "recomendacion": {
     "pick": "Spread local +1.5",
     "mercado": "Spread",
-    "momio": 1.5555555555555556,
+    "momio": 1.5882352941176472,
     "prob": 75.3,
-    "ev": 0.171285202189978,
+    "ev": 0.1958920341687591,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
     "alternativa_amarilla": {
      "pick": "Local",
      "mercado": "1X2",
-     "momio": 5.25,
+     "momio": 5.5,
      "prob": 46.5,
-     "ev": 1.4396271315001177
+     "ev": 1.5557998520477425
     },
     "mejor_valor": {
      "pick": "Local",
      "mercado": "1X2",
-     "momio": 5.25,
+     "momio": 5.5,
      "prob": 46.5,
-     "ev": 1.4396271315001177,
+     "ev": 1.5557998520477425,
      "color": "amarillo"
     },
     "mejor_verde": null
@@ -2300,9 +2397,9 @@
    "recomendacion": {
     "pick": "Más 3.5",
     "mercado": "Total",
-    "momio": 1.9090909090909092,
+    "momio": 1.8695652173913042,
     "prob": 66.7,
-    "ev": 0.27258211715514724,
+    "ev": 0.24623466131342564,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
@@ -2310,9 +2407,123 @@
     "mejor_valor": {
      "pick": "BTTS No",
      "mercado": "BTTS",
-     "momio": 2.828,
+     "momio": 2.812,
      "prob": 46.0,
-     "ev": 0.3018755500881227,
+     "ev": 0.29450991755579947,
+     "color": "amarillo"
+    },
+    "mejor_verde": null
+   },
+   "acierto": null,
+   "acierto_texto": "Pendiente",
+   "vivo": {
+    "tiene_datos": false,
+    "motivo": "sin snapshots en data/live-log",
+    "ultimo_snapshot": null,
+    "prediccion": null,
+    "acierto": null
+   }
+  },
+  {
+   "config": "semana-2",
+   "fecha": "2026-11-29",
+   "liga": "Ligue 1",
+   "home": "AJ Auxerre",
+   "away": "Marseille",
+   "estado": "pre",
+   "marcador": null,
+   "recomendacion": {
+    "pick": "Más 2.5",
+    "mercado": "Total",
+    "momio": 1.6666666666666665,
+    "prob": 69.3,
+    "ev": 0.15527947205434312,
+    "color": "amarillo",
+    "semaforo": "amarillo",
+    "cumple_regla": true,
+    "alternativa_amarilla": null,
+    "mejor_valor": {
+     "pick": "Local",
+     "mercado": "1X2",
+     "momio": 3.7,
+     "prob": 34.1,
+     "ev": 0.2606950692317995,
+     "color": "amarillo"
+    },
+    "mejor_verde": null
+   },
+   "acierto": null,
+   "acierto_texto": "Pendiente",
+   "vivo": {
+    "tiene_datos": false,
+    "motivo": "sin snapshots en data/live-log",
+    "ultimo_snapshot": null,
+    "prediccion": null,
+    "acierto": null
+   }
+  },
+  {
+   "config": "semana-2",
+   "fecha": "2026-11-29",
+   "liga": "Ligue 1",
+   "home": "Toulouse",
+   "away": "Stade Rennais",
+   "estado": "pre",
+   "marcador": null,
+   "recomendacion": {
+    "pick": "Más 3.5",
+    "mercado": "Total",
+    "momio": 2.3,
+    "prob": 55.2,
+    "ev": 0.26957800342986005,
+    "color": "amarillo",
+    "semaforo": "amarillo",
+    "cumple_regla": true,
+    "alternativa_amarilla": null,
+    "mejor_valor": {
+     "pick": "Más 3.5",
+     "mercado": "Total",
+     "momio": 2.3,
+     "prob": 55.2,
+     "ev": 0.26957800342986005,
+     "color": "amarillo"
+    },
+    "mejor_verde": null
+   },
+   "acierto": null,
+   "acierto_texto": "Pendiente",
+   "vivo": {
+    "tiene_datos": false,
+    "motivo": "sin snapshots en data/live-log",
+    "ultimo_snapshot": null,
+    "prediccion": null,
+    "acierto": null
+   }
+  },
+  {
+   "config": "semana-2",
+   "fecha": "2026-11-29",
+   "liga": "Ligue 1",
+   "home": "Lyon",
+   "away": "AS Monaco",
+   "estado": "pre",
+   "marcador": null,
+   "recomendacion": {
+    "pick": "BTTS No",
+    "mercado": "BTTS",
+    "momio": 2.039,
+    "prob": 54.0,
+    "ev": 0.10147885509243948,
+    "color": "amarillo",
+    "semaforo": "amarillo",
+    "cumple_regla": true,
+    "alternativa_amarilla": null,
+    "mejor_valor": {
+     "pick": "BTTS No",
+     "mercado": "BTTS",
+     "momio": 2.039,
+     "prob": 54.0,
+     "ev": 0.10147885509243948,
      "color": "amarillo"
     },
     "mejor_verde": null
@@ -3895,17 +4106,17 @@
  ],
  "resumen": {
   "pre_partido": {
-   "con_resultado": 54,
-   "aciertos": 25,
-   "fallos": 29,
-   "pct_acierto": 46.3,
+   "con_resultado": 58,
+   "aciertos": 28,
+   "fallos": 30,
+   "pct_acierto": 48.3,
    "sin_datos": 0
   },
   "en_vivo": {
-   "con_resultado": 12,
-   "aciertos": 10,
-   "fallos": 2,
-   "pct_acierto": 83.3,
+   "con_resultado": 16,
+   "aciertos": 12,
+   "fallos": 4,
+   "pct_acierto": 75.0,
    "sin_datos": 42
   }
  }
