@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado_en": "2026-11-28T22:11:36Z",
+  "generado_en": "2026-11-29T00:35:06Z",
   "semana": "2-entresemana",
   "fuente": "config + ev.json + verified_events.json + teams_last5.json + schedule_*.json + DETAIL embebido en partido.html (preservado) + summary ESPN por evento (estadio + alineacion oficial + standings + h2h; tabla regular MX para Liguilla)",
   "partidos_vivo": {
@@ -603,6 +603,94 @@
       "away_id": 4007,
       "home": "AS Roma",
       "away": "Monza"
+    },
+    "fc-cincinnati-vs-nashville-sc": {
+      "liga": "usa.1",
+      "fecha": "2026-11-28",
+      "home_id": "18267",
+      "away_id": "18986",
+      "home": "FC Cincinnati",
+      "away": "Nashville SC"
+    },
+    "lafc-vs-st-louis-city-sc": {
+      "liga": "usa.1",
+      "fecha": "2026-11-28",
+      "home_id": "18966",
+      "away_id": "21812",
+      "home": "LAFC",
+      "away": "St. Louis CITY SC"
+    },
+    "portland-timbers-vs-fc-dallas": {
+      "liga": "usa.1",
+      "fecha": "2026-11-28",
+      "home_id": "9723",
+      "away_id": "185",
+      "home": "Portland Timbers",
+      "away": "FC Dallas"
+    },
+    "corum-fk-vs-kocaelispor": {
+      "liga": "tur.1",
+      "fecha": "2026-11-29",
+      "home_id": "132334",
+      "away_id": "995",
+      "home": "Çorum FK",
+      "away": "Kocaelispor"
+    },
+    "eyupspor-vs-istanbul-basaksehir": {
+      "liga": "tur.1",
+      "fecha": "2026-11-29",
+      "home_id": "20729",
+      "away_id": "7914",
+      "home": "Eyupspor",
+      "away": "Istanbul Basaksehir"
+    },
+    "fenerbahce-vs-erzurum-bb": {
+      "liga": "tur.1",
+      "fecha": "2026-11-29",
+      "home_id": "436",
+      "away_id": "19267",
+      "home": "Fenerbahce",
+      "away": "Erzurum BB"
+    },
+    "ado-den-haag-vs-fc-utrecht": {
+      "liga": "ned.1",
+      "fecha": "2026-11-29",
+      "home_id": "2726",
+      "away_id": "153",
+      "home": "ADO Den Haag",
+      "away": "FC Utrecht"
+    },
+    "feyenoord-rotterdam-vs-ajax-amsterdam": {
+      "liga": "ned.1",
+      "fecha": "2026-11-29",
+      "home_id": "142",
+      "away_id": "139",
+      "home": "Feyenoord Rotterdam",
+      "away": "Ajax Amsterdam"
+    },
+    "fortuna-sittard-vs-heerenveen": {
+      "liga": "ned.1",
+      "fecha": "2026-11-29",
+      "home_id": "143",
+      "away_id": "146",
+      "home": "Fortuna Sittard",
+      "away": "Heerenveen"
+    },
+    "pec-zwolle-vs-az-alkmaar": {
+      "liga": "ned.1",
+      "fecha": "2026-11-29",
+      "home_id": "2565",
+      "away_id": "140",
+      "home": "PEC Zwolle",
+      "away": "AZ Alkmaar"
+    },
+    "nec-nijmegen-vs-fc-twente": {
+      "liga": "ned.1",
+      "fecha": "2026-11-29",
+      "home_id": "147",
+      "away_id": "152",
+      "home": "NEC Nijmegen",
+      "away": "FC Twente"
     }
   },
   "detalle": {
@@ -14264,12 +14352,124 @@
         }
       },
       "lineup": {
-        "alineacion_publicada": false,
+        "alineacion_publicada": true,
         "jugadores": {
-          "local": [],
-          "visita": []
+          "local": [
+            {
+              "jugador": "Camilo Vargas",
+              "pos": "G",
+              "dorsal": "12"
+            },
+            {
+              "jugador": "Adonis Frias",
+              "pos": "CD-L",
+              "dorsal": "19"
+            },
+            {
+              "jugador": "Gaddi Aguirre",
+              "pos": "CD-R",
+              "dorsal": "13"
+            },
+            {
+              "jugador": "Manuel Capasso",
+              "pos": "LB",
+              "dorsal": "28"
+            },
+            {
+              "jugador": "Jorge Sánchez",
+              "pos": "RB",
+              "dorsal": "3"
+            },
+            {
+              "jugador": "Aldo Rocha",
+              "pos": "CM-L",
+              "dorsal": "26"
+            },
+            {
+              "jugador": "Elías Montiel",
+              "pos": "CM-R",
+              "dorsal": "18"
+            },
+            {
+              "jugador": "Ryan Mmaee",
+              "pos": "CF-L",
+              "dorsal": "8"
+            },
+            {
+              "jugador": "Florián Monzón",
+              "pos": "CF-R",
+              "dorsal": "9"
+            },
+            {
+              "jugador": "Jorge Rodríguez",
+              "pos": "AM-L",
+              "dorsal": "5"
+            },
+            {
+              "jugador": "Kevin Zenón",
+              "pos": "AM-R",
+              "dorsal": "20"
+            }
+          ],
+          "visita": [
+            {
+              "jugador": "Luis García",
+              "pos": "G",
+              "dorsal": "22"
+            },
+            {
+              "jugador": "Everardo López",
+              "pos": "CD-L",
+              "dorsal": "25"
+            },
+            {
+              "jugador": "Bruno Méndez",
+              "pos": "CD-R",
+              "dorsal": "4"
+            },
+            {
+              "jugador": "Jesús Gallardo",
+              "pos": "LB",
+              "dorsal": "20"
+            },
+            {
+              "jugador": "Diego Zaragoza",
+              "pos": "RB",
+              "dorsal": "2"
+            },
+            {
+              "jugador": "Nicolás Castro",
+              "pos": "AM",
+              "dorsal": "8"
+            },
+            {
+              "jugador": "Federico Pereira",
+              "pos": "LM",
+              "dorsal": "6"
+            },
+            {
+              "jugador": "Franco Romero",
+              "pos": "RM",
+              "dorsal": "5"
+            },
+            {
+              "jugador": "Federico Viñas",
+              "pos": "F",
+              "dorsal": "16"
+            },
+            {
+              "jugador": "Santiago Simón",
+              "pos": "AM-L",
+              "dorsal": "19"
+            },
+            {
+              "jugador": "Helinho",
+              "pos": "AM-R",
+              "dorsal": "11"
+            }
+          ]
         },
-        "jugadores_en_roster": 0
+        "jugadores_en_roster": 42
       },
       "estadio": {
         "nombre": "Estadio Jalisco",
@@ -19639,18 +19839,2117 @@
         "standings_header": "Italian Serie A Standings"
       },
       "fuente_detalle": "generado"
+    },
+    "fc-cincinnati-vs-nashville-sc": {
+      "home": "FC Cincinnati",
+      "away": "Nashville SC",
+      "league": "MLS",
+      "day": "sáb",
+      "time": "Nov 28 · 17:30",
+      "espn_event_id": "401933722",
+      "lastFive": {
+        "home": [
+          {
+            "fecha": "22 nov 2026",
+            "rival": "Nashville SC",
+            "local": false,
+            "goles_local": "0",
+            "goles_visitante": "1",
+            "resultado": "V",
+            "penaltis": false,
+            "competicion": "2026 MLS"
+          },
+          {
+            "fecha": "20 nov 2026",
+            "rival": "Orlando City SC",
+            "local": false,
+            "goles_local": "1",
+            "goles_visitante": "3",
+            "resultado": "V",
+            "penaltis": false,
+            "competicion": "2026 MLS"
+          },
+          {
+            "fecha": "7 nov 2026",
+            "rival": "Nashville SC",
+            "local": true,
+            "goles_local": "0",
+            "goles_visitante": "2",
+            "resultado": "D",
+            "penaltis": false,
+            "competicion": "2026 MLS"
+          },
+          {
+            "fecha": "31 oct 2026",
+            "rival": "Philadelphia Union",
+            "local": true,
+            "goles_local": "1",
+            "goles_visitante": "0",
+            "resultado": "V",
+            "penaltis": false,
+            "competicion": "2026 MLS"
+          },
+          {
+            "fecha": "28 oct 2026",
+            "rival": "Inter Miami CF",
+            "local": false,
+            "goles_local": "2",
+            "goles_visitante": "2",
+            "resultado": "E",
+            "penaltis": false,
+            "competicion": "2026 MLS"
+          }
+        ],
+        "away": [
+          {
+            "fecha": "22 nov 2026",
+            "rival": "FC Cincinnati",
+            "local": true,
+            "goles_local": "0",
+            "goles_visitante": "1",
+            "resultado": "D",
+            "penaltis": false,
+            "competicion": "2026 MLS"
+          },
+          {
+            "fecha": "7 nov 2026",
+            "rival": "FC Cincinnati",
+            "local": false,
+            "goles_local": "0",
+            "goles_visitante": "2",
+            "resultado": "V",
+            "penaltis": false,
+            "competicion": "2026 MLS"
+          },
+          {
+            "fecha": "1 nov 2026",
+            "rival": "Red Bull New York",
+            "local": true,
+            "goles_local": "3",
+            "goles_visitante": "2",
+            "resultado": "V",
+            "penaltis": false,
+            "competicion": "2026 MLS"
+          },
+          {
+            "fecha": "29 oct 2026",
+            "rival": "Philadelphia Union",
+            "local": true,
+            "goles_local": "0",
+            "goles_visitante": "0",
+            "resultado": "E",
+            "penaltis": false,
+            "competicion": "2026 MLS"
+          },
+          {
+            "fecha": "24 oct 2026",
+            "rival": "CF Montréal",
+            "local": false,
+            "goles_local": "0",
+            "goles_visitante": "2",
+            "resultado": "V",
+            "penaltis": false,
+            "competicion": "2026 MLS"
+          }
+        ]
+      },
+      "h2h": {
+        "resumen": "CIN lidera la serie 3-2",
+        "etiqueta": "Last 5 Matchups",
+        "partidos": [
+          {
+            "fecha": "22 nov 2026",
+            "local": "Nashville SC",
+            "visitante": "FC Cincinnati",
+            "goles_local": "0",
+            "goles_visitante": "1"
+          },
+          {
+            "fecha": "7 nov 2026",
+            "local": "FC Cincinnati",
+            "visitante": "Nashville SC",
+            "goles_local": "0",
+            "goles_visitante": "2"
+          },
+          {
+            "fecha": "30 ago 2026",
+            "local": "Nashville SC",
+            "visitante": "FC Cincinnati",
+            "goles_local": "4",
+            "goles_visitante": "0"
+          },
+          {
+            "fecha": "13 sep 2025",
+            "local": "FC Cincinnati",
+            "visitante": "Nashville SC",
+            "goles_local": "2",
+            "goles_visitante": "1"
+          },
+          {
+            "fecha": "30 mar 2025",
+            "local": "Nashville SC",
+            "visitante": "FC Cincinnati",
+            "goles_local": "1",
+            "goles_visitante": "2"
+          }
+        ]
+      },
+      "standings": null,
+      "lineup": {
+        "alineacion_publicada": true,
+        "jugadores": {
+          "local": [
+            {
+              "jugador": "Roman Celentano",
+              "pos": "G",
+              "dorsal": "18"
+            },
+            {
+              "jugador": "Julian Malatini",
+              "pos": "CD",
+              "dorsal": "6"
+            },
+            {
+              "jugador": "Kyle Smith",
+              "pos": "CD-L",
+              "dorsal": "24"
+            },
+            {
+              "jugador": "Miles Robinson",
+              "pos": "CD-R",
+              "dorsal": "12"
+            },
+            {
+              "jugador": "Obinna Nwobodo",
+              "pos": "CM-L",
+              "dorsal": "5"
+            },
+            {
+              "jugador": "Pavel Bucha",
+              "pos": "CM-R",
+              "dorsal": "20"
+            },
+            {
+              "jugador": "Tyrell Malacia",
+              "pos": "LM",
+              "dorsal": "3"
+            },
+            {
+              "jugador": "David Doudera",
+              "pos": "RM",
+              "dorsal": "23"
+            },
+            {
+              "jugador": "Kévin Denkey",
+              "pos": "F",
+              "dorsal": "9"
+            },
+            {
+              "jugador": "Evander",
+              "pos": "CF-L",
+              "dorsal": "10"
+            },
+            {
+              "jugador": "Tom Barlow",
+              "pos": "CF-R",
+              "dorsal": "16"
+            }
+          ],
+          "visita": [
+            {
+              "jugador": "Brian Schwake",
+              "pos": "G",
+              "dorsal": "99"
+            },
+            {
+              "jugador": "Maxwell Woledzi",
+              "pos": "CD-L",
+              "dorsal": "3"
+            },
+            {
+              "jugador": "Jeisson Palacios",
+              "pos": "CD-R",
+              "dorsal": "4"
+            },
+            {
+              "jugador": "Reed Baker-Whiting",
+              "pos": "LB",
+              "dorsal": "27"
+            },
+            {
+              "jugador": "Andy Nájar",
+              "pos": "RB",
+              "dorsal": "31"
+            },
+            {
+              "jugador": "Hany Mukhtar",
+              "pos": "AM",
+              "dorsal": "10"
+            },
+            {
+              "jugador": "Matthew Corcoran",
+              "pos": "LM",
+              "dorsal": "16"
+            },
+            {
+              "jugador": "Patrick Yazbek",
+              "pos": "RM",
+              "dorsal": "8"
+            },
+            {
+              "jugador": "Sam Surridge",
+              "pos": "F",
+              "dorsal": "9"
+            },
+            {
+              "jugador": "Elias Saad",
+              "pos": "AM-L",
+              "dorsal": "11"
+            },
+            {
+              "jugador": "Cristian Espinoza",
+              "pos": "AM-R",
+              "dorsal": "7"
+            }
+          ]
+        },
+        "jugadores_en_roster": 40
+      },
+      "estadio": {
+        "nombre": "TQL Stadium",
+        "ciudad": "Cincinnati, Ohio",
+        "pais": "USA"
+      },
+      "sources": {
+        "standings_header": "MLS Standings"
+      },
+      "fuente_detalle": "generado"
+    },
+    "lafc-vs-st-louis-city-sc": {
+      "home": "LAFC",
+      "away": "St. Louis CITY SC",
+      "league": "MLS",
+      "day": "sáb",
+      "time": "Nov 28 · 19:30",
+      "espn_event_id": "401933726",
+      "lastFive": {
+        "home": [
+          {
+            "fecha": "24 nov 2026",
+            "rival": "St. Louis CITY SC",
+            "local": false,
+            "goles_local": "3",
+            "goles_visitante": "2",
+            "resultado": "D",
+            "penaltis": false,
+            "competicion": "2026 MLS"
+          },
+          {
+            "fecha": "8 nov 2026",
+            "rival": "Seattle Sounders FC",
+            "local": false,
+            "goles_local": "2",
+            "goles_visitante": "1",
+            "resultado": "D",
+            "penaltis": false,
+            "competicion": "2026 MLS"
+          },
+          {
+            "fecha": "2 nov 2026",
+            "rival": "Minnesota United FC",
+            "local": true,
+            "goles_local": "1",
+            "goles_visitante": "3",
+            "resultado": "D",
+            "penaltis": false,
+            "competicion": "2026 MLS"
+          },
+          {
+            "fecha": "26 oct 2026",
+            "rival": "LA Galaxy",
+            "local": true,
+            "goles_local": "2",
+            "goles_visitante": "2",
+            "resultado": "E",
+            "penaltis": false,
+            "competicion": "2026 MLS"
+          },
+          {
+            "fecha": "17 oct 2026",
+            "rival": "New York City FC",
+            "local": false,
+            "goles_local": "1",
+            "goles_visitante": "1",
+            "resultado": "E",
+            "penaltis": false,
+            "competicion": "2026 MLS"
+          }
+        ],
+        "away": [
+          {
+            "fecha": "24 nov 2026",
+            "rival": "LAFC",
+            "local": true,
+            "goles_local": "3",
+            "goles_visitante": "2",
+            "resultado": "V",
+            "penaltis": false,
+            "competicion": "2026 MLS"
+          },
+          {
+            "fecha": "8 nov 2026",
+            "rival": "Houston Dynamo FC",
+            "local": false,
+            "goles_local": "0",
+            "goles_visitante": "1",
+            "resultado": "V",
+            "penaltis": false,
+            "competicion": "2026 MLS"
+          },
+          {
+            "fecha": "31 oct 2026",
+            "rival": "San Diego FC",
+            "local": true,
+            "goles_local": "0",
+            "goles_visitante": "1",
+            "resultado": "D",
+            "penaltis": false,
+            "competicion": "2026 MLS"
+          },
+          {
+            "fecha": "29 oct 2026",
+            "rival": "Portland Timbers",
+            "local": true,
+            "goles_local": "2",
+            "goles_visitante": "3",
+            "resultado": "D",
+            "penaltis": false,
+            "competicion": "2026 MLS"
+          },
+          {
+            "fecha": "25 oct 2026",
+            "rival": "Real Salt Lake",
+            "local": false,
+            "goles_local": "3",
+            "goles_visitante": "0",
+            "resultado": "D",
+            "penaltis": false,
+            "competicion": "2026 MLS"
+          }
+        ]
+      },
+      "h2h": {
+        "resumen": "Historial directo",
+        "etiqueta": "Last 5 Matchups",
+        "partidos": [
+          {
+            "fecha": "24 nov 2026",
+            "local": "St. Louis CITY SC",
+            "visitante": "LAFC",
+            "goles_local": "3",
+            "goles_visitante": "2"
+          },
+          {
+            "fecha": "14 may 2026",
+            "local": "St. Louis CITY SC",
+            "visitante": "LAFC",
+            "goles_local": "2",
+            "goles_visitante": "1"
+          },
+          {
+            "fecha": "15 mar 2026",
+            "local": "LAFC",
+            "visitante": "St. Louis CITY SC",
+            "goles_local": "2",
+            "goles_visitante": "0"
+          },
+          {
+            "fecha": "28 sep 2025",
+            "local": "St. Louis CITY SC",
+            "visitante": "LAFC",
+            "goles_local": "0",
+            "goles_visitante": "3"
+          },
+          {
+            "fecha": "27 abr 2025",
+            "local": "LAFC",
+            "visitante": "St. Louis CITY SC",
+            "goles_local": "2",
+            "goles_visitante": "2"
+          }
+        ]
+      },
+      "standings": null,
+      "lineup": {
+        "alineacion_publicada": false,
+        "jugadores": {
+          "local": [],
+          "visita": []
+        },
+        "jugadores_en_roster": 20
+      },
+      "estadio": {
+        "nombre": "BMO Stadium",
+        "ciudad": "Los Angeles, California",
+        "pais": "USA"
+      },
+      "sources": {
+        "standings_header": "MLS Standings"
+      },
+      "fuente_detalle": "generado"
+    },
+    "portland-timbers-vs-fc-dallas": {
+      "home": "Portland Timbers",
+      "away": "FC Dallas",
+      "league": "MLS",
+      "day": "sáb",
+      "time": "Nov 28 · 21:30",
+      "espn_event_id": "401933721",
+      "lastFive": {
+        "home": [
+          {
+            "fecha": "21 nov 2026",
+            "rival": "FC Dallas",
+            "local": false,
+            "goles_local": "3",
+            "goles_visitante": "0",
+            "resultado": "D",
+            "penaltis": false,
+            "competicion": "2026 MLS"
+          },
+          {
+            "fecha": "8 nov 2026",
+            "rival": "Austin FC",
+            "local": false,
+            "goles_local": "0",
+            "goles_visitante": "2",
+            "resultado": "V",
+            "penaltis": false,
+            "competicion": "2026 MLS"
+          },
+          {
+            "fecha": "2 nov 2026",
+            "rival": "Houston Dynamo FC",
+            "local": true,
+            "goles_local": "3",
+            "goles_visitante": "1",
+            "resultado": "V",
+            "penaltis": false,
+            "competicion": "2026 MLS"
+          },
+          {
+            "fecha": "29 oct 2026",
+            "rival": "St. Louis CITY SC",
+            "local": false,
+            "goles_local": "2",
+            "goles_visitante": "3",
+            "resultado": "V",
+            "penaltis": false,
+            "competicion": "2026 MLS"
+          },
+          {
+            "fecha": "25 oct 2026",
+            "rival": "Charlotte FC",
+            "local": true,
+            "goles_local": "3",
+            "goles_visitante": "2",
+            "resultado": "V",
+            "penaltis": false,
+            "competicion": "2026 MLS"
+          }
+        ],
+        "away": [
+          {
+            "fecha": "21 nov 2026",
+            "rival": "Portland Timbers",
+            "local": true,
+            "goles_local": "3",
+            "goles_visitante": "0",
+            "resultado": "V",
+            "penaltis": false,
+            "competicion": "2026 MLS"
+          },
+          {
+            "fecha": "8 nov 2026",
+            "rival": "Colorado Rapids",
+            "local": true,
+            "goles_local": "3",
+            "goles_visitante": "1",
+            "resultado": "V",
+            "penaltis": false,
+            "competicion": "2026 MLS"
+          },
+          {
+            "fecha": "31 oct 2026",
+            "rival": "Sporting Kansas City",
+            "local": false,
+            "goles_local": "1",
+            "goles_visitante": "1",
+            "resultado": "E",
+            "penaltis": false,
+            "competicion": "2026 MLS"
+          },
+          {
+            "fecha": "29 oct 2026",
+            "rival": "Columbus Crew",
+            "local": true,
+            "goles_local": "0",
+            "goles_visitante": "2",
+            "resultado": "D",
+            "penaltis": false,
+            "competicion": "2026 MLS"
+          },
+          {
+            "fecha": "25 oct 2026",
+            "rival": "San Jose Earthquakes",
+            "local": true,
+            "goles_local": "3",
+            "goles_visitante": "0",
+            "resultado": "V",
+            "penaltis": false,
+            "competicion": "2026 MLS"
+          }
+        ]
+      },
+      "h2h": {
+        "resumen": "DAL lidera la serie 3-0-2",
+        "etiqueta": "Last 5 Matchups",
+        "partidos": [
+          {
+            "fecha": "21 nov 2026",
+            "local": "FC Dallas",
+            "visitante": "Portland Timbers",
+            "goles_local": "3",
+            "goles_visitante": "0"
+          },
+          {
+            "fecha": "13 sep 2026",
+            "local": "FC Dallas",
+            "visitante": "Portland Timbers",
+            "goles_local": "2",
+            "goles_visitante": "1"
+          },
+          {
+            "fecha": "23 jul 2026",
+            "local": "Portland Timbers",
+            "visitante": "FC Dallas",
+            "goles_local": "2",
+            "goles_visitante": "2"
+          },
+          {
+            "fecha": "28 sep 2025",
+            "local": "Portland Timbers",
+            "visitante": "FC Dallas",
+            "goles_local": "2",
+            "goles_visitante": "2"
+          },
+          {
+            "fecha": "10 ago 2025",
+            "local": "FC Dallas",
+            "visitante": "Portland Timbers",
+            "goles_local": "2",
+            "goles_visitante": "0"
+          }
+        ]
+      },
+      "standings": null,
+      "lineup": {
+        "alineacion_publicada": false,
+        "jugadores": {
+          "local": [],
+          "visita": []
+        },
+        "jugadores_en_roster": 0
+      },
+      "estadio": {
+        "nombre": "Providence Park",
+        "ciudad": "Portland, Oregon",
+        "pais": "USA"
+      },
+      "sources": {
+        "standings_header": "MLS Standings"
+      },
+      "fuente_detalle": "generado"
+    },
+    "corum-fk-vs-kocaelispor": {
+      "home": "Çorum FK",
+      "away": "Kocaelispor",
+      "league": "Turkish Super Lig",
+      "day": "dom",
+      "time": "Nov 29 · 04:30",
+      "espn_event_id": "401888367",
+      "lastFive": {
+        "home": [
+          {
+            "fecha": "23 nov 2026",
+            "rival": "Istanbul Basaksehir",
+            "local": false,
+            "goles_local": "4",
+            "goles_visitante": "2",
+            "resultado": "D",
+            "penaltis": false,
+            "competicion": "Turkish Super Lig"
+          },
+          {
+            "fecha": "8 nov 2026",
+            "rival": "Fenerbahce",
+            "local": true,
+            "goles_local": "0",
+            "goles_visitante": "5",
+            "resultado": "D",
+            "penaltis": false,
+            "competicion": "Turkish Super Lig"
+          },
+          {
+            "fecha": "31 oct 2026",
+            "rival": "Erzurum BB",
+            "local": false,
+            "goles_local": "1",
+            "goles_visitante": "3",
+            "resultado": "V",
+            "penaltis": false,
+            "competicion": "Turkish Super Lig"
+          },
+          {
+            "fecha": "25 oct 2026",
+            "rival": "Goztepe",
+            "local": false,
+            "goles_local": "2",
+            "goles_visitante": "0",
+            "resultado": "D",
+            "penaltis": false,
+            "competicion": "Turkish Super Lig"
+          },
+          {
+            "fecha": "16 oct 2026",
+            "rival": "Caykur Rizespor",
+            "local": true,
+            "goles_local": "2",
+            "goles_visitante": "1",
+            "resultado": "V",
+            "penaltis": false,
+            "competicion": "Turkish Super Lig"
+          }
+        ],
+        "away": [
+          {
+            "fecha": "21 nov 2026",
+            "rival": "Fenerbahce",
+            "local": true,
+            "goles_local": "2",
+            "goles_visitante": "2",
+            "resultado": "E",
+            "penaltis": false,
+            "competicion": "Turkish Super Lig"
+          },
+          {
+            "fecha": "7 nov 2026",
+            "rival": "Eyupspor",
+            "local": false,
+            "goles_local": "0",
+            "goles_visitante": "2",
+            "resultado": "V",
+            "penaltis": false,
+            "competicion": "Turkish Super Lig"
+          },
+          {
+            "fecha": "31 oct 2026",
+            "rival": "Caykur Rizespor",
+            "local": true,
+            "goles_local": "0",
+            "goles_visitante": "0",
+            "resultado": "E",
+            "penaltis": false,
+            "competicion": "Turkish Super Lig"
+          },
+          {
+            "fecha": "23 oct 2026",
+            "rival": "Alanyaspor",
+            "local": false,
+            "goles_local": "1",
+            "goles_visitante": "2",
+            "resultado": "V",
+            "penaltis": false,
+            "competicion": "Turkish Super Lig"
+          },
+          {
+            "fecha": "18 oct 2026",
+            "rival": "Goztepe",
+            "local": true,
+            "goles_local": "1",
+            "goles_visitante": "2",
+            "resultado": "D",
+            "penaltis": false,
+            "competicion": "Turkish Super Lig"
+          }
+        ]
+      },
+      "h2h": null,
+      "standings": {
+        "home": {
+          "pos": "11",
+          "pts": "16",
+          "pj": "12",
+          "g": "5",
+          "e": "1",
+          "p": "6",
+          "dg": "-2",
+          "récord": "5-1-6"
+        },
+        "away": {
+          "pos": "8",
+          "pts": "20",
+          "pj": "12",
+          "g": "6",
+          "e": "2",
+          "p": "4",
+          "dg": "+4",
+          "récord": "6-2-4"
+        }
+      },
+      "lineup": {
+        "alineacion_publicada": false,
+        "jugadores": {
+          "local": [],
+          "visita": []
+        },
+        "jugadores_en_roster": 0
+      },
+      "estadio": {
+        "nombre": "Çorum Sehir Stadyumu",
+        "ciudad": "Çorum",
+        "pais": "Türkiye"
+      },
+      "sources": {
+        "standings_header": "Turkish Super Lig Standings"
+      },
+      "fuente_detalle": "generado"
+    },
+    "eyupspor-vs-istanbul-basaksehir": {
+      "home": "Eyupspor",
+      "away": "Istanbul Basaksehir",
+      "league": "Turkish Super Lig",
+      "day": "dom",
+      "time": "Nov 29 · 07:00",
+      "espn_event_id": "401888242",
+      "lastFive": {
+        "home": [
+          {
+            "fecha": "22 nov 2026",
+            "rival": "Trabzonspor",
+            "local": false,
+            "goles_local": "1",
+            "goles_visitante": "0",
+            "resultado": "D",
+            "penaltis": false,
+            "competicion": "Turkish Super Lig"
+          },
+          {
+            "fecha": "7 nov 2026",
+            "rival": "Kocaelispor",
+            "local": true,
+            "goles_local": "0",
+            "goles_visitante": "2",
+            "resultado": "D",
+            "penaltis": false,
+            "competicion": "Turkish Super Lig"
+          },
+          {
+            "fecha": "1 nov 2026",
+            "rival": "Amed SFK",
+            "local": false,
+            "goles_local": "5",
+            "goles_visitante": "1",
+            "resultado": "D",
+            "penaltis": false,
+            "competicion": "Turkish Super Lig"
+          },
+          {
+            "fecha": "24 oct 2026",
+            "rival": "Kasimpasa",
+            "local": true,
+            "goles_local": "0",
+            "goles_visitante": "1",
+            "resultado": "D",
+            "penaltis": false,
+            "competicion": "Turkish Super Lig"
+          },
+          {
+            "fecha": "17 oct 2026",
+            "rival": "Erzurum BB",
+            "local": false,
+            "goles_local": "2",
+            "goles_visitante": "0",
+            "resultado": "D",
+            "penaltis": false,
+            "competicion": "Turkish Super Lig"
+          }
+        ],
+        "away": [
+          {
+            "fecha": "23 nov 2026",
+            "rival": "Çorum FK",
+            "local": true,
+            "goles_local": "4",
+            "goles_visitante": "2",
+            "resultado": "V",
+            "penaltis": false,
+            "competicion": "Turkish Super Lig"
+          },
+          {
+            "fecha": "7 nov 2026",
+            "rival": "Goztepe",
+            "local": false,
+            "goles_local": "1",
+            "goles_visitante": "2",
+            "resultado": "V",
+            "penaltis": false,
+            "competicion": "Turkish Super Lig"
+          },
+          {
+            "fecha": "1 nov 2026",
+            "rival": "Samsunspor",
+            "local": true,
+            "goles_local": "5",
+            "goles_visitante": "2",
+            "resultado": "V",
+            "penaltis": false,
+            "competicion": "Turkish Super Lig"
+          },
+          {
+            "fecha": "26 oct 2026",
+            "rival": "Besiktas",
+            "local": false,
+            "goles_local": "2",
+            "goles_visitante": "0",
+            "resultado": "D",
+            "penaltis": false,
+            "competicion": "Turkish Super Lig"
+          },
+          {
+            "fecha": "18 oct 2026",
+            "rival": "Gaziantep FK",
+            "local": true,
+            "goles_local": "2",
+            "goles_visitante": "1",
+            "resultado": "V",
+            "penaltis": false,
+            "competicion": "Turkish Super Lig"
+          }
+        ]
+      },
+      "h2h": {
+        "resumen": "IBFK lidera la serie 2-0-2",
+        "etiqueta": "Last 4 Matchups",
+        "partidos": [
+          {
+            "fecha": "8 feb 2026",
+            "local": "Eyupspor",
+            "visitante": "Istanbul Basaksehir",
+            "goles_local": "1",
+            "goles_visitante": "2"
+          },
+          {
+            "fecha": "31 ago 2025",
+            "local": "Istanbul Basaksehir",
+            "visitante": "Eyupspor",
+            "goles_local": "0",
+            "goles_visitante": "0"
+          },
+          {
+            "fecha": "31 mar 2025",
+            "local": "Eyupspor",
+            "visitante": "Istanbul Basaksehir",
+            "goles_local": "1",
+            "goles_visitante": "3"
+          },
+          {
+            "fecha": "28 oct 2024",
+            "local": "Istanbul Basaksehir",
+            "visitante": "Eyupspor",
+            "goles_local": "1",
+            "goles_visitante": "1"
+          }
+        ]
+      },
+      "standings": {
+        "home": {
+          "pos": "18",
+          "pts": "3",
+          "pj": "12",
+          "g": "1",
+          "e": "0",
+          "p": "11",
+          "dg": "-28",
+          "récord": "1-0-11"
+        },
+        "away": {
+          "pos": "7",
+          "pts": "20",
+          "pj": "12",
+          "g": "6",
+          "e": "2",
+          "p": "4",
+          "dg": "+4",
+          "récord": "6-2-4"
+        }
+      },
+      "lineup": {
+        "alineacion_publicada": false,
+        "jugadores": {
+          "local": [],
+          "visita": []
+        },
+        "jugadores_en_roster": 0
+      },
+      "estadio": {
+        "nombre": "Esenyurt Necmi Kadioglu Stadi",
+        "ciudad": "Istanbul",
+        "pais": "Türkiye"
+      },
+      "sources": {
+        "standings_header": "Turkish Super Lig Standings"
+      },
+      "fuente_detalle": "generado"
+    },
+    "fenerbahce-vs-erzurum-bb": {
+      "home": "Fenerbahce",
+      "away": "Erzurum BB",
+      "league": "Turkish Super Lig",
+      "day": "dom",
+      "time": "Nov 29 · 10:00",
+      "espn_event_id": "401888238",
+      "lastFive": {
+        "home": [
+          {
+            "fecha": "4 nov 2026",
+            "rival": "Liverpool",
+            "local": true,
+            "goles_local": "3",
+            "goles_visitante": "2",
+            "resultado": "V",
+            "penaltis": false,
+            "competicion": "UEFA Champions League"
+          },
+          {
+            "fecha": "20 oct 2026",
+            "rival": "Slavia Prague",
+            "local": true,
+            "goles_local": "2",
+            "goles_visitante": "2",
+            "resultado": "E",
+            "penaltis": false,
+            "competicion": "UEFA Champions League"
+          },
+          {
+            "fecha": "14 oct 2026",
+            "rival": "Aston Villa",
+            "local": false,
+            "goles_local": "6",
+            "goles_visitante": "0",
+            "resultado": "D",
+            "penaltis": false,
+            "competicion": "UEFA Champions League"
+          },
+          {
+            "fecha": "10 sep 2026",
+            "rival": "AS Roma",
+            "local": true,
+            "goles_local": "1",
+            "goles_visitante": "1",
+            "resultado": "E",
+            "penaltis": false,
+            "competicion": "UEFA Champions League"
+          }
+        ],
+        "away": [
+          {
+            "fecha": "22 nov 2026",
+            "rival": "Goztepe",
+            "local": true,
+            "goles_local": "0",
+            "goles_visitante": "1",
+            "resultado": "D",
+            "penaltis": false,
+            "competicion": "Turkish Super Lig"
+          },
+          {
+            "fecha": "8 nov 2026",
+            "rival": "Caykur Rizespor",
+            "local": false,
+            "goles_local": "2",
+            "goles_visitante": "1",
+            "resultado": "D",
+            "penaltis": false,
+            "competicion": "Turkish Super Lig"
+          },
+          {
+            "fecha": "31 oct 2026",
+            "rival": "Çorum FK",
+            "local": true,
+            "goles_local": "1",
+            "goles_visitante": "3",
+            "resultado": "D",
+            "penaltis": false,
+            "competicion": "Turkish Super Lig"
+          },
+          {
+            "fecha": "24 oct 2026",
+            "rival": "Gaziantep FK",
+            "local": false,
+            "goles_local": "1",
+            "goles_visitante": "3",
+            "resultado": "V",
+            "penaltis": false,
+            "competicion": "Turkish Super Lig"
+          },
+          {
+            "fecha": "17 oct 2026",
+            "rival": "Eyupspor",
+            "local": true,
+            "goles_local": "2",
+            "goles_visitante": "0",
+            "resultado": "V",
+            "penaltis": false,
+            "competicion": "Turkish Super Lig"
+          }
+        ]
+      },
+      "h2h": {
+        "resumen": "FEN lidera la serie 3-0-1",
+        "etiqueta": "Last 4 Matchups",
+        "partidos": [
+          {
+            "fecha": "3 may 2021",
+            "local": "Fenerbahce",
+            "visitante": "Erzurum BB",
+            "goles_local": "3",
+            "goles_visitante": "1"
+          },
+          {
+            "fecha": "11 ene 2021",
+            "local": "Erzurum BB",
+            "visitante": "Fenerbahce",
+            "goles_local": "0",
+            "goles_visitante": "3"
+          },
+          {
+            "fecha": "20 may 2019",
+            "local": "Erzurum BB",
+            "visitante": "Fenerbahce",
+            "goles_local": "0",
+            "goles_visitante": "1"
+          },
+          {
+            "fecha": "17 dic 2018",
+            "local": "Fenerbahce",
+            "visitante": "Erzurum BB",
+            "goles_local": "2",
+            "goles_visitante": "2"
+          }
+        ]
+      },
+      "standings": {
+        "home": {
+          "pos": "6",
+          "pts": "20",
+          "pj": "12",
+          "g": "6",
+          "e": "2",
+          "p": "4",
+          "dg": "+19",
+          "récord": "6-2-4"
+        },
+        "away": {
+          "pos": "12",
+          "pts": "14",
+          "pj": "12",
+          "g": "4",
+          "e": "2",
+          "p": "6",
+          "dg": "-8",
+          "récord": "4-2-6"
+        }
+      },
+      "lineup": {
+        "alineacion_publicada": false,
+        "jugadores": {
+          "local": [],
+          "visita": []
+        },
+        "jugadores_en_roster": 0
+      },
+      "estadio": {
+        "nombre": "Şükrü Saracoğlu Stadium",
+        "ciudad": "Istanbul",
+        "pais": "Türkiye"
+      },
+      "sources": {
+        "standings_header": "Turkish Super Lig Standings"
+      },
+      "fuente_detalle": "generado"
+    },
+    "ado-den-haag-vs-fc-utrecht": {
+      "home": "ADO Den Haag",
+      "away": "FC Utrecht",
+      "league": "Eredivisie",
+      "day": "dom",
+      "time": "Nov 29 · 05:15",
+      "espn_event_id": "401875538",
+      "lastFive": {
+        "home": [
+          {
+            "fecha": "22 nov 2026",
+            "rival": "Ajax Amsterdam",
+            "local": false,
+            "goles_local": "3",
+            "goles_visitante": "0",
+            "resultado": "D",
+            "penaltis": false,
+            "competicion": "Dutch Eredivisie"
+          },
+          {
+            "fecha": "7 nov 2026",
+            "rival": "Sparta Rotterdam",
+            "local": true,
+            "goles_local": "3",
+            "goles_visitante": "1",
+            "resultado": "V",
+            "penaltis": false,
+            "competicion": "Dutch Eredivisie"
+          },
+          {
+            "fecha": "1 nov 2026",
+            "rival": "PEC Zwolle",
+            "local": false,
+            "goles_local": "1",
+            "goles_visitante": "0",
+            "resultado": "D",
+            "penaltis": false,
+            "competicion": "Dutch Eredivisie"
+          },
+          {
+            "fecha": "24 oct 2026",
+            "rival": "Heerenveen",
+            "local": true,
+            "goles_local": "2",
+            "goles_visitante": "3",
+            "resultado": "D",
+            "penaltis": false,
+            "competicion": "Dutch Eredivisie"
+          },
+          {
+            "fecha": "17 oct 2026",
+            "rival": "PSV Eindhoven",
+            "local": true,
+            "goles_local": "2",
+            "goles_visitante": "1",
+            "resultado": "V",
+            "penaltis": false,
+            "competicion": "Dutch Eredivisie"
+          }
+        ],
+        "away": [
+          {
+            "fecha": "21 nov 2026",
+            "rival": "SC Cambuur",
+            "local": true,
+            "goles_local": "2",
+            "goles_visitante": "3",
+            "resultado": "D",
+            "penaltis": false,
+            "competicion": "Dutch Eredivisie"
+          },
+          {
+            "fecha": "8 nov 2026",
+            "rival": "NEC Nijmegen",
+            "local": true,
+            "goles_local": "2",
+            "goles_visitante": "3",
+            "resultado": "D",
+            "penaltis": false,
+            "competicion": "Dutch Eredivisie"
+          },
+          {
+            "fecha": "1 nov 2026",
+            "rival": "Telstar",
+            "local": false,
+            "goles_local": "4",
+            "goles_visitante": "2",
+            "resultado": "D",
+            "penaltis": false,
+            "competicion": "Dutch Eredivisie"
+          },
+          {
+            "fecha": "24 oct 2026",
+            "rival": "PEC Zwolle",
+            "local": true,
+            "goles_local": "1",
+            "goles_visitante": "1",
+            "resultado": "E",
+            "penaltis": false,
+            "competicion": "Dutch Eredivisie"
+          },
+          {
+            "fecha": "18 oct 2026",
+            "rival": "FC Twente",
+            "local": false,
+            "goles_local": "1",
+            "goles_visitante": "2",
+            "resultado": "V",
+            "penaltis": false,
+            "competicion": "Dutch Eredivisie"
+          }
+        ]
+      },
+      "h2h": {
+        "resumen": "UTR lidera la serie 3-1-1",
+        "etiqueta": "Last 5 Matchups",
+        "partidos": [
+          {
+            "fecha": "4 abr 2021",
+            "local": "ADO Den Haag",
+            "visitante": "FC Utrecht",
+            "goles_local": "1",
+            "goles_visitante": "4"
+          },
+          {
+            "fecha": "6 dic 2020",
+            "local": "FC Utrecht",
+            "visitante": "ADO Den Haag",
+            "goles_local": "1",
+            "goles_visitante": "1"
+          },
+          {
+            "fecha": "24 ene 2020",
+            "local": "FC Utrecht",
+            "visitante": "ADO Den Haag",
+            "goles_local": "4",
+            "goles_visitante": "0"
+          },
+          {
+            "fecha": "4 ago 2019",
+            "local": "ADO Den Haag",
+            "visitante": "FC Utrecht",
+            "goles_local": "2",
+            "goles_visitante": "4"
+          },
+          {
+            "fecha": "6 abr 2019",
+            "local": "ADO Den Haag",
+            "visitante": "FC Utrecht",
+            "goles_local": "5",
+            "goles_visitante": "0"
+          }
+        ]
+      },
+      "standings": {
+        "home": {
+          "pos": "17",
+          "pts": "9",
+          "pj": "13",
+          "g": "2",
+          "e": "3",
+          "p": "8",
+          "dg": "-12",
+          "récord": "2-3-8"
+        },
+        "away": {
+          "pos": "15",
+          "pts": "12",
+          "pj": "13",
+          "g": "3",
+          "e": "3",
+          "p": "7",
+          "dg": "-14",
+          "récord": "3-3-7"
+        }
+      },
+      "lineup": {
+        "alineacion_publicada": false,
+        "jugadores": {
+          "local": [],
+          "visita": []
+        },
+        "jugadores_en_roster": 0
+      },
+      "estadio": {
+        "nombre": "ADO Den Haag Stadium",
+        "ciudad": "Den Haag",
+        "pais": "Netherlands"
+      },
+      "sources": {
+        "standings_header": "Dutch Eredivisie Standings"
+      },
+      "fuente_detalle": "generado"
+    },
+    "feyenoord-rotterdam-vs-ajax-amsterdam": {
+      "home": "Feyenoord Rotterdam",
+      "away": "Ajax Amsterdam",
+      "league": "Eredivisie",
+      "day": "dom",
+      "time": "Nov 29 · 07:30",
+      "espn_event_id": "401875535",
+      "lastFive": {
+        "home": [
+          {
+            "fecha": "21 nov 2026",
+            "rival": "Excelsior",
+            "local": true,
+            "goles_local": "2",
+            "goles_visitante": "3",
+            "resultado": "D",
+            "penaltis": false,
+            "competicion": "Dutch Eredivisie"
+          },
+          {
+            "fecha": "8 nov 2026",
+            "rival": "Heerenveen",
+            "local": false,
+            "goles_local": "5",
+            "goles_visitante": "3",
+            "resultado": "D",
+            "penaltis": false,
+            "competicion": "Dutch Eredivisie"
+          },
+          {
+            "fecha": "31 oct 2026",
+            "rival": "Fortuna Sittard",
+            "local": true,
+            "goles_local": "1",
+            "goles_visitante": "1",
+            "resultado": "E",
+            "penaltis": false,
+            "competicion": "Dutch Eredivisie"
+          },
+          {
+            "fecha": "25 oct 2026",
+            "rival": "PSV Eindhoven",
+            "local": false,
+            "goles_local": "1",
+            "goles_visitante": "1",
+            "resultado": "E",
+            "penaltis": false,
+            "competicion": "Dutch Eredivisie"
+          },
+          {
+            "fecha": "17 oct 2026",
+            "rival": "Telstar",
+            "local": false,
+            "goles_local": "3",
+            "goles_visitante": "4",
+            "resultado": "V",
+            "penaltis": false,
+            "competicion": "Dutch Eredivisie"
+          }
+        ],
+        "away": [
+          {
+            "fecha": "22 nov 2026",
+            "rival": "ADO Den Haag",
+            "local": true,
+            "goles_local": "3",
+            "goles_visitante": "0",
+            "resultado": "V",
+            "penaltis": false,
+            "competicion": "Dutch Eredivisie"
+          },
+          {
+            "fecha": "8 nov 2026",
+            "rival": "FC Twente",
+            "local": false,
+            "goles_local": "2",
+            "goles_visitante": "2",
+            "resultado": "E",
+            "penaltis": false,
+            "competicion": "Dutch Eredivisie"
+          },
+          {
+            "fecha": "31 oct 2026",
+            "rival": "AZ Alkmaar",
+            "local": true,
+            "goles_local": "1",
+            "goles_visitante": "0",
+            "resultado": "V",
+            "penaltis": false,
+            "competicion": "Dutch Eredivisie"
+          },
+          {
+            "fecha": "25 oct 2026",
+            "rival": "Sparta Rotterdam",
+            "local": false,
+            "goles_local": "1",
+            "goles_visitante": "2",
+            "resultado": "V",
+            "penaltis": false,
+            "competicion": "Dutch Eredivisie"
+          },
+          {
+            "fecha": "18 oct 2026",
+            "rival": "FC Groningen",
+            "local": false,
+            "goles_local": "2",
+            "goles_visitante": "5",
+            "resultado": "V",
+            "penaltis": false,
+            "competicion": "Dutch Eredivisie"
+          }
+        ]
+      },
+      "h2h": {
+        "resumen": "AJA lidera la serie 3-1-1",
+        "etiqueta": "Last 5 Matchups",
+        "partidos": [
+          {
+            "fecha": "22 mar 2026",
+            "local": "Feyenoord Rotterdam",
+            "visitante": "Ajax Amsterdam",
+            "goles_local": "1",
+            "goles_visitante": "1"
+          },
+          {
+            "fecha": "14 dic 2025",
+            "local": "Ajax Amsterdam",
+            "visitante": "Feyenoord Rotterdam",
+            "goles_local": "2",
+            "goles_visitante": "0"
+          },
+          {
+            "fecha": "2 feb 2025",
+            "local": "Ajax Amsterdam",
+            "visitante": "Feyenoord Rotterdam",
+            "goles_local": "2",
+            "goles_visitante": "1"
+          },
+          {
+            "fecha": "30 oct 2024",
+            "local": "Feyenoord Rotterdam",
+            "visitante": "Ajax Amsterdam",
+            "goles_local": "0",
+            "goles_visitante": "2"
+          },
+          {
+            "fecha": "7 abr 2024",
+            "local": "Feyenoord Rotterdam",
+            "visitante": "Ajax Amsterdam",
+            "goles_local": "6",
+            "goles_visitante": "0"
+          }
+        ]
+      },
+      "standings": {
+        "home": {
+          "pos": "5",
+          "pts": "25",
+          "pj": "13",
+          "g": "7",
+          "e": "4",
+          "p": "2",
+          "dg": "+18",
+          "récord": "7-4-2"
+        },
+        "away": {
+          "pos": "2",
+          "pts": "28",
+          "pj": "13",
+          "g": "8",
+          "e": "4",
+          "p": "1",
+          "dg": "+20",
+          "récord": "8-4-1"
+        }
+      },
+      "lineup": {
+        "alineacion_publicada": false,
+        "jugadores": {
+          "local": [],
+          "visita": []
+        },
+        "jugadores_en_roster": 0
+      },
+      "estadio": {
+        "nombre": "De Kuip",
+        "ciudad": "Rotterdam",
+        "pais": "Netherlands"
+      },
+      "sources": {
+        "standings_header": "Dutch Eredivisie Standings"
+      },
+      "fuente_detalle": "generado"
+    },
+    "fortuna-sittard-vs-heerenveen": {
+      "home": "Fortuna Sittard",
+      "away": "Heerenveen",
+      "league": "Eredivisie",
+      "day": "dom",
+      "time": "Nov 29 · 07:30",
+      "espn_event_id": "401875534",
+      "lastFive": {
+        "home": [
+          {
+            "fecha": "22 nov 2026",
+            "rival": "Go Ahead Eagles",
+            "local": false,
+            "goles_local": "0",
+            "goles_visitante": "1",
+            "resultado": "V",
+            "penaltis": false,
+            "competicion": "Dutch Eredivisie"
+          },
+          {
+            "fecha": "7 nov 2026",
+            "rival": "Telstar",
+            "local": true,
+            "goles_local": "2",
+            "goles_visitante": "2",
+            "resultado": "E",
+            "penaltis": false,
+            "competicion": "Dutch Eredivisie"
+          },
+          {
+            "fecha": "31 oct 2026",
+            "rival": "Feyenoord Rotterdam",
+            "local": false,
+            "goles_local": "1",
+            "goles_visitante": "1",
+            "resultado": "E",
+            "penaltis": false,
+            "competicion": "Dutch Eredivisie"
+          },
+          {
+            "fecha": "25 oct 2026",
+            "rival": "Excelsior",
+            "local": true,
+            "goles_local": "1",
+            "goles_visitante": "0",
+            "resultado": "V",
+            "penaltis": false,
+            "competicion": "Dutch Eredivisie"
+          },
+          {
+            "fecha": "18 oct 2026",
+            "rival": "NEC Nijmegen",
+            "local": false,
+            "goles_local": "2",
+            "goles_visitante": "2",
+            "resultado": "E",
+            "penaltis": false,
+            "competicion": "Dutch Eredivisie"
+          }
+        ],
+        "away": [
+          {
+            "fecha": "21 nov 2026",
+            "rival": "FC Groningen",
+            "local": false,
+            "goles_local": "1",
+            "goles_visitante": "3",
+            "resultado": "V",
+            "penaltis": false,
+            "competicion": "Dutch Eredivisie"
+          },
+          {
+            "fecha": "8 nov 2026",
+            "rival": "Feyenoord Rotterdam",
+            "local": true,
+            "goles_local": "5",
+            "goles_visitante": "3",
+            "resultado": "V",
+            "penaltis": false,
+            "competicion": "Dutch Eredivisie"
+          },
+          {
+            "fecha": "31 oct 2026",
+            "rival": "NEC Nijmegen",
+            "local": true,
+            "goles_local": "1",
+            "goles_visitante": "0",
+            "resultado": "V",
+            "penaltis": false,
+            "competicion": "Dutch Eredivisie"
+          },
+          {
+            "fecha": "24 oct 2026",
+            "rival": "ADO Den Haag",
+            "local": false,
+            "goles_local": "2",
+            "goles_visitante": "3",
+            "resultado": "V",
+            "penaltis": false,
+            "competicion": "Dutch Eredivisie"
+          },
+          {
+            "fecha": "16 oct 2026",
+            "rival": "Excelsior",
+            "local": true,
+            "goles_local": "4",
+            "goles_visitante": "0",
+            "resultado": "V",
+            "penaltis": false,
+            "competicion": "Dutch Eredivisie"
+          }
+        ]
+      },
+      "h2h": {
+        "resumen": "FOR lidera la serie 2-1-2",
+        "etiqueta": "Last 5 Matchups",
+        "partidos": [
+          {
+            "fecha": "25 abr 2026",
+            "local": "Heerenveen",
+            "visitante": "Fortuna Sittard",
+            "goles_local": "2",
+            "goles_visitante": "1"
+          },
+          {
+            "fecha": "8 nov 2025",
+            "local": "Fortuna Sittard",
+            "visitante": "Heerenveen",
+            "goles_local": "2",
+            "goles_visitante": "0"
+          },
+          {
+            "fecha": "1 feb 2025",
+            "local": "Heerenveen",
+            "visitante": "Fortuna Sittard",
+            "goles_local": "2",
+            "goles_visitante": "2"
+          },
+          {
+            "fecha": "2 nov 2024",
+            "local": "Fortuna Sittard",
+            "visitante": "Heerenveen",
+            "goles_local": "3",
+            "goles_visitante": "0"
+          },
+          {
+            "fecha": "3 feb 2024",
+            "local": "Fortuna Sittard",
+            "visitante": "Heerenveen",
+            "goles_local": "3",
+            "goles_visitante": "3"
+          }
+        ]
+      },
+      "standings": {
+        "home": {
+          "pos": "7",
+          "pts": "23",
+          "pj": "13",
+          "g": "6",
+          "e": "5",
+          "p": "2",
+          "dg": "+1",
+          "récord": "6-5-2"
+        },
+        "away": {
+          "pos": "6",
+          "pts": "24",
+          "pj": "13",
+          "g": "7",
+          "e": "3",
+          "p": "3",
+          "dg": "+10",
+          "récord": "7-3-3"
+        }
+      },
+      "lineup": {
+        "alineacion_publicada": false,
+        "jugadores": {
+          "local": [],
+          "visita": []
+        },
+        "jugadores_en_roster": 0
+      },
+      "estadio": {
+        "nombre": "Fortuna Sittard Stadion",
+        "ciudad": "Sittard",
+        "pais": "Netherlands"
+      },
+      "sources": {
+        "standings_header": "Dutch Eredivisie Standings"
+      },
+      "fuente_detalle": "generado"
+    },
+    "pec-zwolle-vs-az-alkmaar": {
+      "home": "PEC Zwolle",
+      "away": "AZ Alkmaar",
+      "league": "Eredivisie",
+      "day": "dom",
+      "time": "Nov 29 · 09:45",
+      "espn_event_id": "401875532",
+      "lastFive": {
+        "home": [
+          {
+            "fecha": "21 nov 2026",
+            "rival": "Telstar",
+            "local": false,
+            "goles_local": "1",
+            "goles_visitante": "3",
+            "resultado": "V",
+            "penaltis": false,
+            "competicion": "Dutch Eredivisie"
+          },
+          {
+            "fecha": "6 nov 2026",
+            "rival": "Willem II",
+            "local": false,
+            "goles_local": "1",
+            "goles_visitante": "1",
+            "resultado": "E",
+            "penaltis": false,
+            "competicion": "Dutch Eredivisie"
+          },
+          {
+            "fecha": "1 nov 2026",
+            "rival": "ADO Den Haag",
+            "local": true,
+            "goles_local": "1",
+            "goles_visitante": "0",
+            "resultado": "V",
+            "penaltis": false,
+            "competicion": "Dutch Eredivisie"
+          },
+          {
+            "fecha": "24 oct 2026",
+            "rival": "FC Utrecht",
+            "local": false,
+            "goles_local": "1",
+            "goles_visitante": "1",
+            "resultado": "E",
+            "penaltis": false,
+            "competicion": "Dutch Eredivisie"
+          },
+          {
+            "fecha": "18 oct 2026",
+            "rival": "Go Ahead Eagles",
+            "local": true,
+            "goles_local": "4",
+            "goles_visitante": "1",
+            "resultado": "V",
+            "penaltis": false,
+            "competicion": "Dutch Eredivisie"
+          }
+        ],
+        "away": [
+          {
+            "fecha": "5 nov 2026",
+            "rival": "Juventus",
+            "local": true,
+            "goles_local": "1",
+            "goles_visitante": "2",
+            "resultado": "D",
+            "penaltis": false,
+            "competicion": "UEFA Europa League"
+          },
+          {
+            "fecha": "22 oct 2026",
+            "rival": "Ararat-Armenia",
+            "local": false,
+            "goles_local": "0",
+            "goles_visitante": "4",
+            "resultado": "V",
+            "penaltis": false,
+            "competicion": "UEFA Europa League"
+          },
+          {
+            "fecha": "15 oct 2026",
+            "rival": "Hapoel Be'er",
+            "local": true,
+            "goles_local": "2",
+            "goles_visitante": "1",
+            "resultado": "V",
+            "penaltis": false,
+            "competicion": "UEFA Europa League"
+          },
+          {
+            "fecha": "16 sep 2026",
+            "rival": "Sunderland",
+            "local": false,
+            "goles_local": "1",
+            "goles_visitante": "0",
+            "resultado": "D",
+            "penaltis": false,
+            "competicion": "UEFA Europa League"
+          }
+        ]
+      },
+      "h2h": {
+        "resumen": "AZ lidera la serie 3-1-1",
+        "etiqueta": "Last 5 Matchups",
+        "partidos": [
+          {
+            "fecha": "17 ene 2026",
+            "local": "PEC Zwolle",
+            "visitante": "AZ Alkmaar",
+            "goles_local": "3",
+            "goles_visitante": "1"
+          },
+          {
+            "fecha": "3 dic 2025",
+            "local": "PEC Zwolle",
+            "visitante": "AZ Alkmaar",
+            "goles_local": "1",
+            "goles_visitante": "3"
+          },
+          {
+            "fecha": "24 sep 2025",
+            "local": "AZ Alkmaar",
+            "visitante": "PEC Zwolle",
+            "goles_local": "2",
+            "goles_visitante": "2"
+          },
+          {
+            "fecha": "9 feb 2025",
+            "local": "AZ Alkmaar",
+            "visitante": "PEC Zwolle",
+            "goles_local": "2",
+            "goles_visitante": "0"
+          },
+          {
+            "fecha": "20 sep 2024",
+            "local": "PEC Zwolle",
+            "visitante": "AZ Alkmaar",
+            "goles_local": "1",
+            "goles_visitante": "2"
+          }
+        ]
+      },
+      "standings": {
+        "home": {
+          "pos": "12",
+          "pts": "15",
+          "pj": "13",
+          "g": "4",
+          "e": "3",
+          "p": "6",
+          "dg": "-9",
+          "récord": "4-3-6"
+        },
+        "away": {
+          "pos": "4",
+          "pts": "26",
+          "pj": "13",
+          "g": "8",
+          "e": "2",
+          "p": "3",
+          "dg": "+12",
+          "récord": "8-2-3"
+        }
+      },
+      "lineup": {
+        "alineacion_publicada": false,
+        "jugadores": {
+          "local": [],
+          "visita": []
+        },
+        "jugadores_en_roster": 0
+      },
+      "estadio": {
+        "nombre": "MAC³PARK Stadion",
+        "ciudad": "Zwolle",
+        "pais": "Netherlands"
+      },
+      "sources": {
+        "standings_header": "Dutch Eredivisie Standings"
+      },
+      "fuente_detalle": "generado"
+    },
+    "nec-nijmegen-vs-fc-twente": {
+      "home": "NEC Nijmegen",
+      "away": "FC Twente",
+      "league": "Eredivisie",
+      "day": "dom",
+      "time": "Nov 29 · 13:00",
+      "espn_event_id": "401875533",
+      "lastFive": {
+        "home": [
+          {
+            "fecha": "5 nov 2026",
+            "rival": "Omonia Nicosia",
+            "local": true,
+            "goles_local": "3",
+            "goles_visitante": "1",
+            "resultado": "V",
+            "penaltis": false,
+            "competicion": "UEFA Europa League"
+          },
+          {
+            "fecha": "22 oct 2026",
+            "rival": "Dinamo Zagreb",
+            "local": false,
+            "goles_local": "2",
+            "goles_visitante": "4",
+            "resultado": "V",
+            "penaltis": false,
+            "competicion": "UEFA Europa League"
+          },
+          {
+            "fecha": "15 oct 2026",
+            "rival": "Levski Sofia",
+            "local": true,
+            "goles_local": "1",
+            "goles_visitante": "1",
+            "resultado": "E",
+            "penaltis": false,
+            "competicion": "UEFA Europa League"
+          },
+          {
+            "fecha": "17 sep 2026",
+            "rival": "Juventus",
+            "local": false,
+            "goles_local": "5",
+            "goles_visitante": "0",
+            "resultado": "D",
+            "penaltis": false,
+            "competicion": "UEFA Europa League"
+          }
+        ],
+        "away": [
+          {
+            "fecha": "22 nov 2026",
+            "rival": "Willem II",
+            "local": true,
+            "goles_local": "2",
+            "goles_visitante": "1",
+            "resultado": "V",
+            "penaltis": false,
+            "competicion": "Dutch Eredivisie"
+          },
+          {
+            "fecha": "8 nov 2026",
+            "rival": "Ajax Amsterdam",
+            "local": true,
+            "goles_local": "2",
+            "goles_visitante": "2",
+            "resultado": "E",
+            "penaltis": false,
+            "competicion": "Dutch Eredivisie"
+          },
+          {
+            "fecha": "1 nov 2026",
+            "rival": "Excelsior",
+            "local": false,
+            "goles_local": "0",
+            "goles_visitante": "9",
+            "resultado": "V",
+            "penaltis": false,
+            "competicion": "Dutch Eredivisie"
+          },
+          {
+            "fecha": "25 oct 2026",
+            "rival": "AZ Alkmaar",
+            "local": false,
+            "goles_local": "0",
+            "goles_visitante": "2",
+            "resultado": "V",
+            "penaltis": false,
+            "competicion": "Dutch Eredivisie"
+          },
+          {
+            "fecha": "18 oct 2026",
+            "rival": "FC Utrecht",
+            "local": true,
+            "goles_local": "1",
+            "goles_visitante": "2",
+            "resultado": "D",
+            "penaltis": false,
+            "competicion": "Dutch Eredivisie"
+          }
+        ]
+      },
+      "h2h": {
+        "resumen": "TWE lidera la serie 3-0-2",
+        "etiqueta": "Last 5 Matchups",
+        "partidos": [
+          {
+            "fecha": "25 abr 2026",
+            "local": "FC Twente",
+            "visitante": "NEC Nijmegen",
+            "goles_local": "1",
+            "goles_visitante": "1"
+          },
+          {
+            "fecha": "18 oct 2025",
+            "local": "NEC Nijmegen",
+            "visitante": "FC Twente",
+            "goles_local": "3",
+            "goles_visitante": "3"
+          },
+          {
+            "fecha": "22 may 2025",
+            "local": "FC Twente",
+            "visitante": "NEC Nijmegen",
+            "goles_local": "3",
+            "goles_visitante": "2"
+          },
+          {
+            "fecha": "23 feb 2025",
+            "local": "FC Twente",
+            "visitante": "NEC Nijmegen",
+            "goles_local": "2",
+            "goles_visitante": "0"
+          },
+          {
+            "fecha": "10 ago 2024",
+            "local": "NEC Nijmegen",
+            "visitante": "FC Twente",
+            "goles_local": "1",
+            "goles_visitante": "2"
+          }
+        ]
+      },
+      "standings": {
+        "home": {
+          "pos": "13",
+          "pts": "14",
+          "pj": "13",
+          "g": "3",
+          "e": "5",
+          "p": "5",
+          "dg": "-4",
+          "récord": "3-5-5"
+        },
+        "away": {
+          "pos": "3",
+          "pts": "27",
+          "pj": "13",
+          "g": "8",
+          "e": "3",
+          "p": "2",
+          "dg": "+19",
+          "récord": "8-3-2"
+        }
+      },
+      "lineup": {
+        "alineacion_publicada": false,
+        "jugadores": {
+          "local": [],
+          "visita": []
+        },
+        "jugadores_en_roster": 0
+      },
+      "estadio": {
+        "nombre": "Goffertstadion",
+        "ciudad": "Nijmegen",
+        "pais": "Netherlands"
+      },
+      "sources": {
+        "standings_header": "Dutch Eredivisie Standings"
+      },
+      "fuente_detalle": "generado"
     }
   },
   "resumen": {
-    "partidos": 75,
-    "partidos_vivo": 75,
-    "detalle": 75,
-    "detalle_generado": 47,
+    "partidos": 86,
+    "partidos_vivo": 86,
+    "detalle": 86,
+    "detalle_generado": 58,
     "detalle_preservado_embebido": 28,
-    "detalle_con_estadio": 75,
-    "detalle_con_alineacion_oficial": 54,
-    "detalle_con_standings": 71,
-    "detalle_con_h2h": 55,
+    "detalle_con_estadio": 86,
+    "detalle_con_alineacion_oficial": 56,
+    "detalle_con_standings": 79,
+    "detalle_con_h2h": 65,
     "avisos": [
       "Galatasaray vs Aston Villa: sin historial directo ESPN (h2h pendiente)",
       "Real Madrid vs PSV Eindhoven: sin historial directo ESPN (h2h pendiente)",
@@ -19675,7 +21974,11 @@
       "Sunderland vs Jagiellonia Bialystok: sin standings ESPN (tabla pendiente)",
       "Sunderland vs Jagiellonia Bialystok: sin historial directo ESPN (h2h pendiente)",
       "Torreense vs Celtic: sin historial directo ESPN (h2h pendiente)",
-      "TSG Hoffenheim vs SK Sturm Graz: sin historial directo ESPN (h2h pendiente)"
+      "TSG Hoffenheim vs SK Sturm Graz: sin historial directo ESPN (h2h pendiente)",
+      "FC Cincinnati vs Nashville SC: sin standings ESPN (tabla pendiente)",
+      "LAFC vs St. Louis CITY SC: sin standings ESPN (tabla pendiente)",
+      "Portland Timbers vs FC Dallas: sin standings ESPN (tabla pendiente)",
+      "Çorum FK vs Kocaelispor: sin historial directo ESPN (h2h pendiente)"
     ]
   }
 }
