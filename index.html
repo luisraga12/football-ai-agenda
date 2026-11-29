@@ -2828,6 +2828,15 @@ var sem = semaforoDe(m);
     if (prov) h += '<span class="chip">Momios ' + esc(prov) + '</span>';
     else if (m.estado_partido === "post" && m.marcador && typeof m.marcador.local === "number" && typeof m.marcador.visita === "number") h += '<span class="chip">Final: ' + m.marcador.local + ' – ' + m.marcador.visita + '</span>';
     else h += '<span class="chip pending">Momios pendientes</span>';
+    // Fuerza XI en la tarjeta (defectos 1/8/9): lee fuerza_xi.json, con respaldo en la alineación probable.
+    var _fx = (typeof window !== 'undefined' && window.FUERZA_XI) ? window.FUERZA_XI[key] : null;
+    var _fxH = (_fx && _fx.local && typeof _fx.local.f_of === 'number') ? _fx.local.f_of : null;
+    var _fxA = (_fx && _fx.visita && typeof _fx.visita.f_of === 'number') ? _fx.visita.f_of : null;
+    var _xp = (typeof XI_PROBABLE !== 'undefined' && XI_PROBABLE) ? XI_PROBABLE[key] : null;
+    if (_fxH === null && _xp && _xp.hx && _xp.hx.z && typeof _xp.hx.z.v === 'number'){ _fxH = _xp.hx.z.v; }
+    if (_fxA === null && _xp && _xp.vx && _xp.vx.z && typeof _xp.vx.z.v === 'number'){ _fxA = _xp.vx.z.v; }
+    if (_fxA === null && _xp && _xp.ax && _xp.ax.z && typeof _xp.ax.z.v === 'number'){ _fxA = _xp.ax.z.v; }
+    if (typeof _fxH === 'number' && typeof _fxA === 'number'){ h += '<span class="chip">Fuerza XI: ' + esc(cr.h) + ' ' + fmt1(_fxH) + ' · ' + esc(cr.a) + ' ' + fmt1(_fxA) + '</span>'; }
     h += '</div>';
     var btts = m.mercados && m.mercados.btts ? m.mercados.btts : null; h += '<div class="fifa-probs">' + (p12 ? '<div class="fifa-prob"><b class="num">' + fmt1(p12.p1) + '%</b><span>Local</span><span class="fifa-bar"><i style="width:' + Math.max(0, Math.min(100, Math.round(p12.p1))) + '%"></i></span></div><div class="fifa-prob"><b class="num">' + fmt1(p12.px) + '%</b><span>Empate</span><span class="fifa-bar"><i style="width:' + Math.max(0, Math.min(100, Math.round(p12.px))) + '%"></i></span></div><div class="fifa-prob"><b class="num">' + fmt1(p12.p2) + '%</b><span>Visita</span><span class="fifa-bar"><i style="width:' + Math.max(0, Math.min(100, Math.round(p12.p2))) + '%"></i></span></div>' : '<div class="fifa-prob"><b class="num">—</b><span>Local</span><span class="fifa-bar"><i style="width:0%"></i></span></div><div class="fifa-prob"><b class="num">—</b><span>Empate</span><span class="fifa-bar"><i style="width:0%"></i></span></div><div class="fifa-prob"><b class="num">—</b><span>Visita</span><span class="fifa-bar"><i style="width:0%"></i></span></div>') + '</div>'; h += '<div class="fifa-markets"><div class="fifa-mkt"><span class="fifa-mkt-t">BTTS</span><b class="num">' + (btts && typeof btts.p_btts === "number" ? fmt1(btts.p_btts) + '%' : '—') + '</b><span class="fifa-mkt-s">' + (tot && typeof tot.p_over === "number" && typeof tot.linea === "number" ? fmtLinea(tot.linea) + ' goles: ' + fmt1(tot.p_over) + '%' : (tot && typeof tot.linea === "number" ? fmtLinea(tot.linea) + ' goles: pendiente' : (sinTotal ? 'Sin total' : 'Total: pendiente'))) + '</span></div><div class="fifa-mkt"><span class="fifa-mkt-t">' + (terminado ? 'Sin pick' : (sem ? esc(m.mejor_pick) : 'Sin pick')) + '</span><b class="num">' + (terminado ? '—' : (sem ? fmtEvPct(sem.ev) : 'Sin EV')) + '</b><span class="fifa-mkt-s">' + (terminado ? 'Partido terminado' : (sem ? ('Semáforo ' + sem.color) : 'Momios pendientes')) + '</span></div></div>'; /*
     if (p12) h += '<span class="chip">1X2: ' + fmt1(p12.p1) + '% · ' + fmt1(p12.px) + '% · ' + fmt1(p12.p2) + '%</span>';
@@ -2845,16 +2854,6 @@ var sem = semaforoDe(m);
     } else {
       h += '<span class="chip pending">BTTS: pendiente</span>';
     }
-    // Corrección 28 nov 2026 (defectos 1/8/9): la tarjeta muestra la Fuerza XI de fuerza_xi.json, la misma que el detalle.
-  var _fx = (typeof window !== "undefined" && window.FUERZA_XI) ? window.FUERZA_XI[key] : null;
-var _fxH = (_fx && _fx.local && typeof _fx.local.f_of === "number") ? _fx.local.f_of : null;
-var _fxA = (_fx && _fx.visita && typeof _fx.visita.f_of === "number") ? _fx.visita.f_of : null;
-var _xp = (typeof XI_PROBABLE !== "undefined" && XI_PROBABLE) ? XI_PROBABLE[key] : null;
-if (_fxH === null && _xp && _xp.hx && _xp.hx.z && typeof _xp.hx.z.v === "number"){ _fxH = _xp.hx.z.v; }
-if (_fxA === null && _xp && _xp.ax && _xp.ax.z && typeof _xp.ax.z.v === "number"){ _fxA = _xp.ax.z.v; }
-  if (typeof _fxH === "number" && typeof _fxA === "number"){
-    h += '<span class="chip">Fuerza XI: ' + esc(cr.h) + ' ' + fmt1(_fxH) + ' · ' + esc(cr.a) + ' ' + fmt1(_fxA) + '</span>';
-  }
   if (sem){
       h += '<span class="chip ' + sem.cls + '">Semáforo EV · <strong>' + sem.color + ' · ' + esc(m.mejor_pick) + ' ' + fmtEvPct(sem.ev) + '</strong></span>';
     }
