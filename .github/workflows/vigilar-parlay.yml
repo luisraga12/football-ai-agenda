@@ -1,0 +1,102 @@
+# Vigilar parlay del día (Football AI Agenda)
+#
+# El parlay del día se genera dentro de la corrida de datos
+# (generar_parlay.py, paso 13 de run_semana.py). Si la corrida
+# programada no dispara (el scheduler de GitHub falla ~3 de cada
+# 4 slots), no hay parlay. Este workflow vigía eso: cada 30 min
+# revisa si ya existe el parlay de hoy con piernas y, si falta y
+# hoy hay partidos por jugarse, dispara la corrida de datos.
+#
+# Reglas (las mismas que generar_parlay.py):
+# - El parlay se FIJA por la mañana: si ya existe para hoy con
+#   piernas, no se vuelve a generar (candado de mismo día).
+# - Si el parlay de hoy existe pero SIN piernas (sin valor cuando
+#   se generó), una corrida nueva sí lo regenera: por eso el vigía
+#   dispara también en ese caso (los momios aparecen durante el día).
+# - Solo dispara si hoy hay partidos en estado "pre" (por jugarse).
+# - Si la corrida de datos ya está en curso o en cola, no dispara
+#   otra (dos corridas empujando a main a la vez se estorban).
+#
+# El horario (05:00-11:59 CST) cubre la mañana, antes de que
+# empiecen los partidos del día; las corridas programadas de la
+# tarde siguen existiendo por su cuenta.
+name: Vigilar parlay del día
+
+on:
+  schedule:
+    - cron: '*/30 11-17 * * *'   # cada 30 min, 05:00-11:59 CST
+  workflow_dispatch:
+    inputs:
+      forzar:
+        description: 'Disparar la corrida aunque el parlay de hoy ya exista (prueba)'
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: read
+  actions: write
+
+jobs:
+  vigilar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Revisar parlay de hoy y disparar la corrida si falta
+        env:
+          FORZAR: ${{ inputs.forzar }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 - <<'PY'
+          import json, os, subprocess
+          from datetime import datetime
+          from zoneinfo import ZoneInfo
+
+          hoy = datetime.now(ZoneInfo("America/Monterrey")).date().isoformat()
+          forzar = os.environ.get("FORZAR") == "true"
+          print(f"Hoy (Monterrey): {hoy} | forzar={forzar}")
+
+          try:
+              parlay = json.load(open("data/parlay-del-dia.json"))
+          except (ValueError, OSError):
+              parlay = {}
+          try:
+              res = json.load(open("data/resultados.json"))
+          except (ValueError, OSError):
+              res = {}
+
+          tiene = parlay.get("fecha") == hoy and bool(parlay.get("piernas"))
+          pre = sum(1 for p in res.get("partidos", [])
+                    if p.get("fecha") == hoy and p.get("estado") == "pre")
+          print(f"Parlay de hoy: fecha={parlay.get('fecha')} "
+                f"piernas={len(parlay.get('piernas') or [])} -> tiene={tiene}")
+          print(f"Partidos por jugarse hoy: {pre}")
+
+          def gh(*args):
+              return subprocess.run(["gh"] + list(args),
+                                    capture_output=True, text=True)
+
+          if tiene and not forzar:
+              print("El parlay de hoy ya existe. Nada que hacer.")
+              raise SystemExit(0)
+          if pre == 0 and not forzar:
+              print("Hoy no hay partidos por jugarse. Nada que hacer.")
+              raise SystemExit(0)
+          r = gh("run", "list", "--workflow", "actualizar-poisson.yml",
+                 "--limit", "5", "--json", "status", "--jq",
+                 '[.[] | select(.status=="in_progress" or .status=="queued" '
+                 'or .status=="waiting")] | length')
+          en_curso = (r.stdout or "0").strip()
+          print(f"Corridas de datos en curso/en cola: {en_curso}")
+          if en_curso != "0":
+              print("La corrida de datos ya está en curso. Nada que hacer.")
+              raise SystemExit(0)
+          print("Disparando la corrida de datos...")
+          r = gh("workflow", "run", "actualizar-poisson.yml", "--ref", "main")
+          print(r.stdout)
+          print(r.stderr)
+          if r.returncode != 0:
+              raise SystemExit(f"ERROR al disparar la corrida "
+                               f"(gh exit {r.returncode})")
+          print("Corrida disparada.")
+          PY
