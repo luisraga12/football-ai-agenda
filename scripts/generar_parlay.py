@@ -36,11 +36,22 @@ from datetime import datetime
 from zoneinfo import ZoneInfo
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-EVS = [
-    os.path.join(ROOT, "data", "semana-2", "ev.json"),
-    os.path.join(ROOT, "data", "semana-2-entresemana", "ev.json"),
-]
 RESULTADOS = os.path.join(ROOT, "data", "resultados.json")
+
+
+def _evs():
+    """Rutas de los ev.json de la semana en curso (Luis, 29 nov 2026:
+    el cambio de semana es automático; la semana ya no se hornea en
+    el código). La hora de cada partido se toma de estos ev.json."""
+    with open(os.path.join(ROOT, "scripts", "config",
+                           "semana-actual.json"),
+              encoding="utf-8") as f:
+        semana = json.load(f)["semana"]
+    return [
+        os.path.join(ROOT, "data", f"semana-{semana}", "ev.json"),
+        os.path.join(ROOT, "data", f"semana-{semana}-entresemana",
+                     "ev.json"),
+    ]
 SALIDA = os.path.join(ROOT, "data", "parlay-del-dia.json")
 UMBRAL_EV = 0.05
 MAX_PIERNAS = 3
@@ -87,7 +98,7 @@ def main():
 
     # La hora no viene en resultados.json: se toma de los ev.json.
     horas = {}
-    for ruta in EVS:
+    for ruta in _evs():
         try:
             doc = json.load(open(ruta))
         except (ValueError, OSError):

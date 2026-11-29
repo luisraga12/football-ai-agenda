@@ -633,7 +633,7 @@ article.match[data-status="live"]{border-color:rgba(220,38,38,.75)} article.matc
   <div class="wrap toolbar-in">
     <div class="days" role="group" aria-label="Día">
       <button class="day" type="button" data-day="all" aria-pressed="true">Todos<small>24–29 nov</small></button>
-      <button class="day" type="button" data-day="mar" aria-pressed="false">Martes<small>Mar 24</small></button><button class="day" type="button" data-day="mie" aria-pressed="false">Miércoles<small>Mié 25</small></button><button class="day" type="button" data-day="jue" aria-pressed="false">Jueves<small>Jue 26</small></button><button class="day" type="button" data-day="vie" aria-pressed="false">Viernes<small>Vie 27</small></button>
+      <button class="day" type="button" data-day="lun" aria-pressed="false">Lunes<small></small></button><button class="day" type="button" data-day="mar" aria-pressed="false">Martes<small>Mar 24</small></button><button class="day" type="button" data-day="mie" aria-pressed="false">Miércoles<small>Mié 25</small></button><button class="day" type="button" data-day="jue" aria-pressed="false">Jueves<small>Jue 26</small></button><button class="day" type="button" data-day="vie" aria-pressed="false">Viernes<small>Vie 27</small></button>
       <button class="day" type="button" data-day="sab" aria-pressed="false">Sábado<small>Sáb 28</small></button>
       <button class="day" type="button" data-day="dom" aria-pressed="false">Domingo<small>Dom 29</small></button>
     </div>
@@ -677,12 +677,12 @@ article.match[data-status="live"]{border-color:rgba(220,38,38,.75)} article.matc
 <section class="historial" id="parlayDiaSec"><h2>Parlay del día</h2><p class="historial-fecha">Cargando…</p></section>
 <section class="historial" id="marcadorSec"><h2>Marcador</h2><p class="historial-fecha">Cargando…</p></section>
 <div class="agenda-head" id="mwHead">
-        <h2>Entre semana · 24–26 nov</h2>
+        <h2>Entre semana</h2>
         <span class="demo-note">Champions, Europa League y Liga MX · Horas de Monterrey (CST)</span>
       </div>
       <div class="days" id="mwDays" role="group" aria-label="Día entre semana" style="margin-bottom:14px">
         <button class="day" type="button" data-day="all" aria-pressed="false">Todos<small>24–26 nov</small></button>
-        <button class="day" type="button" data-day="mar" aria-pressed="false">Martes<small>Mar 24</small></button>
+        <button class="day" type="button" data-day="lun" aria-pressed="false">Lunes<small></small></button><button class="day" type="button" data-day="mar" aria-pressed="false">Martes<small>Mar 24</small></button>
         <button class="day" type="button" data-day="mie" aria-pressed="false">Miércoles<small>Mié 25</small></button>
         <button class="day" type="button" data-day="jue" aria-pressed="false">Jueves<small>Jue 26</small></button>
       </div>
@@ -714,8 +714,8 @@ article.match[data-status="live"]{border-color:rgba(220,38,38,.75)} article.matc
         
       </div>
       <div class="agenda-head" id="fsHead">
-        <h2>Agenda del fin de semana · 27–29 nov</h2>
-        <span class="demo-note">Probabilidades Poisson · Partidos del 27–29 nov · Horas de Monterrey (CST)</span>
+        <h2>Agenda del fin de semana</h2>
+        <span class="demo-note">Probabilidades Poisson · Horas de Monterrey (CST)</span>
       </div>
       <p class="rule-note" id="fsNote"><strong>Tablas al 26 nov 2026:</strong> Liga MX Apertura — Guadalajara líder, 33 pts en 17 partidos.</p>
       <div id="matchList">
@@ -996,7 +996,7 @@ article.match[data-status="live"]{border-color:rgba(220,38,38,.75)} article.matc
   </section>
 
   <footer>
-    <p><strong>Football AI Agenda · Proyecto de Luis Raga.</strong> Diseño original, hecho para Luis; no copia el código, el diseño ni los datos de nadie. Semana 2: partidos reales del 27–29 nov 2026, verificados el 19 nov 2026 con la API pública de ESPN (sin clave); horas de Monterrey (CST), sin momios ni probabilidades inventadas. Las probabilidades Poisson (modelo propio, Semana 2), los momios DraftKings (22 nov 2026) y el valor esperado ya están integrados. El parlay se guarda en este navegador y sobrevive al recargar. La sección Entre semana (24–26 nov) trae los partidos de Champions, Europa League y Liga MX con Poisson, momios y EV.</p>
+    <p><strong>Football AI Agenda · Proyecto de Luis Raga.</strong> Diseño original, hecho para Luis; no copia el código, el diseño ni los datos de nadie. Partidos reales, verificados con la API pública de ESPN (sin clave); horas de Monterrey (CST), sin momios ni probabilidades inventadas. Las probabilidades Poisson (modelo propio), los momios DraftKings y el valor esperado ya están integrados. El parlay se guarda en este navegador y sobrevive al recargar. La sección Entre semana trae los partidos de Champions, Europa League y Liga MX con Poisson, momios y EV.</p>
     <p>Esta página es una herramienta de análisis. No realiza apuestas, no ejecuta transacciones y ningún momio mostrado es una cuota en vivo de una casa de apuestas.</p>
   </footer>
 </div>
@@ -1040,8 +1040,11 @@ function __initPagina(){
 
   /* Secciones por día (jefe, 24 nov 2026): al elegir un día concreto solo se
      ve ese día: se oculta la otra sección y el encabezado dice el día. */
-  var DIA_LABEL = {mar:"Martes · 24 nov", mie:"Miércoles · 25 nov", jue:"Jueves · 26 nov", vie:"Viernes · 27 nov", sab:"Sábado · 28 nov", dom:"Domingo · 29 nov"};
-  var MW_DAYS = ["mar", "mie", "jue"];
+  /* 29 nov 2026 (cambio de semana automático): las etiquetas ya no llevan
+     fechas horneadas de la semana 2 (la fecha de cada día está en el botón
+     y en la tarjeta); el lunes entra al entre semana (lun–jue). */
+  var DIA_LABEL = {lun:"Lunes", mar:"Martes", mie:"Miércoles", jue:"Jueves", vie:"Viernes", sab:"Sábado", dom:"Domingo"};
+  var MW_DAYS = ["lun", "mar", "mie", "jue"];
   var FS_DAYS = ["vie", "sab", "dom"];
   /* Tarea 6 (28 nov 2026): día de hoy por defecto al abrir la página; si hoy no está en la semana, quedarse en «Todos». «Todos» sigue funcionando al tocarlo. */
   function diaHoyIdx(){
@@ -1407,12 +1410,13 @@ function __initPagina(){
     });
   });
   /* ---------- Parlay persistente (Empleado 2, portado por el jefe) ----------
-     Los picks se guardan en localStorage (clave faa-parlay-semana-2-v1) y
+     Los picks se guardan en localStorage (clave faa-parlay-v1, sin semana:
+     la clave ya no cambia con el cambio de semana automático, 29 nov 2026) y
      sobreviven al recargar. Al restaurar, cada pick se reconstruye desde
      el botón de su tarjeta (data-pick/data-odds/data-prob): nunca se
      confía en los números guardados, y un pick que ya no exista o no
      tenga EV+ se ignora. Misma lista en el parlay y en guardados. */
-  var STORAGE_KEY = "faa-parlay-semana-2-v1";
+  var STORAGE_KEY = "faa-parlay-v1";
   function findAddBtn(name){
     var found = null;
     document.querySelectorAll(".add-btn").forEach(function(ab){
@@ -1547,7 +1551,7 @@ function __initPagina(){
      __initPagina, con las tarjetas ya renderizadas y `matches` ya
      poblado: antes rompería applyFilters. */
   (function(){
-    var CODIGO_DIA = {0: "dom", 2: "mar", 3: "mie", 4: "jue", 5: "vie", 6: "sab"};
+    var CODIGO_DIA = {0: "dom", 1: "lun", 2: "mar", 3: "mie", 4: "jue", 5: "vie", 6: "sab"};
     var hoy = CODIGO_DIA[new Date().getDay()];
     if (!hoy) return;
 if (window.__diaPrevio) return; /* Corrección 28 nov 2026 (defecto 3): si el usuario ya eligió un día antes de que cargaran los datos, se respeta su elección y no se salta a hoy. */
@@ -3438,7 +3442,76 @@ anchor.insertAdjacentHTML("beforebegin", html);
     document.dispatchEvent(new Event("partidos-listos"));
     });
   }
-  cargar();
+
+  /* Cambio de semana automático (Luis, 29 nov 2026): antes de cargar los
+     datos se lee scripts/config/semana-actual.json y se reconstruyen las
+     rutas de data/ para la semana en curso; si el config no se puede
+     leer, quedan las rutas horneadas de la semana 2 (respaldo) y las
+     etiquetas de día del HTML. */
+  function actualizarEtiquetasDia(cfg){
+    var MESES_C = ["ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sep", "oct", "nov", "dic"];
+    var DIAS_C = ["Dom", "Lun", "Mar", "Mié", "Jue", "Vie", "Sáb"];
+    var COD_C = ["dom", "lun", "mar", "mie", "jue", "vie", "sab"];
+    function partes(f){ var p = (f || "").split("-"); return p.length === 3 ? p : null; }
+    function fechaDe(f){ var p = partes(f); return p ? new Date(+p[0], +p[1] - 1, +p[2]) : null; }
+    function rango(lista){
+      if (!lista.length) return "";
+      var a = partes(lista[0]), b = partes(lista[lista.length - 1]);
+      if (!a || !b) return "";
+      if (a[1] === b[1]) return (+a[2]) + "–" + (+b[2]) + " " + MESES_C[+a[1] - 1];
+      return (+a[2]) + " " + MESES_C[+a[1] - 1] + "–" + (+b[2]) + " " + MESES_C[+b[1] - 1];
+    }
+    var fsF = (cfg && Array.isArray(cfg.fechas)) ? cfg.fechas : [];
+    if (!fsF.length) return;
+    /* La semana 2 es un caso heredado: su entre semana real es mar–jue
+       (24–26 nov), no lun–jue; a partir de la semana 3 el rollover
+       crea siempre lun–jue, así que la derivación de abajo es exacta. */
+    if (cfg.semana === 2) return;
+    /* Entre semana = lun–jue de la misma semana: los 4 días antes del
+       viernes del fin de semana. */
+    var vie = fechaDe(fsF[0]);
+    var mwF = [];
+    if (vie){
+      for (var k = 4; k >= 1; k--){
+        var dd = new Date(vie); dd.setDate(dd.getDate() - k);
+        mwF.push(dd.getFullYear() + "-" + String(dd.getMonth() + 1).padStart(2, "0") + "-" + String(dd.getDate()).padStart(2, "0"));
+      }
+    }
+    var todas = mwF.concat(fsF);
+    document.querySelectorAll(".day[data-day]").forEach(function(btn){
+      var code = btn.getAttribute("data-day");
+      var sm = btn.querySelector("small");
+      if (!sm) return;
+      if (code === "all") return;
+      for (var i = 0; i < todas.length; i++){
+        var d = fechaDe(todas[i]);
+        if (d && COD_C[d.getDay()] === code){
+          sm.textContent = DIAS_C[d.getDay()] + " " + d.getDate();
+          break;
+        }
+      }
+    });
+    var todos = document.querySelectorAll(".day[data-day='all'] small");
+    if (todos[0]) todos[0].textContent = rango(todas);
+    if (todos[1]) todos[1].textContent = rango(mwF);
+  }
+  fetchJSON("scripts/config/semana-actual.json").then(function(cfg){
+    if (cfg && typeof cfg.semana === "number"){
+      var s = cfg.semana;
+      URLS.ev.mw = "data/semana-" + s + "-entresemana/ev.json";
+      URLS.ev.fs = "data/semana-" + s + "/ev.json";
+      URLS.xi.mw = "data/semana-" + s + "-entresemana/alineacion-probable.json";
+      URLS.xi.fs = "data/semana-" + s + "/alineacion-probable.json";
+      URLS.raw.mw = "data/semana-" + s + "-entresemana/raw/teams_last5.json";
+      URLS.raw.fs = "data/semana-" + s + "/raw/teams_last5.json";
+      URLS.tendencias.mw = "data/semana-" + s + "-entresemana/tendencias.json";
+      URLS.tendencias.fs = "data/semana-" + s + "/tendencias.json";
+      URLS.momios.mw = "data/semana-" + s + "-entresemana/raw/momios.json";
+      URLS.momios.fs = "data/semana-" + s + "/raw/momios.json";
+      try { actualizarEtiquetasDia(cfg); } catch (e) {}
+    }
+    cargar();
+  });
 
   /* Expuesto para las pruebas (jsdom): derivación y estado de la carga. */
   window.__intHelpers = {
