@@ -2847,8 +2847,13 @@ var sem = semaforoDe(m);
     }
     // Corrección 28 nov 2026 (defectos 1/8/9): la tarjeta muestra la Fuerza XI de fuerza_xi.json, la misma que el detalle.
   var _fx = (typeof window !== "undefined" && window.FUERZA_XI) ? window.FUERZA_XI[key] : null;
-  if (_fx && _fx.local && _fx.visita && typeof _fx.local.f_of === "number" && typeof _fx.visita.f_of === "number"){
-    h += '<span class="chip">Fuerza XI: ' + esc(cr.h) + ' ' + fmt1(_fx.local.f_of) + ' · ' + esc(cr.a) + ' ' + fmt1(_fx.visita.f_of) + '</span>';
+var _fxH = (_fx && _fx.local && typeof _fx.local.f_of === "number") ? _fx.local.f_of : null;
+var _fxA = (_fx && _fx.visita && typeof _fx.visita.f_of === "number") ? _fx.visita.f_of : null;
+var _xp = (typeof XI_PROBABLE !== "undefined" && XI_PROBABLE) ? XI_PROBABLE[key] : null;
+if (_fxH === null && _xp && _xp.hx && _xp.hx.z && typeof _xp.hx.z.v === "number"){ _fxH = _xp.hx.z.v; }
+if (_fxA === null && _xp && _xp.ax && _xp.ax.z && typeof _xp.ax.z.v === "number"){ _fxA = _xp.ax.z.v; }
+  if (typeof _fxH === "number" && typeof _fxA === "number"){
+    h += '<span class="chip">Fuerza XI: ' + esc(cr.h) + ' ' + fmt1(_fxH) + ' · ' + esc(cr.a) + ' ' + fmt1(_fxA) + '</span>';
   }
   if (sem){
       h += '<span class="chip ' + sem.cls + '">Semáforo EV · <strong>' + sem.color + ' · ' + esc(m.mejor_pick) + ' ' + fmtEvPct(sem.ev) + '</strong></span>';
