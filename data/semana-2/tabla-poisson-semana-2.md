@@ -4,7 +4,7 @@
 **Método:** modelo Poisson con goles esperados (xG) por equipo, distribución completa (0–20 goles), P(1)/P(X)/P(2) suman 100%.
 **Fecha de cálculo:** 2026-11-26. Últimos 5 partidos por equipo: partidos de liga completados hasta el 2026-11-26.
 
-## (a) Tabla de los 40 partidos
+## (a) Tabla de los 51 partidos
 
 | Fecha | Hora (CST) | Liga | Local | Visitante | xG local | xG visit. | P(1) | P(X) | P(2) | P(+2.5) | P(ambos anotan) |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -27,11 +27,19 @@
 | Sáb 28 nov | 11:30 | Premier League | Ipswich Town | Aston Villa | 1.40 | 1.64 | 32.7% | 24.0% | 43.3% | 58.5% | 60.6% |
 | Sáb 28 nov | 13:45 | Serie A | Internazionale | Genoa | 0.97 | 1.36 | 26.6% | 27.5% | 45.9% | 41.1% | 46.0% |
 | Sáb 28 nov | 14:00 | LaLiga | Real Madrid | Alavés | 4.65 | 0.66 | 94.8% | 3.7% | 1.5% | 90.0% | 48.1% |
+| Sáb 28 nov | 17:30 | MLS | FC Cincinnati | Nashville SC | 0.60 | 0.73 | 26.4% | 39.3% | 34.3% | 15.1% | 23.5% |
 | Sáb 28 nov | 19:00 | Liga MX | Atlas | Toluca | 1.53 | 3.55 | 12.5% | 12.6% | 75.0% | 88.2% | 76.1% |
+| Sáb 28 nov | 19:30 | MLS | LAFC | St. Louis CITY SC | 1.81 | 1.38 | 47.7% | 22.9% | 29.4% | 61.7% | 62.5% |
 | Sáb 28 nov | 21:10 | Liga MX | América | Monterrey | 1.19 | 1.18 | 36.3% | 27.8% | 35.8% | 42.4% | 48.3% |
+| Sáb 28 nov | 21:30 | MLS | Portland Timbers | FC Dallas | 1.26 | 1.67 | 29.0% | 24.1% | 47.0% | 56.2% | 58.2% |
+| Dom 29 nov | 04:30 | Turkish Super Lig | Çorum FK | Kocaelispor | 0.91 | 2.05 | 15.8% | 20.4% | 63.8% | 56.6% | 51.9% |
+| Dom 29 nov | 05:15 | Eredivisie | ADO Den Haag | FC Utrecht | 1.54 | 1.76 | 33.9% | 22.9% | 43.2% | 64.0% | 65.0% |
 | Dom 29 nov | 05:30 | Serie A | Udinese | Fiorentina | 1.29 | 1.91 | 25.7% | 22.3% | 52.1% | 62.0% | 61.7% |
 | Dom 29 nov | 06:00 | Premier League | Everton | Liverpool | 0.47 | 2.03 | 7.4% | 18.1% | 74.5% | 45.4% | 32.3% |
 | Dom 29 nov | 07:00 | LaLiga | Valencia | Osasuna | 0.50 | 0.92 | 19.1% | 36.6% | 44.3% | 17.2% | 23.7% |
+| Dom 29 nov | 07:00 | Turkish Super Lig | Eyupspor | Istanbul Basaksehir | 0.21 | 3.22 | 1.0% | 5.8% | 93.2% | 66.5% | 17.9% |
+| Dom 29 nov | 07:30 | Eredivisie | Feyenoord Rotterdam | Ajax Amsterdam | 1.01 | 3.67 | 6.0% | 9.2% | 84.8% | 84.5% | 61.8% |
+| Dom 29 nov | 07:30 | Eredivisie | Fortuna Sittard | Heerenveen | 0.77 | 1.74 | 16.2% | 23.3% | 60.5% | 45.8% | 44.2% |
 | Dom 29 nov | 08:00 | Serie A | Sassuolo | Napoli | 0.82 | 3.25 | 5.9% | 10.3% | 83.8% | 77.3% | 53.8% |
 | Dom 29 nov | 08:05 | Premier League | Brighton & Hove Albion | Newcastle United | 1.55 | 0.41 | 66.0% | 24.5% | 9.5% | 31.3% | 26.5% |
 | Dom 29 nov | 08:05 | Premier League | Crystal Palace | Hull City | 0.58 | 1.54 | 13.9% | 25.4% | 60.7% | 35.5% | 34.6% |
@@ -39,17 +47,20 @@
 | Dom 29 nov | 08:05 | Premier League | Sunderland | Tottenham Hotspur | 0.16 | 0.92 | 6.1% | 39.1% | 54.8% | 9.5% | 8.7% |
 | Dom 29 nov | 08:30 | Bundesliga | SC Freiburg | RB Leipzig | 1.99 | 2.22 | 35.7% | 20.0% | 44.2% | 79.1% | 76.9% |
 | Dom 29 nov | 09:15 | LaLiga | Deportivo | Barcelona | 1.06 | 3.77 | 6.1% | 9.0% | 84.8% | 86.0% | 64.0% |
+| Dom 29 nov | 09:45 | Eredivisie | PEC Zwolle | AZ Alkmaar | 1.65 | 0.96 | 53.6% | 24.6% | 21.9% | 48.2% | 49.7% |
+| Dom 29 nov | 10:00 | Turkish Super Lig | Fenerbahce | Erzurum BB | 2.17 | 0.94 | 65.4% | 19.4% | 15.2% | 60.3% | 54.2% |
 | Dom 29 nov | 10:30 | Premier League | Arsenal | Manchester City | 2.44 | 0.25 | 86.0% | 11.5% | 2.5% | 50.4% | 19.9% |
 | Dom 29 nov | 10:30 | Bundesliga | TSG Hoffenheim | FC Augsburg | 2.88 | 1.09 | 74.1% | 14.5% | 11.4% | 75.6% | 62.5% |
 | Dom 29 nov | 11:00 | Serie A | AS Roma | Monza | 5.85 | 1.19 | 95.1% | 3.1% | 1.8% | 97.1% | 69.4% |
 | Dom 29 nov | 11:30 | LaLiga | Celta Vigo | Villarreal | 0.50 | 1.33 | 13.9% | 28.6% | 57.5% | 27.7% | 28.9% |
 | Dom 29 nov | 12:30 | Bundesliga | Borussia Dortmund | Bayer Leverkusen | 1.71 | 0.65 | 62.9% | 23.3% | 13.8% | 41.9% | 39.2% |
+| Dom 29 nov | 13:00 | Eredivisie | NEC Nijmegen | FC Twente | 0.73 | 3.82 | 3.3% | 6.8% | 89.9% | 83.2% | 50.7% |
 | Dom 29 nov | 13:45 | Serie A | Como | Juventus | 0.94 | 0.64 | 41.0% | 35.1% | 23.9% | 21.0% | 28.7% |
 | Dom 29 nov | 14:00 | LaLiga | Real Sociedad | Sevilla | 2.93 | 1.48 | 67.2% | 15.9% | 17.0% | 81.5% | 73.0% |
 | Dom 29 nov | 19:07 | Liga MX | Guadalajara | Pachuca | 1.09 | 1.18 | 33.4% | 28.5% | 38.0% | 39.7% | 46.0% |
 | Dom 29 nov | 21:00 | Liga MX | Cruz Azul | León | 1.70 | 1.38 | 45.2% | 23.6% | 31.2% | 59.5% | 61.2% |
 
-Promedios de la tabla: xG local 1.48, xG visitante 1.46; P(1) media 37.6%, P(X) media 22.3%, P(2) media 40.1%.
+Promedios de la tabla: xG local 1.41, xG visitante 1.57; P(1) media 35.3%, P(X) media 21.8%, P(2) media 42.9%.
 
 ## (b) Tabla de cálculo por equipo (últimos 5 partidos de liga)
 
@@ -137,6 +148,28 @@ GF = goles a favor, GA = goles en contra en los últimos 5. Ataque = (GF/5) / pr
 | Liga MX | Monterrey | 6 | 7 | 1.20 | 1.40 | 1.004 | 1.171 | 11-26 H vs América 0-0; 11-22 A vs Pumas UNAM 2-0; 11-14 A vs Querétaro 1-0; 11-08 A vs Toluca 0-4; 11-01 H vs Tijuana 3-3 |
 | Liga MX | Pachuca | 12 | 4 | 2.40 | 0.80 | 2.007 | 0.669 | 11-21 H vs Toluca 2-0; 11-07 A vs Atlas 4-1; 10-31 H vs Tigres UANL 3-0; 10-26 A vs América 2-1; 10-22 H vs Cruz Azul 1-2 |
 | Liga MX | Toluca | 9 | 5 | 1.80 | 1.00 | 1.505 | 0.836 | 11-26 H vs Atlas 2-0; 11-21 A vs Pachuca 0-2; 11-08 H vs Monterrey 4-0; 11-01 A vs América 2-2; 10-24 A vs León 1-1 |
+| Eredivisie | ADO Den Haag | 7 | 9 | 1.40 | 1.80 | 0.700 | 0.900 | 11-22 A vs Ajax Amsterdam 0-3; 11-07 H vs Sparta Rotterdam 3-1; 11-01 A vs PEC Zwolle 0-1; 10-24 H vs Heerenveen 2-3; 10-17 H vs PSV Eindhoven 2-1 |
+| Eredivisie | AZ Alkmaar | 11 | 9 | 2.20 | 1.80 | 1.100 | 0.900 | 11-22 A vs Sparta Rotterdam 5-1; 11-08 H vs FC Groningen 4-3; 10-31 A vs Ajax Amsterdam 0-1; 10-25 H vs FC Twente 0-2; 10-18 A vs SC Cambuur 2-2 |
+| Eredivisie | Ajax Amsterdam | 13 | 5 | 2.60 | 1.00 | 1.300 | 0.500 | 11-22 H vs ADO Den Haag 3-0; 11-08 A vs FC Twente 2-2; 10-31 H vs AZ Alkmaar 1-0; 10-25 A vs Sparta Rotterdam 2-1; 10-18 A vs FC Groningen 5-2 |
+| Eredivisie | FC Twente | 16 | 5 | 3.20 | 1.00 | 1.600 | 0.500 | 11-22 H vs Willem II 2-1; 11-08 H vs Ajax Amsterdam 2-2; 11-01 A vs Excelsior 9-0; 10-25 A vs AZ Alkmaar 2-0; 10-18 H vs FC Utrecht 1-2 |
+| Eredivisie | FC Utrecht | 9 | 12 | 1.80 | 2.40 | 0.900 | 1.200 | 11-21 H vs SC Cambuur 2-3; 11-08 H vs NEC Nijmegen 2-3; 11-01 A vs Telstar 2-4; 10-24 H vs PEC Zwolle 1-1; 10-18 A vs FC Twente 2-1 |
+| Eredivisie | Feyenoord Rotterdam | 11 | 13 | 2.20 | 2.60 | 1.100 | 1.300 | 11-21 H vs Excelsior 2-3; 11-08 A vs Heerenveen 3-5; 10-31 H vs Fortuna Sittard 1-1; 10-25 A vs PSV Eindhoven 1-1; 10-17 A vs Telstar 4-3 |
+| Eredivisie | Fortuna Sittard | 7 | 5 | 1.40 | 1.00 | 0.700 | 0.500 | 11-22 A vs Go Ahead Eagles 1-0; 11-07 H vs Telstar 2-2; 10-31 A vs Feyenoord Rotterdam 1-1; 10-25 H vs Excelsior 1-0; 10-18 A vs NEC Nijmegen 2-2 |
+| Eredivisie | Heerenveen | 16 | 6 | 3.20 | 1.20 | 1.600 | 0.600 | 11-21 A vs FC Groningen 3-1; 11-08 H vs Feyenoord Rotterdam 5-3; 10-31 H vs NEC Nijmegen 1-0; 10-24 A vs ADO Den Haag 3-2; 10-16 H vs Excelsior 4-0 |
+| Eredivisie | NEC Nijmegen | 8 | 11 | 1.60 | 2.20 | 0.800 | 1.100 | 11-21 H vs PSV Eindhoven 1-4; 11-08 A vs FC Utrecht 3-2; 10-31 A vs Heerenveen 0-1; 10-25 H vs FC Groningen 2-2; 10-18 H vs Fortuna Sittard 2-2 |
+| Eredivisie | PEC Zwolle | 10 | 4 | 2.00 | 0.80 | 1.000 | 0.400 | 11-21 A vs Telstar 3-1; 11-06 A vs Willem II 1-1; 11-01 H vs ADO Den Haag 1-0; 10-24 A vs FC Utrecht 1-1; 10-18 H vs Go Ahead Eagles 4-1 |
+| Turkish Super Lig | Erzurum BB | 7 | 7 | 1.40 | 1.40 | 0.847 | 0.847 | 11-22 H vs Goztepe 0-1; 11-08 A vs Caykur Rizespor 1-2; 10-31 H vs Çorum FK 1-3; 10-24 A vs Gaziantep FK 3-1; 10-17 H vs Eyupspor 2-0 |
+| Turkish Super Lig | Eyupspor | 1 | 11 | 0.20 | 2.20 | 0.121 | 1.330 | 11-22 A vs Trabzonspor 0-1; 11-07 H vs Kocaelispor 0-2; 11-01 A vs Amed SFK 1-5; 10-24 H vs Kasimpasa 0-1; 10-17 A vs Erzurum BB 0-2 |
+| Turkish Super Lig | Fenerbahce | 12 | 6 | 2.40 | 1.20 | 1.451 | 0.726 | 11-21 A vs Kocaelispor 2-2; 11-08 A vs Çorum FK 5-0; 10-31 H vs Goztepe 1-2; 10-26 A vs Galatasaray 1-2; 10-17 H vs Alanyaspor 3-0 |
+| Turkish Super Lig | Istanbul Basaksehir | 13 | 8 | 2.60 | 1.60 | 1.572 | 0.967 | 11-23 H vs Çorum FK 4-2; 11-07 A vs Goztepe 2-1; 11-01 H vs Samsunspor 5-2; 10-26 A vs Besiktas 0-2; 10-18 H vs Gaziantep FK 2-1 |
+| Turkish Super Lig | Kocaelispor | 7 | 5 | 1.40 | 1.00 | 0.847 | 0.605 | 11-21 H vs Fenerbahce 2-2; 11-07 A vs Eyupspor 2-0; 10-31 H vs Caykur Rizespor 0-0; 10-23 A vs Alanyaspor 2-1; 10-18 H vs Goztepe 1-2 |
+| Turkish Super Lig | Çorum FK | 7 | 13 | 1.40 | 2.60 | 0.847 | 1.572 | 11-23 A vs Istanbul Basaksehir 2-4; 11-08 H vs Fenerbahce 0-5; 10-31 A vs Erzurum BB 3-1; 10-25 A vs Goztepe 0-2; 10-16 H vs Caykur Rizespor 2-1 |
+| MLS | FC Cincinnati | 7 | 5 | 1.40 | 1.00 | 0.868 | 0.620 | 11-22 A vs Nashville SC 1-0; 11-20 A vs Orlando City SC 3-1; 11-07 H vs Nashville SC 0-2; 10-31 H vs Philadelphia Union 1-0; 10-28 A vs Inter Miami CF 2-2 |
+| MLS | FC Dallas | 10 | 4 | 2.00 | 0.80 | 1.240 | 0.496 | 11-21 H vs Portland Timbers 3-0; 11-08 H vs Colorado Rapids 3-1; 10-31 A vs Sporting Kansas City 1-1; 10-29 H vs Columbus Crew 0-2; 10-25 H vs San Jose Earthquakes 3-0 |
+| MLS | LAFC | 7 | 11 | 1.40 | 2.20 | 0.868 | 1.364 | 11-24 A vs St. Louis CITY SC 2-3; 11-08 A vs Seattle Sounders FC 1-2; 11-02 H vs Minnesota United FC 1-3; 10-26 H vs LA Galaxy 2-2; 10-17 A vs New York City FC 1-1 |
+| MLS | Nashville SC | 7 | 3 | 1.40 | 0.60 | 0.868 | 0.372 | 11-22 H vs FC Cincinnati 0-1; 11-07 A vs FC Cincinnati 2-0; 11-01 H vs Red Bull New York 3-2; 10-29 H vs Philadelphia Union 0-0; 10-24 A vs CF Montréal 2-0 |
+| MLS | Portland Timbers | 11 | 8 | 2.20 | 1.60 | 1.364 | 0.992 | 11-21 A vs FC Dallas 0-3; 11-08 A vs Austin FC 2-0; 11-02 H vs Houston Dynamo FC 3-1; 10-29 A vs St. Louis CITY SC 3-2; 10-25 H vs Charlotte FC 3-2 |
+| MLS | St. Louis CITY SC | 6 | 9 | 1.20 | 1.80 | 0.744 | 1.116 | 11-24 H vs LAFC 3-2; 11-08 A vs Houston Dynamo FC 1-0; 10-31 H vs San Diego FC 0-1; 10-29 H vs Portland Timbers 2-3; 10-25 A vs Real Salt Lake 0-3 |
 
 ## (c) Promedios de liga usados y cómo se calcularon
 
@@ -163,13 +196,13 @@ Los promedios se calcularon desde los scoreboards de las últimas ~3 jornadas co
 ## (d) Fuentes ESPN consultadas (API pública, sin clave)
 
 - Scoreboard por liga y día, 2026-11-27 al 2026-11-29: `site.api.espn.com/apis/site/v2/sports/soccer/{{liga}}/scoreboard?dates={{AAAAMMDD}}` — los {n_partidos} partidos aparecen como STATUS_SCHEDULED con la fecha y hora exactas de la configuración (horas convertidas de UTC a CST, UTC-6).
-- Schedule por equipo (últimos partidos completados): `site.api.espn.com/apis/site/v2/sports/soccer/{liga}/teams/{id}/schedule` — 80 equipos, 5 partidos completados cada uno, todos de liga, hasta el cutoff.
+- Schedule por equipo (últimos partidos completados): `site.api.espn.com/apis/site/v2/sports/soccer/{liga}/teams/{id}/schedule` — 102 equipos, 5 partidos completados cada uno, todos de liga, hasta el cutoff.
 - Scoreboards de jornadas pasadas para promedios de liga: 9 fechas por liga (ver tabla c).
 - Los archivos JSON crudos de todas estas consultas están en `raw/` dentro de esta misma carpeta.
 
 ## (e) Datos no verificados y partidos excluidos
 
-- **Ningún partido quedó fuera:** los 40 partidos de la lista se verificaron en el scoreboard de ESPN con fecha, hora y equipos exactos antes de calcular.
+- **Ningún partido quedó fuera:** los 51 partidos de la lista se verificaron en el scoreboard de ESPN con fecha, hora y equipos exactos antes de calcular.
 - **Valores extremos por muestra corta (5 partidos, sin tope aplicado):** son correctos según los datos, pero una muestra de 5 partidos exagera rachas; conviene leer los favoritos más extremos con cautela.
 - **Últimos 5 = solo liga:** el schedule de ESPN por liga devuelve partidos de esa liga; no se mezclaron otras competiciones.
 - **Sin momios ni cuotas en esta tabla:** solo probabilidades propias (Poisson). Los momios y el EV están en la tabla de momios de la misma semana.

@@ -1,6 +1,6 @@
 {
  "fecha_calculo": "2026-11-28",
- "generado_en_mx": "2026-11-28T17:57:34-06:00",
+ "generado_en_mx": "2026-11-28T18:35:11-06:00",
  "nota": "Recomendación: el pick con más probabilidad entre los de EV ≥ +5% en todos los mercados; color por la base de Luis (regla v5): verde (prob ≥ 60% y momio ≥ 2.0), amarillo (EV ≥ 0 y prob ≥ 25% y momio < 8.0) o rojo (todo lo demás: EV < 0, prob < 25% o momio ≥ 8.0). Alternativa amarilla: mayor EV entre los picks amarillos, distinto de la recomendación y con EV ≥ +50%. La columna en vivo usa el último snapshot del log (data/live-log); sin snapshots es 'sin datos', nunca inventada. La predicción en vivo invierte el xG de las probabilidades publicadas (no las ajustadas por XI).",
  "partidos": [
   {
@@ -773,9 +773,9 @@
    "recomendacion": {
     "pick": "Más 3.5",
     "mercado": "Total",
-    "momio": 2.2,
+    "momio": 2.15,
     "prob": 74.6,
-    "ev": 0.6413218252266717,
+    "ev": 0.60401905647152,
     "color": "verde",
     "semaforo": "verde",
     "cumple_regla": true,
@@ -783,17 +783,17 @@
     "mejor_valor": {
      "pick": "Más 3.5",
      "mercado": "Total",
-     "momio": 2.2,
+     "momio": 2.15,
      "prob": 74.6,
-     "ev": 0.6413218252266717,
+     "ev": 0.60401905647152,
      "color": "verde"
     },
     "mejor_verde": {
      "pick": "Más 3.5",
      "mercado": "Total",
-     "momio": 2.2,
+     "momio": 2.15,
      "prob": 74.6,
-     "ev": 0.6413218252266717,
+     "ev": 0.60401905647152,
      "color": "verde"
     }
    },
@@ -1868,6 +1868,452 @@
      "prob": 17.7,
      "ev": 0.943825527886716,
      "color": "rojo"
+    },
+    "mejor_verde": null
+   },
+   "acierto": null,
+   "acierto_texto": "Pendiente",
+   "vivo": {
+    "tiene_datos": false,
+    "motivo": "sin snapshots en data/live-log",
+    "ultimo_snapshot": null,
+    "prediccion": null,
+    "acierto": null
+   }
+  },
+  {
+   "config": "semana-2",
+   "fecha": "2026-11-28",
+   "liga": "MLS",
+   "home": "FC Cincinnati",
+   "away": "Nashville SC",
+   "estado": "in",
+   "marcador": {
+    "local": 0,
+    "visita": 0
+   },
+   "recomendacion": {
+    "pick": "Spread local +0.5",
+    "mercado": "Spread",
+    "momio": 1.8333333333333335,
+    "prob": 71.0,
+    "ev": 0.3009393002989762,
+    "color": "amarillo",
+    "semaforo": "amarillo",
+    "cumple_regla": true,
+    "alternativa_amarilla": null,
+    "mejor_valor": {
+     "pick": "BTTS No",
+     "mercado": "BTTS",
+     "momio": 2.558,
+     "prob": 55.6,
+     "ev": 0.4216940201883854,
+     "color": "amarillo"
+    },
+    "mejor_verde": null
+   },
+   "acierto": null,
+   "acierto_texto": "Pendiente",
+   "vivo": {
+    "tiene_datos": false,
+    "motivo": "sin snapshots en data/live-log",
+    "ultimo_snapshot": null,
+    "prediccion": null,
+    "acierto": null
+   }
+  },
+  {
+   "config": "semana-2",
+   "fecha": "2026-11-28",
+   "liga": "MLS",
+   "home": "LAFC",
+   "away": "St. Louis CITY SC",
+   "estado": "pre",
+   "marcador": null,
+   "recomendacion": {
+    "pick": "Empate",
+    "mercado": "1X2",
+    "momio": 4.3,
+    "prob": 28.3,
+    "ev": 0.21503931657868103,
+    "color": "amarillo",
+    "semaforo": "amarillo",
+    "cumple_regla": true,
+    "alternativa_amarilla": null,
+    "mejor_valor": {
+     "pick": "Visita",
+     "mercado": "1X2",
+     "momio": 5.0,
+     "prob": 27.3,
+     "ev": 0.36662375714910556,
+     "color": "amarillo"
+    },
+    "mejor_verde": null
+   },
+   "acierto": null,
+   "acierto_texto": "Pendiente",
+   "vivo": {
+    "tiene_datos": false,
+    "motivo": "sin snapshots en data/live-log",
+    "ultimo_snapshot": null,
+    "prediccion": null,
+    "acierto": null
+   }
+  },
+  {
+   "config": "semana-2",
+   "fecha": "2026-11-28",
+   "liga": "MLS",
+   "home": "Portland Timbers",
+   "away": "FC Dallas",
+   "estado": "pre",
+   "marcador": null,
+   "recomendacion": {
+    "pick": "Menos 3.5",
+    "mercado": "Total",
+    "momio": 1.6666666666666665,
+    "prob": 66.2,
+    "ev": 0.10347851066643132,
+    "color": "amarillo",
+    "semaforo": "amarillo",
+    "cumple_regla": true,
+    "alternativa_amarilla": null,
+    "mejor_valor": {
+     "pick": "BTTS No",
+     "mercado": "BTTS",
+     "momio": 2.684,
+     "prob": 43.4,
+     "ev": 0.16524381276255307,
+     "color": "amarillo"
+    },
+    "mejor_verde": null
+   },
+   "acierto": null,
+   "acierto_texto": "Pendiente",
+   "vivo": {
+    "tiene_datos": false,
+    "motivo": "sin snapshots en data/live-log",
+    "ultimo_snapshot": null,
+    "prediccion": null,
+    "acierto": null
+   }
+  },
+  {
+   "config": "semana-2",
+   "fecha": "2026-11-29",
+   "liga": "Turkish Super Lig",
+   "home": "Çorum FK",
+   "away": "Kocaelispor",
+   "estado": "pre",
+   "marcador": null,
+   "recomendacion": {
+    "pick": "Spread visitante +0.5",
+    "mercado": "Spread",
+    "momio": 1.8,
+    "prob": 66.8,
+    "ev": 0.20191521598657225,
+    "color": "amarillo",
+    "semaforo": "amarillo",
+    "cumple_regla": true,
+    "alternativa_amarilla": null,
+    "mejor_valor": {
+     "pick": "Visita",
+     "mercado": "1X2",
+     "momio": 3.8,
+     "prob": 39.4,
+     "ev": 0.4969711145196105,
+     "color": "amarillo"
+    },
+    "mejor_verde": null
+   },
+   "acierto": null,
+   "acierto_texto": "Pendiente",
+   "vivo": {
+    "tiene_datos": false,
+    "motivo": "sin snapshots en data/live-log",
+    "ultimo_snapshot": null,
+    "prediccion": null,
+    "acierto": null
+   }
+  },
+  {
+   "config": "semana-2",
+   "fecha": "2026-11-29",
+   "liga": "Turkish Super Lig",
+   "home": "Eyupspor",
+   "away": "Istanbul Basaksehir",
+   "estado": "pre",
+   "marcador": null,
+   "recomendacion": {
+    "pick": "BTTS No",
+    "mercado": "BTTS",
+    "momio": 1.978,
+    "prob": 57.5,
+    "ev": 0.1376113158461263,
+    "color": "amarillo",
+    "semaforo": "amarillo",
+    "cumple_regla": true,
+    "alternativa_amarilla": {
+     "pick": "Local",
+     "mercado": "1X2",
+     "momio": 6.5,
+     "prob": 28.1,
+     "ev": 0.8241866428610063
+    },
+    "mejor_valor": {
+     "pick": "Local",
+     "mercado": "1X2",
+     "momio": 6.5,
+     "prob": 28.1,
+     "ev": 0.8241866428610063,
+     "color": "amarillo"
+    },
+    "mejor_verde": null
+   },
+   "acierto": null,
+   "acierto_texto": "Pendiente",
+   "vivo": {
+    "tiene_datos": false,
+    "motivo": "sin snapshots en data/live-log",
+    "ultimo_snapshot": null,
+    "prediccion": null,
+    "acierto": null
+   }
+  },
+  {
+   "config": "semana-2",
+   "fecha": "2026-11-29",
+   "liga": "Turkish Super Lig",
+   "home": "Fenerbahce",
+   "away": "Erzurum BB",
+   "estado": "pre",
+   "marcador": null,
+   "recomendacion": {
+    "pick": "AH visitante +1.5",
+    "mercado": "AH",
+    "momio": 2.088,
+    "prob": 61.7,
+    "ev": 0.2878724303287672,
+    "color": "verde",
+    "semaforo": "verde",
+    "cumple_regla": true,
+    "alternativa_amarilla": {
+     "pick": "Empate",
+     "mercado": "1X2",
+     "momio": 6.5,
+     "prob": 27.0,
+     "ev": 0.75609767034137
+    },
+    "mejor_valor": {
+     "pick": "Visita",
+     "mercado": "1X2",
+     "momio": 12.0,
+     "prob": 22.4,
+     "ev": 1.6847700338365703,
+     "color": "rojo"
+    },
+    "mejor_verde": {
+     "pick": "AH visitante +1.5",
+     "mercado": "AH",
+     "momio": 2.088,
+     "prob": 61.7,
+     "ev": 0.2878724303287672,
+     "color": "verde"
+    }
+   },
+   "acierto": null,
+   "acierto_texto": "Pendiente",
+   "vivo": {
+    "tiene_datos": false,
+    "motivo": "sin snapshots en data/live-log",
+    "ultimo_snapshot": null,
+    "prediccion": null,
+    "acierto": null
+   }
+  },
+  {
+   "config": "semana-2",
+   "fecha": "2026-11-29",
+   "liga": "Eredivisie",
+   "home": "ADO Den Haag",
+   "away": "FC Utrecht",
+   "estado": "pre",
+   "marcador": null,
+   "recomendacion": {
+    "pick": "Spread local +0.5",
+    "mercado": "Spread",
+    "momio": 1.5555555555555556,
+    "prob": 67.8,
+    "ev": 0.054906191960887085,
+    "color": "amarillo",
+    "semaforo": "amarillo",
+    "cumple_regla": true,
+    "alternativa_amarilla": null,
+    "mejor_valor": {
+     "pick": "Spread local +0.5",
+     "mercado": "Spread",
+     "momio": 1.5555555555555556,
+     "prob": 67.8,
+     "ev": 0.054906191960887085,
+     "color": "amarillo"
+    },
+    "mejor_verde": null
+   },
+   "acierto": null,
+   "acierto_texto": "Pendiente",
+   "vivo": {
+    "tiene_datos": false,
+    "motivo": "sin snapshots en data/live-log",
+    "ultimo_snapshot": null,
+    "prediccion": null,
+    "acierto": null
+   }
+  },
+  {
+   "config": "semana-2",
+   "fecha": "2026-11-29",
+   "liga": "Eredivisie",
+   "home": "Feyenoord Rotterdam",
+   "away": "Ajax Amsterdam",
+   "estado": "pre",
+   "marcador": null,
+   "recomendacion": {
+    "pick": "Spread visitante +0.5",
+    "mercado": "Spread",
+    "momio": 1.6451612903225805,
+    "prob": 70.2,
+    "ev": 0.1548032101284862,
+    "color": "amarillo",
+    "semaforo": "amarillo",
+    "cumple_regla": true,
+    "alternativa_amarilla": null,
+    "mejor_valor": {
+     "pick": "Más 3.5",
+     "mercado": "Total",
+     "momio": 1.9523809523809523,
+     "prob": 68.6,
+     "ev": 0.34017698457459544,
+     "color": "amarillo"
+    },
+    "mejor_verde": null
+   },
+   "acierto": null,
+   "acierto_texto": "Pendiente",
+   "vivo": {
+    "tiene_datos": false,
+    "motivo": "sin snapshots en data/live-log",
+    "ultimo_snapshot": null,
+    "prediccion": null,
+    "acierto": null
+   }
+  },
+  {
+   "config": "semana-2",
+   "fecha": "2026-11-29",
+   "liga": "Eredivisie",
+   "home": "Fortuna Sittard",
+   "away": "Heerenveen",
+   "estado": "pre",
+   "marcador": null,
+   "recomendacion": {
+    "pick": "Menos 3.5",
+    "mercado": "Total",
+    "momio": 1.5714285714285714,
+    "prob": 75.6,
+    "ev": 0.18874834135074559,
+    "color": "amarillo",
+    "semaforo": "amarillo",
+    "cumple_regla": true,
+    "alternativa_amarilla": null,
+    "mejor_valor": {
+     "pick": "Menos 3.5",
+     "mercado": "Total",
+     "momio": 1.5714285714285714,
+     "prob": 75.6,
+     "ev": 0.18874834135074559,
+     "color": "amarillo"
+    },
+    "mejor_verde": null
+   },
+   "acierto": null,
+   "acierto_texto": "Pendiente",
+   "vivo": {
+    "tiene_datos": false,
+    "motivo": "sin snapshots en data/live-log",
+    "ultimo_snapshot": null,
+    "prediccion": null,
+    "acierto": null
+   }
+  },
+  {
+   "config": "semana-2",
+   "fecha": "2026-11-29",
+   "liga": "Eredivisie",
+   "home": "PEC Zwolle",
+   "away": "AZ Alkmaar",
+   "estado": "pre",
+   "marcador": null,
+   "recomendacion": {
+    "pick": "Spread local +1.5",
+    "mercado": "Spread",
+    "momio": 1.5555555555555556,
+    "prob": 75.3,
+    "ev": 0.171285202189978,
+    "color": "amarillo",
+    "semaforo": "amarillo",
+    "cumple_regla": true,
+    "alternativa_amarilla": {
+     "pick": "Local",
+     "mercado": "1X2",
+     "momio": 5.25,
+     "prob": 46.5,
+     "ev": 1.4396271315001177
+    },
+    "mejor_valor": {
+     "pick": "Local",
+     "mercado": "1X2",
+     "momio": 5.25,
+     "prob": 46.5,
+     "ev": 1.4396271315001177,
+     "color": "amarillo"
+    },
+    "mejor_verde": null
+   },
+   "acierto": null,
+   "acierto_texto": "Pendiente",
+   "vivo": {
+    "tiene_datos": false,
+    "motivo": "sin snapshots en data/live-log",
+    "ultimo_snapshot": null,
+    "prediccion": null,
+    "acierto": null
+   }
+  },
+  {
+   "config": "semana-2",
+   "fecha": "2026-11-29",
+   "liga": "Eredivisie",
+   "home": "NEC Nijmegen",
+   "away": "FC Twente",
+   "estado": "pre",
+   "marcador": null,
+   "recomendacion": {
+    "pick": "Más 3.5",
+    "mercado": "Total",
+    "momio": 1.9090909090909092,
+    "prob": 66.7,
+    "ev": 0.27258211715514724,
+    "color": "amarillo",
+    "semaforo": "amarillo",
+    "cumple_regla": true,
+    "alternativa_amarilla": null,
+    "mejor_valor": {
+     "pick": "BTTS No",
+     "mercado": "BTTS",
+     "momio": 2.828,
+     "prob": 46.0,
+     "ev": 0.3018755500881227,
+     "color": "amarillo"
     },
     "mejor_verde": null
    },
