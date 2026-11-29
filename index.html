@@ -1525,6 +1525,20 @@ function __initPagina(){
     el.addEventListener("input", calc);
   });
   calc();
+
+  /* Día por defecto: hoy (28 nov 2026, orden de Luis) — al cargar, si hoy
+     está en la semana se activa su botón como si se pulsara (misma lógica
+     del click: aria-pressed + currentDay + applyFilters); si hoy no está
+     en la semana (p. ej. lunes), se queda en "Todos". Va al final de
+     __initPagina, con las tarjetas ya renderizadas y `matches` ya
+     poblado: antes rompería applyFilters. */
+  (function(){
+    var CODIGO_DIA = {0: "dom", 2: "mar", 3: "mie", 4: "jue", 5: "vie", 6: "sab"};
+    var hoy = CODIGO_DIA[new Date().getDay()];
+    if (!hoy) return;
+    var btnHoy = document.querySelector('.day[data-day="' + hoy + '"]');
+    if (btnHoy) btnHoy.click();
+  })();
 }
 
   /* Integración Semana 7: la página ya no trae las tarjetas fijas en el
