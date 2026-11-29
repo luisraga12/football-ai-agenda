@@ -17,8 +17,8 @@
 | 11/28 nov | Internazionale vs Genoa | 1.21 / 6.00 / 11.00 | -55.2% / +79.1% / +264.4% | 3.5 (2.05 / 1.74) | -57.7% / +38.2% | -1.5 (1.65 / 2.10) | -53.3% / +50.4% | 52.3% | Visita | +264.4% | 🔴 Rojo |
 | 11/28 nov | Real Madrid vs Alavés | 1.13 / 9.50 / 17.00 | -31.0% / +104.4% / +198.6% | 3.5 (1.71 / 2.15) | +33.2% / -52.0% | -2.5 (1.95 / 1.74) | -1.0% / -14.2% | 53.0% | Visita | +198.6% | 🔴 Rojo |
 | 11/29 nov | Everton vs Liverpool | 4.70 / 3.95 / 1.71 | +42.4% / +4.9% / -26.0% | 2.5 (1.61 / 2.30) | -13.6% / +6.3% | +0.5 (2.05 / 1.67) | +16.6% / -28.1% | 47.5% | Local | +42.4% | 🟡 Amarillo |
-| 11/29 nov | Sassuolo vs Napoli | 4.20 / 3.90 / 1.71 | +25.1% / -7.0% / -20.5% | 2.5 (1.59 / 2.35) | +3.1% / -17.6% | +0.5 (2.05 / 1.69) | +9.9% / -21.6% | 55.0% | Local | +25.1% | 🟡 Amarillo |
-| 11/29 nov | Deportivo vs Barcelona | 11.00 / 8.00 / 1.21 | +228.3% / +87.2% / -43.4% | 3.5 (1.62 / 2.30) | +15.4% / -33.4% | +2.5 (1.62 / 2.15) | -13.5% / +0.5% | 58.6% | Local | +228.3% | 🔴 Rojo |
+| 11/29 nov | Sassuolo vs Napoli | 4.20 / 3.90 / 1.71 | +25.1% / -7.0% / -20.5% | 2.5 (1.61 / 2.30) | +4.3% / -19.3% | +0.5 (2.05 / 1.69) | +9.9% / -21.6% | 55.0% | Local | +25.1% | 🟡 Amarillo |
+| 11/29 nov | Deportivo vs Barcelona | 11.00 / 7.50 / 1.21 | +228.3% / +75.5% / -43.4% | 3.5 (1.69 / 2.20) | +20.0% / -36.3% | +2.5 (1.61 / 2.20) | -14.5% / +2.9% | 58.6% | Local | +228.3% | 🔴 Rojo |
 | 11/29 nov | Arsenal vs Manchester City | 1.95 / 3.75 / 3.65 | +12.9% / -9.0% / -34.6% | 2.5 (1.65 / 2.25) | -8.7% / +0.1% | -0.5 (1.87 / 1.80) | +8.1% / -24.1% | 43.2% | Local | +12.9% | 🟡 Amarillo |
 | 11/29 nov | Borussia Dortmund vs Bayer Leverkusen | 2.05 / 3.80 / 3.00 | +1.9% / +7.9% / -34.3% | 3.5 (2.15 / 1.69) | -54.3% / +33.0% | -0.5 (2.05 / 1.69) | +1.9% / -15.1% | 49.9% | Menos 3.5 | +33.0% | 🟡 Amarillo |
 | 11/29 nov | Como vs Juventus | 1.91 / 3.40 / 3.80 | -19.7% / +10.5% / -3.4% | 2.5 (1.83 / 1.95) | -17.0% / +6.9% | -0.5 (1.87 / 1.83) | -21.4% / +6.2% | 46.2% | Empate | +10.5% | 🟡 Amarillo |
@@ -40,28 +40,28 @@
 | 11/29 nov | Fulham vs AFC Bournemouth | 2.90 / 3.45 / 2.45 | -10.0% / +27.3% / -21.5% | 2.5 (1.80 / 2.00) | -28.1% / +20.2% | +0.5 (1.56 / 2.30) | +5.7% / -26.3% | 39.2% | Empate | +27.3% | 🟡 Amarillo |
 | 11/29 nov | Sunderland vs Tottenham Hotspur | 4.10 / 3.50 / 1.91 | +22.4% / +18.7% / -30.8% | 2.5 (2.05 / 1.77) | -15.5% / +4.0% | +0.5 (1.83 / 1.87) | +16.9% / -32.3% | 39.2% | Local | +22.4% | 🟡 Amarillo |
 | 11/29 nov | Valencia vs Osasuna | 2.15 / 3.20 / 3.60 | -26.0% / +5.7% / +17.2% | 2.5 (2.30 / 1.62) | +1.0% / -8.9% | -0.5 (2.10 / 1.67) | -27.7% / +9.3% | 44.5% | Visita | +17.2% | 🟡 Amarillo |
-| 11/29 nov | Celta Vigo vs Villarreal | 2.70 / 3.50 / 2.55 | -12.0% / +5.9% / -5.2% | 2.5 (1.77 / 2.05) | -15.8% / +7.4% | +0.5 (1.50 / 2.40) | -5.8% / -10.8% | 46.3% | Menos 2.5 | +7.4% | 🟡 Amarillo |
+| 11/29 nov | Celta Vigo vs Villarreal | 2.65 / 3.45 / 2.65 | -13.7% / +4.4% / -1.5% | 2.5 (1.77 / 2.05) | -15.8% / +7.4% | -0.5 (2.45 / 1.49) | -20.2% / +0.3% | 46.3% | Menos 2.5 | +7.4% | 🟡 Amarillo |
 | 11/29 nov | Real Sociedad vs Sevilla | 2.10 / 3.65 / 3.35 | +7.6% / -5.9% / -23.0% | 2.5 (1.74 / 2.05) | +15.6% / -31.2% | -0.5 (2.05 / 1.69) | +5.0% / -17.6% | 61.8% | Más 2.5 | +15.6% | 🟡 Amarillo |
 | 11/29 nov | SC Freiburg vs RB Leipzig | 2.50 / 3.60 / 2.45 | +0.6% / -1.9% / -20.3% | 3.5 (2.20 / 1.67) | +33.3% / -34.3% | +0.5 (1.51 / 2.40) | +2.1% / -21.9% | 63.1% | Más 3.5 | +33.3% | 🟢 Verde |
-| 11/29 nov | TSG Hoffenheim vs FC Augsburg | 1.74 / 4.30 / 3.65 | -6.6% / +8.7% / -23.2% | 3.5 (1.71 / 2.10) | -4.1% / -7.4% | -0.5 (1.71 / 2.00) | -8.0% / -7.3% | 58.1% | Empate | +8.7% | 🟡 Amarillo |
-| 11/29 nov | Udinese vs Fiorentina | 3.10 / 3.30 / 2.20 | +13.8% / -7.5% / -22.4% | 2.5 (1.87 / 1.91) | +11.4% / -22.9% | +0.5 (1.62 / 2.15) | +5.2% / -24.1% | 57.8% | Local | +13.8% | 🟡 Amarillo |
+| 11/29 nov | TSG Hoffenheim vs FC Augsburg | 1.74 / 4.30 / 3.65 | -6.6% / +8.7% / -23.2% | 3.5 (1.74 / 2.10) | -2.7% / -7.4% | -0.5 (1.71 / 2.00) | -8.0% / -7.3% | 58.1% | Empate | +8.7% | 🟡 Amarillo |
+| 11/29 nov | Udinese vs Fiorentina | 3.20 / 3.25 / 2.20 | +17.4% / -8.9% / -22.4% | 2.5 (1.91 / 1.87) | +13.8% / -24.5% | +0.5 (1.65 / 2.10) | +6.5% / -25.9% | 57.8% | Local | +17.4% | 🟡 Amarillo |
 | 11/29 nov | AS Roma vs Monza | 1.18 / 7.00 / 11.00 | -27.9% / +49.1% / +94.4% | 3.5 (1.83 / 1.95) | +68.7% / -84.5% | -2.5 (2.25 / 1.59) | +18.8% / -25.0% | 60.5% | Visita | +94.4% | 🔴 Rojo |
 | 11/28 nov | FC Cincinnati vs Nashville SC | 3.50 / 3.75 / 1.91 | +29.4% / +27.5% / -44.6% | 2.5 (1.56 / 2.40) | -32.8% / +36.4% | +0.5 (1.83 / 1.87) | +30.1% / -45.7% | 44.4% | Menos 2.5 | +36.4% | 🟡 Amarillo |
 | 11/28 nov | LAFC vs St. Louis CITY SC | 1.54 / 4.30 / 5.00 | -31.6% / +21.5% / +36.7% | 2.5 (1.56 / 2.40) | -7.4% / -2.8% | -1.5 (2.35 / 1.53) | -19.5% / +0.4% | 58.1% | Visita | +36.7% | 🟡 Amarillo |
 | 11/28 nov | Portland Timbers vs FC Dallas | 2.25 / 3.65 / 2.75 | -14.8% / +4.6% / -7.9% | 3.5 (2.20 / 1.67) | -25.7% / +10.3% | -0.5 (2.20 / 1.61) | -16.7% / -0.2% | 56.6% | Menos 3.5 | +10.3% | 🟡 Amarillo |
 | 11/29 nov | Çorum FK vs Kocaelispor | 2.05 / 3.40 / 3.65 | -31.9% / -6.9% / +43.8% | 2.5 (1.91 / 1.83) | +10.2% / -22.5% | -0.5 (1.95 / 1.74) | -35.1% / +16.2% | 54.4% | Visita | +43.8% | 🟡 Amarillo |
 | 11/29 nov | Eyupspor vs Istanbul Basaksehir | 7.00 / 5.00 / 1.40 | +96.5% / +11.3% / -30.5% | 2.5 (1.56 / 2.35) | -4.9% / -8.7% | +1.5 (1.74 / 1.95) | -12.4% / -3.0% | 42.5% | Local | +96.5% | 🟡 Amarillo |
-| 11/29 nov | Fenerbahce vs Erzurum BB | 1.24 / 6.50 / 11.00 | -37.5% / +75.6% / +146.1% | 2.5 (1.56 / 2.35) | -8.2% / -3.6% | -1.5 (1.69 / 2.05) | -32.8% / +23.5% | 55.2% | Visita | +146.1% | 🔴 Rojo |
+| 11/29 nov | Fenerbahce vs Erzurum BB | 1.22 / 6.50 / 12.00 | -38.1% / +75.6% / +168.5% | 2.5 (1.54 / 2.40) | -9.1% / -1.6% | -1.5 (1.67 / 2.10) | -33.7% / +26.5% | 55.2% | Visita | +168.5% | 🔴 Rojo |
 | 11/29 nov | ADO Den Haag vs FC Utrecht | 2.75 / 3.70 / 2.35 | +8.8% / +4.5% / -24.4% | 3.5 (2.30 / 1.57) | -3.7% / -8.6% | +0.5 (1.57 / 2.25) | +6.6% / -27.6% | 58.9% | Local | +8.8% | 🟡 Amarillo |
 | 11/29 nov | Feyenoord Rotterdam vs Ajax Amsterdam | 2.20 / 4.00 / 2.85 | -34.4% / -6.2% / +33.2% | 3.5 (1.95 / 1.80) | +34.0% / -43.6% | -0.5 (2.15 / 1.65) | -35.9% / +15.5% | 57.8% | Más 3.5 | +34.0% | 🟡 Amarillo |
-| 11/29 nov | Fortuna Sittard vs Heerenveen | 3.65 / 3.85 / 1.91 | +21.8% / +9.3% / -27.0% | 2.5 (1.54 / 2.35) | -17.0% / +8.3% | +0.5 (1.83 / 1.87) | +13.2% / -28.5% | 51.7% | Local | +21.8% | 🟡 Amarillo |
+| 11/29 nov | Fortuna Sittard vs Heerenveen | 3.65 / 3.85 / 1.91 | +21.8% / +9.3% / -27.0% | 3.5 (2.30 / 1.59) | -44.0% / +20.1% | +0.5 (1.83 / 1.83) | +13.2% / -29.9% | 51.7% | Local | +21.8% | 🟡 Amarillo |
 | 11/29 nov | PEC Zwolle vs AZ Alkmaar | 5.50 / 4.70 / 1.51 | +155.6% / +35.5% / -62.6% | 3.5 (2.10 / 1.69) | -44.5% / +24.3% | +1.5 (1.59 / 2.20) | +19.6% / -45.7% | 53.6% | Local | +155.6% | 🟡 Amarillo |
 | 11/29 nov | NEC Nijmegen vs FC Twente | 4.20 / 4.40 / 1.69 | +21.2% / -0.5% / -18.0% | 3.5 (1.87 / 1.87) | +24.6% / -37.7% | +0.5 (2.10 / 1.65) | +8.1% / -20.2% | 54.0% | Más 3.5 | +24.6% | 🟡 Amarillo |
-| 11/29 nov | AJ Auxerre vs Marseille | 3.70 / 3.80 / 1.95 | +26.1% / -3.9% / -20.7% | 2.5 (1.67 / 2.20) | +15.5% / -32.5% | +0.5 (1.83 / 1.87) | +8.9% / -24.0% | 64.9% | Local | +26.1% | 🟡 Amarillo |
-| 11/29 nov | Toulouse vs Stade Rennais | 2.25 / 3.65 / 3.00 | +22.3% / -8.6% / -38.2% | 3.5 (2.30 / 1.59) | +27.0% / -28.8% | -0.5 (2.15 / 1.62) | +16.9% / -25.8% | 57.3% | Más 3.5 | +27.0% | 🟡 Amarillo |
-| 11/29 nov | Lyon vs AS Monaco | 2.35 / 3.35 / 3.10 | +9.4% / +3.8% / -30.4% | 2.5 (1.80 / 2.00) | -16.2% / +6.8% | -0.5 (2.20 / 1.59) | +2.4% / -15.1% | 46.0% | Local | +9.4% | 🟡 Amarillo |
+| 11/29 nov | AJ Auxerre vs Marseille | 3.70 / 3.80 / 1.95 | +26.1% / -3.9% / -20.7% | 2.5 (1.65 / 2.20) | +14.0% / -32.5% | +0.5 (1.83 / 1.87) | +8.9% / -24.0% | 64.9% | Local | +26.1% | 🟡 Amarillo |
+| 11/29 nov | Toulouse vs Stade Rennais | 2.25 / 3.75 / 2.95 | +22.3% / -6.0% / -39.3% | 3.5 (2.35 / 1.59) | +29.7% / -28.8% | -0.5 (2.15 / 1.62) | +16.9% / -25.8% | 57.3% | Más 3.5 | +29.7% | 🟡 Amarillo |
+| 11/29 nov | Lyon vs AS Monaco | 2.30 / 3.45 / 3.05 | +7.1% / +6.9% / -31.5% | 2.5 (1.77 / 2.00) | -17.6% / +6.8% | -0.5 (2.20 / 1.59) | +2.4% / -15.1% | 46.0% | Local | +7.1% | 🟡 Amarillo |
 
 **Resumen:** 2 verdes, 42 amarillos, 10 rojos, 0 pendientes, 0 terminados sin momio.
-Único(s) sin valor: Werder Bremen–Borussia Mönchengladbach (mejor EV -0.1%, Más 3.5), Hamburg SV–Bayern Munich (mejor EV +150.9%, Local), Internazionale–Genoa (mejor EV +264.4%, Visita), Real Madrid–Alavés (mejor EV +198.6%, Visita), Deportivo–Barcelona (mejor EV +228.3%, Local), Leeds United–Coventry City (mejor EV +30.7%, Visita), Mainz–1. FC Union Berlin (mejor EV +32.0%, Visita), Frosinone–Parma (mejor EV +31.1%, Visita), AS Roma–Monza (mejor EV +94.4%, Visita), Fenerbahce–Erzurum BB (mejor EV +146.1%, Visita).
+Único(s) sin valor: Werder Bremen–Borussia Mönchengladbach (mejor EV -0.1%, Más 3.5), Hamburg SV–Bayern Munich (mejor EV +150.9%, Local), Internazionale–Genoa (mejor EV +264.4%, Visita), Real Madrid–Alavés (mejor EV +198.6%, Visita), Deportivo–Barcelona (mejor EV +228.3%, Local), Leeds United–Coventry City (mejor EV +30.7%, Visita), Mainz–1. FC Union Berlin (mejor EV +32.0%, Visita), Frosinone–Parma (mejor EV +31.1%, Visita), AS Roma–Monza (mejor EV +94.4%, Visita), Fenerbahce–Erzurum BB (mejor EV +168.5%, Visita).
 
 **Advertencia:** el modelo Poisson usa solo los últimos partidos por equipo y puede exagerar rachas; los EV extremos reflejan desacuerdo fuerte entre el modelo y el mercado, no una certeza.

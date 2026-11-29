@@ -1,6 +1,6 @@
 {
  "fecha_calculo": "2026-11-29",
- "generado_en_mx": "2026-11-29T00:40:25-06:00",
+ "generado_en_mx": "2026-11-29T01:01:44-06:00",
  "nota": "Recomendación: el pick con más probabilidad entre los de EV ≥ +5% en todos los mercados; color por la base de Luis (regla v5): verde (prob ≥ 60% y momio ≥ 2.0), amarillo (EV ≥ 0 y prob ≥ 25% y momio < 8.0) o rojo (todo lo demás: EV < 0, prob < 25% o momio ≥ 8.0). Alternativa amarilla: mayor EV entre los picks amarillos, distinto de la recomendación y con EV ≥ +50%. La columna en vivo usa el último snapshot del log (data/live-log); sin snapshots es 'sin datos', nunca inventada. La predicción en vivo invierte el xG de las probabilidades publicadas (no las ajustadas por XI).",
  "partidos": [
   {
@@ -609,9 +609,9 @@
    "recomendacion": {
     "pick": "Más 3.5",
     "mercado": "Total",
-    "momio": 1.625,
+    "momio": 1.6896551724137931,
     "prob": 71.0,
-    "ev": 0.15447947580608035,
+    "ev": 0.2004136724561898,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
@@ -1496,7 +1496,10 @@
    "home": "Brighton & Hove Albion",
    "away": "Newcastle United",
    "estado": "pre",
-   "marcador": null,
+   "marcador": {
+    "local": 0,
+    "visita": 0
+   },
    "recomendacion": {
     "pick": "Menos 3.5",
     "mercado": "Total",
@@ -1534,7 +1537,10 @@
    "home": "Crystal Palace",
    "away": "Hull City",
    "estado": "pre",
-   "marcador": null,
+   "marcador": {
+    "local": 0,
+    "visita": 0
+   },
    "recomendacion": {
     "pick": "Spread visitante +0.5",
     "mercado": "Spread",
@@ -1572,7 +1578,10 @@
    "home": "Fulham",
    "away": "AFC Bournemouth",
    "estado": "pre",
-   "marcador": null,
+   "marcador": {
+    "local": 0,
+    "visita": 0
+   },
    "recomendacion": {
     "pick": "Spread local +0.5",
     "mercado": "Spread",
@@ -1617,7 +1626,10 @@
    "home": "Sunderland",
    "away": "Tottenham Hotspur",
    "estado": "pre",
-   "marcador": null,
+   "marcador": {
+    "local": 0,
+    "visita": 0
+   },
    "recomendacion": {
     "pick": "Spread local +0.5",
     "mercado": "Spread",
@@ -1655,7 +1667,10 @@
    "home": "Valencia",
    "away": "Osasuna",
    "estado": "pre",
-   "marcador": null,
+   "marcador": {
+    "local": 0,
+    "visita": 0
+   },
    "recomendacion": {
     "pick": "Spread visitante +0.5",
     "mercado": "Spread",
@@ -1693,7 +1708,10 @@
    "home": "Celta Vigo",
    "away": "Villarreal",
    "estado": "pre",
-   "marcador": null,
+   "marcador": {
+    "local": 0,
+    "visita": 0
+   },
    "recomendacion": {
     "pick": "BTTS No",
     "mercado": "BTTS",
@@ -1731,7 +1749,10 @@
    "home": "Real Sociedad",
    "away": "Sevilla",
    "estado": "pre",
-   "marcador": null,
+   "marcador": {
+    "local": 0,
+    "visita": 0
+   },
    "recomendacion": {
     "pick": "Más 2.5",
     "mercado": "Total",
@@ -1769,7 +1790,10 @@
    "home": "SC Freiburg",
    "away": "RB Leipzig",
    "estado": "pre",
-   "marcador": null,
+   "marcador": {
+    "local": 0,
+    "visita": 0
+   },
    "recomendacion": {
     "pick": "AH local +0.5",
     "mercado": "AH",
@@ -1814,7 +1838,10 @@
    "home": "TSG Hoffenheim",
    "away": "FC Augsburg",
    "estado": "pre",
-   "marcador": null,
+   "marcador": {
+    "local": 0,
+    "visita": 0
+   },
    "recomendacion": {
     "pick": "BTTS No",
     "mercado": "BTTS",
@@ -1852,13 +1879,16 @@
    "home": "Udinese",
    "away": "Fiorentina",
    "estado": "pre",
-   "marcador": null,
+   "marcador": {
+    "local": 0,
+    "visita": 0
+   },
    "recomendacion": {
     "pick": "Spread local +0.5",
     "mercado": "Spread",
-    "momio": 1.625,
+    "momio": 1.6451612903225805,
     "prob": 64.7,
-    "ev": 0.05167869246950829,
+    "ev": 0.0647268152048619,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
@@ -1866,9 +1896,9 @@
     "mejor_valor": {
      "pick": "Local",
      "mercado": "1X2",
-     "momio": 3.1,
+     "momio": 3.2,
      "prob": 36.7,
-     "ev": 0.13759264470999688,
+     "ev": 0.17428918163612583,
      "color": "amarillo"
     },
     "mejor_verde": null
@@ -1890,7 +1920,10 @@
    "home": "AS Roma",
    "away": "Monza",
    "estado": "pre",
-   "marcador": null,
+   "marcador": {
+    "local": 0,
+    "visita": 0
+   },
    "recomendacion": {
     "pick": "Más 3.5",
     "mercado": "Total",
@@ -2043,9 +2076,9 @@
    "liga": "MLS",
    "home": "Portland Timbers",
    "away": "FC Dallas",
-   "estado": "in",
+   "estado": "post",
    "marcador": {
-    "local": 1,
+    "local": 2,
     "visita": 2
    },
    "recomendacion": {
@@ -2068,8 +2101,8 @@
     },
     "mejor_verde": null
    },
-   "acierto": null,
-   "acierto_texto": "Pendiente",
+   "acierto": false,
+   "acierto_texto": "Falló",
    "vivo": {
     "tiene_datos": true,
     "motivo": null,
@@ -2092,7 +2125,7 @@
      "px": 9.6,
      "p2": 89.8
     },
-    "acierto": null
+    "acierto": false
    }
   },
   {
@@ -2102,7 +2135,10 @@
    "home": "Çorum FK",
    "away": "Kocaelispor",
    "estado": "pre",
-   "marcador": null,
+   "marcador": {
+    "local": 0,
+    "visita": 0
+   },
    "recomendacion": {
     "pick": "Spread visitante +0.5",
     "mercado": "Spread",
@@ -2140,7 +2176,10 @@
    "home": "Eyupspor",
    "away": "Istanbul Basaksehir",
    "estado": "pre",
-   "marcador": null,
+   "marcador": {
+    "local": 0,
+    "visita": 0
+   },
    "recomendacion": {
     "pick": "BTTS No",
     "mercado": "BTTS",
@@ -2184,7 +2223,10 @@
    "home": "Fenerbahce",
    "away": "Erzurum BB",
    "estado": "pre",
-   "marcador": null,
+   "marcador": {
+    "local": 0,
+    "visita": 0
+   },
    "recomendacion": {
     "pick": "AH visitante +1.5",
     "mercado": "AH",
@@ -2204,9 +2246,9 @@
     "mejor_valor": {
      "pick": "Visita",
      "mercado": "1X2",
-     "momio": 11.0,
+     "momio": 12.0,
      "prob": 22.4,
-     "ev": 1.4610391976835229,
+     "ev": 1.6847700338365703,
      "color": "rojo"
     },
     "mejor_verde": {
@@ -2235,7 +2277,10 @@
    "home": "ADO Den Haag",
    "away": "FC Utrecht",
    "estado": "pre",
-   "marcador": null,
+   "marcador": {
+    "local": 0,
+    "visita": 0
+   },
    "recomendacion": {
     "pick": "Spread local +0.5",
     "mercado": "Spread",
@@ -2273,7 +2318,10 @@
    "home": "Feyenoord Rotterdam",
    "away": "Ajax Amsterdam",
    "estado": "pre",
-   "marcador": null,
+   "marcador": {
+    "local": 0,
+    "visita": 0
+   },
    "recomendacion": {
     "pick": "Spread visitante +0.5",
     "mercado": "Spread",
@@ -2311,13 +2359,16 @@
    "home": "Fortuna Sittard",
    "away": "Heerenveen",
    "estado": "pre",
-   "marcador": null,
+   "marcador": {
+    "local": 0,
+    "visita": 0
+   },
    "recomendacion": {
-    "pick": "Spread local +0.5",
-    "mercado": "Spread",
-    "momio": 1.8333333333333335,
-    "prob": 61.8,
-    "ev": 0.1323479376789367,
+    "pick": "Menos 3.5",
+    "mercado": "Total",
+    "momio": 1.5882352941176472,
+    "prob": 75.6,
+    "ev": 0.20146222735449704,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
@@ -2349,7 +2400,10 @@
    "home": "PEC Zwolle",
    "away": "AZ Alkmaar",
    "estado": "pre",
-   "marcador": null,
+   "marcador": {
+    "local": 0,
+    "visita": 0
+   },
    "recomendacion": {
     "pick": "Spread local +1.5",
     "mercado": "Spread",
@@ -2393,7 +2447,10 @@
    "home": "NEC Nijmegen",
    "away": "FC Twente",
    "estado": "pre",
-   "marcador": null,
+   "marcador": {
+    "local": 0,
+    "visita": 0
+   },
    "recomendacion": {
     "pick": "Más 3.5",
     "mercado": "Total",
@@ -2431,13 +2488,16 @@
    "home": "AJ Auxerre",
    "away": "Marseille",
    "estado": "pre",
-   "marcador": null,
+   "marcador": {
+    "local": 0,
+    "visita": 0
+   },
    "recomendacion": {
     "pick": "Más 2.5",
     "mercado": "Total",
-    "momio": 1.6666666666666665,
+    "momio": 1.6451612903225805,
     "prob": 69.3,
-    "ev": 0.15527947205434312,
+    "ev": 0.14037264015686768,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
@@ -2469,13 +2529,16 @@
    "home": "Toulouse",
    "away": "Stade Rennais",
    "estado": "pre",
-   "marcador": null,
+   "marcador": {
+    "local": 0,
+    "visita": 0
+   },
    "recomendacion": {
     "pick": "Más 3.5",
     "mercado": "Total",
-    "momio": 2.3,
+    "momio": 2.35,
     "prob": 55.2,
-    "ev": 0.26957800342986005,
+    "ev": 0.2971775252435529,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
@@ -2483,9 +2546,9 @@
     "mejor_valor": {
      "pick": "Más 3.5",
      "mercado": "Total",
-     "momio": 2.3,
+     "momio": 2.35,
      "prob": 55.2,
-     "ev": 0.26957800342986005,
+     "ev": 0.2971775252435529,
      "color": "amarillo"
     },
     "mejor_verde": null
@@ -2507,7 +2570,10 @@
    "home": "Lyon",
    "away": "AS Monaco",
    "estado": "pre",
-   "marcador": null,
+   "marcador": {
+    "local": 0,
+    "visita": 0
+   },
    "recomendacion": {
     "pick": "BTTS No",
     "mercado": "BTTS",
@@ -4106,17 +4172,17 @@
  ],
  "resumen": {
   "pre_partido": {
-   "con_resultado": 58,
+   "con_resultado": 59,
    "aciertos": 28,
-   "fallos": 30,
-   "pct_acierto": 48.3,
+   "fallos": 31,
+   "pct_acierto": 47.5,
    "sin_datos": 0
   },
   "en_vivo": {
-   "con_resultado": 16,
+   "con_resultado": 17,
    "aciertos": 12,
-   "fallos": 4,
-   "pct_acierto": 75.0,
+   "fallos": 5,
+   "pct_acierto": 70.6,
    "sin_datos": 42
   }
  }
