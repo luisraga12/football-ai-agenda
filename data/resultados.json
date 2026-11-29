@@ -1,6 +1,6 @@
 {
  "fecha_calculo": "2026-11-29",
- "generado_en_mx": "2026-11-29T17:04:02-06:00",
+ "generado_en_mx": "2026-11-29T17:35:33-06:00",
  "nota": "Recomendación: el pick con más probabilidad entre los de EV ≥ +5% en todos los mercados; color por la base de Luis (regla v5): verde (prob ≥ 60% y momio ≥ 2.0), amarillo (EV ≥ 0 y prob ≥ 25% y momio < 8.0) o rojo (todo lo demás: EV < 0, prob < 25% o momio ≥ 8.0). Alternativa amarilla: mayor EV entre los picks amarillos, distinto de la recomendación y con EV ≥ +50%. La columna en vivo usa el último snapshot del log (data/live-log); sin snapshots es 'sin datos', nunca inventada. La predicción en vivo invierte el xG de las probabilidades publicadas (no las ajustadas por XI).",
  "partidos": [
   {
@@ -953,9 +953,9 @@
    "recomendacion": {
     "pick": "Spread visitante +0.5",
     "mercado": "Spread",
-    "momio": 2.25,
+    "momio": 2.2,
     "prob": 60.6,
-    "ev": 0.3630697008520902,
+    "ev": 0.3327792630553772,
     "color": "verde",
     "semaforo": "verde",
     "cumple_regla": true,
@@ -975,11 +975,11 @@
      "color": "amarillo"
     },
     "mejor_verde": {
-     "pick": "Spread visitante +0.5",
-     "mercado": "Spread",
-     "momio": 2.25,
+     "pick": "AH visitante +0.5",
+     "mercado": "AH",
+     "momio": 2.205,
      "prob": 60.6,
-     "ev": 0.3630697008520902,
+     "ev": 0.33580830683504836,
      "color": "verde"
     }
    },
@@ -1017,9 +1017,9 @@
     "mejor_valor": {
      "pick": "AH visitante +0.5",
      "mercado": "AH",
-     "momio": 2.027,
+     "momio": 1.959,
      "prob": 56.5,
-     "ev": 0.14445473182161694,
+     "ev": 0.10606157850939679,
      "color": "amarillo"
     },
     "mejor_verde": null
@@ -2814,19 +2814,13 @@
    "recomendacion": {
     "pick": "Spread visitante +1.5",
     "mercado": "Spread",
-    "momio": 1.7142857142857144,
+    "momio": 1.625,
     "prob": 66.1,
-    "ev": 0.1338337138903205,
+    "ev": 0.07477987462519953,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
-    "alternativa_amarilla": {
-     "pick": "Empate",
-     "mercado": "1X2",
-     "momio": 4.8,
-     "prob": 32.1,
-     "ev": 0.5418047883473156
-    },
+    "alternativa_amarilla": null,
     "mejor_valor": {
      "pick": "Visita",
      "mercado": "1X2",
@@ -2916,11 +2910,11 @@
     "cumple_regla": true,
     "alternativa_amarilla": null,
     "mejor_valor": {
-     "pick": "AH visitante +0.5",
-     "mercado": "AH",
-     "momio": 1.873,
-     "prob": 62.8,
-     "ev": 0.1755085815104489,
+     "pick": "Visita",
+     "mercado": "1X2",
+     "momio": 3.35,
+     "prob": 34.9,
+     "ev": 0.1702041789387383,
      "color": "amarillo"
     },
     "mejor_verde": null
@@ -2941,7 +2935,7 @@
    "liga": "Brazilian Serie A",
    "home": "Mirassol",
    "away": "Athletico-PR",
-   "estado": "in",
+   "estado": "post",
    "marcador": {
     "local": 3,
     "visita": 0
@@ -2966,8 +2960,8 @@
     },
     "mejor_verde": null
    },
-   "acierto": null,
-   "acierto_texto": "Pendiente",
+   "acierto": false,
+   "acierto_texto": "Falló",
    "vivo": {
     "tiene_datos": false,
     "motivo": "sin snapshots en data/live-log",
@@ -2985,14 +2979,14 @@
    "estado": "in",
    "marcador": {
     "local": 0,
-    "visita": 0
+    "visita": 1
    },
    "recomendacion": {
     "pick": "BTTS No",
     "mercado": "BTTS",
-    "momio": 2.211,
+    "momio": 2.187,
     "prob": 49.5,
-    "ev": 0.09427796414724066,
+    "ev": 0.0823997772908256,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
@@ -3000,9 +2994,9 @@
     "mejor_valor": {
      "pick": "BTTS No",
      "mercado": "BTTS",
-     "momio": 2.211,
+     "momio": 2.187,
      "prob": 49.5,
-     "ev": 0.09427796414724066,
+     "ev": 0.0823997772908256,
      "color": "amarillo"
     },
     "mejor_verde": null
@@ -4623,10 +4617,10 @@
  ],
  "resumen": {
   "pre_partido": {
-   "con_resultado": 82,
+   "con_resultado": 83,
    "aciertos": 43,
-   "fallos": 39,
-   "pct_acierto": 52.4,
+   "fallos": 40,
+   "pct_acierto": 51.8,
    "sin_datos": 0
   },
   "en_vivo": {
@@ -4634,7 +4628,7 @@
    "aciertos": 16,
    "fallos": 7,
    "pct_acierto": 69.6,
-   "sin_datos": 59
+   "sin_datos": 60
   }
  }
 }

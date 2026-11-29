@@ -24,8 +24,8 @@
 | 11/29 nov | Como vs Juventus | 1.87 / 3.35 / 4.10 | -21.4% / +8.9% / +4.2% | 2.5 (1.91 / 1.87) | -13.6% / +2.4% | -0.5 (1.83 / 1.87) | -22.9% / +8.3% | 46.2% | Empate | +8.9% | 🟡 Amarillo |
 | 11/28 nov | Atlas vs Toluca | 2.85 / 3.95 / 2.20 | -8.6% / -2.7% / -4.7% | 3.5 (2.15 / 1.65) | +60.4% / -58.2% | +0.5 (1.65 / 2.10) | -6.7% / -9.1% | 62.9% | Más 3.5 | +60.4% | 🟢 Verde |
 | 11/28 nov | América vs Monterrey | 1.95 / 3.35 / 4.00 | -21.1% / +0.4% / +18.4% | 2.5 (1.74 / 2.00) | -8.2% / -5.4% | -0.5 (1.87 / 1.80) | -24.4% / +7.2% | 53.1% | Visita | +18.4% | 🟡 Amarillo |
-| 11/29 nov | Guadalajara vs Pachuca | 1.62 / 4.00 / 5.25 | -35.9% / +20.9% / +59.4% | 2.5 (1.77 / 1.95) | -8.4% / -5.9% | -0.5 (1.57 / 2.25) | -38.1% / +36.3% | 52.3% | Visita | +59.4% | 🟡 Amarillo |
-| 11/29 nov | Cruz Azul vs León | 1.83 / 3.85 / 3.90 | -20.2% / +9.7% / +9.1% | 2.5 (1.69 / 2.10) | -0.8% / -13.3% | -0.5 (1.80 / 1.91) | -21.6% / +7.8% | 57.6% | AH visitante +0.5 | +14.4% | 🟡 Amarillo |
+| 11/29 nov | Guadalajara vs Pachuca | 1.62 / 4.00 / 5.25 | -35.9% / +20.9% / +59.4% | 2.5 (1.77 / 1.95) | -8.4% / -5.9% | -0.5 (1.59 / 2.20) | -37.4% / +33.3% | 52.3% | Visita | +59.4% | 🟡 Amarillo |
+| 11/29 nov | Cruz Azul vs León | 1.83 / 3.85 / 3.90 | -20.2% / +9.7% / +9.1% | 2.5 (1.69 / 2.10) | -0.8% / -13.3% | -0.5 (1.80 / 1.91) | -21.6% / +7.8% | 57.6% | AH visitante +0.5 | +10.6% | 🟡 Amarillo |
 | 11/28 nov | Leeds United vs Coventry City | 1.47 / 4.60 / 6.50 | -20.9% / +19.3% / +30.7% | 2.5 (1.65 / 2.25) | -4.7% / -5.4% | -1.5 (2.20 / 1.61) | -5.1% / -8.7% | 51.4% | Visita | +30.7% | 🔴 Rojo |
 | 11/28 nov | Ipswich Town vs Aston Villa | 3.35 / 3.70 / 2.10 | +31.2% / +5.9% / -32.3% | 2.5 (1.61 / 2.35) | -6.3% / -2.1% | +0.5 (1.71 / 2.00) | +16.2% / -35.6% | 57.4% | Local | +31.2% | 🟡 Amarillo |
 | 11/28 nov | Real Betis vs Rayo Vallecano | 1.62 / 4.20 / 5.25 | -29.2% / +24.5% / +40.7% | 2.5 (1.59 / 2.35) | -15.5% / +9.9% | -0.5 (1.57 / 2.25) | -31.6% / +27.0% | 53.2% | Visita | +40.7% | 🟡 Amarillo |
@@ -60,12 +60,12 @@
 | 11/29 nov | AJ Auxerre vs Marseille | 3.70 / 3.80 / 1.95 | +26.1% / -3.9% / -20.7% | 2.5 (1.67 / 2.20) | +15.5% / -32.5% | +0.5 (1.83 / 1.87) | +8.9% / -24.0% | 64.9% | Local | +26.1% | 🟡 Amarillo |
 | 11/29 nov | Toulouse vs Stade Rennais | 2.20 / 3.75 / 3.10 | +19.6% / -6.0% / -36.2% | 3.5 (2.30 / 1.61) | +27.0% / -28.0% | -0.5 (2.10 / 1.65) | +14.2% / -24.9% | 57.3% | Más 3.5 | +27.0% | 🟡 Amarillo |
 | 11/29 nov | Lyon vs AS Monaco | 2.30 / 3.40 / 3.15 | +7.1% / +5.3% / -29.3% | 2.5 (1.87 / 1.91) | -12.9% / +2.0% | -0.5 (2.20 / 1.61) | +2.4% / -14.2% | 46.0% | Local | +7.1% | 🟡 Amarillo |
-| 11/29 nov | Boca Juniors vs Gimnasia La Plata | 1.36 / 4.80 / 8.50 | -34.6% / +54.2% / +69.5% | 2.5 (1.77 / 1.95) | -23.7% / +11.0% | -1.5 (2.00 / 1.71) | -32.3% / +13.4% | 41.2% | Visita | +69.5% | 🔴 Rojo |
+| 11/29 nov | Boca Juniors vs Gimnasia La Plata | 1.39 / 4.60 / 8.50 | -33.3% / +47.8% / +69.5% | 2.5 (1.87 / 1.87) | -19.4% / +6.3% | -1.5 (2.15 / 1.62) | -27.2% / +7.5% | 41.2% | Visita | +69.5% | 🔴 Rojo |
 | 11/29 nov | Corinthians vs Grêmio | 1.62 / 3.75 / 5.75 | -33.0% / +20.1% / +53.9% | 2.5 (1.95 / 1.80) | -9.2% / -3.7% | -0.5 (1.56 / 2.25) | -35.9% / +32.3% | 47.6% | Visita | +53.9% | 🟡 Amarillo |
-| 11/29 nov | Internacional vs Red Bull Bragantino | 2.05 / 3.60 / 3.35 | -23.7% / +0.2% / +17.0% | 2.5 (1.71 / 2.05) | +4.6% / -20.1% | -0.5 (2.00 / 1.74) | -25.5% / +9.3% | 59.1% | AH visitante +0.5 | +17.6% | 🟡 Amarillo |
+| 11/29 nov | Internacional vs Red Bull Bragantino | 2.05 / 3.60 / 3.35 | -23.7% / +0.2% / +17.0% | 2.5 (1.71 / 2.05) | +4.6% / -20.1% | -0.5 (2.00 / 1.74) | -25.5% / +9.3% | 59.1% | Visita | +17.0% | 🟡 Amarillo |
 | 11/29 nov | Mirassol vs Athletico-PR | 2.00 / 3.40 / 3.85 | -20.7% / +3.8% / +14.9% | 2.5 (2.00 / 1.74) | +1.6% / -14.3% | -0.5 (1.91 / 1.80) | -24.3% / +8.6% | 51.5% | Visita | +14.9% | 🟡 Amarillo |
 | 11/29 nov | Atlético-MG vs Vasco da Gama | 2.35 / 3.40 / 2.95 | -19.9% / -0.3% / +8.0% | 2.5 (1.87 / 1.87) | -3.4% / -9.6% | -0.5 (2.25 / 1.57) | -23.3% / +3.6% | 50.5% | Visita | +8.0% | 🟡 Amarillo |
-| 11/29 nov | Independiente Medellín vs Once Caldas | 2.20 / 3.05 / 3.35 | +10.4% / -9.3% / -32.7% | 2.5 (2.15 / 1.65) | +0.2% / -12.1% | -0.5 (2.15 / 1.62) | +7.9% / -19.1% | 43.6% | Local | +10.4% | 🟡 Amarillo |
+| 11/29 nov | Independiente Medellín vs Once Caldas | 2.20 / 3.10 / 3.25 | +10.4% / -7.9% / -34.7% | 2.5 (2.20 / 1.65) | +2.5% / -12.1% | -0.5 (2.15 / 1.62) | +7.9% / -19.1% | 43.6% | Local | +10.4% | 🟡 Amarillo |
 
 **Resumen:** 2 verdes, 48 amarillos, 10 rojos, 0 pendientes, 0 terminados sin momio.
 Único(s) sin valor: Werder Bremen–Borussia Mönchengladbach (mejor EV -0.1%, Más 3.5), Hamburg SV–Bayern Munich (mejor EV +150.9%, Local), Internazionale–Genoa (mejor EV +264.4%, Visita), Real Madrid–Alavés (mejor EV +198.6%, Visita), Deportivo–Barcelona (mejor EV +228.3%, Local), Leeds United–Coventry City (mejor EV +30.7%, Visita), Mainz–1. FC Union Berlin (mejor EV +32.0%, Visita), Frosinone–Parma (mejor EV +31.1%, Visita), Fenerbahce–Erzurum BB (mejor EV +168.5%, Visita), Boca Juniors–Gimnasia La Plata (mejor EV +69.5%, Visita).
