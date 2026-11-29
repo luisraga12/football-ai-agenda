@@ -1268,6 +1268,11 @@ function __initPagina(){
         var od2 = vOddsDe(article, mercado);
         if (od2 && od2.odds > 1) prob = (ev / 100 + 1) / od2.odds * 100;
       }
+      /* 29 nov 2026 (Portland, "?%"): el botón del parlay solo existe en picks verdes; sin botón y sin momio localizable, la prob del pick es la del dato (data-mejor-prob en la tarjeta), nunca inventada. */
+      if (isNaN(prob)){
+        var mpT = parseFloat(article.getAttribute("data-mejor-prob"));
+        if (!isNaN(mpT)) prob = mpT;
+      }
       return "El modelo le da un " + (isNaN(prob) ? "?" : vDec(prob)) + "% al " + mercado + " y el momio paga: " + vCalif(ev) + " (" + evT + ").";
     }
     // 2b. Mercados no 1X2 (Spread y otros): la probabilidad es la del propio
@@ -1281,6 +1286,11 @@ function __initPagina(){
       if (isNaN(probS)){
         var odS = vOddsDe(article, mercado);
         if (odS && odS.odds > 1) probS = (ev / 100 + 1) / odS.odds * 100;
+      }
+      /* 29 nov 2026 (Portland, "?%"): mismo fallback que en totales; sin botón, la prob es la del dato. */
+      if (isNaN(probS)){
+        var mpS = parseFloat(article.getAttribute("data-mejor-prob"));
+        if (!isNaN(mpS)) probS = mpS;
       }
       if (isNaN(probS)){
         return "El modelo ve valor en " + mercado + " (" + evT + "), sin probabilidad publicada para ese mercado.";
@@ -2317,7 +2327,7 @@ var RADIO = {}; /* Integración Semana 7: la Radiografía llega por fetch
       .replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
   }
   function pintarMarcadores(){
-    /* Novena ronda P1-9: el nombre en pantalla ("Hapoel Be'er Sheva") se vuelve al dato ("Hapoel Be'er") para buscar el partido en vivo.json. */ function nombreDato(n){ var mapa = {"Hapoel Be'er Sheva": "Hapoel Be'er"}; return mapa[n] || n; } /* Novena ronda P0-1: cuando un partido termina (o entra en descuento) con la página abierta, la tarjeta deja de mostrar picks pre-partido: se ocultan semáforo y derivados, y el bloque de momios/parlay/BSD se sustituye por la línea de terminado/descuento. Idempotente (data-sin-picks). */ function limpiarTarjeta(card, p, estado){ if (!card || card.getAttribute("data-sin-picks")) return; card.setAttribute("data-sin-picks", "1"); card.querySelectorAll(".match-link .chip.ev, .match-link .chip.ev-mid, .match-link .chip.ev-bad, .match-link .derived").forEach(function(el){ el.style.display = "none"; }); var odds = card.querySelector(".odds"); if (odds){ var nb = card.querySelectorAll(".team b"); var home = nb.length >= 2 ? nb[0].textContent : ""; var away = nb.length >= 2 ? nb[1].textContent : ""; var sc = (typeof p.marcador_local === "number" && typeof p.marcador_visita === "number") ? (p.marcador_local + " – " + p.marcador_visita) : "–"; var titulo = (estado === "post") ? ("Final: " + home + " " + sc + " " + away) : ("En vivo · " + (p.minuto || "descuento") + ": " + home + " " + sc + " " + away); var nota = (estado === "post") ? "Partido terminado sin momios: no hay EV ni pick." : "En vivo en el descuento: sin picks pre-partido."; odds.innerHTML = '<div class="derived-h"><span>Momios y valor esperado</span></div><p><b>' + titulo + '</b></p><p class="detail-note">' + nota + '</p>'; } if (estado === "post" && typeof p.marcador_local === "number" && typeof p.marcador_visita === "number"){ var sc2 = "Final: " + p.marcador_local + " – " + p.marcador_visita; card.querySelectorAll(".match-foot .chip").forEach(function(ch){ if (ch.textContent.indexOf("Momios ") === 0) ch.textContent = sc2; }); } } function aplicar(datos){
+    /* Novena ronda P1-9: el nombre en pantalla ("Hapoel Be'er Sheva") se vuelve al dato ("Hapoel Be'er") para buscar el partido en vivo.json. */ function nombreDato(n){ var mapa = {"Hapoel Be'er Sheva": "Hapoel Be'er"}; return mapa[n] || n; } /* Novena ronda P0-1: cuando un partido termina (o entra en descuento) con la página abierta, la tarjeta deja de mostrar picks pre-partido: se ocultan semáforo y derivados, y el bloque de momios/parlay/BSD se sustituye por la línea de terminado/descuento. Idempotente (data-sin-picks). */ function limpiarTarjeta(card, p, estado){ if (!card || card.getAttribute("data-sin-picks")) return; card.setAttribute("data-sin-picks", "1"); card.querySelectorAll(".match-link .chip.ev, .match-link .chip.ev-mid, .match-link .chip.ev-bad, .match-link .derived").forEach(function(el){ el.style.display = "none"; }); var odds = card.querySelector(".odds"); if (odds){ var nb = card.querySelectorAll(".team b"); var home = nb.length >= 2 ? nb[0].textContent : ""; var away = nb.length >= 2 ? nb[1].textContent : ""; var sc = (typeof p.marcador_local === "number" && typeof p.marcador_visita === "number") ? (p.marcador_local + " – " + p.marcador_visita) : "–"; var titulo = (estado === "post") ? ("Final: " + home + " " + sc + " " + away) : ("En vivo · " + (p.minuto || "descuento") + ": " + home + " " + sc + " " + away); var nota = (estado === "post") ? "Partido terminado sin momios: no hay EV ni pick." : "En vivo en el descuento: sin picks pre-partido."; odds.innerHTML = '<div class="derived-h"><span>Momios y valor esperado</span></div><p><b>' + titulo + '</b></p><p class="detail-note">' + nota + '</p>'; } if (estado === "post" && typeof p.marcador_local === "number" && typeof p.marcador_visita === "number"){ var sc2 = "Final: " + p.marcador_local + " – " + p.marcador_visita; card.querySelectorAll(".match-foot .chip").forEach(function(ch){ if (ch.textContent.indexOf("Momios ") === 0) ch.textContent = sc2; }); } /* 29 nov 2026 (defecto 5): al marcar la tarjeta como terminada (o en descuento, 90'+) también se oculta el botón "Sumar al parlay": el vivo de ESPN puede marcarla después de que cardHTML la pintó como próxima con el dato viejo. */ var addBtn = card.querySelector(".odds-add"); if (addBtn) addBtn.style.display = "none"; } function aplicar(datos){
       var porPartido = {};
       (datos || []).forEach(function(p){
         porPartido[normTxt(p.home) + "|" + normTxt(p.away)] = p;
@@ -2367,7 +2377,9 @@ var RADIO = {}; /* Integración Semana 7: la Radiografía llega por fetch
       if (cambio && typeof applyFilters === "function") applyFilters();
     }
     function desdeCache(){
-      return fetch("data/vivo.json").then(function(r){
+      /* 29 nov 2026 (defectos 5 y 7): el vivo se pide fresco en cada
+         refresco; con caché, el refresco de 60 s relee el mismo archivo. */
+      return fetch("data/vivo.json?v=" + Date.now(), {cache: "no-store"}).then(function(r){
         if (!r.ok) throw 0;
         return r.json();
       }).then(function(j){
@@ -2516,14 +2528,29 @@ var RADIO = {}; /* Integración Semana 7: la Radiografía llega por fetch
     return String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;")
       .replace(/>/g, "&gt;").replace(/"/g, "&quot;");
   }
+  /* 29 nov 2026 (defectos 1-4 y 7, primera carga): los JSON de data/ se
+     piden siempre frescos (sin caché) y con un reintento. Sin esto, el
+     navegador/CDN sirve copias viejas (resultados.json de otra hora,
+     fuerza_xi.json ausente) y la primera carga muestra valores de otra
+     generación (Marcador 22/52 en vez de 25/54, Forest sin ajuste XI).
+     El reintento cubre el timeout de 10 s en la primera carga en frío. */
   function fetchJSON(url){
     if (typeof fetch !== "function") return Promise.resolve(null);
-    var timeout = new Promise(function(resolve){ setTimeout(function(){ resolve(null); }, 10000); });
-    var req = fetch(url).then(function(r){
-      if (!r || !r.ok) return null;
-      return r.json().then(function(j){ return j; }, function(){ return null; });
-    }, function(){ return null; });
-    return Promise.race([req, timeout]);
+    var sep = (String(url).indexOf("?") === -1) ? "?" : "&";
+    var fresh = String(url) + sep + "v=" + Date.now();
+    function intento(u){
+      var timeout = new Promise(function(resolve){ setTimeout(function(){ resolve(null); }, 10000); });
+      var req = fetch(u, {cache: "no-store"}).then(function(r){
+        if (!r || !r.ok) return null;
+        return r.json().then(function(j){ return j; }, function(){ return null; });
+      }, function(){ return null; });
+      return Promise.race([req, timeout]);
+    }
+    return intento(fresh).then(function(j){
+      if (j !== null) return j;
+      /* Un reintento con otro cache-buster antes de rendirse. */
+      return intento(String(url) + sep + "v=" + Date.now() + "r1");
+    });
   }
   function fmt1(x){ return (Math.round(x * 10) / 10).toFixed(1); }
   function fmtEvPct(evPct){
@@ -2817,7 +2844,7 @@ var sem = semaforoDe(m);
     var cr = crestFor(key, home, away);
     var hora = (m.hora || "").slice(0, 5); var enVivo = (m.estado_partido === "in"); var evNum = (sem && typeof sem.ev === "number") ? sem.ev : null; var badgeTxt = terminado ? "Final" : (enVivo ? "En vivo" : (evNum === null ? "Sin valor aún" : (evNum >= 5 ? "Valor alto" : (evNum > 0 ? "Valor medio" : "Sin valor")))); var badgeCls = terminado ? "fifa-badge final" : (enVivo ? "fifa-badge live" : (evNum === null ? "fifa-badge none" : (evNum >= 5 ? "fifa-badge alto" : (evNum > 0 ? "fifa-badge medio" : "fifa-badge none")))); var ratingNum = terminado ? "—" : (evNum === null ? "—" : ((evNum >= 0 ? "+" : "") + Math.round(evNum))); var ratingPick = terminado ? "Final" : (sem ? m.mejor_pick : "Sin EV"); var ratingCls = terminado ? "ev-none" : (sem ? sem.cls : "ev-none");
     var h = "";
-    h += '<article class="match" data-day="' + di.code + '" data-league="' + li.code + '" data-status="' + (terminado ? "finished" : (m.estado_partido === "in" ? "live" : "upcoming")) + '" data-value="' + (sem ? sem.value : "0") + '">';
+    h += '<article class="match" data-day="' + di.code + '" data-league="' + li.code + '" data-status="' + (terminado ? "finished" : (m.estado_partido === "in" ? "live" : "upcoming")) + '" data-value="' + (sem ? sem.value : "0") + '" data-mejor-prob="' + (typeof m.mejor_prob === "number" && isFinite(m.mejor_prob) ? m.mejor_prob : "") + '">';
     h += '<a class="match-link" href="partido.html?partido=' + key + '">';
     h += '<div class="match-top"><span class="m-league">' + esc(li.display) + '</span><span class="m-time num">' + esc(di.corto) + ' ' + di.dia + ' · ' + esc(hora) + '</span><span class="' + badgeCls + '">' + badgeTxt + '</span></div>';
     h += '<div class="fifa-hero"><div class="fifa-rating ' + ratingCls + '"><b class="fifa-num">' + ratingNum + '</b><span class="fifa-ev">EV %</span><span class="fifa-pick">' + esc(ratingPick) + '</span></div><div class="teams">';
@@ -2838,7 +2865,7 @@ var sem = semaforoDe(m);
     if (_fxA === null && _xp && _xp.ax && _xp.ax.z && typeof _xp.ax.z.v === 'number'){ _fxA = _xp.ax.z.v; }
     if (typeof _fxH === 'number' && typeof _fxA === 'number'){ h += '<span class="chip">Fuerza XI: ' + esc(cr.h) + ' ' + fmt1(_fxH) + ' · ' + esc(cr.a) + ' ' + fmt1(_fxA) + '</span>'; }
     h += '</div>';
-    var btts = m.mercados && m.mercados.btts ? m.mercados.btts : null; h += '<div class="fifa-probs">' + (p12 ? '<div class="fifa-prob"><b class="num">' + fmt1(p12.p1) + '%</b><span>Local</span><span class="fifa-bar"><i style="width:' + Math.max(0, Math.min(100, Math.round(p12.p1))) + '%"></i></span></div><div class="fifa-prob"><b class="num">' + fmt1(p12.px) + '%</b><span>Empate</span><span class="fifa-bar"><i style="width:' + Math.max(0, Math.min(100, Math.round(p12.px))) + '%"></i></span></div><div class="fifa-prob"><b class="num">' + fmt1(p12.p2) + '%</b><span>Visita</span><span class="fifa-bar"><i style="width:' + Math.max(0, Math.min(100, Math.round(p12.p2))) + '%"></i></span></div>' : '<div class="fifa-prob"><b class="num">—</b><span>Local</span><span class="fifa-bar"><i style="width:0%"></i></span></div><div class="fifa-prob"><b class="num">—</b><span>Empate</span><span class="fifa-bar"><i style="width:0%"></i></span></div><div class="fifa-prob"><b class="num">—</b><span>Visita</span><span class="fifa-bar"><i style="width:0%"></i></span></div>') + '</div>'; h += '<div class="fifa-markets"><div class="fifa-mkt"><span class="fifa-mkt-t">BTTS</span><b class="num">' + (btts && typeof btts.p_btts === "number" ? fmt1(btts.p_btts) + '%' : '—') + '</b><span class="fifa-mkt-s">' + (tot && typeof tot.p_over === "number" && typeof tot.linea === "number" ? fmtLinea(tot.linea) + ' goles: ' + fmt1(tot.p_over) + '%' : (tot && typeof tot.linea === "number" ? fmtLinea(tot.linea) + ' goles: pendiente' : (sinTotal ? 'Sin total' : 'Total: pendiente'))) + '</span></div><div class="fifa-mkt"><span class="fifa-mkt-t">' + (terminado ? 'Sin pick' : (sem ? esc(m.mejor_pick) : 'Sin pick')) + '</span><b class="num">' + (terminado ? '—' : (sem ? fmtEvPct(sem.ev) : 'Sin EV')) + '</b><span class="fifa-mkt-s">' + (terminado ? 'Partido terminado' : (sem ? ('Semáforo ' + sem.color) : 'Momios pendientes')) + '</span></div></div>'; /*
+    var btts = m.mercados && m.mercados.btts ? m.mercados.btts : null; h += '<div class="fifa-probs">' + (p12 ? '<div class="fifa-prob"><b class="num">' + fmt1(p12.p1) + '%</b><span>Local</span><span class="fifa-bar"><i style="width:' + Math.max(0, Math.min(100, Math.round(p12.p1))) + '%"></i></span></div><div class="fifa-prob"><b class="num">' + fmt1(p12.px) + '%</b><span>Empate</span><span class="fifa-bar"><i style="width:' + Math.max(0, Math.min(100, Math.round(p12.px))) + '%"></i></span></div><div class="fifa-prob"><b class="num">' + fmt1(p12.p2) + '%</b><span>Visita</span><span class="fifa-bar"><i style="width:' + Math.max(0, Math.min(100, Math.round(p12.p2))) + '%"></i></span></div>' : '<div class="fifa-prob"><b class="num">—</b><span>Local</span><span class="fifa-bar"><i style="width:0%"></i></span></div><div class="fifa-prob"><b class="num">—</b><span>Empate</span><span class="fifa-bar"><i style="width:0%"></i></span></div><div class="fifa-prob"><b class="num">—</b><span>Visita</span><span class="fifa-bar"><i style="width:0%"></i></span></div>') + '</div>'; h += '<div class="fifa-markets"><div class="fifa-mkt"><span class="fifa-mkt-t">BTTS</span><b class="num">' + (btts && typeof btts.p_btts === "number" ? fmt1(btts.p_btts) + '%' : '—') + '</b><span class="fifa-mkt-s">' + (tot && typeof tot.p_over === "number" && typeof tot.linea === "number" ? fmtLinea(tot.linea) + ' goles: ' + fmt1(tot.p_over) + '%' : (tot && typeof tot.linea === "number" ? fmtLinea(tot.linea) + ' goles: pendiente' : 'Sin total')) /* 29 nov 2026 (defecto 3): sin mercado total usable, la etiqueta es "Sin total"; "Total: pendiente" mentía (el mercado no existe, p. ej. Hamburg con Bet365). */ + '</span></div><div class="fifa-mkt"><span class="fifa-mkt-t">' + (terminado ? 'Sin pick' : (sem ? esc(m.mejor_pick) : 'Sin pick')) + '</span><b class="num">' + (terminado ? '—' : (sem ? fmtEvPct(sem.ev) : 'Sin EV')) + '</b><span class="fifa-mkt-s">' + (terminado ? 'Partido terminado' : (sem ? ('Semáforo ' + sem.color) : 'Momios pendientes')) + '</span></div></div>'; /*
     if (p12) h += '<span class="chip">1X2: ' + fmt1(p12.p1) + '% · ' + fmt1(p12.px) + '% · ' + fmt1(p12.p2) + '%</span>';
     else h += '<span class="chip pending">1X2: pendiente</span>';
     if (tot && typeof tot.p_over === "number" && typeof tot.linea === "number"){
@@ -3403,8 +3430,11 @@ anchor.insertAdjacentHTML("beforebegin", html);
       var fechaEl = sec.querySelector("p.historial-fecha");
       if (fechaEl && RES_DOC.fecha_calculo) fechaEl.textContent = "Revisión del lunes, fecha de cálculo " + RES_DOC.fecha_calculo + " (México).";
     }
-    renderParlayMarcadorPortada();
-    renderHistorialSemana2();
+    /* 29 nov 2026 (defecto 2): las secciones no pueden impedir que se
+       dispare "partidos-listos" (ahí vive el filtro de día por defecto).
+       Si alguna tira una excepción, el filtro se queda en "Todos". */
+    try { renderParlayMarcadorPortada(); } catch (e) { /* secciones en "Cargando…", se reintentan en la próxima carga */ }
+    try { renderHistorialSemana2(); } catch (e) { /* tabla horneada sin actualizar */ }
     document.dispatchEvent(new Event("partidos-listos"));
     });
   }

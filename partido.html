@@ -1399,14 +1399,28 @@ function esc(s){
     return String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;")
       .replace(/>/g, "&gt;").replace(/"/g, "&quot;");
   }
+/* 29 nov 2026 (defectos 1-4 y 7, primera carga): los JSON de data/ se
+     piden siempre frescos (sin caché) y con un reintento. Sin esto, el
+     navegador/CDN sirve copias viejas y la primera carga muestra valores
+     de otra generación. El reintento cubre el timeout de 10 s en la
+     primera carga en frío. */
 function fetchJSON(url){
     if (typeof fetch !== "function") return Promise.resolve(null);
-    var timeout = new Promise(function(resolve){ setTimeout(function(){ resolve(null); }, 10000); });
-    var req = fetch(url).then(function(r){
-      if (!r || !r.ok) return null;
-      return r.json().then(function(j){ return j; }, function(){ return null; });
-    }, function(){ return null; });
-    return Promise.race([req, timeout]);
+    var sep = (String(url).indexOf("?") === -1) ? "?" : "&";
+    var fresh = String(url) + sep + "v=" + Date.now();
+    function intento(u){
+      var timeout = new Promise(function(resolve){ setTimeout(function(){ resolve(null); }, 10000); });
+      var req = fetch(u, {cache: "no-store"}).then(function(r){
+        if (!r || !r.ok) return null;
+        return r.json().then(function(j){ return j; }, function(){ return null; });
+      }, function(){ return null; });
+      return Promise.race([req, timeout]);
+    }
+    return intento(fresh).then(function(j){
+      if (j !== null) return j;
+      /* Un reintento con otro cache-buster antes de rendirse. */
+      return intento(String(url) + sep + "v=" + Date.now() + "r1");
+    });
   }
 function fmt1(x){ return (Math.round(x * 10) / 10).toFixed(1); }
 function fmtEvPct(evPct){
@@ -2436,6 +2450,11 @@ function buildRADIOMap(rawData, tenData, partidos){
     if (terminal && terminal.tipo === "post"){
       LIVE_M.estado_partido = "post";
       if (typeof terminal.hs === "number" && typeof terminal.as === "number") LIVE_M.marcador = {local: terminal.hs, visita: terminal.as};
+      /* 29 nov 2026 (defecto 6): al terminar según ESPN en vivo, la sección de estadísticas también pasa a la versión terminada (estadisticas.json o respaldo vivo.json): si no, el encabezado dice "Final 1-0" y el bloque sigue diciendo "Estadísticas en vivo · minuto 50'" con el vivo.json viejo. */
+      try {
+        var cajaStats = document.getElementById("statsVivo");
+        if (cajaStats && typeof statsBlock === "function" && typeof EST_DOCS !== "undefined") cajaStats.outerHTML = statsBlock(EST_DOCS, slug, LIVE_M.home, LIVE_M.away);
+      } catch (e) { /* la sección queda como estaba hasta el próximo refresco */ }
     } else if (estado && estado.estadoPartido === "in"){
       LIVE_M.estado_partido = "in";
       if (typeof estado.min === "number") LIVE_ESTADO.min = estado.min;
@@ -2584,7 +2603,8 @@ function renderDetalle(m, estDocs){
         var caja = document.getElementById("statsVivo");
         if (!caja){ clearInterval(tVivo); return; }
         var v = vivoStatsDe(slug);
-        if (v && v.estado === "post"){
+        /* 29 nov 2026 (defecto 6): el partido también puede haber terminado según ESPN en vivo (LIVE_M) aunque vivo.json siga diciendo "in": en ese caso la sección pasa a terminada y el intervalo se detiene; si no, el bloque vuelve a pintarse "en vivo" con el minuto viejo. */
+        if ((v && v.estado === "post") || (typeof LIVE_M !== "undefined" && LIVE_M && LIVE_M.estado_partido === "post")){
           clearInterval(tVivo);
           caja.outerHTML = statsBlock(EST_DOCS, slug, m.home, m.away);
           return;
