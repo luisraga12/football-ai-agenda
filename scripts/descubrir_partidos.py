@@ -122,6 +122,9 @@ ALCANCE = {
     'usa.1': 'MLS',
     'tur.1': 'Turkish Super Lig',
     'ned.1': 'Eredivisie',
+    # Ligue 1 (Luis, 29 nov 2026): fra.1, BSD id 6. Sin esta linea el
+    # descubrimiento no la consulta aunque este en cfg['ligas'].
+    'fra.1': 'Ligue 1',
 }
 # Slugs probados para la Conference League (ninguno responde en ESPN
 # a 22 nov 2026; se reintentan por si ESPN la publica despues).
