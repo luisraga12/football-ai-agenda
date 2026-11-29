@@ -1,6 +1,6 @@
 {
  "fecha_calculo": "2026-11-29",
- "generado_en_mx": "2026-11-29T17:35:33-06:00",
+ "generado_en_mx": "2026-11-29T17:58:28-06:00",
  "nota": "Recomendación: el pick con más probabilidad entre los de EV ≥ +5% en todos los mercados; color por la base de Luis (regla v5): verde (prob ≥ 60% y momio ≥ 2.0), amarillo (EV ≥ 0 y prob ≥ 25% y momio < 8.0) o rojo (todo lo demás: EV < 0, prob < 25% o momio ≥ 8.0). Alternativa amarilla: mayor EV entre los picks amarillos, distinto de la recomendación y con EV ≥ +50%. La columna en vivo usa el último snapshot del log (data/live-log); sin snapshots es 'sin datos', nunca inventada. La predicción en vivo invierte el xG de las probabilidades publicadas (no las ajustadas por XI).",
  "partidos": [
   {
@@ -2809,8 +2809,11 @@
    "liga": "Argentine Liga Profesional de Fútbol",
    "home": "Boca Juniors",
    "away": "Gimnasia La Plata",
-   "estado": "pre",
-   "marcador": null,
+   "estado": "in",
+   "marcador": {
+    "local": 0,
+    "visita": 0
+   },
    "recomendacion": {
     "pick": "Spread visitante +1.5",
     "mercado": "Spread",
@@ -2847,7 +2850,7 @@
    "liga": "Brazilian Serie A",
    "home": "Corinthians",
    "away": "Grêmio",
-   "estado": "in",
+   "estado": "post",
    "marcador": {
     "local": 3,
     "visita": 1
@@ -2878,8 +2881,8 @@
     },
     "mejor_verde": null
    },
-   "acierto": null,
-   "acierto_texto": "Pendiente",
+   "acierto": false,
+   "acierto_texto": "Falló",
    "vivo": {
     "tiene_datos": false,
     "motivo": "sin snapshots en data/live-log",
@@ -2894,7 +2897,7 @@
    "liga": "Brazilian Serie A",
    "home": "Internacional",
    "away": "Red Bull Bragantino",
-   "estado": "in",
+   "estado": "post",
    "marcador": {
     "local": 1,
     "visita": 0
@@ -2919,8 +2922,8 @@
     },
     "mejor_verde": null
    },
-   "acierto": null,
-   "acierto_texto": "Pendiente",
+   "acierto": false,
+   "acierto_texto": "Falló",
    "vivo": {
     "tiene_datos": false,
     "motivo": "sin snapshots en data/live-log",
@@ -3017,8 +3020,11 @@
    "liga": "Colombian Primera A",
    "home": "Independiente Medellín",
    "away": "Once Caldas",
-   "estado": "pre",
-   "marcador": null,
+   "estado": "in",
+   "marcador": {
+    "local": 0,
+    "visita": 0
+   },
    "recomendacion": {
     "pick": "Local",
     "mercado": "1X2",
@@ -4617,10 +4623,10 @@
  ],
  "resumen": {
   "pre_partido": {
-   "con_resultado": 83,
+   "con_resultado": 85,
    "aciertos": 43,
-   "fallos": 40,
-   "pct_acierto": 51.8,
+   "fallos": 42,
+   "pct_acierto": 50.6,
    "sin_datos": 0
   },
   "en_vivo": {
@@ -4628,7 +4634,7 @@
    "aciertos": 16,
    "fallos": 7,
    "pct_acierto": 69.6,
-   "sin_datos": 60
+   "sin_datos": 62
   }
  }
 }
