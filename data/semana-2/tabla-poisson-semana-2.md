@@ -4,7 +4,7 @@
 **Método:** modelo Poisson con goles esperados (xG) por equipo, distribución completa (0–20 goles), P(1)/P(X)/P(2) suman 100%.
 **Fecha de cálculo:** 2026-11-26. Últimos 5 partidos por equipo: partidos de liga completados hasta el 2026-11-26.
 
-## (a) Tabla de los 54 partidos
+## (a) Tabla de los 60 partidos
 
 | Fecha | Hora (CST) | Liga | Local | Visitante | xG local | xG visit. | P(1) | P(X) | P(2) | P(+2.5) | P(ambos anotan) |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -60,10 +60,16 @@
 | Dom 29 nov | 13:45 | Serie A | Como | Juventus | 0.94 | 0.64 | 41.0% | 35.1% | 23.9% | 21.0% | 28.7% |
 | Dom 29 nov | 13:45 | Ligue 1 | Lyon | AS Monaco | 1.21 | 0.51 | 53.8% | 30.7% | 15.5% | 24.8% | 27.9% |
 | Dom 29 nov | 14:00 | LaLiga | Real Sociedad | Sevilla | 2.93 | 1.48 | 67.2% | 15.9% | 17.0% | 81.5% | 73.0% |
+| Dom 29 nov | 15:30 | Brazilian Serie A | Corinthians | Grêmio | 0.95 | 0.76 | 38.5% | 33.7% | 27.8% | 24.6% | 32.7% |
+| Dom 29 nov | 15:30 | Brazilian Serie A | Internacional | Red Bull Bragantino | 1.41 | 1.99 | 27.2% | 21.7% | 51.1% | 66.1% | 65.3% |
+| Dom 29 nov | 15:30 | Brazilian Serie A | Mirassol | Athletico-PR | 1.06 | 1.11 | 34.1% | 29.4% | 36.5% | 36.8% | 43.7% |
+| Dom 29 nov | 16:30 | Brazilian Serie A | Atlético-MG | Vasco da Gama | 0.74 | 1.52 | 18.2% | 25.9% | 55.8% | 39.3% | 40.9% |
+| Dom 29 nov | 17:30 | Argentine Liga Profesional de Fútbol | Boca Juniors | Gimnasia La Plata | 1.09 | 0.24 | 57.8% | 34.0% | 8.3% | 15.0% | 14.3% |
+| Dom 29 nov | 17:30 | Colombian Primera A | Independiente Medellín | Once Caldas | 1.39 | 0.33 | 64.2% | 27.1% | 8.7% | 24.9% | 21.2% |
 | Dom 29 nov | 19:07 | Liga MX | Guadalajara | Pachuca | 1.09 | 1.18 | 33.4% | 28.5% | 38.0% | 39.7% | 46.0% |
 | Dom 29 nov | 21:00 | Liga MX | Cruz Azul | León | 1.70 | 1.38 | 45.2% | 23.6% | 31.2% | 59.5% | 61.2% |
 
-Promedios de la tabla: xG local 1.44, xG visitante 1.58; P(1) media 36.1%, P(X) media 21.7%, P(2) media 42.2%.
+Promedios de la tabla: xG local 1.41, xG visitante 1.52; P(1) media 36.5%, P(X) media 22.4%, P(2) media 41.1%.
 
 ## (b) Tabla de cálculo por equipo (últimos 5 partidos de liga)
 
@@ -71,6 +77,18 @@ GF = goles a favor, GA = goles en contra en los últimos 5. Ataque = (GF/5) / pr
 
 | Liga | Equipo | GF (5) | GA (5) | GF/partido | GA/partido | Ataque | Defensa | Últimos 5 (fecha, H/A, rival, marcador desde el equipo) |
 |---|---|---|---|---|---|---|---|---|
+| Argentine Liga Profesional de Fútbol | Boca Juniors | 7 | 1 | 1.40 | 0.20 | 1.153 | 0.165 | 11-26 H vs Independiente Rivadavia 2-0; 11-07 H vs Defensa y Justicia 1-0; 11-01 H vs River Plate 1-0; 10-25 A vs Independiente 1-0; 10-17 H vs Talleres (Córdoba) 2-1 |
+| Argentine Liga Profesional de Fútbol | Gimnasia La Plata | 9 | 4 | 1.80 | 0.80 | 1.482 | 0.659 | 11-05 H vs Belgrano (Córdoba) 2-1; 10-30 A vs Estudiantes de Río Cuarto 2-1; 10-23 H vs Sarmiento (Junín) 2-0; 10-15 A vs Huracán 2-1; 10-09 H vs Atlético Tucumán 1-1 |
+| Brazilian Serie A | Athletico-PR | 7 | 10 | 1.40 | 2.00 | 1.171 | 1.673 | 11-22 H vs Remo 4-2; 11-18 A vs Flamengo 1-2; 11-04 H vs Vasco da Gama 1-3; 10-30 A vs Grêmio 0-2; 10-24 A vs Vitória 1-1 |
+| Brazilian Serie A | Atlético-MG | 3 | 6 | 0.60 | 1.20 | 0.502 | 1.004 | 11-25 H vs Corinthians 1-1; 11-14 A vs Mirassol 0-0; 11-05 A vs Botafogo 0-1; 10-29 H vs Cruzeiro 0-1; 10-26 A vs Flamengo 2-3 |
+| Brazilian Serie A | Corinthians | 9 | 4 | 1.80 | 0.80 | 1.505 | 0.669 | 11-25 A vs Atlético-MG 1-1; 11-19 H vs Botafogo 4-0; 11-05 A vs São Paulo 0-0; 10-30 H vs Mirassol 2-0; 10-24 A vs Vasco da Gama 2-3 |
+| Brazilian Serie A | Grêmio | 6 | 3 | 1.20 | 0.60 | 1.004 | 0.502 | 11-24 A vs Santos 2-0; 11-19 H vs Bahia 0-0; 11-04 A vs Flamengo 1-3; 10-30 H vs Athletico Paranaense 2-0; 10-26 A vs Coritiba 1-0 |
+| Brazilian Serie A | Internacional | 8 | 9 | 1.60 | 1.80 | 1.338 | 1.505 | 11-23 H vs Vitória 2-5; 11-19 A vs Vasco da Gama 1-2; 11-04 H vs Coritiba 1-0; 10-28 A vs Fluminense 1-2; 10-24 H vs Botafogo 3-0 |
+| Brazilian Serie A | Mirassol | 3 | 5 | 0.60 | 1.00 | 0.502 | 0.836 | 11-22 A vs Fluminense 0-1; 11-14 H vs Atlético-MG 0-0; 11-03 A vs Chapecoense 2-1; 10-30 A vs Corinthians 0-2; 10-24 H vs São Paulo 1-1 |
+| Brazilian Serie A | Red Bull Bragantino | 7 | 5 | 1.40 | 1.00 | 1.171 | 0.836 | 11-22 H vs Vasco da Gama 1-0; 11-19 A vs Vitória 1-2; 11-02 H vs Santos 2-1; 10-28 H vs Chapecoense 3-0; 10-24 A vs Palmeiras 0-2 |
+| Brazilian Serie A | Vasco da Gama | 8 | 7 | 1.60 | 1.40 | 1.338 | 1.171 | 11-22 A vs Red Bull Bragantino 0-1; 11-19 H vs Internacional 2-1; 11-14 A vs Chapecoense 2-0; 11-04 A vs Athletico Paranaense 3-1; 10-29 H vs Flamengo 1-4 |
+| Colombian Primera A | Independiente Medellín | 8 | 4 | 1.60 | 0.80 | 1.422 | 0.711 | 11-26 A vs Atlético Nacional 1-3; 11-20 H vs Independiente Santa Fe 1-0; 11-14 A vs Águilas Doradas 1-0; 11-07 A vs Fortaleza CEIF 3-0; 11-01 H vs Alianza FC 2-1 |
+| Colombian Primera A | Once Caldas | 3 | 4 | 0.60 | 0.80 | 0.533 | 0.711 | 11-25 A vs Independiente Santa Fe 0-3; 11-22 H vs Atlético Nacional 0-0; 11-14 A vs Atlético Nacional 1-1; 11-07 H vs Águilas Doradas 1-0; 10-28 H vs Alianza FC 1-0 |
 | Premier League | AFC Bournemouth | 11 | 1 | 2.20 | 0.20 | 1.630 | 0.148 | 11-21 H vs Nottingham Forest 2-0; 11-08 A vs Ipswich Town 2-1; 10-31 H vs Leeds United 2-0; 10-25 A vs Manchester United 3-0; 10-18 H vs Sunderland 2-0 |
 | Premier League | Arsenal | 7 | 2 | 1.40 | 0.40 | 1.037 | 0.296 | 11-21 A vs Newcastle United 2-2; 11-07 H vs Hull City 1-0; 11-01 A vs Liverpool 1-0; 10-24 H vs Everton 2-0; 10-18 A vs Nottingham Forest 1-0 |
 | Premier League | Aston Villa | 8 | 6 | 1.60 | 1.20 | 1.185 | 0.889 | 11-21 H vs Sunderland 0-0; 11-08 A vs Manchester United 4-4; 10-31 H vs Fulham 1-1; 10-24 H vs Manchester City 2-1; 10-17 A vs Newcastle United 1-0 |
@@ -186,13 +204,19 @@ Los promedios se calcularon desde los scoreboards de las últimas ~3 jornadas co
 
 | Liga | Jornadas usadas (fechas) | Partidos | Goles local | Goles visitante | Prom. goles/partido | Prom. local | Prom. visitante | Prom. por equipo |
 |---|---|---|---|---|---|---|---|---|
+| Argentine Liga Profesional de Fútbol | 20261105, 20261106, 20261107, 20261108, 20261120, 20261121, 20261122, 20261123, 20261125 | 21 | 30 | 21 | 2.429 | 1.429 | 1.000 | 1.214 |
+| Brazilian Serie A | 20261106, 20261114, 20261118, 20261119, 20261121, 20261122, 20261123, 20261124, 20261125 | 23 | 29 | 26 | 2.391 | 1.261 | 1.130 | 1.196 |
+| Colombian Primera A | 20261108, 20261109, 20261112, 20261113, 20261114, 20261120, 20261121, 20261124, 20261125 | 24 | 33 | 21 | 2.250 | 1.375 | 0.875 | 1.125 |
+| Danish Superliga | 20261030, 20261101, 20261102, 20261106, 20261107, 20261108, 20261120, 20261122, 20261123 | 18 | 30 | 23 | 2.944 | 1.667 | 1.278 | 1.472 |
 | Premier League | 20261031, 20261101, 20261102, 20261106, 20261107, 20261108, 20261121, 20261122, 20261123 | 30 | 53 | 28 | 2.700 | 1.767 | 0.933 | 1.350 |
 | LaLiga | 20261101, 20261102, 20261106, 20261107, 20261108, 20261120, 20261121, 20261122, 20261123 | 25 | 27 | 30 | 2.280 | 1.080 | 1.200 | 1.140 |
 | Ligue 1 | 20261031, 20261101, 20261102, 20261106, 20261107, 20261108, 20261120, 20261121, 20261122 | 24 | 37 | 27 | 2.667 | 1.542 | 1.125 | 1.333 |
 | Bundesliga | 20261030, 20261031, 20261101, 20261106, 20261107, 20261108, 20261120, 20261121, 20261122 | 27 | 48 | 33 | 3.000 | 1.778 | 1.222 | 1.500 |
+| Greek Super League | 20261025, 20261031, 20261101, 20261102, 20261107, 20261108, 20261121, 20261122, 20261123 | 25 | 46 | 22 | 2.720 | 1.840 | 0.880 | 1.360 |
 | Serie A | 20261031, 20261101, 20261102, 20261106, 20261107, 20261108, 20261121, 20261122, 20261123 | 30 | 55 | 40 | 3.167 | 1.833 | 1.333 | 1.583 |
 | Liga MX | 20261101, 20261106, 20261107, 20261108, 20261114, 20261120, 20261121, 20261122, 20261125 | 23 | 28 | 27 | 2.391 | 1.217 | 1.174 | 1.196 |
 | Eredivisie | 20261024, 20261025, 20261031, 20261101, 20261106, 20261107, 20261108, 20261121, 20261122 | 35 | 64 | 76 | 4.000 | 1.829 | 2.171 | 2.000 |
+| Portuguese Primeira Liga | 20261025, 20261026, 20261030, 20261031, 20261101, 20261102, 20261106, 20261107, 20261108 | 22 | 25 | 26 | 2.318 | 1.136 | 1.182 | 1.159 |
 | Turkish Super Lig | 20261031, 20261101, 20261102, 20261106, 20261107, 20261108, 20261121, 20261122, 20261123 | 26 | 46 | 40 | 3.308 | 1.769 | 1.538 | 1.654 |
 | MLS | 20261028, 20261031, 20261101, 20261107, 20261119, 20261121, 20261122, 20261123, 20261124 | 53 | 99 | 72 | 3.226 | 1.868 | 1.358 | 1.613 |
 
@@ -206,13 +230,13 @@ Los promedios se calcularon desde los scoreboards de las últimas ~3 jornadas co
 ## (d) Fuentes ESPN consultadas (API pública, sin clave)
 
 - Scoreboard por liga y día, 2026-11-27 al 2026-11-29: `site.api.espn.com/apis/site/v2/sports/soccer/{{liga}}/scoreboard?dates={{AAAAMMDD}}` — los {n_partidos} partidos aparecen como STATUS_SCHEDULED con la fecha y hora exactas de la configuración (horas convertidas de UTC a CST, UTC-6).
-- Schedule por equipo (últimos partidos completados): `site.api.espn.com/apis/site/v2/sports/soccer/{liga}/teams/{id}/schedule` — 108 equipos, 5 partidos completados cada uno, todos de liga, hasta el cutoff.
+- Schedule por equipo (últimos partidos completados): `site.api.espn.com/apis/site/v2/sports/soccer/{liga}/teams/{id}/schedule` — 120 equipos, 5 partidos completados cada uno, todos de liga, hasta el cutoff.
 - Scoreboards de jornadas pasadas para promedios de liga: 9 fechas por liga (ver tabla c).
 - Los archivos JSON crudos de todas estas consultas están en `raw/` dentro de esta misma carpeta.
 
 ## (e) Datos no verificados y partidos excluidos
 
-- **Ningún partido quedó fuera:** los 54 partidos de la lista se verificaron en el scoreboard de ESPN con fecha, hora y equipos exactos antes de calcular.
+- **Ningún partido quedó fuera:** los 60 partidos de la lista se verificaron en el scoreboard de ESPN con fecha, hora y equipos exactos antes de calcular.
 - **Valores extremos por muestra corta (5 partidos, sin tope aplicado):** son correctos según los datos, pero una muestra de 5 partidos exagera rachas; conviene leer los favoritos más extremos con cautela.
 - **Últimos 5 = solo liga:** el schedule de ESPN por liga devuelve partidos de esa liga; no se mezclaron otras competiciones.
 - **Sin momios ni cuotas en esta tabla:** solo probabilidades propias (Poisson). Los momios y el EV están en la tabla de momios de la misma semana.

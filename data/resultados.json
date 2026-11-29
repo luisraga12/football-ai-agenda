@@ -1,6 +1,6 @@
 {
  "fecha_calculo": "2026-11-29",
- "generado_en_mx": "2026-11-29T15:30:08-06:00",
+ "generado_en_mx": "2026-11-29T17:04:02-06:00",
  "nota": "Recomendación: el pick con más probabilidad entre los de EV ≥ +5% en todos los mercados; color por la base de Luis (regla v5): verde (prob ≥ 60% y momio ≥ 2.0), amarillo (EV ≥ 0 y prob ≥ 25% y momio < 8.0) o rojo (todo lo demás: EV < 0, prob < 25% o momio ≥ 8.0). Alternativa amarilla: mayor EV entre los picks amarillos, distinto de la recomendación y con EV ≥ +50%. La columna en vivo usa el último snapshot del log (data/live-log); sin snapshots es 'sin datos', nunca inventada. La predicción en vivo invierte el xG de las probabilidades publicadas (no las ajustadas por XI).",
  "partidos": [
   {
@@ -953,33 +953,33 @@
    "recomendacion": {
     "pick": "Spread visitante +0.5",
     "mercado": "Spread",
-    "momio": 2.2,
+    "momio": 2.25,
     "prob": 60.6,
-    "ev": 0.3327792630553772,
+    "ev": 0.3630697008520902,
     "color": "verde",
     "semaforo": "verde",
     "cumple_regla": true,
     "alternativa_amarilla": {
      "pick": "Visita",
      "mercado": "1X2",
-     "momio": 5.0,
+     "momio": 5.25,
      "prob": 30.4,
-     "ev": 0.5179713845474208
+     "ev": 0.5938699537747918
     },
     "mejor_valor": {
      "pick": "Visita",
      "mercado": "1X2",
-     "momio": 5.0,
+     "momio": 5.25,
      "prob": 30.4,
-     "ev": 0.5179713845474208,
+     "ev": 0.5938699537747918,
      "color": "amarillo"
     },
     "mejor_verde": {
      "pick": "Spread visitante +0.5",
      "mercado": "Spread",
-     "momio": 2.2,
+     "momio": 2.25,
      "prob": 60.6,
-     "ev": 0.3327792630553772,
+     "ev": 0.3630697008520902,
      "color": "verde"
     }
    },
@@ -1007,9 +1007,9 @@
    "recomendacion": {
     "pick": "Spread visitante +0.5",
     "mercado": "Spread",
-    "momio": 1.9523809523809523,
+    "momio": 1.9090909090909092,
     "prob": 56.5,
-    "ev": 0.10232442983264711,
+    "ev": 0.07788264646606957,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
@@ -2800,6 +2800,258 @@
      "px": 14.4,
      "p2": 3.8
     },
+    "acierto": null
+   }
+  },
+  {
+   "config": "semana-2",
+   "fecha": "2026-11-29",
+   "liga": "Argentine Liga Profesional de Fútbol",
+   "home": "Boca Juniors",
+   "away": "Gimnasia La Plata",
+   "estado": "pre",
+   "marcador": null,
+   "recomendacion": {
+    "pick": "Spread visitante +1.5",
+    "mercado": "Spread",
+    "momio": 1.7142857142857144,
+    "prob": 66.1,
+    "ev": 0.1338337138903205,
+    "color": "amarillo",
+    "semaforo": "amarillo",
+    "cumple_regla": true,
+    "alternativa_amarilla": {
+     "pick": "Empate",
+     "mercado": "1X2",
+     "momio": 4.8,
+     "prob": 32.1,
+     "ev": 0.5418047883473156
+    },
+    "mejor_valor": {
+     "pick": "Visita",
+     "mercado": "1X2",
+     "momio": 8.5,
+     "prob": 19.9,
+     "ev": 0.6952907085783804,
+     "color": "rojo"
+    },
+    "mejor_verde": null
+   },
+   "acierto": null,
+   "acierto_texto": "Pendiente",
+   "vivo": {
+    "tiene_datos": false,
+    "motivo": "sin snapshots en data/live-log",
+    "ultimo_snapshot": null,
+    "prediccion": null,
+    "acierto": null
+   }
+  },
+  {
+   "config": "semana-2",
+   "fecha": "2026-11-29",
+   "liga": "Brazilian Serie A",
+   "home": "Corinthians",
+   "away": "Grêmio",
+   "estado": "in",
+   "marcador": {
+    "local": 3,
+    "visita": 1
+   },
+   "recomendacion": {
+    "pick": "Spread visitante +0.5",
+    "mercado": "Spread",
+    "momio": 2.25,
+    "prob": 58.8,
+    "ev": 0.32282303257532075,
+    "color": "amarillo",
+    "semaforo": "amarillo",
+    "cumple_regla": true,
+    "alternativa_amarilla": {
+     "pick": "Visita",
+     "mercado": "1X2",
+     "momio": 5.75,
+     "prob": 26.8,
+     "ev": 0.539341277536721
+    },
+    "mejor_valor": {
+     "pick": "Visita",
+     "mercado": "1X2",
+     "momio": 5.75,
+     "prob": 26.8,
+     "ev": 0.539341277536721,
+     "color": "amarillo"
+    },
+    "mejor_verde": null
+   },
+   "acierto": null,
+   "acierto_texto": "Pendiente",
+   "vivo": {
+    "tiene_datos": false,
+    "motivo": "sin snapshots en data/live-log",
+    "ultimo_snapshot": null,
+    "prediccion": null,
+    "acierto": null
+   }
+  },
+  {
+   "config": "semana-2",
+   "fecha": "2026-11-29",
+   "liga": "Brazilian Serie A",
+   "home": "Internacional",
+   "away": "Red Bull Bragantino",
+   "estado": "in",
+   "marcador": {
+    "local": 1,
+    "visita": 0
+   },
+   "recomendacion": {
+    "pick": "Spread visitante +0.5",
+    "mercado": "Spread",
+    "momio": 1.7407407407407407,
+    "prob": 62.8,
+    "ev": 0.09250169723737112,
+    "color": "amarillo",
+    "semaforo": "amarillo",
+    "cumple_regla": true,
+    "alternativa_amarilla": null,
+    "mejor_valor": {
+     "pick": "AH visitante +0.5",
+     "mercado": "AH",
+     "momio": 1.873,
+     "prob": 62.8,
+     "ev": 0.1755085815104489,
+     "color": "amarillo"
+    },
+    "mejor_verde": null
+   },
+   "acierto": null,
+   "acierto_texto": "Pendiente",
+   "vivo": {
+    "tiene_datos": false,
+    "motivo": "sin snapshots en data/live-log",
+    "ultimo_snapshot": null,
+    "prediccion": null,
+    "acierto": null
+   }
+  },
+  {
+   "config": "semana-2",
+   "fecha": "2026-11-29",
+   "liga": "Brazilian Serie A",
+   "home": "Mirassol",
+   "away": "Athletico-PR",
+   "estado": "in",
+   "marcador": {
+    "local": 3,
+    "visita": 0
+   },
+   "recomendacion": {
+    "pick": "Spread visitante +0.5",
+    "mercado": "Spread",
+    "momio": 1.8,
+    "prob": 60.4,
+    "ev": 0.08648641808174062,
+    "color": "amarillo",
+    "semaforo": "amarillo",
+    "cumple_regla": true,
+    "alternativa_amarilla": null,
+    "mejor_valor": {
+     "pick": "Visita",
+     "mercado": "1X2",
+     "momio": 3.85,
+     "prob": 29.8,
+     "ev": 0.14869658548900588,
+     "color": "amarillo"
+    },
+    "mejor_verde": null
+   },
+   "acierto": null,
+   "acierto_texto": "Pendiente",
+   "vivo": {
+    "tiene_datos": false,
+    "motivo": "sin snapshots en data/live-log",
+    "ultimo_snapshot": null,
+    "prediccion": null,
+    "acierto": null
+   }
+  },
+  {
+   "config": "semana-2",
+   "fecha": "2026-11-29",
+   "liga": "Brazilian Serie A",
+   "home": "Atlético-MG",
+   "away": "Vasco da Gama",
+   "estado": "in",
+   "marcador": {
+    "local": 0,
+    "visita": 0
+   },
+   "recomendacion": {
+    "pick": "BTTS No",
+    "mercado": "BTTS",
+    "momio": 2.211,
+    "prob": 49.5,
+    "ev": 0.09427796414724066,
+    "color": "amarillo",
+    "semaforo": "amarillo",
+    "cumple_regla": true,
+    "alternativa_amarilla": null,
+    "mejor_valor": {
+     "pick": "BTTS No",
+     "mercado": "BTTS",
+     "momio": 2.211,
+     "prob": 49.5,
+     "ev": 0.09427796414724066,
+     "color": "amarillo"
+    },
+    "mejor_verde": null
+   },
+   "acierto": null,
+   "acierto_texto": "Pendiente",
+   "vivo": {
+    "tiene_datos": false,
+    "motivo": "sin snapshots en data/live-log",
+    "ultimo_snapshot": null,
+    "prediccion": null,
+    "acierto": null
+   }
+  },
+  {
+   "config": "semana-2",
+   "fecha": "2026-11-29",
+   "liga": "Colombian Primera A",
+   "home": "Independiente Medellín",
+   "away": "Once Caldas",
+   "estado": "pre",
+   "marcador": null,
+   "recomendacion": {
+    "pick": "Local",
+    "mercado": "1X2",
+    "momio": 2.2,
+    "prob": 50.2,
+    "ev": 0.10433049722171472,
+    "color": "amarillo",
+    "semaforo": "amarillo",
+    "cumple_regla": true,
+    "alternativa_amarilla": null,
+    "mejor_valor": {
+     "pick": "Local",
+     "mercado": "1X2",
+     "momio": 2.2,
+     "prob": 50.2,
+     "ev": 0.10433049722171472,
+     "color": "amarillo"
+    },
+    "mejor_verde": null
+   },
+   "acierto": null,
+   "acierto_texto": "Pendiente",
+   "vivo": {
+    "tiene_datos": false,
+    "motivo": "sin snapshots en data/live-log",
+    "ultimo_snapshot": null,
+    "prediccion": null,
     "acierto": null
    }
   },
