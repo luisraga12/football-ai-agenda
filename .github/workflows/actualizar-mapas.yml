@@ -4,16 +4,18 @@
 # summary de ESPN por evento y publica el estadio (gameInfo.venue) y la
 # alineación oficial (rosters, starter) en data/mapas.json.
 #
-# Cada hora SOLO en ventanas de partido entre semana (horas UTC;
+# Cada 15 minutos SOLO en ventanas de partido (horas UTC;
 # America/Mexico_City es UTC-6 en noviembre):
-#   - mar-vie 00:00-04:00 UTC (18:00-22:00 CST del día anterior):
+#   - dom, mar-sáb 00:00-04:00 UTC (18:00-22:00 CST del día anterior):
 #     noches de Liga MX; las alineaciones se publican ~1 h antes del
 #     saque inicial.
-#   - mar-vie 17:00-23:00 UTC (11:00-17:00 CST): tardes europeas
+#   - dom, mar-sáb 17:00-23:00 UTC (11:00-17:00 CST): tardes europeas
 #     (Champions/Europa League entre semana).
-# El fin de semana ya lo cubre actualizar-poisson.yml (cada hora
-# vie/sáb/dom) y la corrida diaria 13:17 UTC regenera los mapas con
-# el resto de los datos. Los workflows programados solo corren en
+# Cada 15 minutos (no cada hora) porque el programador de GitHub se
+# salta corridas (28 nov: fallaron las de 19:00 y 20:00 CST y las
+# alineaciones del América–Monterrey no entraron); con 4 oportunidades
+# por hora la alineación se pesca aunque se salte una o dos. La corrida
+# diaria 13:17 UTC regenera los mapas con el resto de los datos. Los workflows programados solo corren en
 # `main`. Solo se hace commit si mapas.json cambió; si ESPN falla, el
 # script deja estadio en null y alineacion_publicada en false
 # (fail-soft) y no se escribe nada roto.
@@ -21,7 +23,7 @@ name: Actualizar mapas (estadio y alineación)
 
 on:
   schedule:
-    - cron: '0 0-4,17-23 * * 0,2,3,4,5,6'
+    - cron: '*/15 0-4,17-23 * * 0,2,3,4,5,6'
   workflow_dispatch:
 
 permissions:
