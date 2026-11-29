@@ -2845,7 +2845,12 @@ var sem = semaforoDe(m);
     } else {
       h += '<span class="chip pending">BTTS: pendiente</span>';
     }
-    if (sem){
+    /* Corrección 28 nov 2026 (defectos 1/8/9): la tarjeta muestra la Fuerza XI de fuerza_xi.json, la misma que el detalle. */
+  var _fx = (typeof window !== "undefined" && window.FUERZA_XI) ? window.FUERZA_XI[key] : null;
+  if (_fx && _fx.local && _fx.visita && typeof _fx.local.f_of === "number" && typeof _fx.visita.f_of === "number"){
+    h += '<span class="chip">Fuerza XI: ' + esc(cr.h) + ' ' + fmt1(_fx.local.f_of) + ' · ' + esc(cr.a) + ' ' + fmt1(_fx.visita.f_of) + '</span>';
+  }
+  if (sem){
       h += '<span class="chip ' + sem.cls + '">Semáforo EV · <strong>' + sem.color + ' · ' + esc(m.mejor_pick) + ' ' + fmtEvPct(sem.ev) + '</strong></span>';
     }
     h += '</div>';
