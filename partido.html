@@ -2453,13 +2453,74 @@ function recBlock(m){
   var r = (typeof window !== "undefined" && window.RES_BY_SLUG) ? window.RES_BY_SLUG[slug] : null;
   if (!r || !r.recomendacion) return '<p class="detail-note">Recomendación: pendiente — aún no hay recomendación publicada para este partido en data/resultados.json.</p>';
   var rec = r.recomendacion;
+// 29 nov 2026 (defectos 7, 9 y 10 del jefe): la recomendación, el mejor valor y la alternativa amarilla muestran prob., momio y EV de ev.json (m), la misma fuente que la tabla de momios del detalle, no los guardados en resultados.json (que vienen de Poisson). El texto del pick se mantiene exacto; si el mercado no está en ev.json, se conservan los valores guardados. El color se calcula con la regla v5 (verde si prob. >= 60% y momio >= 2.0; amarillo si EV >= 0, prob. >= 25% y momio < 8.0; si no, rojo).
+function colorV5Pick(probPct, momio, ev){
+  if (typeof probPct !== 'number' || !isFinite(probPct) || typeof momio !== 'number' || !isFinite(momio)) return null;
+  if (probPct >= 60 && momio >= 2.0) return 'verde';
+  if (typeof ev === 'number' && isFinite(ev) && ev >= 0 && probPct >= 25 && momio < 8.0) return 'amarillo';
+  return 'rojo';
+}
+function valoresEvPick(pick){
+  if (typeof pick !== 'string' || !m) return null;
+  var p = pick.trim();
+  var num = function(x){ return (typeof x === 'number' && isFinite(x)) ? x : null; };
+  var prob = null, momio = null, ev = null;
+  var tF = (m.mercados && m.mercados.total) ? m.mercados.total : null;
+  var ah = (m.mercados && m.mercados.asian_handicap) ? m.mercados.asian_handicap : null;
+  var bt = (m.mercados && m.mercados.btts) ? m.mercados.btts : null;
+  if (p.indexOf('Spread visitante') === 0 && ah && num(ah.p_cubre_local) !== null && ah.momios && num(ah.momios.visitante) !== null){
+    prob = 100 - ah.p_cubre_local; momio = ah.momios.visitante;
+    ev = (ah.ev && num(ah.ev.visitante) !== null) ? ah.ev.visitante : (prob / 100) * momio - 1;
+  } else if (p.indexOf('Spread local') === 0 && ah && num(ah.p_cubre_local) !== null && ah.momios && num(ah.momios.local) !== null){
+    prob = ah.p_cubre_local; momio = ah.momios.local;
+    ev = (ah.ev && num(ah.ev.local) !== null) ? ah.ev.local : (prob / 100) * momio - 1;
+  } else if ((p.indexOf('Más ') === 0 || p.indexOf('Menos ') === 0) && tF && num(tF.p_over) !== null){
+    var tMom = (tF.momios) ? tF.momios : (m.momios && m.momios.total) ? m.momios.total : null;
+    if (p.indexOf('Más ') === 0){ prob = tF.p_over; momio = tMom ? num(tMom.over) : null; ev = (tF.ev && num(tF.ev.mas) !== null) ? tF.ev.mas : null; }
+    else { prob = 100 - tF.p_over; momio = tMom ? num(tMom.under) : null; ev = (tF.ev && num(tF.ev.menos) !== null) ? tF.ev.menos : null; }
+    if (momio !== null && ev === null) ev = (prob / 100) * momio - 1;
+  } else if ((p === 'BTTS Sí' || p === 'BTTS No') && bt && num(bt.p_btts) !== null){
+    if (p === 'BTTS Sí'){ prob = bt.p_btts; momio = bt.momios ? num(bt.momios.si) : null; ev = (bt.ev && num(bt.ev.si) !== null) ? bt.ev.si : null; }
+    else { prob = (num(bt.p_no_btts) !== null) ? bt.p_no_btts : 100 - bt.p_btts; momio = bt.momios ? num(bt.momios.no) : null; ev = (bt.ev && num(bt.ev.no) !== null) ? bt.ev.no : null; }
+    if (momio === null) return null;
+    if (ev === null) ev = (prob / 100) * momio - 1;
+  } else if (p === 'Local' || p === 'Empate' || p === 'Visita'){
+    var p12 = derivar1X2(m);
+    var aj12 = ajustar1X2XI(p12, slug);
+    if (aj12 && aj12.ajustado) p12 = aj12;
+    var mo12 = (m.mercados && m.mercados['1X2'] && m.mercados['1X2'].momios) ? m.mercados['1X2'].momios : (m.momios && m.momios.moneyline) ? m.momios.moneyline : null;
+    var ev12 = (m.mercados && m.mercados['1X2'] && m.mercados['1X2'].ev) ? m.mercados['1X2'].ev : null;
+    if (p12 && mo12){
+      if (p === 'Local'){ prob = p12.p1; momio = num(mo12.home); }
+      if (p === 'Empate'){ prob = p12.px; momio = num(mo12.draw); }
+      if (p === 'Visita'){ prob = p12.p2; momio = num(mo12.away); }
+      if (prob !== null && momio !== null){
+        if (aj12 && aj12.ajustado) ev = (prob / 100) * momio - 1;
+        else if (ev12) ev = (p === 'Local') ? num(ev12['1']) : (p === 'Empate') ? num(ev12['X']) : num(ev12['2']);
+        if (ev === null) ev = (prob / 100) * momio - 1;
+      }
+    }
+  }
+  if (prob === null || momio === null || ev === null) return null;
+  return {prob: prob, momio: momio, ev: ev, color: colorV5Pick(prob, momio, ev)};
+}
+var vRec = valoresEvPick(rec.pick);
+if (vRec) rec = Object.assign({}, rec, {prob: vRec.prob, momio: vRec.momio, ev: vRec.ev, color: vRec.color});
+if (rec.mejor_valor){
+  var vMv = valoresEvPick(rec.mejor_valor.pick);
+  if (vMv) rec = Object.assign({}, rec, {mejor_valor: Object.assign({}, rec.mejor_valor, {prob: vMv.prob, momio: vMv.momio, ev: vMv.ev})});
+}
+if (rec.alternativa_amarilla){
+  var vAlt = valoresEvPick(rec.alternativa_amarilla.pick);
+  if (vAlt) rec = Object.assign({}, rec, {alternativa_amarilla: Object.assign({}, rec.alternativa_amarilla, {prob: vAlt.prob, momio: vAlt.momio, ev: vAlt.ev})});
+}
   var cls = (rec.color === "verde") ? "ok" : (rec.color === "amarillo") ? "warn" : (rec.color === "rojo") ? "bad" : "pend";
   function f1(x){ return (typeof x === "number" && isFinite(x)) ? x.toFixed(1) : "—"; }
   function f2(x){ return (typeof x === "number" && isFinite(x)) ? x.toFixed(2) : "—"; }
   function fEv(x){ if (typeof x !== "number" || !isFinite(x)) return "—"; var p = x * 100; return (p >= 0 ? "+" : "") + p.toFixed(1) + "%"; }
   var h = '<div class="rec-block"><h4>Recomendación</h4>';
   h += '<p><span class="tag ' + cls + '">' + esc(rec.color || "sin color") + '</span> <b>' + esc(rec.pick) + '</b> · momio ' + f2(rec.momio) + ' · prob. ' + f1(rec.prob) + '% · EV ' + fEv(rec.ev) + '</p>';
-  if (rec.color === "rojo") h += '<p class="detail-note">No cumple la regla (prob. &lt; 30% o EV &lt; +5%): mucho riesgo y mucha ganancia, o poco riesgo aparente y poca ganancia.</p>';
+  if (rec.color === "rojo") h += '<p class="detail-note">No cumple la regla (prob. &lt; 25%, EV &lt; 0 o momio &ge; 8.0): mucho riesgo y mucha ganancia, o poco riesgo aparente y poca ganancia.</p>';
   if (rec.alternativa_amarilla) h += '<p>Alternativa amarilla: <b>' + esc(rec.alternativa_amarilla.pick) + '</b> · momio ' + f2(rec.alternativa_amarilla.momio) + ' · prob. ' + f1(rec.alternativa_amarilla.prob) + '% · EV ' + fEv(rec.alternativa_amarilla.ev) + '</p>';
   if (rec.mejor_valor) h += '<p>Mejor valor: <b>' + esc(rec.mejor_valor.pick) + '</b> · momio ' + f2(rec.mejor_valor.momio) + ' · prob. ' + f1(rec.mejor_valor.prob) + '% · EV ' + fEv(rec.mejor_valor.ev) + '</p>';
   if (r.estado === "post"){
