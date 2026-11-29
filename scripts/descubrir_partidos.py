@@ -32,7 +32,8 @@ el filtro.
 Lo que hace este script, en cada corrida:
   1. Consulta los scoreboards de ESPN de las ligas del alcance
      (mex.1, eng.1, esp.1, ger.1, ita.1, uefa.champions, uefa.europa,
-     usa.1 (MLS), tur.1 (Super Lig), ned.1 (Eredivisie) y Conference
+     usa.1 (MLS), tur.1 (Super Lig), ned.1 (Eredivisie), fra.1
+     (Ligue 1), por.1, den.1, gre.1, arg.1, bra.1, col.1 y Conference
      League) para la semana corriente (lun-dom de la primera fecha del
      config). NOTA (E1, 28 nov 2026): el alcance es una lista FIJA en
      este archivo (ALCANCE); agregar una liga al config NO basta: hay
@@ -125,6 +126,18 @@ ALCANCE = {
     # Ligue 1 (Luis, 29 nov 2026): fra.1, BSD id 6. Sin esta linea el
     # descubrimiento no la consulta aunque este en cfg['ligas'].
     'fra.1': 'Ligue 1',
+    # Ligas nuevas (Luis, 29 nov 2026): Primeira Liga portuguesa
+    # (por.1, BSD 2), Superliga danesa (den.1, BSD 84), Super League
+    # griega (gre.1, BSD 24), Liga Profesional argentina (arg.1,
+    # BSD 85), Brasileirão (bra.1, BSD 9) y Primera A colombiana
+    # (col.1, BSD 80). Sin estas lineas el descubrimiento no las
+    # consulta aunque esten en cfg['ligas'].
+    'por.1': 'Portuguese Primeira Liga',
+    'den.1': 'Danish Superliga',
+    'gre.1': 'Greek Super League',
+    'arg.1': 'Argentine Liga Profesional de Fútbol',
+    'bra.1': 'Brazilian Serie A',
+    'col.1': 'Colombian Primera A',
 }
 # Slugs probados para la Conference League (ninguno responde en ESPN
 # a 22 nov 2026; se reintentan por si ESPN la publica despues).
