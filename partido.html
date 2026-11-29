@@ -2487,12 +2487,14 @@ function valoresEvPick(pick){
   var tF = (m.mercados && m.mercados.total) ? m.mercados.total : null;
   var ah = (m.mercados && m.mercados.asian_handicap) ? m.mercados.asian_handicap : null;
   var bt = (m.mercados && m.mercados.btts) ? m.mercados.btts : null;
-  if (p.indexOf('Spread visitante') === 0 && ah && num(ah.p_cubre_local) !== null && ah.momios && num(ah.momios.visitante) !== null){
-    prob = 100 - ah.p_cubre_local; momio = ah.momios.visitante;
-    ev = (ah.ev && num(ah.ev.visitante) !== null) ? ah.ev.visitante : (prob / 100) * momio - 1;
-  } else if (p.indexOf('Spread local') === 0 && ah && num(ah.p_cubre_local) !== null && ah.momios && num(ah.momios.local) !== null){
-    prob = ah.p_cubre_local; momio = ah.momios.local;
-    ev = (ah.ev && num(ah.ev.local) !== null) ? ah.ev.local : (prob / 100) * momio - 1;
+  /* 29 nov 2026 (Man Utd, verificación jefe): el pick "Spread" es el de DraftKings (m.mercados.spread: momios home/away, p_cubre_local, ev local/visitante), NO el AH de BSD (m.mercados.asian_handicap: momios local/visitante). El AH tiene OTRO momio para la misma línea (+0.5: Spread visita 1.588 / AH visita 1.642) y la recomendación debe mostrar el del Spread, como publica resultados.json. */
+  var sp = (m.mercados && m.mercados.spread) ? m.mercados.spread : null;
+  if (p.indexOf('Spread visitante') === 0 && sp && num(sp.p_cubre_local) !== null && sp.momios && num(sp.momios.away) !== null){
+    prob = 100 - sp.p_cubre_local; momio = sp.momios.away;
+    ev = (sp.ev && num(sp.ev.visitante) !== null) ? sp.ev.visitante : (prob / 100) * momio - 1;
+  } else if (p.indexOf('Spread local') === 0 && sp && num(sp.p_cubre_local) !== null && sp.momios && num(sp.momios.home) !== null){
+    prob = sp.p_cubre_local; momio = sp.momios.home;
+    ev = (sp.ev && num(sp.ev.local) !== null) ? sp.ev.local : (prob / 100) * momio - 1;
   } else if ((p.indexOf('Más ') === 0 || p.indexOf('Menos ') === 0) && tF && num(tF.p_over) !== null){
     var tMom = (tF.momios) ? tF.momios : (m.momios && m.momios.total) ? m.momios.total : null;
     if (p.indexOf('Más ') === 0){ prob = tF.p_over; momio = tMom ? num(tMom.over) : null; ev = (tF.ev && num(tF.ev.mas) !== null) ? tF.ev.mas : null; }
