@@ -1057,6 +1057,7 @@ function __initPagina(){
     return "all";
   }
   var hoyIdx = diaHoyIdx();
+  if (typeof window !== "undefined" && window.__diaPrevio) hoyIdx = window.__diaPrevio; /* Corrección 28 nov 2026 (defecto 3): si el usuario ya eligió un día antes de que cargaran los datos, se respeta esa elección. */
   if (hoyIdx !== "all"){
     currentDay = hoyIdx;
     applyFilters();
@@ -1536,6 +1537,7 @@ function __initPagina(){
     var CODIGO_DIA = {0: "dom", 2: "mar", 3: "mie", 4: "jue", 5: "vie", 6: "sab"};
     var hoy = CODIGO_DIA[new Date().getDay()];
     if (!hoy) return;
+if (window.__diaPrevio) return; /* Corrección 28 nov 2026 (defecto 3): si el usuario ya eligió un día antes de que cargaran los datos, se respeta su elección y no se salta a hoy. */
     var btnHoy = document.querySelector('.day[data-day="' + hoy + '"]');
     if (btnHoy) btnHoy.click();
   })();
@@ -1544,7 +1546,37 @@ function __initPagina(){
   /* Integración Semana 7: la página ya no trae las tarjetas fijas en el
      HTML; el cargador de data/ las renderiza y avisa con el evento
      "partidos-listos". Si las tarjetas ya existen, se inicia directo. */
-  window.__initPagina = __initPagina;
+  /* Corrección 28 nov 2026 (defecto 3): el filtro de día arranca en hoy desde la primera carga, sin esperar a que terminen los fetch de data/. Antes, __initPagina (que fija el día) solo corría con el evento "partidos-listos", así que al abrir la página quedaba pulsado «Todos» y el primer toque a un día no hacía nada. Este bloque corre síncrono al cargar el script: marca hoy como pulsado y guarda en window.__diaPrevio el día que el usuario toque antes de que lleguen los datos (lo respeta __initPagina). No toca la regla v5 ni los datos. */
+(function(){
+var btns = document.querySelectorAll(".day");
+if (!btns.length) return;
+function hoy(){
+var diaSem = null;
+try {
+var wd = new Intl.DateTimeFormat("es-MX", {timeZone: "America/Mexico_City", weekday: "short"}).format(new Date()).toLowerCase();
+if (wd.indexOf("dom") === 0) diaSem = "dom";
+else if (wd.indexOf("lun") === 0) diaSem = "lun";
+else if (wd.indexOf("mar") === 0) diaSem = "mar";
+else if (wd.indexOf("mié") === 0) diaSem = "mie";
+else if (wd.indexOf("jue") === 0) diaSem = "jue";
+else if (wd.indexOf("vie") === 0) diaSem = "vie";
+else if (wd.indexOf("s") === 0) diaSem = "sab";
+} catch (e) { diaSem = ["dom", "lun", "mar", "mie", "jue", "vie", "sab"][new Date().getDay()]; }
+if (diaSem && ["mar", "mie", "jue", "vie", "sab", "dom"].indexOf(diaSem) !== -1) return diaSem;
+return "all";
+}
+var h = hoy();
+if (h !== "all"){
+btns.forEach(function(b){ b.setAttribute("aria-pressed", b.getAttribute("data-day") === h ? "true" : "false"); });
+}
+btns.forEach(function(b){
+b.addEventListener("click", function(){
+window.__diaPrevio = b.getAttribute("data-day");
+btns.forEach(function(x){ x.setAttribute("aria-pressed", x === b ? "true" : "false"); });
+});
+});
+})();
+window.__initPagina = __initPagina;
   if (document.querySelectorAll(".match").length){
     __initPagina();
   } else {
