@@ -110,10 +110,16 @@ def extraer_momios(odds_list):
         a = _close(ml.get('away')).get('odds')
         d = _close(ml.get('draw')).get('odds')
         if h is not None and a is not None and d is not None:
-            momios['moneyline'] = {
-                'home': americano_a_decimal(h),
-                'draw': americano_a_decimal(d),
-                'away': americano_a_decimal(a)}
+            try:
+                momios['moneyline'] = {
+                    'home': americano_a_decimal(h),
+                    'draw': americano_a_decimal(d),
+                    'away': americano_a_decimal(a)}
+            except (TypeError, ValueError):
+                # 29 nov 2026: la corrida #54 cayo porque una casa publico
+                # un momio 'OFF' (fuera de tablero). Un momio no numerico
+                # invalida el mercado, no la corrida: se deja sin momios.
+                pass
     # Bet 365: homeTeamOdds/awayTeamOdds/drawOdds con `value` decimal
     if momios['moneyline'] is None:
         h = elegido.get('homeTeamOdds') or {}
@@ -121,10 +127,13 @@ def extraer_momios(odds_list):
         d = elegido.get('drawOdds') or {}
         if h.get('value') is not None and a.get('value') is not None \
                 and d.get('value') is not None:
-            momios['moneyline'] = {
-                'home': float(h['value']),
-                'draw': float(d['value']),
-                'away': float(a['value'])}
+            try:
+                momios['moneyline'] = {
+                    'home': float(h['value']),
+                    'draw': float(d['value']),
+                    'away': float(a['value'])}
+            except (TypeError, ValueError):
+                pass  # valor no numerico ('OFF', etc.): mercado sin momios
     # Total (solo DraftKings lo trae en este formato)
     total = elegido.get('total') or {}
     if total:
@@ -132,12 +141,18 @@ def extraer_momios(odds_list):
         under = _close(total.get('under'))
         linea = elegido.get('overUnder')
         if linea is None and over.get('line'):
-            linea = float(str(over['line']).lstrip('oO'))
+            try:
+                linea = float(str(over['line']).lstrip('oO'))
+            except (TypeError, ValueError):
+                linea = None  # linea no numerica: total sin momios
         if linea is not None and over.get('odds') and under.get('odds'):
-            momios['total'] = {
-                'linea': float(linea),
-                'over': americano_a_decimal(over['odds']),
-                'under': americano_a_decimal(under['odds'])}
+            try:
+                momios['total'] = {
+                    'linea': float(linea),
+                    'over': americano_a_decimal(over['odds']),
+                    'under': americano_a_decimal(under['odds'])}
+            except (TypeError, ValueError):
+                pass  # momio/linea no numerico: mercado sin momios
     # Spread (solo DraftKings lo trae en este formato)
     ps = elegido.get('pointSpread') or {}
     if ps:
@@ -145,11 +160,14 @@ def extraer_momios(odds_list):
         away = _close(ps.get('away'))
         if home.get('line') is not None and away.get('line') is not None \
                 and home.get('odds') and away.get('odds'):
-            momios['spread'] = {
-                'home_linea': float(home['line']),
-                'home': americano_a_decimal(home['odds']),
-                'away_linea': float(away['line']),
-                'away': americano_a_decimal(away['odds'])}
+            try:
+                momios['spread'] = {
+                    'home_linea': float(home['line']),
+                    'home': americano_a_decimal(home['odds']),
+                    'away_linea': float(away['line']),
+                    'away': americano_a_decimal(away['odds'])}
+            except (TypeError, ValueError):
+                pass  # momio/linea no numerico: mercado sin momios
     if momios['moneyline'] is None and momios['total'] is None \
             and momios['spread'] is None:
         return None, None
