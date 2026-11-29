@@ -2264,7 +2264,7 @@ function buildRADIOMap(rawData, tenData, partidos){
       h += radioRow(f.etiqueta, lt, vt, hw, aw);
     });
     if (enVivo) h += '<p class="detail-note">Estadísticas en vivo según vivo.json (ESPN); se actualizan cada 60 s. Si falta un dato, se muestra «pendiente», nunca un cero inventado.</p>';
-    else h += '<p class="detail-note">Estadísticas según vivo.json — el archivo de estadísticas aún no trae este partido.</p>';
+    else h += '<p class="detail-note">Estadísticas en vivo según vivo.json (ESPN) — último registro antes del final del partido.</p>'; /* 29 nov 2026 (P13, hotfix jefe): la nota anterior decía que el archivo "aún no trae este partido" mientras los valores SÍ se mostraban desde vivo.json (respaldo Tarea 19) — texto contradictorio. */
     h += '</div>';
     return h;
   }
