@@ -3216,7 +3216,22 @@ var key = norm(m.home) + "-vs-" + norm(m.away);
       }
       return null;
     }
-    function renderParlayMarcadorPortada(){
+    // (d) Defecto 5: busca el partido de la pierna en ev.json (arreglo partidos del .then), por slug, como buscarResPort.
+function buscarEvPort(leg){
+  if (!leg) return null;
+  var s = leg.slug || null;
+  if (!s && leg.partido){
+    var partes = leg.partido.split(" vs ");
+    if (partes.length === 2) s = norm(partes[0]) + "-vs-" + norm(partes[1]);
+  }
+  if (!s) return null;
+  for (var i = 0; i < partidos.length; i++){
+    var m = partidos[i];
+    if (m && m.home && m.away && norm(m.home) + "-vs-" + norm(m.away) === s) return m;
+  }
+  return null;
+}
+function renderParlayMarcadorPortada(){
       var anchor = document.getElementById("mwHead");
       if (!anchor) return;
 /* Corrección 28 nov 2026 (defecto 2): las secciones ya existen como cascarones estáticos («Cargando…») desde la primera carga. Si ya están llenas (sin «Cargando»), no se vuelve a insertar nada. */
@@ -3239,7 +3254,23 @@ if (_parlayLleno && _parlayLleno.textContent.indexOf("Cargando") === -1) return;
               }
             } else { estado = "Pendiente"; cls = "pend"; }
           }
-          return {leg: leg, p: p, estado: estado, cls: cls};
+          // (d) Defecto 5: la prob. y el EV de la pierna se calculan de ev.json (misma fuente que la tarjeta y el detalle), no del parlay guardado; para picks que no son 1X2 se conservan los valores guardados.
+  var probLeg = leg.prob, evLeg = leg.ev;
+  var mEv = buscarEvPort(leg);
+  if (mEv){
+    var p12Ev = derivar1X2(mEv);
+    var ajEv = ajustar1X2XI(p12Ev, leg.slug || (norm(mEv.home) + "-vs-" + norm(mEv.away)));
+    if (ajEv && ajEv.ajustado) p12Ev = ajEv;
+    var prEv = null;
+    if (leg.pick === "Local") prEv = p12Ev.p1;
+    else if (leg.pick === "Empate") prEv = p12Ev.px;
+    else if (leg.pick === "Visita") prEv = p12Ev.p2;
+    if (typeof prEv === "number" && isFinite(prEv) && typeof leg.momio === "number" && leg.momio > 0){
+      probLeg = prEv;
+      evLeg = prEv / 100 * leg.momio - 1;
+    }
+  }
+  return {leg: leg, p: p, estado: estado, cls: cls, prob: probLeg, ev: evLeg};
         });
         var decididas = 0, fallidas = 0;
         filas.forEach(function(f){ if (f.estado === "Acertó" || f.estado === "Falló"){ decididas++; if (f.estado === "Falló") fallidas++; } });
@@ -3247,14 +3278,22 @@ if (_parlayLleno && _parlayLleno.textContent.indexOf("Cargando") === -1) return;
         if (fallidas > 0) estadoGeneral = "❌ Falló";
         else if (decididas === filas.length) estadoGeneral = "✅ Acertó";
         else estadoGeneral = "⏳ Pendiente — " + decididas + " de " + filas.length + " decididas";
-        var piernasHtml = filas.map(function(f){
+          // (d) Defecto 5: el combinado se recalcula con las probs de ev.json: prob. combinada = producto de las probs de las piernas, EV = prob. combinada x momio combinado - 1.
+  var probComb = PARLAY_DOC.prob_combinada, evComb = PARLAY_DOC.ev_combinado;
+  var prodComb = 1, okComb = filas.length > 0;
+  filas.forEach(function(f){ if (typeof f.prob !== "number" || !isFinite(f.prob)) okComb = false; else prodComb *= f.prob / 100; });
+  if (okComb && typeof PARLAY_DOC.momio_combinado === "number" && PARLAY_DOC.momio_combinado > 0){
+    probComb = prodComb * 100;
+    evComb = prodComb * PARLAY_DOC.momio_combinado - 1;
+  }
+  var piernasHtml = filas.map(function(f){
           var leg = f.leg;
           var marcador = (f.p && f.p.marcador && typeof f.p.marcador.local === "number") ? (" · " + f.p.marcador.local + "-" + f.p.marcador.visita) : "";
           var badge = f.cls === "ok" ? ' <b class="h-ok">Acertó</b>' : f.cls === "bad" ? ' <b class="h-no">Falló</b>' : " · " + f.estado;
-          return "<li>" + esc(leg.partido || "") + " — <b>" + esc(leg.pick || "") + "</b> · momio " + fmtNumPort(leg.momio, 2) + " · prob. " + fmtNumPort(leg.prob, 1) + "% · EV " + fmtEvPort(leg.ev) + marcador + badge + "</li>";
+          return "<li>" + esc(leg.partido || "") + " — <b>" + esc(leg.pick || "") + "</b> · momio " + fmtNumPort(leg.momio, 2) + " · prob. " + fmtNumPort(f.prob, 1) + "% · EV " + fmtEvPort(f.ev) + marcador + badge + "</li>";
         }).join("");
         html += '<section class="historial" id="parlayDiaSec"><h2>Parlay del día — ' + estadoGeneral + "</h2><ul>" + piernasHtml + "</ul>";
-        html += '<p class="historial-fecha">Momio combinado ' + fmtNumPort(PARLAY_DOC.momio_combinado, 2) + " · prob. combinada " + fmtNumPort(PARLAY_DOC.prob_combinada, 2) + "% · EV combinado " + fmtEvPort(PARLAY_DOC.ev_combinado) + " · fecha " + esc(PARLAY_DOC.fecha || "") + " · datos: data/parlay-del-dia.json y data/resultados.json.</p></section>";
+        html += '<p class="historial-fecha">Momio combinado ' + fmtNumPort(PARLAY_DOC.momio_combinado, 2) + " · prob. combinada " + fmtNumPort(probComb, 2) + "% · EV combinado " + fmtEvPort(evComb) + " · fecha " + esc(PARLAY_DOC.fecha || "") + " · datos: data/parlay-del-dia.json, data/resultados.json y ev.json.</p></section>";
       } else {
         html += '<section class="historial" id="parlayDiaSec"><h2>Parlay del día</h2><p class="historial-fecha">Sin datos: no se pudo cargar data/parlay-del-dia.json.</p></section>';
       }
