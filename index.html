@@ -673,7 +673,10 @@ article.match[data-status="live"]{border-color:rgba(220,38,38,.75)} article.matc
     <!-- AGENDA -->
     <main>
       <!-- ENTRE SEMANA (Semana 2: mar 24 – jue 26 nov; sección del Empleado 2, portada por el jefe) -->
-      <div class="agenda-head" id="mwHead">
+      <!-- Corrección 28 nov 2026 (defecto 2): cascarones estáticos para que Parlay del día y Marcador se vean desde la primera carga, antes de que terminen los fetch de data/. renderParlayMarcadorPortada() los sustituye por el contenido real; sin datos horneados. -->
+<section class="historial" id="parlayDiaSec"><h2>Parlay del día</h2><p class="historial-fecha">Cargando…</p></section>
+<section class="historial" id="marcadorSec"><h2>Marcador</h2><p class="historial-fecha">Cargando…</p></section>
+<div class="agenda-head" id="mwHead">
         <h2>Entre semana · 24–26 nov</h2>
         <span class="demo-note">Champions, Europa League y Liga MX · Horas de Monterrey (CST)</span>
       </div>
@@ -3206,7 +3209,10 @@ var key = norm(m.home) + "-vs-" + norm(m.away);
     }
     function renderParlayMarcadorPortada(){
       var anchor = document.getElementById("mwHead");
-      if (!anchor || document.getElementById("parlayDiaSec")) return;
+      if (!anchor) return;
+/* Corrección 28 nov 2026 (defecto 2): las secciones ya existen como cascarones estáticos («Cargando…») desde la primera carga. Si ya están llenas (sin «Cargando»), no se vuelve a insertar nada. */
+var _parlayLleno = document.getElementById("parlayDiaSec");
+if (_parlayLleno && _parlayLleno.textContent.indexOf("Cargando") === -1) return;
       var html = "";
       if (PARLAY_DOC && PARLAY_DOC.piernas && PARLAY_DOC.piernas.length){
         var piernas = PARLAY_DOC.piernas;
@@ -3256,7 +3262,14 @@ var key = norm(m.home) + "-vs-" + norm(m.away);
       } else {
         html += '<section class="historial" id="marcadorSec"><h2>Marcador</h2><p class="historial-fecha">Sin datos: no se pudo cargar data/resultados.json.</p></section>';
       }
-      if (html) anchor.insertAdjacentHTML("beforebegin", html);
+      if (html) {
+/* Corrección 28 nov 2026 (defecto 2): si los cascarones estáticos existen, se quitan y se insertan las secciones reales en su lugar; si no, se insertan como antes. */
+var _casP = document.getElementById("parlayDiaSec");
+if (_casP) _casP.remove();
+var _casM = document.getElementById("marcadorSec");
+if (_casM) _casM.remove();
+anchor.insertAdjacentHTML("beforebegin", html);
+}
     }
         /* Tarea 16 (28 nov 2026): la tabla Semana-2 refleja data/resultados.json en vivo: resultado y acierto/fallo por mercado en las filas ya terminadas, resumen y fecha de cálculo actualizados. */
     function buscarResFila(hTxt, aTxt){
