@@ -213,7 +213,12 @@ def extraer_estado_marcador(comp):
 #   ger.1=5, ita.1=4, mex.1=19 (Apertura), UCL=7, UEL=8, ned.1=10
 #   (Eredivisie 26/27), tur.1=11 (Trendyol Super Lig 26/27), usa.1=18
 #   (MLS 2026, en playoffs Round 1), fra.1=6 (Ligue 1 26/27, verificado
-#   29 nov 2026). Verificados contra /leagues/ de BSD (110 ligas).
+#   29 nov 2026), por.1=2 (Liga Portugal Betclic 26/27), den.1=84
+#   (Danish Superliga 26/27), gre.1=24 (Stoiximan Super League 26/27),
+#   arg.1=85 (Liga Profesional 2026), bra.1=9 (Brasileirão Serie A
+#   2026), col.1=80 (Categoría Primera A / Liga DIMAYOR 2026),
+#   verificados 29 nov 2026. Verificados contra /leagues/ de BSD
+#   (110 ligas).
 #   (OJO: Serie A NO es 9, Bundesliga NO es 96, UCL NO es 29: esos son
 #   Brasil, Austria y CAF. La lista de /leagues/ tiene 110 ligas.)
 # - Eventos: 55/55 partidos tienen evento BSD (ventana de fechas ampliada
@@ -235,7 +240,9 @@ def extraer_estado_marcador(comp):
 BSD_BASE = "https://sports.bzzoiro.com/api/v2"
 BSD_LEAGUE_IDS = {"eng.1": 1, "esp.1": 3, "ger.1": 5, "ita.1": 4,
                   "mex.1": 19, "uefa.champions": 7, "uefa.europa": 8,
-                  "ned.1": 10, "tur.1": 11, "usa.1": 18, "fra.1": 6}
+                  "ned.1": 10, "tur.1": 11, "usa.1": 18, "fra.1": 6,
+                  "por.1": 2, "den.1": 84, "gre.1": 24, "arg.1": 85,
+                  "bra.1": 9, "col.1": 80}
 BSD_MARKETS = ["btts", "asian_handicap", "total_corners"]
 BSD_DIAS_COBERTURA = 7  # updated_after = hoy - 7 dias
 
