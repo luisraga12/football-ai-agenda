@@ -19,8 +19,14 @@ hoy (America/Mexico_City) con su última fecha:
         nombre "Semana N+1 entre semana",
         fechas = lunes a jueves de la semana en curso,
         cutoff = domingo anterior 23:59:59Z (día antes del lunes),
-        mismas ligas que el config entre semana viejo (Champions,
-        Europa League y Liga MX), partidos = [].
+        ligas = TODAS las del alcance (las del fin de semana mas
+        Champions y Europa League), partidos = [].
+    Entre semana juegan todas las ligas, no solo Champions/Europa/Liga
+    MX: los lunes hay LaLiga, Serie A y Super Lig, y hay jornadas
+    completas de Premier entre semana. Antes el config entre semana
+    copiaba las ligas del viejo (9) y los partidos de lun-jue de las
+    otras 8 ligas nunca entraban (30 nov 2026: faltaron 5 de ese dia
+    y 16 de dic 1-3).
     El paso "Publicar cambios" del workflow commitea ambos configs
     (git add data/ scripts/config/), así que el cambio dura.
 
@@ -113,17 +119,26 @@ def main():
         f.write("\n")
 
     # --- config entre semana (lun-jue) ---
+    # Entre semana juegan TODAS las ligas del alcance: las ligas del
+    # config entre semana son las del fin de semana (15 domesticas)
+    # mas Champions y Europa League. Antes se copiaban las del config
+    # entre semana viejo (9 ligas) y los partidos de lun-jue de las
+    # otras 8 nunca entraban (30 nov 2026: faltaron 5 de ese dia y 16
+    # de dic 1-3, incluidos Barcelona-Atletico y Real Sociedad-Madrid).
+    # Por seguridad se mezclan tambien las del config viejo, por si
+    # alguna vez hubo ahi una liga que no esta en el fin de semana.
     ruta_mw = os.path.join(ROOT, "scripts", "config",
                            f"semana-{nueva}-entresemana.json")
-    ligas_mw = {"uefa.champions": "Champions League",
-                "uefa.europa": "Europa League",
-                "mex.1": "Liga MX"}
+    ligas_mw = dict(cfg.get("ligas") or {})
+    ligas_mw["uefa.champions"] = "Champions League"
+    ligas_mw["uefa.europa"] = "Europa League"
     ruta_mw_vieja = os.path.join(ROOT, "scripts", "config",
                                  f"semana-{semana}-entresemana.json")
     if os.path.exists(ruta_mw_vieja):
         try:
             with open(ruta_mw_vieja, encoding="utf-8") as f:
-                ligas_mw = json.load(f).get("ligas") or ligas_mw
+                for k, v in (json.load(f).get("ligas") or {}).items():
+                    ligas_mw.setdefault(k, v)
         except (ValueError, OSError):
             pass
     nuevo_mw = {
