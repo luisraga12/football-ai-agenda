@@ -3478,6 +3478,18 @@ anchor.insertAdjacentHTML("beforebegin", html);
       }
     }
     var todas = mwF.concat(fsF);
+    /* El rótulo del héroe también es dinámico: antes decía la semana 2
+       a mano y quedaba desactualizado al cambiar de semana. */
+    var MESES_L = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"];
+    function rangoLargo(lista){
+      if (!lista.length) return "";
+      var a = partes(lista[0]), b = partes(lista[lista.length - 1]);
+      if (!a || !b) return "";
+      if (a[1] === b[1]) return (+a[2]) + "–" + (+b[2]) + " de " + MESES_L[+a[1] - 1] + " de " + a[0];
+      return (+a[2]) + " de " + MESES_L[+a[1] - 1] + " – " + (+b[2]) + " de " + MESES_L[+b[1] - 1] + " de " + b[0];
+    }
+    var hero = document.querySelector(".hero-date");
+    if (hero) hero.textContent = rangoLargo(todas) + " · Ciudad Victoria, MX";
     document.querySelectorAll(".day[data-day]").forEach(function(btn){
       var code = btn.getAttribute("data-day");
       var sm = btn.querySelector("small");
