@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "generado_en": "2026-11-30T17:30:34Z",
+  "generado_en": "2026-12-01T05:26:23Z",
   "semana": "3-entresemana",
   "fuente": "config + ev.json + verified_events.json + teams_last5.json + schedule_*.json + DETAIL embebido en partido.html (preservado) + summary ESPN por evento (estadio + alineacion oficial + standings + h2h; tabla regular MX para Liguilla)",
   "partidos_vivo": {
     "monterrey-vs-guadalajara": {
       "liga": "mex.1",
-      "fecha": "2026-12-02",
+      "fecha": "2026-12-03",
       "home_id": "220",
       "away_id": "219",
       "home": "Monterrey",
@@ -334,7 +334,7 @@
     },
     "guadalajara-vs-monterrey": {
       "liga": "mex.1",
-      "fecha": "2026-12-05",
+      "fecha": "2026-12-06",
       "home_id": "219",
       "away_id": "220",
       "home": "Guadalajara",
@@ -1002,8 +1002,8 @@
       "home": "Monterrey",
       "away": "Guadalajara",
       "league": "Liga MX",
-      "day": "mié",
-      "time": "Dec 2 · 14:00",
+      "day": "jue",
+      "time": "Dec 3 · 21:00",
       "espn_event_id": "401931999",
       "lastFive": {
         "home": [
@@ -1197,7 +1197,7 @@
       "away": "Cruz Azul",
       "league": "Liga MX",
       "day": "mié",
-      "time": "Dec 2 · 14:00",
+      "time": "Dec 2 · 20:00",
       "espn_event_id": "401931984",
       "lastFive": {
         "home": [
@@ -1543,32 +1543,144 @@
       "standings": {
         "home": {
           "pos": "2",
-          "pts": "28",
-          "pj": "11",
-          "g": "9",
+          "pts": "31",
+          "pj": "12",
+          "g": "10",
           "e": "1",
           "p": "1",
-          "dg": "+20",
-          "récord": "9-1-1"
+          "dg": "+24",
+          "récord": "10-1-1"
         },
         "away": {
           "pos": "11",
           "pts": "13",
-          "pj": "11",
+          "pj": "12",
           "g": "3",
           "e": "4",
-          "p": "4",
-          "dg": "+1",
-          "récord": "3-4-4"
+          "p": "5",
+          "dg": "-3",
+          "récord": "3-4-5"
         }
       },
       "lineup": {
-        "alineacion_publicada": false,
+        "alineacion_publicada": true,
         "jugadores": {
-          "local": [],
-          "visita": []
+          "local": [
+            {
+              "jugador": "Anatoliy Trubin",
+              "pos": "G",
+              "dorsal": "1"
+            },
+            {
+              "jugador": "Clément Lenglet",
+              "pos": "CD-L",
+              "dorsal": "2"
+            },
+            {
+              "jugador": "Tomás Araújo",
+              "pos": "CD-R",
+              "dorsal": "44"
+            },
+            {
+              "jugador": "Samuel Dahl",
+              "pos": "LB",
+              "dorsal": "26"
+            },
+            {
+              "jugador": "Alexander Bah",
+              "pos": "RB",
+              "dorsal": "6"
+            },
+            {
+              "jugador": "Claudio Echeverri",
+              "pos": "AM",
+              "dorsal": "30"
+            },
+            {
+              "jugador": "João Palhinha",
+              "pos": "LM",
+              "dorsal": "36"
+            },
+            {
+              "jugador": "Georgiy Sudakov",
+              "pos": "RM",
+              "dorsal": "10"
+            },
+            {
+              "jugador": "Vangelis Pavlidis",
+              "pos": "F",
+              "dorsal": "14"
+            },
+            {
+              "jugador": "Gianluca Prestianni",
+              "pos": "AM-L",
+              "dorsal": "25"
+            },
+            {
+              "jugador": "Andreas Schjelderup",
+              "pos": "AM-R",
+              "dorsal": "21"
+            }
+          ],
+          "visita": [
+            {
+              "jugador": "Lazar Carevic",
+              "pos": "G",
+              "dorsal": "25"
+            },
+            {
+              "jugador": "Finn van Breemen",
+              "pos": "CD-L",
+              "dorsal": "4"
+            },
+            {
+              "jugador": "Víctor Rofino",
+              "pos": "CD-R",
+              "dorsal": "15"
+            },
+            {
+              "jugador": "Pedro Bondo",
+              "pos": "LB",
+              "dorsal": "28"
+            },
+            {
+              "jugador": "Rodrigo Pinheiro",
+              "pos": "RB",
+              "dorsal": "17"
+            },
+            {
+              "jugador": "Pedro Santos",
+              "pos": "AM",
+              "dorsal": "10"
+            },
+            {
+              "jugador": "Mathias De Amorim",
+              "pos": "LM",
+              "dorsal": "14"
+            },
+            {
+              "jugador": "Tom van de Looi",
+              "pos": "RM",
+              "dorsal": "6"
+            },
+            {
+              "jugador": "Georgios Koutsias",
+              "pos": "F",
+              "dorsal": "70"
+            },
+            {
+              "jugador": "Sorriso",
+              "pos": "AM-L",
+              "dorsal": "7"
+            },
+            {
+              "jugador": "Roméo Beney",
+              "pos": "AM-R",
+              "dorsal": "18"
+            }
+          ]
         },
-        "jugadores_en_roster": 0
+        "jugadores_en_roster": 46
       },
       "estadio": {
         "nombre": "Estádio da Luz",
@@ -1736,33 +1848,145 @@
       },
       "standings": {
         "home": {
-          "pos": "16",
-          "pts": "8",
-          "pj": "11",
+          "pos": "15",
+          "pts": "9",
+          "pj": "12",
           "g": "2",
-          "e": "2",
+          "e": "3",
           "p": "7",
           "dg": "-14",
-          "récord": "2-2-7"
+          "récord": "2-3-7"
         },
         "away": {
           "pos": "8",
-          "pts": "17",
-          "pj": "11",
+          "pts": "18",
+          "pj": "12",
           "g": "5",
-          "e": "2",
+          "e": "3",
           "p": "4",
           "dg": "+2",
-          "récord": "5-2-4"
+          "récord": "5-3-4"
         }
       },
       "lineup": {
-        "alineacion_publicada": false,
+        "alineacion_publicada": true,
         "jugadores": {
-          "local": [],
-          "visita": []
+          "local": [
+            {
+              "jugador": "Patrick Sequeira",
+              "pos": "G",
+              "dorsal": "1"
+            },
+            {
+              "jugador": "David Sousa",
+              "pos": "CD-L",
+              "dorsal": "43"
+            },
+            {
+              "jugador": "Kaly",
+              "pos": "CD-R",
+              "dorsal": "3"
+            },
+            {
+              "jugador": "Pedro Rosas",
+              "pos": "LB",
+              "dorsal": "75"
+            },
+            {
+              "jugador": "André Geraldes",
+              "pos": "RB",
+              "dorsal": "18"
+            },
+            {
+              "jugador": "Silvi Clua",
+              "pos": "CM",
+              "dorsal": "16"
+            },
+            {
+              "jugador": "Sebastián Pérez",
+              "pos": "LM",
+              "dorsal": "24"
+            },
+            {
+              "jugador": "João Rêgo",
+              "pos": "RM",
+              "dorsal": "70"
+            },
+            {
+              "jugador": "Henrique Araújo",
+              "pos": "F",
+              "dorsal": "9"
+            },
+            {
+              "jugador": "Mohamed Salah El Boukammiri",
+              "pos": "LF",
+              "dorsal": "11"
+            },
+            {
+              "jugador": "Jeremy Livolant",
+              "pos": "RF",
+              "dorsal": "29"
+            }
+          ],
+          "visita": [
+            {
+              "jugador": "Bernardo",
+              "pos": "G",
+              "dorsal": "31"
+            },
+            {
+              "jugador": "Gustaf Lagerbielke",
+              "pos": "CD-L",
+              "dorsal": "14"
+            },
+            {
+              "jugador": "Adrian Leon Barisic",
+              "pos": "CD-R",
+              "dorsal": "37"
+            },
+            {
+              "jugador": "Diogo Travassos",
+              "pos": "LB",
+              "dorsal": "7"
+            },
+            {
+              "jugador": "Víctor Gómez",
+              "pos": "RB",
+              "dorsal": "2"
+            },
+            {
+              "jugador": "Ricardo Horta",
+              "pos": "AM",
+              "dorsal": "21"
+            },
+            {
+              "jugador": "João Moutinho",
+              "pos": "LM",
+              "dorsal": "8"
+            },
+            {
+              "jugador": "Gorby",
+              "pos": "RM",
+              "dorsal": "29"
+            },
+            {
+              "jugador": "Fran Navarro",
+              "pos": "F",
+              "dorsal": "9"
+            },
+            {
+              "jugador": "Gabri Martínez",
+              "pos": "AM-L",
+              "dorsal": "77"
+            },
+            {
+              "jugador": "Pau Víctor",
+              "pos": "AM-R",
+              "dorsal": "10"
+            }
+          ]
         },
-        "jugadores_en_roster": 0
+        "jugadores_en_roster": 46
       },
       "estadio": {
         "nombre": "Estádio Municipal de Rio Maior",
@@ -1930,24 +2154,24 @@
       },
       "standings": {
         "home": {
-          "pos": "7",
-          "pts": "20",
-          "pj": "15",
-          "g": "5",
+          "pos": "6",
+          "pts": "23",
+          "pj": "16",
+          "g": "6",
           "e": "5",
           "p": "5",
-          "dg": "-2",
-          "récord": "5-5-5"
+          "dg": "-1",
+          "récord": "6-5-5"
         },
         "away": {
           "pos": "4",
           "pts": "26",
-          "pj": "15",
+          "pj": "16",
           "g": "7",
           "e": "5",
-          "p": "3",
-          "dg": "+13",
-          "récord": "7-5-3"
+          "p": "4",
+          "dg": "+12",
+          "récord": "7-5-4"
         }
       },
       "lineup": {
@@ -1965,14 +2189,14 @@
               "dorsal": "13"
             },
             {
-              "jugador": "Mikkel Rakneberg",
+              "jugador": "Marcus Mccoy",
               "pos": "CD-R",
-              "dorsal": "24"
+              "dorsal": "15"
             },
             {
-              "jugador": "Marcus Mccoy",
+              "jugador": "Mikkel Rakneberg",
               "pos": "LB",
-              "dorsal": "15"
+              "dorsal": "24"
             },
             {
               "jugador": "Magnus Andersen",
@@ -6878,33 +7102,145 @@
       },
       "standings": {
         "home": {
-          "pos": "12",
-          "pts": "15",
-          "pj": "13",
+          "pos": "11",
+          "pts": "16",
+          "pj": "14",
           "g": "4",
-          "e": "3",
+          "e": "4",
           "p": "6",
           "dg": "0",
-          "récord": "4-3-6"
+          "récord": "4-4-6"
         },
         "away": {
-          "pos": "18",
-          "pts": "12",
-          "pj": "13",
+          "pos": "17",
+          "pts": "13",
+          "pj": "14",
           "g": "3",
-          "e": "3",
+          "e": "4",
           "p": "7",
           "dg": "-13",
-          "récord": "3-3-7"
+          "récord": "3-4-7"
         }
       },
       "lineup": {
-        "alineacion_publicada": false,
+        "alineacion_publicada": true,
         "jugadores": {
-          "local": [],
-          "visita": []
+          "local": [
+            {
+              "jugador": "Ángel Fortuño",
+              "pos": "G",
+              "dorsal": "1"
+            },
+            {
+              "jugador": "Leandro Cabrera",
+              "pos": "CD",
+              "dorsal": "6"
+            },
+            {
+              "jugador": "Quilindschy Hartman",
+              "pos": "CD-L",
+              "dorsal": "3"
+            },
+            {
+              "jugador": "Omar El Hilali",
+              "pos": "CD-R",
+              "dorsal": "23"
+            },
+            {
+              "jugador": "Roger Hinojo",
+              "pos": "LB",
+              "dorsal": "21"
+            },
+            {
+              "jugador": "Alejandro Santiago",
+              "pos": "RB",
+              "dorsal": "36"
+            },
+            {
+              "jugador": "Pol Lozano",
+              "pos": "CM",
+              "dorsal": "10"
+            },
+            {
+              "jugador": "Bryan Zaragoza",
+              "pos": "CM-L",
+              "dorsal": "15"
+            },
+            {
+              "jugador": "Rafael Bauza",
+              "pos": "CM-R",
+              "dorsal": "26"
+            },
+            {
+              "jugador": "Javier Puado",
+              "pos": "CF-L",
+              "dorsal": "7"
+            },
+            {
+              "jugador": "Roberto Fernández",
+              "pos": "CF-R",
+              "dorsal": "9"
+            }
+          ],
+          "visita": [
+            {
+              "jugador": "David Soria",
+              "pos": "G",
+              "dorsal": "13"
+            },
+            {
+              "jugador": "Nemanja Gudelj",
+              "pos": "CD",
+              "dorsal": "8"
+            },
+            {
+              "jugador": "Zaid Romero",
+              "pos": "CD-L",
+              "dorsal": "24"
+            },
+            {
+              "jugador": "Sebastián Boselli",
+              "pos": "CD-R",
+              "dorsal": "15"
+            },
+            {
+              "jugador": "Johan Mojica",
+              "pos": "LB",
+              "dorsal": "22"
+            },
+            {
+              "jugador": "Andrés García",
+              "pos": "RB",
+              "dorsal": "21"
+            },
+            {
+              "jugador": "Orel Mangala",
+              "pos": "CM",
+              "dorsal": "23"
+            },
+            {
+              "jugador": "Mario Martín",
+              "pos": "CM-L",
+              "dorsal": "6"
+            },
+            {
+              "jugador": "Ramón Terrats",
+              "pos": "CM-R",
+              "dorsal": "11"
+            },
+            {
+              "jugador": "Martín Satriano",
+              "pos": "CF-L",
+              "dorsal": "10"
+            },
+            {
+              "jugador": "Enes Ünal",
+              "pos": "CF-R",
+              "dorsal": "19"
+            }
+          ]
         },
-        "jugadores_en_roster": 0
+        "jugadores_en_roster": 46
       },
       "estadio": {
         "nombre": "RCDE Stadium",
@@ -7460,31 +7796,143 @@
       },
       "standings": {
         "home": {
-          "pos": "14",
+          "pos": "15",
           "pts": "10",
-          "pj": "12",
+          "pj": "13",
           "g": "3",
           "e": "1",
-          "p": "8",
-          "dg": "-13",
-          "récord": "3-1-8"
+          "p": "9",
+          "dg": "-14",
+          "récord": "3-1-9"
         },
         "away": {
-          "pos": "12",
-          "pts": "15",
-          "pj": "12",
-          "g": "4",
+          "pos": "10",
+          "pts": "18",
+          "pj": "13",
+          "g": "5",
           "e": "3",
           "p": "5",
-          "dg": "-3",
-          "récord": "4-3-5"
+          "dg": "-2",
+          "récord": "5-3-5"
         }
       },
       "lineup": {
-        "alineacion_publicada": false,
+        "alineacion_publicada": true,
         "jugadores": {
-          "local": [],
-          "visita": []
+          "local": [
+            {
+              "jugador": "Wladimiro Falcone",
+              "pos": "G",
+              "dorsal": "30"
+            },
+            {
+              "jugador": "Jamil Siebert",
+              "pos": "CD-L",
+              "dorsal": "5"
+            },
+            {
+              "jugador": "Kialonda Gaspar",
+              "pos": "CD-R",
+              "dorsal": "4"
+            },
+            {
+              "jugador": "Antonino Gallo",
+              "pos": "LB",
+              "dorsal": "25"
+            },
+            {
+              "jugador": "Danilo Veiga",
+              "pos": "RB",
+              "dorsal": "17"
+            },
+            {
+              "jugador": "Oumar Ngom",
+              "pos": "CM-L",
+              "dorsal": "79"
+            },
+            {
+              "jugador": "Lassana Coulibaly",
+              "pos": "CM-R",
+              "dorsal": "29"
+            },
+            {
+              "jugador": "Amar Ahmed",
+              "pos": "LM",
+              "dorsal": "7"
+            },
+            {
+              "jugador": "Medon Berisha",
+              "pos": "RM",
+              "dorsal": "10"
+            },
+            {
+              "jugador": "Willem Geubbels",
+              "pos": "CF-L",
+              "dorsal": "69"
+            },
+            {
+              "jugador": "Joel Monteiro",
+              "pos": "CF-R",
+              "dorsal": "99"
+            }
+          ],
+          "visita": [
+            {
+              "jugador": "Marco Sportiello",
+              "pos": "G",
+              "dorsal": "57"
+            },
+            {
+              "jugador": "Giorgio Scalvini",
+              "pos": "CD-L",
+              "dorsal": "42"
+            },
+            {
+              "jugador": "Thomas Kristensen",
+              "pos": "CD-R",
+              "dorsal": "31"
+            },
+            {
+              "jugador": "Davide Zappacosta",
+              "pos": "LB",
+              "dorsal": "77"
+            },
+            {
+              "jugador": "Raoul Bellanova",
+              "pos": "RB",
+              "dorsal": "16"
+            },
+            {
+              "jugador": "Charles De Ketelaere",
+              "pos": "AM",
+              "dorsal": "17"
+            },
+            {
+              "jugador": "Mario Pasalic",
+              "pos": "LM",
+              "dorsal": "8"
+            },
+            {
+              "jugador": "Franck Kessié",
+              "pos": "RM",
+              "dorsal": "19"
+            },
+            {
+              "jugador": "Nikola Krstovic",
+              "pos": "F",
+              "dorsal": "90"
+            },
+            {
+              "jugador": "Nicola Zalewski",
+              "pos": "AM-L",
+              "dorsal": "59"
+            },
+            {
+              "jugador": "Eljif Elmas",
+              "pos": "AM-R",
+              "dorsal": "99"
+            }
+          ]
         },
         "jugadores_en_roster": 46
       },
@@ -7654,33 +8102,145 @@
       },
       "standings": {
         "home": {
-          "pos": "10",
+          "pos": "12",
           "pts": "16",
-          "pj": "12",
+          "pj": "13",
           "g": "5",
           "e": "1",
-          "p": "6",
-          "dg": "-7",
-          "récord": "5-1-6"
+          "p": "7",
+          "dg": "-8",
+          "récord": "5-1-7"
         },
         "away": {
-          "pos": "5",
-          "pts": "27",
-          "pj": "12",
-          "g": "8",
+          "pos": "4",
+          "pts": "30",
+          "pj": "13",
+          "g": "9",
           "e": "3",
           "p": "1",
-          "dg": "+14",
-          "récord": "8-3-1"
+          "dg": "+15",
+          "récord": "9-3-1"
         }
       },
       "lineup": {
-        "alineacion_publicada": false,
+        "alineacion_publicada": true,
         "jugadores": {
-          "local": [],
-          "visita": []
+          "local": [
+            {
+              "jugador": "Elia Caprile",
+              "pos": "G",
+              "dorsal": "1"
+            },
+            {
+              "jugador": "Juan Rodríguez",
+              "pos": "CD-L",
+              "dorsal": "15"
+            },
+            {
+              "jugador": "Raphael Kofler",
+              "pos": "CD-R",
+              "dorsal": "22"
+            },
+            {
+              "jugador": "Adam Obert",
+              "pos": "LB",
+              "dorsal": "33"
+            },
+            {
+              "jugador": "Zé Pedro",
+              "pos": "RB",
+              "dorsal": "2"
+            },
+            {
+              "jugador": "Harry Winks",
+              "pos": "CM",
+              "dorsal": "6"
+            },
+            {
+              "jugador": "Michel Adopo",
+              "pos": "LM",
+              "dorsal": "8"
+            },
+            {
+              "jugador": "Alessandro Romano",
+              "pos": "RM",
+              "dorsal": "4"
+            },
+            {
+              "jugador": "Daniel Maldini",
+              "pos": "F",
+              "dorsal": "70"
+            },
+            {
+              "jugador": "Paul Mendy",
+              "pos": "LF",
+              "dorsal": "31"
+            },
+            {
+              "jugador": "Alieu Fadera",
+              "pos": "RF",
+              "dorsal": "39"
+            }
+          ],
+          "visita": [
+            {
+              "jugador": "Mike Maignan",
+              "pos": "G",
+              "dorsal": "16"
+            },
+            {
+              "jugador": "Koni De Winter",
+              "pos": "CD",
+              "dorsal": "5"
+            },
+            {
+              "jugador": "Sankhoun Diawara",
+              "pos": "CD-L",
+              "dorsal": "13"
+            },
+            {
+              "jugador": "Mario Gila",
+              "pos": "CD-R",
+              "dorsal": "34"
+            },
+            {
+              "jugador": "Ardon Jashari",
+              "pos": "CM-L",
+              "dorsal": "30"
+            },
+            {
+              "jugador": "Yunus Musah",
+              "pos": "CM-R",
+              "dorsal": "80"
+            },
+            {
+              "jugador": "Diego Moreira",
+              "pos": "LM",
+              "dorsal": "22"
+            },
+            {
+              "jugador": "Omari Hutchinson",
+              "pos": "RM",
+              "dorsal": "20"
+            },
+            {
+              "jugador": "Gonçalo Ramos",
+              "pos": "F",
+              "dorsal": "9"
+            },
+            {
+              "jugador": "Christian Pulisic",
+              "pos": "CF-L",
+              "dorsal": "11"
+            },
+            {
+              "jugador": "Adrien Rabiot",
+              "pos": "CF-R",
+              "dorsal": "12"
+            }
+          ]
         },
-        "jugadores_en_roster": 0
+        "jugadores_en_roster": 50
       },
       "estadio": {
         "nombre": "Unipol Domus",
@@ -8043,7 +8603,7 @@
       "away": "LAFC",
       "league": "MLS",
       "day": "mié",
-      "time": "Dec 2 · 19:00",
+      "time": "Dec 2 · 19:30",
       "espn_event_id": "401933735",
       "lastFive": {
         "home": [
@@ -8542,22 +9102,22 @@
         "home": {
           "pos": "10",
           "pts": "18",
-          "pj": "12",
+          "pj": "13",
           "g": "5",
           "e": "3",
-          "p": "4",
-          "dg": "+4",
-          "récord": "5-3-4"
+          "p": "5",
+          "dg": "+3",
+          "récord": "5-3-5"
         },
         "away": {
           "pos": "2",
-          "pts": "28",
-          "pj": "12",
-          "g": "9",
+          "pts": "31",
+          "pj": "13",
+          "g": "10",
           "e": "1",
           "p": "2",
-          "dg": "+19",
-          "récord": "9-1-2"
+          "dg": "+20",
+          "récord": "10-1-2"
         }
       },
       "lineup": {
@@ -8846,24 +9406,24 @@
       },
       "standings": {
         "home": {
-          "pos": "4",
-          "pts": "25",
-          "pj": "12",
+          "pos": "3",
+          "pts": "26",
+          "pj": "13",
           "g": "8",
-          "e": "1",
+          "e": "2",
           "p": "3",
           "dg": "+13",
-          "récord": "8-1-3"
+          "récord": "8-2-3"
         },
         "away": {
           "pos": "1",
-          "pts": "31",
-          "pj": "12",
+          "pts": "32",
+          "pj": "13",
           "g": "10",
-          "e": "1",
+          "e": "2",
           "p": "1",
           "dg": "+13",
-          "récord": "10-1-1"
+          "récord": "10-2-1"
         }
       },
       "lineup": {
@@ -9001,7 +9561,7 @@
       "away": "Toluca",
       "league": "Liga MX",
       "day": "sáb",
-      "time": "Dec 5 · 14:00",
+      "time": "Dec 5 · 21:00",
       "espn_event_id": "401931985",
       "lastFive": {
         "home": [
@@ -9194,8 +9754,8 @@
       "home": "Guadalajara",
       "away": "Monterrey",
       "league": "Liga MX",
-      "day": "sáb",
-      "time": "Dec 5 · 14:00",
+      "day": "dom",
+      "time": "Dec 6 · 20:07",
       "espn_event_id": "401931987",
       "lastFive": {
         "home": [
@@ -11469,14 +12029,14 @@
           "récord": "5-4-5"
         },
         "away": {
-          "pos": "12",
-          "pts": "15",
-          "pj": "13",
+          "pos": "11",
+          "pts": "16",
+          "pj": "14",
           "g": "4",
-          "e": "3",
+          "e": "4",
           "p": "6",
           "dg": "0",
-          "récord": "4-3-6"
+          "récord": "4-4-6"
         }
       },
       "lineup": {
@@ -11857,7 +12417,7 @@
           "récord": "4-3-6"
         },
         "away": {
-          "pos": "17",
+          "pos": "18",
           "pts": "12",
           "pj": "14",
           "g": "2",
@@ -12429,7 +12989,7 @@
       },
       "standings": {
         "home": {
-          "pos": "11",
+          "pos": "12",
           "pts": "16",
           "pj": "14",
           "g": "4",
@@ -12817,14 +13377,14 @@
       },
       "standings": {
         "home": {
-          "pos": "18",
-          "pts": "12",
-          "pj": "13",
+          "pos": "17",
+          "pts": "13",
+          "pj": "14",
           "g": "3",
-          "e": "3",
+          "e": "4",
           "p": "7",
           "dg": "-13",
-          "récord": "3-3-7"
+          "récord": "3-4-7"
         },
         "away": {
           "pos": "16",
@@ -15091,7 +15651,7 @@
       },
       "standings": {
         "home": {
-          "pos": "15",
+          "pos": "14",
           "pts": "10",
           "pj": "13",
           "g": "3",
@@ -15101,7 +15661,7 @@
           "récord": "3-1-9"
         },
         "away": {
-          "pos": "4",
+          "pos": "5",
           "pts": "29",
           "pj": "13",
           "g": "9",
@@ -15489,14 +16049,14 @@
           "récord": "5-4-4"
         },
         "away": {
-          "pos": "14",
+          "pos": "15",
           "pts": "10",
-          "pj": "12",
+          "pj": "13",
           "g": "3",
           "e": "1",
-          "p": "8",
-          "dg": "-13",
-          "récord": "3-1-8"
+          "p": "9",
+          "dg": "-14",
+          "récord": "3-1-9"
         }
       },
       "lineup": {
@@ -15877,14 +16437,14 @@
           "récord": "11-2-0"
         },
         "away": {
-          "pos": "12",
-          "pts": "15",
-          "pj": "12",
-          "g": "4",
+          "pos": "10",
+          "pts": "18",
+          "pj": "13",
+          "g": "5",
           "e": "3",
           "p": "5",
-          "dg": "-3",
-          "récord": "4-3-5"
+          "dg": "-2",
+          "récord": "5-3-5"
         }
       },
       "lineup": {
@@ -16255,14 +16815,14 @@
       },
       "standings": {
         "home": {
-          "pos": "5",
-          "pts": "27",
-          "pj": "12",
-          "g": "8",
+          "pos": "4",
+          "pts": "30",
+          "pj": "13",
+          "g": "9",
           "e": "3",
           "p": "1",
-          "dg": "+14",
-          "récord": "8-3-1"
+          "dg": "+15",
+          "récord": "9-3-1"
         },
         "away": {
           "pos": "19",
@@ -16450,13 +17010,13 @@
       "standings": {
         "home": {
           "pos": "1",
-          "pts": "31",
-          "pj": "12",
+          "pts": "32",
+          "pj": "13",
           "g": "10",
-          "e": "1",
+          "e": "2",
           "p": "1",
           "dg": "+13",
-          "récord": "10-1-1"
+          "récord": "10-2-1"
         },
         "away": {
           "pos": "9",
@@ -16797,7 +17357,7 @@
       "h2h": null,
       "standings": {
         "home": {
-          "pos": "3",
+          "pos": "4",
           "pts": "26",
           "pj": "13",
           "g": "8",
@@ -17339,14 +17899,14 @@
       },
       "standings": {
         "home": {
-          "pos": "4",
-          "pts": "25",
-          "pj": "12",
+          "pos": "3",
+          "pts": "26",
+          "pj": "13",
           "g": "8",
-          "e": "1",
+          "e": "2",
           "p": "3",
           "dg": "+13",
-          "récord": "8-1-3"
+          "récord": "8-2-3"
         },
         "away": {
           "pos": "16",
@@ -17667,13 +18227,13 @@
       "standings": {
         "home": {
           "pos": "2",
-          "pts": "28",
-          "pj": "12",
-          "g": "9",
+          "pts": "31",
+          "pj": "13",
+          "g": "10",
           "e": "1",
           "p": "2",
-          "dg": "+19",
-          "récord": "9-1-2"
+          "dg": "+20",
+          "récord": "10-1-2"
         },
         "away": {
           "pos": "11",
@@ -21327,7 +21887,7 @@
           "récord": "7-3-2"
         },
         "away": {
-          "pos": "15",
+          "pos": "16",
           "pts": "8",
           "pj": "11",
           "g": "2",
@@ -21522,13 +22082,13 @@
         },
         "away": {
           "pos": "2",
-          "pts": "28",
-          "pj": "11",
-          "g": "9",
+          "pts": "31",
+          "pj": "12",
+          "g": "10",
           "e": "1",
           "p": "1",
-          "dg": "+20",
-          "récord": "9-1-1"
+          "dg": "+24",
+          "récord": "10-1-1"
         }
       },
       "lineup": {
@@ -21900,13 +22460,13 @@
       "standings": {
         "home": {
           "pos": "8",
-          "pts": "17",
-          "pj": "11",
+          "pts": "18",
+          "pj": "12",
           "g": "5",
-          "e": "2",
+          "e": "3",
           "p": "4",
           "dg": "+2",
-          "récord": "5-2-4"
+          "récord": "5-3-4"
         },
         "away": {
           "pos": "6",
@@ -22297,14 +22857,14 @@
           "récord": "2-2-8"
         },
         "away": {
-          "pos": "16",
-          "pts": "8",
-          "pj": "11",
+          "pos": "15",
+          "pts": "9",
+          "pj": "12",
           "g": "2",
-          "e": "2",
+          "e": "3",
           "p": "7",
           "dg": "-14",
-          "récord": "2-2-7"
+          "récord": "2-3-7"
         }
       },
       "lineup": {
@@ -22637,12 +23197,12 @@
         "home": {
           "pos": "11",
           "pts": "13",
-          "pj": "11",
+          "pj": "12",
           "g": "3",
           "e": "4",
-          "p": "4",
-          "dg": "+1",
-          "récord": "3-4-4"
+          "p": "5",
+          "dg": "-3",
+          "récord": "3-4-5"
         },
         "away": {
           "pos": "7",
@@ -22829,7 +23389,7 @@
       },
       "standings": {
         "home": {
-          "pos": "6",
+          "pos": "7",
           "pts": "21",
           "pj": "16",
           "g": "5",
@@ -23219,12 +23779,12 @@
         "home": {
           "pos": "4",
           "pts": "26",
-          "pj": "15",
+          "pj": "16",
           "g": "7",
           "e": "5",
-          "p": "3",
-          "dg": "+13",
-          "récord": "7-5-3"
+          "p": "4",
+          "dg": "+12",
+          "récord": "7-5-4"
         },
         "away": {
           "pos": "11",
@@ -23421,14 +23981,14 @@
           "récord": "7-2-7"
         },
         "away": {
-          "pos": "7",
-          "pts": "20",
-          "pj": "15",
-          "g": "5",
+          "pos": "6",
+          "pts": "23",
+          "pj": "16",
+          "g": "6",
           "e": "5",
           "p": "5",
-          "dg": "-2",
-          "récord": "5-5-5"
+          "dg": "-1",
+          "récord": "6-5-5"
         }
       },
       "lineup": {
@@ -24839,7 +25399,7 @@
     "detalle_generado": 124,
     "detalle_preservado_embebido": 0,
     "detalle_con_estadio": 123,
-    "detalle_con_alineacion_oficial": 3,
+    "detalle_con_alineacion_oficial": 8,
     "detalle_con_standings": 114,
     "detalle_con_h2h": 118,
     "avisos": [

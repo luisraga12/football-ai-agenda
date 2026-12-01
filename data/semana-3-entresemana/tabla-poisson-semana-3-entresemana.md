@@ -24,8 +24,6 @@
 | 2026-12-02 | 13:30 | Premier League | Hull City | Nottingham Forest | 2.03 | 0.85 | 64.8% | 20.4% | 14.8% | 54.9% | 49.7% |
 | 2026-12-02 | 13:30 | Premier League | Liverpool | Sunderland | 1.59 | 0.12 | 75.6% | 21.8% | 2.6% | 24.5% | 9.1% |
 | 2026-12-02 | 13:30 | Premier League | Manchester City | Leeds United | 0.48 | 1.46 | 12.0% | 26.4% | 61.7% | 30.5% | 29.0% |
-| 2026-12-02 | 14:00 | Liga MX | Monterrey | Guadalajara | 0.68 | 1.00 | 24.4% | 33.6% | 42.0% | 23.9% | 31.4% |
-| 2026-12-02 | 14:00 | Liga MX | Toluca | Cruz Azul | 1.37 | 2.25 | 22.7% | 19.9% | 57.4% | 70.1% | 66.7% |
 | 2026-12-02 | 14:15 | Premier League | AFC Bournemouth | Brighton & Hove Albion | 1.74 | 0.12 | 78.8% | 18.9% | 2.2% | 28.7% | 9.4% |
 | 2026-12-02 | 14:15 | Premier League | Aston Villa | Everton | 2.28 | 0.81 | 70.6% | 17.7% | 11.7% | 59.7% | 49.8% |
 | 2026-12-02 | 14:15 | Premier League | Brentford | Arsenal | 1.40 | 0.49 | 59.7% | 27.5% | 12.8% | 29.1% | 28.9% |
@@ -44,10 +42,12 @@
 | 2026-12-02 | 18:30 | Brazilian Serie A | Santos | Botafogo | 1.39 | 0.71 | 53.3% | 27.7% | 19.1% | 35.0% | 38.1% |
 | 2026-12-02 | 18:30 | Brazilian Serie A | Vasco da Gama | Vitória | 3.06 | 0.80 | 82.0% | 11.4% | 6.6% | 74.0% | 52.4% |
 | 2026-12-02 | 19:00 | MLS | FC Dallas | Portland Timbers | 2.41 | 0.96 | 69.3% | 17.4% | 13.3% | 65.4% | 56.2% |
-| 2026-12-02 | 19:00 | MLS | St. Louis CITY SC | LAFC | 2.31 | 2.19 | 42.7% | 19.4% | 38.0% | 82.7% | 80.0% |
 | 2026-12-02 | 19:30 | Colombian Primera A | Atlético Nacional | Independiente Santa Fe | 0.90 | 2.11 | 15.0% | 19.8% | 65.2% | 57.9% | 52.1% |
+| 2026-12-02 | 19:30 | MLS | St. Louis CITY SC | LAFC | 2.31 | 2.19 | 42.7% | 19.4% | 38.0% | 82.7% | 80.0% |
+| 2026-12-02 | 20:00 | Liga MX | Toluca | Cruz Azul | 1.37 | 2.25 | 22.7% | 19.9% | 57.4% | 70.1% | 66.7% |
 | 2026-12-02 | 21:00 | MLS | San Jose Earthquakes | Houston Dynamo FC | 2.16 | 1.31 | 56.9% | 20.5% | 22.7% | 67.5% | 64.7% |
 | 2026-12-03 | 14:00 | Premier League | Tottenham Hotspur | Fulham | 1.27 | 0.10 | 68.3% | 28.8% | 2.9% | 15.9% | 6.9% |
+| 2026-12-03 | 21:00 | Liga MX | Monterrey | Guadalajara | 0.68 | 1.00 | 24.4% | 33.6% | 42.0% | 23.9% | 31.4% |
 
 Promedios de la tabla: xG local 1.52, xG visitante 1.34; P(1) media 43.5%, P(X) media 22.7%, P(2) media 33.8%.
 
