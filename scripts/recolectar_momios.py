@@ -110,10 +110,16 @@ def extraer_momios(odds_list):
         a = _close(ml.get('away')).get('odds')
         d = _close(ml.get('draw')).get('odds')
         if h is not None and a is not None and d is not None:
-            momios['moneyline'] = {
-                'home': americano_a_decimal(h),
-                'draw': americano_a_decimal(d),
-                'away': americano_a_decimal(a)}
+            try:
+                momios['moneyline'] = {
+                    'home': americano_a_decimal(h),
+                    'draw': americano_a_decimal(d),
+                    'away': americano_a_decimal(a)}
+            except (TypeError, ValueError):
+                # 29 nov 2026: la corrida #54 cayo porque una casa publico
+                # un momio 'OFF' (fuera de tablero). Un momio no numerico
+                # invalida el mercado, no la corrida: se deja sin momios.
+                pass
     # Bet 365: homeTeamOdds/awayTeamOdds/drawOdds con `value` decimal
     if momios['moneyline'] is None:
         h = elegido.get('homeTeamOdds') or {}
@@ -121,10 +127,13 @@ def extraer_momios(odds_list):
         d = elegido.get('drawOdds') or {}
         if h.get('value') is not None and a.get('value') is not None \
                 and d.get('value') is not None:
-            momios['moneyline'] = {
-                'home': float(h['value']),
-                'draw': float(d['value']),
-                'away': float(a['value'])}
+            try:
+                momios['moneyline'] = {
+                    'home': float(h['value']),
+                    'draw': float(d['value']),
+                    'away': float(a['value'])}
+            except (TypeError, ValueError):
+                pass  # valor no numerico ('OFF', etc.): mercado sin momios
     # Total (solo DraftKings lo trae en este formato)
     total = elegido.get('total') or {}
     if total:
@@ -132,12 +141,18 @@ def extraer_momios(odds_list):
         under = _close(total.get('under'))
         linea = elegido.get('overUnder')
         if linea is None and over.get('line'):
-            linea = float(str(over['line']).lstrip('oO'))
+            try:
+                linea = float(str(over['line']).lstrip('oO'))
+            except (TypeError, ValueError):
+                linea = None  # linea no numerica: total sin momios
         if linea is not None and over.get('odds') and under.get('odds'):
-            momios['total'] = {
-                'linea': float(linea),
-                'over': americano_a_decimal(over['odds']),
-                'under': americano_a_decimal(under['odds'])}
+            try:
+                momios['total'] = {
+                    'linea': float(linea),
+                    'over': americano_a_decimal(over['odds']),
+                    'under': americano_a_decimal(under['odds'])}
+            except (TypeError, ValueError):
+                pass  # momio/linea no numerico: mercado sin momios
     # Spread (solo DraftKings lo trae en este formato)
     ps = elegido.get('pointSpread') or {}
     if ps:
@@ -145,11 +160,14 @@ def extraer_momios(odds_list):
         away = _close(ps.get('away'))
         if home.get('line') is not None and away.get('line') is not None \
                 and home.get('odds') and away.get('odds'):
-            momios['spread'] = {
-                'home_linea': float(home['line']),
-                'home': americano_a_decimal(home['odds']),
-                'away_linea': float(away['line']),
-                'away': americano_a_decimal(away['odds'])}
+            try:
+                momios['spread'] = {
+                    'home_linea': float(home['line']),
+                    'home': americano_a_decimal(home['odds']),
+                    'away_linea': float(away['line']),
+                    'away': americano_a_decimal(away['odds'])}
+            except (TypeError, ValueError):
+                pass  # momio/linea no numerico: mercado sin momios
     if momios['moneyline'] is None and momios['total'] is None \
             and momios['spread'] is None:
         return None, None
@@ -194,8 +212,13 @@ def extraer_estado_marcador(comp):
 # - IDs BSD confirmados por pais + temporada vigente: eng.1=1, esp.1=3,
 #   ger.1=5, ita.1=4, mex.1=19 (Apertura), UCL=7, UEL=8, ned.1=10
 #   (Eredivisie 26/27), tur.1=11 (Trendyol Super Lig 26/27), usa.1=18
-#   (MLS 2026, en playoffs Round 1). Verificados contra /leagues/ de BSD
-#   (110 ligas) el 28 nov 2026.
+#   (MLS 2026, en playoffs Round 1), fra.1=6 (Ligue 1 26/27, verificado
+#   29 nov 2026), por.1=2 (Liga Portugal Betclic 26/27), den.1=84
+#   (Danish Superliga 26/27), gre.1=24 (Stoiximan Super League 26/27),
+#   arg.1=85 (Liga Profesional 2026), bra.1=9 (Brasileirão Serie A
+#   2026), col.1=80 (Categoría Primera A / Liga DIMAYOR 2026),
+#   verificados 29 nov 2026. Verificados contra /leagues/ de BSD
+#   (110 ligas).
 #   (OJO: Serie A NO es 9, Bundesliga NO es 96, UCL NO es 29: esos son
 #   Brasil, Austria y CAF. La lista de /leagues/ tiene 110 ligas.)
 # - Eventos: 55/55 partidos tienen evento BSD (ventana de fechas ampliada
@@ -217,7 +240,9 @@ def extraer_estado_marcador(comp):
 BSD_BASE = "https://sports.bzzoiro.com/api/v2"
 BSD_LEAGUE_IDS = {"eng.1": 1, "esp.1": 3, "ger.1": 5, "ita.1": 4,
                   "mex.1": 19, "uefa.champions": 7, "uefa.europa": 8,
-                  "ned.1": 10, "tur.1": 11, "usa.1": 18}
+                  "ned.1": 10, "tur.1": 11, "usa.1": 18, "fra.1": 6,
+                  "por.1": 2, "den.1": 84, "gre.1": 24, "arg.1": 85,
+                  "bra.1": 9, "col.1": 80}
 BSD_MARKETS = ["btts", "asian_handicap", "total_corners"]
 BSD_DIAS_COBERTURA = 7  # updated_after = hoy - 7 dias
 

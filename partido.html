@@ -2056,20 +2056,22 @@ function buildRADIOMap(rawData, tenData, partidos){
     return h;
   }
 
-  /* Parlay: misma clave que el índice (faa-parlay-semana-2-v1). El índice
+  /* Parlay: misma clave que el índice (faa-parlay-v1, sin semana: la clave
+     ya no cambia con el cambio de semana automático, 29 nov 2026). El índice
      restaura el pick desde el botón de su tarjeta (data-pick/data-odds/
      data-prob), así que basta con guardar el nombre del pick. */
+  var STORAGE_KEY = "faa-parlay-v1";
   function wireParlay(){
     var btn = document.querySelector(".add-btn");
-    if (!btn) return; /* Empleado 2, 25 nov 2026: al cargar, refleja el pick ya guardado en el parlay (antes solo cambiaba al hacer clic). */ try{var r0=localStorage.getItem("faa-parlay-semana-2-v1");var a0=r0?JSON.parse(r0):[];if(Array.isArray(a0)&&a0.indexOf(btn.getAttribute("data-pick"))!==-1){btn.disabled=true;btn.textContent="En tu parlay ✓";}}catch(e0){}
+    if (!btn) return; /* Empleado 2, 25 nov 2026: al cargar, refleja el pick ya guardado en el parlay (antes solo cambiaba al hacer clic). */ try{var r0=localStorage.getItem(STORAGE_KEY);var a0=r0?JSON.parse(r0):[];if(Array.isArray(a0)&&a0.indexOf(btn.getAttribute("data-pick"))!==-1){btn.disabled=true;btn.textContent="En tu parlay ✓";}}catch(e0){}
     btn.addEventListener("click", function(){
       try {
-        var raw = localStorage.getItem("faa-parlay-semana-2-v1");
+        var raw = localStorage.getItem(STORAGE_KEY);
         var arr = raw ? JSON.parse(raw) : [];
         if (!Array.isArray(arr)) arr = [];
         var name = btn.getAttribute("data-pick");
         if (arr.indexOf(name) === -1) arr.push(name);
-        localStorage.setItem("faa-parlay-semana-2-v1", JSON.stringify(arr));
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(arr));
         btn.disabled = true;
         btn.textContent = "En tu parlay ✓";
       } catch (e) {}
@@ -2264,7 +2266,7 @@ function buildRADIOMap(rawData, tenData, partidos){
       h += radioRow(f.etiqueta, lt, vt, hw, aw);
     });
     if (enVivo) h += '<p class="detail-note">Estadísticas en vivo según vivo.json (ESPN); se actualizan cada 60 s. Si falta un dato, se muestra «pendiente», nunca un cero inventado.</p>';
-    else h += '<p class="detail-note">Estadísticas según vivo.json — el archivo de estadísticas aún no trae este partido.</p>';
+    else h += '<p class="detail-note">Estadísticas en vivo según vivo.json (ESPN) — último registro antes del final del partido.</p>'; /* 29 nov 2026 (P13, hotfix jefe): la nota anterior decía que el archivo "aún no trae este partido" mientras los valores SÍ se mostraban desde vivo.json (respaldo Tarea 19) — texto contradictorio. */
     h += '</div>';
     return h;
   }
@@ -2684,7 +2686,28 @@ function renderDetalle(m, estDocs){
     });
   }
 
-  main();
+  /* Cambio de semana automático (Luis, 29 nov 2026): las rutas de data/
+     se reconstruyen desde scripts/config/semana-actual.json (semana en
+     curso); si el config no se puede leer, quedan las rutas horneadas
+     de la semana 2 (respaldo). */
+  fetchJSON("scripts/config/semana-actual.json").then(function(cfg){
+    if (cfg && typeof cfg.semana === "number"){
+      var s = cfg.semana;
+      URLS.ev.mw = "data/semana-" + s + "-entresemana/ev.json";
+      URLS.ev.fs = "data/semana-" + s + "/ev.json";
+      URLS.xi.mw = "data/semana-" + s + "-entresemana/alineacion-probable.json";
+      URLS.xi.fs = "data/semana-" + s + "/alineacion-probable.json";
+      URLS.raw.mw = "data/semana-" + s + "-entresemana/raw/teams_last5.json";
+      URLS.raw.fs = "data/semana-" + s + "/raw/teams_last5.json";
+      URLS.tendencias.mw = "data/semana-" + s + "-entresemana/tendencias.json";
+      URLS.tendencias.fs = "data/semana-" + s + "/tendencias.json";
+      URLS.est.mw = "data/semana-" + s + "-entresemana/estadisticas.json";
+      URLS.est.fs = "data/semana-" + s + "/estadisticas.json";
+      URLS.momios.mw = "data/semana-" + s + "-entresemana/raw/momios.json";
+      URLS.momios.fs = "data/semana-" + s + "/raw/momios.json";
+    }
+    main();
+  });
 })();
 
 </script>

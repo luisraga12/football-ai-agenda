@@ -231,11 +231,44 @@ def main():
             'avg_total': (tot_h + tot_a) / tot_m if tot_m else None,
             'avg_home': tot_h / tot_m if tot_m else None,
             'avg_away': tot_a / tot_m if tot_m else None}
+        # Formato seguro: una liga sin partidos completados en la
+        # ventana (p. ej. Champions/Europa sin jornada esta semana)
+        # deja los promedios en None y el formateo con :.3f rompia
+        # todo el script (corrida #61, 30 nov 2026). El fallback se
+        # aplica abajo, despues de conocer todas las ligas.
+        def _fmt(v):
+            return f"{v:.3f}" if v is not None else "n/d"
         print(f"{ligas[lg]}: fechas {league_avgs[lg]['dates']} | partidos={tot_m} "
               f"GH={tot_h:.0f} GA={tot_a:.0f} | prom total="
-              f"{league_avgs[lg]['avg_total']:.3f} local="
-              f"{league_avgs[lg]['avg_home']:.3f} visitante="
-              f"{league_avgs[lg]['avg_away']:.3f}")
+              f"{_fmt(league_avgs[lg]['avg_total'])} local="
+              f"{_fmt(league_avgs[lg]['avg_home'])} visitante="
+              f"{_fmt(league_avgs[lg]['avg_away'])}")
+    # Ligas sin partidos completados en la ventana: sin promedio propio.
+    # Se usa el promedio global ponderado por partidos de las ligas que
+    # si tienen datos en esta misma corrida (dato real, no inventado),
+    # marcado como fallback, para que el Poisson no reciba None.
+    # Sin el, una semana sin Champions/Europa entre semana (o sin
+    # jornada de una liga) tumbaba toda la actualizacion.
+    con_datos = [a for a in league_avgs.values() if a['matches'] > 0]
+    if not con_datos:
+        print("ERROR: ninguna liga tiene partidos completados antes del "
+              "cutoff; no se puede calcular ningun promedio.")
+        sys.exit(1)
+    tot_m_g = sum(a['matches'] for a in con_datos)
+    prom_global = {
+        'avg_total': sum(a['home_goals'] + a['away_goals']
+                         for a in con_datos) / tot_m_g,
+        'avg_home': sum(a['home_goals'] for a in con_datos) / tot_m_g,
+        'avg_away': sum(a['away_goals'] for a in con_datos) / tot_m_g}
+    for lg, a in league_avgs.items():
+        if a['matches'] == 0:
+            a.update(prom_global)
+            a['fallback_promedio_global'] = True
+            print(f"AVISO: {ligas[lg]} sin partidos completados en la "
+                  "ventana; se usa el promedio global de esta corrida "
+                  f"(total={prom_global['avg_total']:.3f} local="
+                  f"{prom_global['avg_home']:.3f} visitante="
+                  f"{prom_global['avg_away']:.3f}).")
     with open(os.path.join(rawdir, 'league_avgs.json'), 'w') as f:
         json.dump(league_avgs, f, indent=1, ensure_ascii=False)
     print("OK - datos en", outdir)

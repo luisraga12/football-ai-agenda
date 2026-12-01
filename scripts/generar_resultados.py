@@ -52,10 +52,23 @@ from zoneinfo import ZoneInfo
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 MX = ZoneInfo("America/Mexico_City")
 
-CONFIGS = [
-    ("semana-2", "data/semana-2/ev.json"),
-    ("entresemana", "data/semana-2-entresemana/ev.json"),
-]
+def _configs():
+    """Rutas de los ev.json de la semana en curso (Luis, 29 nov 2026:
+    el cambio de semana es automático; la semana ya no se hornea en
+    el código). Lee scripts/config/semana-actual.json y deriva
+    data/semana-N/ev.json + data/semana-N-entresemana/ev.json."""
+    with open(os.path.join(ROOT, "scripts", "config",
+                           "semana-actual.json"),
+              encoding="utf-8") as f:
+        semana = json.load(f)["semana"]
+    return [
+        (f"semana-{semana}", f"data/semana-{semana}/ev.json"),
+        ("entresemana",
+         f"data/semana-{semana}-entresemana/ev.json"),
+    ]
+
+
+CONFIGS = _configs()
 
 # --- live math: port fiel de partido.html (livePois/liveP1x2/
 # liveInvertirXG/liveCalc). Solo TDA predice goles (corr 0.632);
@@ -360,8 +373,20 @@ def main():
 
     partidos = []
     for config, rel in CONFIGS:
-        with open(os.path.join(ROOT, rel), encoding="utf-8") as f:
-            ev = json.load(f)
+        # 29 nov 2026: el ev entre semana puede no existir todavía en
+        # la primera corrida de la semana nueva (el workflow corre el
+        # fin de semana antes que el entre semana): se salta, no se
+        # rompe la corrida. Sin el ev de fin de semana no hay nada
+        # que publicar: falla fuerte.
+        try:
+            with open(os.path.join(ROOT, rel), encoding="utf-8") as f:
+                ev = json.load(f)
+        except (OSError, ValueError):
+            if config == "entresemana":
+                print(f"Sin {rel} (todavía no generado): se sigue "
+                      "solo con el fin de semana.")
+                continue
+            raise
         for p in ev.get("partidos", []):
             home, away = p.get("home"), p.get("away")
             clave = (_norm(home), _norm(away))
