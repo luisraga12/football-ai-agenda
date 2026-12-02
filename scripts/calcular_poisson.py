@@ -56,6 +56,11 @@ def main():
 
     calc = {}
     for name, t in teams.items():
+        if t['n'] == 0:
+            # Equipo por determinar (TBD): sin partidos
+            # completados antes del cutoff; se excluye.
+            print(f"AVISO: {name} sin partidos completados antes del cutoff; se excluye del Poisson.")
+            continue
         lg = t['league']
         den = avgs[lg]['avg_por_equipo']
         # n = partidos usados (5 en ligas; 4 en competiciones europeas,
@@ -74,6 +79,9 @@ def main():
         key=lambda p: (p['fecha'], hora_por_partido[(p['home'], p['away'])]))
     rows = []
     for p in partidos_ordenados:
+        if p['home'] not in calc or p['away'] not in calc:
+            print(f"AVISO: {p['home']} vs {p['away']} sin datos de ultimos 5; se excluye del Poisson.")
+            continue
         lg = p['liga']
         ah, av = avgs[lg]['avg_home'], avgs[lg]['avg_away']
         xgh, xga = expected_goals(ah, av, calc[p['home']]['ataque'],
@@ -109,3 +117,4 @@ def main():
 
 if __name__ == '__main__':
     main()
+  
