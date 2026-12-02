@@ -62,7 +62,7 @@ def main():
         # donde solo se han jugado 4 jornadas antes del cutoff).
         ataque, defensa = attack_defense(t['gf'], t['ga'], den, t['n'])
         calc[name] = {'league': lg, 'gf': t['gf'], 'ga': t['ga'],
-                      'gf_pj': t['gf'] / t['n'], 'ga_pj': t['ga'] / t['n'],
+                      'gf_pj': t['gf'] / t['n'] if t['n'] else 0.0, 'ga_pj': t['ga'] / t['n'] if t['n'] else 0.0,
                       'n': t['n'],
                       'ataque': ataque, 'defensa': defensa,
                       'matches': t['matches']}
