@@ -1,7 +1,7 @@
 {
  "semana": "Semana 3",
  "config": "semana-actual.json",
- "fecha_calculo": "2026-11-30",
+ "fecha_calculo": "2026-12-02",
  "metodo": "XI más frecuente por posición de los últimos partidos + formación más usada; siempre PROBABLE (ESPN no publica XI probable). Ventana: últimos 5 de liga doméstica (fin de semana) o últimos 4 de la competición UEFA (entre semana), antes de la fecha del partido. Fuerza por XI: 0.40·goles+asistencias + 0.30·minutos + 0.30·puntos, cada componente en % vs el mejor XI posible en ese componente con la misma formación del XI probable (corrección 25 nov 2026: antes era un solo mejor XI 1-4-4-2 por minutos y el XI podía superarlo, p. ej. Atlas 65/63), con fracciones; calculada con nombres ESPN antes del MAPEO.",
  "verificacion_nombres": "Los ~50 nombres señalados por el jefe el 24 nov 2026 fueron verificados uno por uno: los 60 son jugadores reales del equipo asignado (fichajes del verano 2026, con fuentes en EMPLEADO-1.md). No se añadió ningún reemplazo al MAPEO.",
  "partidos": [
@@ -1564,6 +1564,15 @@
     "ventana_partidos": 5,
     "ventana": [
      {
+      "fecha": "2026-12-01",
+      "event_id": "401879221",
+      "rivales": [
+       "Coventry City",
+       "Ipswich Town"
+      ],
+      "formacion": "4-5-1"
+     },
+     {
       "fecha": "2026-11-28",
       "event_id": "401878752",
       "rivales": [
@@ -1598,15 +1607,6 @@
        "Ipswich Town"
       ],
       "formacion": "4-5-1"
-     },
-     {
-      "fecha": "2026-10-23",
-      "event_id": "401879253",
-      "rivales": [
-       "Ipswich Town",
-       "Nottingham Forest"
-      ],
-      "formacion": "4-5-1"
      }
     ],
     "formacion": "4-5-1",
@@ -1618,13 +1618,13 @@
       "minutos": 450
      },
      {
-      "jugador": "Dara O'Shea",
+      "jugador": "Issa Diop",
       "pos": "D",
       "titularidades": 5,
       "minutos": 450
      },
      {
-      "jugador": "Issa Diop",
+      "jugador": "Dara O'Shea",
       "pos": "D",
       "titularidades": 5,
       "minutos": 450
@@ -1639,19 +1639,19 @@
       "jugador": "Abdoul Ouattara",
       "pos": "D",
       "titularidades": 5,
-      "minutos": 416
+      "minutos": 411
      },
      {
       "jugador": "Julio Enciso",
       "pos": "M",
       "titularidades": 5,
-      "minutos": 446
+      "minutos": 450
      },
      {
       "jugador": "Exequiel Palacios",
       "pos": "M",
       "titularidades": 5,
-      "minutos": 394
+      "minutos": 389
      },
      {
       "jugador": "Fatawu Issahaku",
@@ -1660,22 +1660,22 @@
       "minutos": 270
      },
      {
-      "jugador": "Florentino",
+      "jugador": "Sasa Lukic",
       "pos": "M",
       "titularidades": 3,
-      "minutos": 240
+      "minutos": 266
      },
      {
       "jugador": "Jaden Philogene",
       "pos": "M",
       "titularidades": 3,
-      "minutos": 185
+      "minutos": 182
      },
      {
       "jugador": "Emersonn",
       "pos": "F",
       "titularidades": 4,
-      "minutos": 265
+      "minutos": 276
      }
     ],
     "fuerza": {
@@ -1683,13 +1683,13 @@
      "A_goles": 100,
      "B_minutos": 100,
      "C_puntos": 100,
-     "goles_asist": 7.0,
-     "minutos": 4104,
-     "puntos": 33,
+     "goles_asist": 5.0,
+     "minutos": 4076,
+     "puntos": 21,
      "mejor": {
-      "goles_asist": 7.0,
-      "minutos": 4104,
-      "puntos": 33
+      "goles_asist": 5.0,
+      "minutos": 4076,
+      "puntos": 21
      }
     },
     "revisiones": [],
@@ -1846,6 +1846,15 @@
     "ventana_partidos": 5,
     "ventana": [
      {
+      "fecha": "2026-12-01",
+      "event_id": "401879221",
+      "rivales": [
+       "Coventry City",
+       "Ipswich Town"
+      ],
+      "formacion": "4-5-1"
+     },
+     {
       "fecha": "2026-11-28",
       "event_id": "401879227",
       "rivales": [
@@ -1880,15 +1889,6 @@
        "Sunderland"
       ],
       "formacion": "4-5-1"
-     },
-     {
-      "fecha": "2026-10-24",
-      "event_id": "401879255",
-      "rivales": [
-       "Coventry City",
-       "Fulham"
-      ],
-      "formacion": "4-5-1"
      }
     ],
     "formacion": "4-5-1",
@@ -1906,22 +1906,28 @@
       "minutos": 450
      },
      {
+      "jugador": "Stephen Mfuni",
+      "pos": "D",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
       "jugador": "Milan van Ewijk",
       "pos": "D",
       "titularidades": 5,
       "minutos": 450
      },
      {
-      "jugador": "Stephen Mfuni",
+      "jugador": "Bobby Thomas",
       "pos": "D",
-      "titularidades": 4,
-      "minutos": 360
+      "titularidades": 3,
+      "minutos": 270
      },
      {
-      "jugador": "Jay Da Silva",
-      "pos": "D",
-      "titularidades": 4,
-      "minutos": 360
+      "jugador": "Tatsuhiro Sakamoto",
+      "pos": "M",
+      "titularidades": 5,
+      "minutos": 420
      },
      {
       "jugador": "Jack Rudoni",
@@ -1930,28 +1936,22 @@
       "minutos": 419
      },
      {
-      "jugador": "Tatsuhiro Sakamoto",
-      "pos": "M",
-      "titularidades": 5,
-      "minutos": 416
-     },
-     {
-      "jugador": "Caleb Yirenkyi",
-      "pos": "M",
-      "titularidades": 3,
-      "minutos": 247
-     },
-     {
       "jugador": "Victor Torp",
       "pos": "M",
-      "titularidades": 3,
-      "minutos": 240
+      "titularidades": 4,
+      "minutos": 317
      },
      {
       "jugador": "Yann Gboho",
       "pos": "M",
-      "titularidades": 3,
-      "minutos": 215
+      "titularidades": 4,
+      "minutos": 292
+     },
+     {
+      "jugador": "Caleb Yirenkyi",
+      "pos": "M",
+      "titularidades": 2,
+      "minutos": 180
      },
      {
       "jugador": "Taiwo Awoniyi",
@@ -1965,13 +1965,13 @@
      "A_goles": 100,
      "B_minutos": 100,
      "C_puntos": 100,
-     "goles_asist": 9.0,
-     "minutos": 3949,
-     "puntos": 60,
+     "goles_asist": 10.0,
+     "minutos": 3987,
+     "puntos": 87,
      "mejor": {
-      "goles_asist": 9.0,
-      "minutos": 3949,
-      "puntos": 60
+      "goles_asist": 10.0,
+      "minutos": 3987,
+      "puntos": 87
      }
     },
     "revisiones": [],
@@ -4233,7 +4233,9 @@
       "puntos": 21
      }
     },
-    "revisiones": [],
+    "revisiones": [
+     "Thiago Fernandez (M): ESPN lo pone en el XI pero no está en la plantilla de temporada del equipo; nombre por confirmar, no se inventa reemplazo."
+    ],
     "fallos_summary": [],
     "probable": true
    }
@@ -23698,6 +23700,742 @@
     "revisiones": [],
     "fallos_summary": [],
     "probable": true
+   }
+  },
+  {
+   "fecha": "2026-12-05",
+   "liga": "usa.1",
+   "local": "TBD Home",
+   "visita": "Columbus Crew",
+   "local_xi": {
+    "equipo": "TBD Home",
+    "liga": "usa.1",
+    "pendiente": "sin partidos previos en la ventana",
+    "probable": null
+   },
+   "visita_xi": {
+    "equipo": "Columbus Crew",
+    "liga": "usa.1",
+    "ventana_partidos": 5,
+    "ventana": [
+     {
+      "fecha": "2026-11-28",
+      "event_id": "401933727",
+      "rivales": [
+       "Columbus Crew",
+       "Inter Miami CF"
+      ],
+      "formacion": "3-4-3"
+     },
+     {
+      "fecha": "2026-11-21",
+      "event_id": "401933739",
+      "rivales": [
+       "Inter Miami CF",
+       "Columbus Crew"
+      ],
+      "formacion": "3-4-3"
+     },
+     {
+      "fecha": "2026-11-07",
+      "event_id": "761935",
+      "rivales": [
+       "Chicago Fire FC",
+       "Columbus Crew"
+      ],
+      "formacion": "3-4-3"
+     },
+     {
+      "fecha": "2026-10-31",
+      "event_id": "761924",
+      "rivales": [
+       "Columbus Crew",
+       "D.C. United"
+      ],
+      "formacion": "3-4-3"
+     },
+     {
+      "fecha": "2026-10-29",
+      "event_id": "761912",
+      "rivales": [
+       "FC Dallas",
+       "Columbus Crew"
+      ],
+      "formacion": "3-4-3"
+     }
+    ],
+    "formacion": "3-4-3",
+    "jugadores": [
+     {
+      "jugador": "Patrick Schulte",
+      "pos": "G",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Sean Zawadzki",
+      "pos": "D",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Malte Amundsen",
+      "pos": "D",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Steven Moreira",
+      "pos": "D",
+      "titularidades": 5,
+      "minutos": 425
+     },
+     {
+      "jugador": "Taha Habroune",
+      "pos": "M",
+      "titularidades": 5,
+      "minutos": 446
+     },
+     {
+      "jugador": "Anass Zaroury",
+      "pos": "M",
+      "titularidades": 5,
+      "minutos": 443
+     },
+     {
+      "jugador": "Mohamed Farsi",
+      "pos": "M",
+      "titularidades": 5,
+      "minutos": 422
+     },
+     {
+      "jugador": "Dylan Chambost",
+      "pos": "M",
+      "titularidades": 5,
+      "minutos": 405
+     },
+     {
+      "jugador": "Santiago Rodríguez",
+      "pos": "F",
+      "titularidades": 5,
+      "minutos": 404
+     },
+     {
+      "jugador": "Gonzalo Tapia",
+      "pos": "F",
+      "titularidades": 5,
+      "minutos": 387
+     },
+     {
+      "jugador": "Brais Méndez",
+      "pos": "F",
+      "titularidades": 2,
+      "minutos": 180
+     }
+    ],
+    "fuerza": {
+     "valor": 100.0,
+     "A_goles": 100,
+     "B_minutos": 100,
+     "C_puntos": 100,
+     "goles_asist": 20.0,
+     "minutos": 4507,
+     "puntos": 159,
+     "mejor": {
+      "goles_asist": 20.0,
+      "minutos": 4507,
+      "puntos": 159
+     }
+    },
+    "revisiones": [
+     "Steven Moreira (D): ESPN lo pone en el XI pero no está en la plantilla de temporada del equipo; nombre por confirmar, no se inventa reemplazo."
+    ],
+    "fallos_summary": [],
+    "probable": true
+   }
+  },
+  {
+   "fecha": "2026-12-06",
+   "liga": "usa.1",
+   "local": "Charlotte FC",
+   "visita": "FC Cincinnati",
+   "local_xi": {
+    "equipo": "Charlotte FC",
+    "liga": "usa.1",
+    "ventana_partidos": 5,
+    "ventana": [
+     {
+      "fecha": "2026-11-28",
+      "event_id": "401933737",
+      "rivales": [
+       "Charlotte FC",
+       "Chicago Fire FC"
+      ],
+      "formacion": "4-5-1"
+     },
+     {
+      "fecha": "2026-11-22",
+      "event_id": "401933730",
+      "rivales": [
+       "Chicago Fire FC",
+       "Charlotte FC"
+      ],
+      "formacion": "4-4-2"
+     },
+     {
+      "fecha": "2026-11-07",
+      "event_id": "761938",
+      "rivales": [
+       "Inter Miami CF",
+       "Charlotte FC"
+      ],
+      "formacion": "4-5-1"
+     },
+     {
+      "fecha": "2026-10-31",
+      "event_id": "761922",
+      "rivales": [
+       "Charlotte FC",
+       "Orlando City SC"
+      ],
+      "formacion": "4-5-1"
+     },
+     {
+      "fecha": "2026-10-28",
+      "event_id": "761907",
+      "rivales": [
+       "Charlotte FC",
+       "CF Montréal"
+      ],
+      "formacion": "4-5-1"
+     }
+    ],
+    "formacion": "4-5-1",
+    "jugadores": [
+     {
+      "jugador": "Kristijan Kahlina",
+      "pos": "G",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Morrison Agyemang",
+      "pos": "D",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Nathan Byrne",
+      "pos": "D",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Henry Kessler",
+      "pos": "D",
+      "titularidades": 5,
+      "minutos": 394
+     },
+     {
+      "jugador": "Harry Toffolo",
+      "pos": "D",
+      "titularidades": 5,
+      "minutos": 383
+     },
+     {
+      "jugador": "Pep Biel",
+      "pos": "M",
+      "titularidades": 5,
+      "minutos": 444
+     },
+     {
+      "jugador": "Djibril Diani",
+      "pos": "M",
+      "titularidades": 5,
+      "minutos": 420
+     },
+     {
+      "jugador": "Ashley Westwood",
+      "pos": "M",
+      "titularidades": 5,
+      "minutos": 379
+     },
+     {
+      "jugador": "Allan Saint-Maximin",
+      "pos": "M",
+      "titularidades": 4,
+      "minutos": 360
+     },
+     {
+      "jugador": "Liel Abada",
+      "pos": "M",
+      "titularidades": 4,
+      "minutos": 337
+     },
+     {
+      "jugador": "Idan Toklomati",
+      "pos": "F",
+      "titularidades": 5,
+      "minutos": 399
+     }
+    ],
+    "fuerza": {
+     "valor": 100.0,
+     "A_goles": 100,
+     "B_minutos": 100,
+     "C_puntos": 100,
+     "goles_asist": 22.0,
+     "minutos": 4491,
+     "puntos": 142,
+     "mejor": {
+      "goles_asist": 22.0,
+      "minutos": 4491,
+      "puntos": 142
+     }
+    },
+    "revisiones": [],
+    "fallos_summary": [],
+    "probable": true
+   },
+   "visita_xi": {
+    "equipo": "FC Cincinnati",
+    "liga": "usa.1",
+    "ventana_partidos": 5,
+    "ventana": [
+     {
+      "fecha": "2026-11-28",
+      "event_id": "401933722",
+      "rivales": [
+       "FC Cincinnati",
+       "Nashville SC"
+      ],
+      "formacion": "3-4-3"
+     },
+     {
+      "fecha": "2026-11-22",
+      "event_id": "401933731",
+      "rivales": [
+       "Nashville SC",
+       "FC Cincinnati"
+      ],
+      "formacion": "3-4-2"
+     },
+     {
+      "fecha": "2026-11-20",
+      "event_id": "401933535",
+      "rivales": [
+       "Orlando City SC",
+       "FC Cincinnati"
+      ],
+      "formacion": "3-5-2"
+     },
+     {
+      "fecha": "2026-11-07",
+      "event_id": "761937",
+      "rivales": [
+       "FC Cincinnati",
+       "Nashville SC"
+      ],
+      "formacion": "3-5-2"
+     },
+     {
+      "fecha": "2026-10-31",
+      "event_id": "761919",
+      "rivales": [
+       "FC Cincinnati",
+       "Philadelphia Union"
+      ],
+      "formacion": "3-4-2"
+     }
+    ],
+    "formacion": "3-4-2",
+    "jugadores": [
+     {
+      "jugador": "Roman Celentano",
+      "pos": "G",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Kyle Smith",
+      "pos": "D",
+      "titularidades": 5,
+      "minutos": 441
+     },
+     {
+      "jugador": "Miles Robinson",
+      "pos": "D",
+      "titularidades": 3,
+      "minutos": 225
+     },
+     {
+      "jugador": "Julian Malatini",
+      "pos": "D",
+      "titularidades": 2,
+      "minutos": 180
+     },
+     {
+      "jugador": "Obinna Nwobodo",
+      "pos": "M",
+      "titularidades": 5,
+      "minutos": 447
+     },
+     {
+      "jugador": "Pavel Bucha",
+      "pos": "M",
+      "titularidades": 4,
+      "minutos": 348
+     },
+     {
+      "jugador": "Samuel Gidi",
+      "pos": "M",
+      "titularidades": 4,
+      "minutos": 300
+     },
+     {
+      "jugador": "David Doudera",
+      "pos": "M",
+      "titularidades": 4,
+      "minutos": 268
+     },
+     {
+      "jugador": "Kévin Denkey",
+      "pos": "F",
+      "titularidades": 4,
+      "minutos": 358
+     },
+     {
+      "jugador": "Evander",
+      "pos": "F",
+      "titularidades": 4,
+      "minutos": 334
+     },
+     {
+      "jugador": "Tom Barlow",
+      "pos": "F",
+      "titularidades": 4,
+      "minutos": 300
+     }
+    ],
+    "fuerza": {
+     "valor": 100.0,
+     "A_goles": 100,
+     "B_minutos": 99.9,
+     "C_puntos": 100,
+     "goles_asist": 7.0,
+     "minutos": 3796,
+     "puntos": 117,
+     "mejor": {
+      "goles_asist": 7.0,
+      "minutos": 3798,
+      "puntos": 117
+     }
+    },
+    "revisiones": [],
+    "fallos_summary": [],
+    "probable": true
+   }
+  },
+  {
+   "fecha": "2026-12-06",
+   "liga": "usa.1",
+   "local": "FC Dallas",
+   "visita": "TBD Away",
+   "local_xi": {
+    "equipo": "FC Dallas",
+    "liga": "usa.1",
+    "ventana_partidos": 5,
+    "ventana": [
+     {
+      "fecha": "2026-11-29",
+      "event_id": "401933721",
+      "rivales": [
+       "Portland Timbers",
+       "FC Dallas"
+      ],
+      "formacion": "3-4-3"
+     },
+     {
+      "fecha": "2026-11-21",
+      "event_id": "401933732",
+      "rivales": [
+       "FC Dallas",
+       "Portland Timbers"
+      ],
+      "formacion": "5-4-1"
+     },
+     {
+      "fecha": "2026-11-08",
+      "event_id": "761943",
+      "rivales": [
+       "FC Dallas",
+       "Colorado Rapids"
+      ],
+      "formacion": "3-5-2"
+     },
+     {
+      "fecha": "2026-10-31",
+      "event_id": "761928",
+      "rivales": [
+       "Sporting Kansas City",
+       "FC Dallas"
+      ],
+      "formacion": "3-4-3"
+     },
+     {
+      "fecha": "2026-10-29",
+      "event_id": "761912",
+      "rivales": [
+       "FC Dallas",
+       "Columbus Crew"
+      ],
+      "formacion": "3-4-3"
+     }
+    ],
+    "formacion": "3-4-3",
+    "jugadores": [
+     {
+      "jugador": "Daniel",
+      "pos": "G",
+      "titularidades": 4,
+      "minutos": 360
+     },
+     {
+      "jugador": "Osaze Urhoghide",
+      "pos": "D",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Shaq Moore",
+      "pos": "D",
+      "titularidades": 4,
+      "minutos": 360
+     },
+     {
+      "jugador": "Nolan Norris",
+      "pos": "D",
+      "titularidades": 3,
+      "minutos": 256
+     },
+     {
+      "jugador": "Ramiro",
+      "pos": "M",
+      "titularidades": 5,
+      "minutos": 405
+     },
+     {
+      "jugador": "Kaick",
+      "pos": "M",
+      "titularidades": 4,
+      "minutos": 348
+     },
+     {
+      "jugador": "Ran Binyamin",
+      "pos": "M",
+      "titularidades": 4,
+      "minutos": 315
+     },
+     {
+      "jugador": "Herman Johansson",
+      "pos": "M",
+      "titularidades": 4,
+      "minutos": 277
+     },
+     {
+      "jugador": "Petar Musa",
+      "pos": "F",
+      "titularidades": 4,
+      "minutos": 348
+     },
+     {
+      "jugador": "Joaquín Valiente",
+      "pos": "F",
+      "titularidades": 4,
+      "minutos": 337
+     },
+     {
+      "jugador": "Daniel Job",
+      "pos": "F",
+      "titularidades": 4,
+      "minutos": 279
+     }
+    ],
+    "fuerza": {
+     "valor": 100.0,
+     "A_goles": 100,
+     "B_minutos": 100,
+     "C_puntos": 100,
+     "goles_asist": 11.0,
+     "minutos": 3974,
+     "puntos": 85,
+     "mejor": {
+      "goles_asist": 11.0,
+      "minutos": 3974,
+      "puntos": 85
+     }
+    },
+    "revisiones": [
+     "Petar Musa (F): ESPN lo pone en el XI pero no está en la plantilla de temporada del equipo; nombre por confirmar, no se inventa reemplazo."
+    ],
+    "fallos_summary": [],
+    "probable": true
+   },
+   "visita_xi": {
+    "equipo": "TBD Away",
+    "liga": "usa.1",
+    "pendiente": "sin partidos previos en la ventana",
+    "probable": null
+   }
+  },
+  {
+   "fecha": "2026-12-06",
+   "liga": "usa.1",
+   "local": "Vancouver Whitecaps",
+   "visita": "TBD Away",
+   "local_xi": {
+    "equipo": "Vancouver Whitecaps",
+    "liga": "usa.1",
+    "ventana_partidos": 5,
+    "ventana": [
+     {
+      "fecha": "2026-11-28",
+      "event_id": "401933725",
+      "rivales": [
+       "Real Salt Lake",
+       "Vancouver Whitecaps"
+      ],
+      "formacion": "4-5-1"
+     },
+     {
+      "fecha": "2026-11-23",
+      "event_id": "401933729",
+      "rivales": [
+       "Vancouver Whitecaps",
+       "Real Salt Lake"
+      ],
+      "formacion": "4-5-1"
+     },
+     {
+      "fecha": "2026-11-07",
+      "event_id": "761934",
+      "rivales": [
+       "CF Montréal",
+       "Vancouver Whitecaps"
+      ],
+      "formacion": "4-5-1"
+     },
+     {
+      "fecha": "2026-11-01",
+      "event_id": "761927",
+      "rivales": [
+       "Vancouver Whitecaps",
+       "Seattle Sounders FC"
+      ],
+      "formacion": "4-5-1"
+     },
+     {
+      "fecha": "2026-10-29",
+      "event_id": "761918",
+      "rivales": [
+       "Vancouver Whitecaps",
+       "San Diego FC"
+      ],
+      "formacion": "4-4-2"
+     }
+    ],
+    "formacion": "4-5-1",
+    "jugadores": [
+     {
+      "jugador": "Yohei Takaoka",
+      "pos": "G",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Édier Ocampo",
+      "pos": "D",
+      "titularidades": 5,
+      "minutos": 378
+     },
+     {
+      "jugador": "Tate Johnson",
+      "pos": "D",
+      "titularidades": 4,
+      "minutos": 345
+     },
+     {
+      "jugador": "Tristan Blackmon",
+      "pos": "D",
+      "titularidades": 4,
+      "minutos": 344
+     },
+     {
+      "jugador": "Ralph Priso-Mbongue",
+      "pos": "D",
+      "titularidades": 3,
+      "minutos": 270
+     },
+     {
+      "jugador": "Ryan Gauld",
+      "pos": "M",
+      "titularidades": 5,
+      "minutos": 391
+     },
+     {
+      "jugador": "Aleksa Cvetković",
+      "pos": "M",
+      "titularidades": 4,
+      "minutos": 360
+     },
+     {
+      "jugador": "Oliver Larraz",
+      "pos": "M",
+      "titularidades": 4,
+      "minutos": 306
+     },
+     {
+      "jugador": "Bruno Caicedo",
+      "pos": "M",
+      "titularidades": 3,
+      "minutos": 240
+     },
+     {
+      "jugador": "Yadaly Diaby",
+      "pos": "M",
+      "titularidades": 3,
+      "minutos": 202
+     },
+     {
+      "jugador": "Brian White",
+      "pos": "F",
+      "titularidades": 3,
+      "minutos": 216
+     }
+    ],
+    "fuerza": {
+     "valor": 94.3,
+     "A_goles": 85.7,
+     "B_minutos": 100,
+     "C_puntos": 100,
+     "goles_asist": 18.0,
+     "minutos": 3607,
+     "puntos": 141,
+     "mejor": {
+      "goles_asist": 21.0,
+      "minutos": 3607,
+      "puntos": 141
+     }
+    },
+    "revisiones": [],
+    "fallos_summary": [],
+    "probable": true
+   },
+   "visita_xi": {
+    "equipo": "TBD Away",
+    "liga": "usa.1",
+    "pendiente": "sin partidos previos en la ventana",
+    "probable": null
    }
   }
  ]
