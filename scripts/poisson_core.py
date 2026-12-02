@@ -108,4 +108,9 @@ def attack_defense(gf, ga, avg_por_equipo, n=5):
     2026). n es el numero de partidos usados (5 en ligas domesticas;
     4 en competiciones europeas, donde solo se han jugado 4 jornadas).
     """
-    return (gf / n) / avg_por_equipo, (ga / n) / avg_por_equipo
+    # Los equipos TBD sin partidos (n=0) causaban ZeroDivisionError y
+    # tumbaban toda la actualizacion: sin partidos ni promedio de liga
+    # se usa ataque y defensa neutros (1.0, promedio de la liga).
+    if n == 0 or avg_por_equipo == 0:
+            return (1.0, 1.0)
+        return (gf / n) / avg_por_equipo, (ga / n) / avg_por_equipo
