@@ -100,7 +100,7 @@
   .league-btn[aria-pressed="true"]{background:var(--accent-soft);color:var(--accent-strong)}
   .flag{width:30px;height:30px;flex:0 0 30px;border-radius:9px;display:grid;place-items:center;font-family:"Archivo",sans-serif;font-weight:900;font-size:.62rem;background:var(--surface-3);color:var(--ink-2)}
   .league-btn[aria-pressed="true"] .flag{background:var(--accent);color:var(--on-accent)}  
-  eague-btn .cnt{margin-left:auto;font-size:.74rem;color:var(--muted);font-weight:800}
+  .league-btn .cnt{margin-left:auto;font-size:.74rem;color:var(--muted);font-weight:800}
   @media (max-width:720px){.league-btn .cnt{display:none}}
 
   /* Match cards */
@@ -532,7 +532,7 @@ td{border-bottom:1px solid var(--line)}
 
 /* ---------- Botones, parlay y modal ---------- */
 .btn{background:var(--accent);color:var(--on-accent);border:1px solid var(--accent);font-weight:800;text-transform:uppercase;letter-spacing:.03em}
-.btn:hover{background:#8BF345}
+.btn:hover{background:#B8F345}
 .btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
 .btn.ghost:hover{border-color:var(--accent);color:var(--accent)}
 .add-btn{background:var(--accent);color:var(--on-accent)}
@@ -570,22 +570,22 @@ footer{color:var(--muted)}
 
 /* ---------- Móvil: nada se sale del ancho ---------- */
 @media (max-width:640px){
-.wrap{padding:0 14px}
-.hero-in{padding:36px 0 26px}
-.hero h1{font-size:clamp(2rem,9vw,2.6rem)}
-.filters{overflow-x:auto}
-.chip{white-space:nowrap}
-.card{padding:14px}
-.odds{grid-template-columns:repeat(2,1fr)}
-.hist{overflow-x:auto}
-table{min-width:640px}
-.modal-card{margin:12px}
+      .wrap{padding:0 14px}
+    .hero-in{padding:36px 0 26px}
+    .hero h1{font-size:clamp(2rem,9vw,2.6rem)}
+    .filters{overflow-x:auto}
+    .chip{white-space:nowrap}
+    .card{padding:14px}
+    .odds{grid-template-columns:repeat(2,1fr)}
+    .hist{overflow-x:auto}
+    table{min-width:640px}
+    .modal-card{margin:12px}
 }
 
 /* ---------- Corrección 27 nov 2026 (Empleado 2): foto del héroe ---------- */
 /* El héroe real trae una foto de estadio embebida (<img class="bg">, base64)
-que el preview aprobado no tenía; estilo-gamer.css no la cubría, así que
-sin esta regla la foto seguiría tapando el fondo gamer. Solo visual. */
+   que el preview aprobado no tenía; estilo-gamer.css no la cubría, así que
+   sin esta regla la foto seguiría tapando el fondo gamer. Solo visual. */
 .hero img{display:none}
 /* Tarjetas y ficha estilo carta FIFA (prototipo aprobado): número grande de EV, barras 1X2 y cajas de mercados */
 .match-top{flex-wrap:wrap;gap:6px}
@@ -595,11 +595,11 @@ sin esta regla la foto seguiría tapando el fondo gamer. Solo visual. */
 .fifa-badge.alto{color:#052e16;background:#a3e635;border-color:#a3e635}
 .fifa-badge.medio{color:#422006;background:#facc15;border-color:#facc15}
 .fifa-badge.none{color:#94a3b8}
-@keyframes fifaPulse{0%,100%{box-shadow:0 0 0 rgba(220,38,38,.55)}50%{box-shadow:0 0 7px rgba(220,38,38,0)}}
+@keyframes fifaPulse{0%,100%{box-shadow:0 0 0 0 rgba(220,38,38,.55)}50%{box-shadow:0 0 0 7px rgba(220,38,38,0)}}
 .fifa-hero{display:flex;gap:14px;align-items:stretch;margin:10px 0 4px}
 .fifa-rating{flex:0 0 92px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;background:#0b1220;border:1px solid #1e293b;border-radius:14px;padding:10px 6px;text-align:center}
-.fifa-rating.ev-good,.fifa-rating.verde{border-color:#22c55e;box-shadow:0 0 1px #22c55e inset,0 0 18px rgba(34,197,94,.25)}
-.fifa-rating.ev-mid,.fifa-rating.amarillo{border-color:#eab308;box-shadow:0 0 1px #eab308 inset}
+.fifa-rating.ev-good,.fifa-rating.verde{border-color:#22c55e;box-shadow:0 0 0 1px #22c55e inset,0 0 18px rgba(34,197,94,.25)}
+.fifa-rating.ev-mid,.fifa-rating.amarillo{border-color:#eab308;box-shadow:0 0 0 1px #eab308 inset}
 .fifa-rating.ev-bad,.fifa-rating.rojo{border-color:#475569}
 .fifa-rating.ev-none{border-color:#334155}
 .fifa-num{font-size:40px;line-height:1;font-weight:900;letter-spacing:-1px}
@@ -638,7 +638,7 @@ article.match[data-status="live"]{border-color:rgba(220,38,38,.75)}
 <script>
 /* Semana 9: plantilla única del detalle por partido (Empleado 2, 25 nov 2026).
     Orden del jefe (buzon/JEFE.md, 24 nov ~22:47): una sola plantilla
-    partido.html que se llena con data/ según ?partido=<slug>.
+    partido.html que se llena sola con data/ según ?partido=<slug>.
     Reutiliza el estilo y las funciones aprobadas de la Semana 5/6/7. */
 "use strict";
 /* DETAIL embebido (ESPN, 23 nov 2026): últimos 5, H2H y tabla de los 28
