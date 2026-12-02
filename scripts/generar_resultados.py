@@ -7,7 +7,8 @@ Lee los dos ev.json (semana-2 y entresemana) + vivo.json + el log en vivo
 (data/live-log/*.jsonl, si existe). NO inventa nada:
 - REGLA DE RECOMENDACIÓN (Luis, 28 nov 11:16, corregida 11:21): el pick
   con MÁS PROBABILIDAD entre los que tienen VALOR (EV ≥ +5%), buscando
-  en TODOS los mercados (1X2, Más/Menos X.5, Spread, BTTS). Color del
+  en TODOS los mercados (1X2, Más/Menos X.5, Spread, BTTS, AH, Doble,
+  DNB, Total 1.5/3.5, Córners). Color del
   semáforo (base de Luis, regla v5, 28 nov 16:37 + 17:17 + 17:21 + 17:24,
   ejemplo PSV/Excelsior, Más 3.5 del Roma 92% @1.83, BTTS No del
   Sunderland–Tottenham 60.8% @1.96 y Visita de la Juve 25.4% @3.65
@@ -28,8 +29,9 @@ Lee los dos ev.json (semana-2 y entresemana) + vivo.json + el log en vivo
   distinto de la recomendación y con EV ≥ +50% (el premio debe
   justificar el riesgo). En el Inter–Genoa la amarilla es el EMPATE
   (30.7% @5.5, EV +68.8%), no la Visita @9.0 (22.6%: rojo); la doble
-  oportunidad a favor del Genoa sería otra amarilla, pero hoy no hay
-  momio para ella en los datos (pendiente: ver si BSD la trae).
+  oportunidad a favor del Genoa sería otra amarilla, y desde el 1 dic
+  2026 BSD ya trae su momio (doble oportunidad, DNB, totales 1.5/3.5
+  y córners), así que ya entra en los picks.
 - Sin resultado final publicado el acierto es null ("Pendiente").
 - Sin snapshots en el log en vivo, la columna en vivo es "sin datos".
 
@@ -232,8 +234,12 @@ def _candidatos(p):
     1X2 Local/Empate/Visita; Total Más/Menos X.5; Spread local/visitante
     ±X.5; BTTS Sí/No (solo cuando BSD trae sus momios; si no, momios y
     EV son None y el pick no entra); AH local/visitante ±X.5 (solo cuando
-    BSD trae su hándicap asiático; líneas .5, sin push). Sin momio no hay
-    EV: el pick no entra (nada inventado)."""
+    BSD trae su hándicap asiático; líneas .5, sin push). Doble 1X/12/X2
+    y DNB local/visitante (derivados del 1X2 calibrado, momios BSD);
+    Total 1.5/3.5 más/menos (Poisson de goles, momios BSD); Córners
+    más/menos X.5 (Poisson de córners, momios BSD; su acierto no se
+    evalúa con goles). Sin momio no hay EV: el pick no entra (nada
+    inventado)."""
     mercados = p.get("mercados") or {}
     picks = []
 
@@ -296,6 +302,48 @@ def _candidatos(p):
             agregar("AH", f"AH visitante {(-la):+.1f}",
                     ah["momios"].get("visitante"),
                     ah["ev"].get("visitante"), 100 - pc_ah)
+    dob = mercados.get("double_chance") or {}
+    if (isinstance(dob.get("momios"), dict)
+            and isinstance(dob.get("ev"), dict)
+            and isinstance(dob.get("prob"), dict)):
+        for nombre, clave in (("Doble 1X", "1X"), ("Doble 12", "12"),
+                              ("Doble X2", "X2")):
+            agregar("Doble", nombre, dob["momios"].get(clave),
+                    dob["ev"].get(clave), dob["prob"].get(clave))
+    dnb = mercados.get("draw_no_bet") or {}
+    if (isinstance(dnb.get("momios"), dict)
+            and isinstance(dnb.get("ev"), dict)
+            and isinstance(dnb.get("prob"), dict)):
+        agregar("DNB", "DNB local", dnb["momios"].get("local"),
+                dnb["ev"].get("local"), dnb["prob"].get("local"))
+        agregar("DNB", "DNB visitante", dnb["momios"].get("visitante"),
+                dnb["ev"].get("visitante"), dnb["prob"].get("visitante"))
+    for clave_ou in ("over_under_15", "over_under_35"):
+        ou = mercados.get(clave_ou) or {}
+        if isinstance(ou.get("momios"), dict) and isinstance(ou.get("ev"), dict):
+            linea_ou = ou.get("linea")
+            p_over_ou = ou.get("p_over")
+            if linea_ou is not None and p_over_ou is not None:
+                lt_ou = _linea_txt(linea_ou)
+                nombre_ou = f"Total {lt_ou}"
+                agregar(nombre_ou, f"{nombre_ou} más",
+                        ou["momios"].get("over"), ou["ev"].get("mas"),
+                        p_over_ou)
+                agregar(nombre_ou, f"{nombre_ou} menos",
+                        ou["momios"].get("under"), ou["ev"].get("menos"),
+                        100 - p_over_ou)
+    cor = mercados.get("total_corners") or {}
+    if isinstance(cor.get("momios"), dict) and isinstance(cor.get("ev"), dict):
+        linea_cor = cor.get("linea")
+        p_over_cor = cor.get("p_over")
+        if linea_cor is not None and p_over_cor is not None:
+            lt_cor = _linea_txt(linea_cor)
+            agregar("Córners", f"Córners más {lt_cor}",
+                    cor["momios"].get("over"), cor["ev"].get("mas"),
+                    p_over_cor)
+            agregar("Córners", f"Córners menos {lt_cor}",
+                    cor["momios"].get("under"), cor["ev"].get("menos"),
+                    100 - p_over_cor)
     return picks
 
 
@@ -323,6 +371,28 @@ def _evaluar_pick(pick, gl, ga):
     if pick in ("BTTS Sí", "BTTS No"):
         ambos = gl > 0 and ga > 0
         return ambos if pick == "BTTS Sí" else not ambos
+    m = re.match(r"^Doble\s+(1X|12|X2)$", pick or "")
+    if m:
+        lado = m.group(1)
+        if lado == "1X":
+            return gl >= ga
+        if lado == "12":
+            return gl != ga
+        return ga >= gl
+    m = re.match(r"^DNB\s+(local|visitante)$", pick or "")
+    if m:
+        if gl == ga:
+            return None
+        return gl > ga if m.group(1) == "local" else ga > gl
+    m = re.match(r"^Total\s+(\d+[.,]\d+)\s+(más|menos)$", pick or "")
+    if m:
+        linea = float(m.group(1).replace(",", "."))
+        total = gl + ga
+        return total > linea if m.group(2) == "más" else total < linea
+    # Córners: no se evalúa con el marcador de goles (no hay córners
+    # en los datos de resultado); nunca se inventa un acierto.
+    if (pick or "").startswith("Córners "):
+        return None
     return None
 
 
