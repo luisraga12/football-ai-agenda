@@ -709,7 +709,7 @@ def main():
     for f in filas:
         if f['estado'] != 'con_momio':
             btts_p = f['mercados'].get('btts', {}).get('p_btts')
-        btts_txt = f"{btts_p:.1f}%" if btts_p is not None else '—'
+            btts_txt = f"{btts_p:.1f}%" if btts_p is not None else '—'
             if f.get('estado_partido') == 'post' and f.get('marcador'):
                 marc = f['marcador']
                 partido_txt = (f"{f['home']} vs {f['away']} "
