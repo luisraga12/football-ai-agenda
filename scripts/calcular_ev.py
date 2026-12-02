@@ -227,6 +227,23 @@ def main():
     filas = []
     for m in momios['partidos']:
         home, away = m['home'], m['away']
+        if (home, away) not in xg_por_partido:
+            # Partido excluido del Poisson (E2, 2 dic 2026; TBD sin
+            # ultimos 5): sin probabilidades, sin EV; queda pendiente
+            # sin inventar nada.
+            fila = {'fecha': m['fecha'], 'fecha_txt': DIAS.get(m['fecha'], m['fecha']),
+                'hora': m['fecha_cst'][11:], 'liga': m['liga_nombre'],
+                'home': home, 'away': away, 'proveedor': m['proveedor'],
+                'estado': m['estado'],
+                'estado_partido': m.get('estado_partido', 'pre'),
+                'marcador': m.get('marcador'),
+                'prob_cruda': None,
+                'mejor_pick': None, 'mejor_ev': None,
+                'mejor_decimal': None, 'mejor_prob': None,
+                'semaforo': None, 'mercados': {}}
+            filas.append(fila)
+            print(f"PENDIENTE {home} vs {away}: sin Poisson, sin EV.")
+            continue
         r = xg_por_partido[(home, away)]
         # Probabilidades CALIBRADAS (ver docstring): se usan en todos los
         # mercados y en el EV; la cruda queda en prob_cruda para diagnóstico.
@@ -691,7 +708,8 @@ def main():
     L.append("|---|---|---|---|---|---|---|---|---|---|---|")
     for f in filas:
         if f['estado'] != 'con_momio':
-            btts_p = f['mercados']['btts']['p_btts']
+            btts_p = f['mercados'].get('btts', {}).get('p_btts')
+        btts_txt = f"{btts_p:.1f}%" if btts_p is not None else '—'
             if f.get('estado_partido') == 'post' and f.get('marcador'):
                 marc = f['marcador']
                 partido_txt = (f"{f['home']} vs {f['away']} "
@@ -702,7 +720,7 @@ def main():
                 estado_txt = '⏳ Pendiente'
             L.append(f"| {f['fecha_txt']} | {partido_txt} | "
                      "pendiente | — | — | — | — | — | "
-                     f"{btts_p:.1f}% | — | — | {estado_txt} |")
+                     f"{btts_txt} | — | — | {estado_txt} |")
             continue
         m1x2 = f['mercados'].get('1X2')
         if m1x2 is not None:
