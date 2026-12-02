@@ -52,11 +52,14 @@ Reglas (orden del jefe, 22 nov 2026):
   binarios 0.24-0.27. Reajustar ALFA y las bases cada semana con los
   partidos nuevos; no fijarlas para siempre.
 
+Mercados nuevos (E2, 1 dic 2026; Tarea 1 del jefe): doble oportunidad, draw no bet, totales 1.5/3.5 y total de córners, todos con momio BSD y todos candidatos al mejor pick (mismo patrón que el AH). Doble oportunidad: probabilidades derivadas EXACTAMENTE del 1X2 calibrado (1X = 100 - p2, 12 = 100 - pX, X2 = 100 - p1); nada de Poisson directo. Draw no bet: p1/(p1+p2) y p2/(p1+p2) desde el 1X2 calibrado. Totales 1.5 y 3.5: mismo Poisson de goles (p_over); crudos, porque solo la línea 2.5 se calibra. Total de córners: Poisson de córners con los córners de los últimos 5 partidos terminados de cada equipo (estadisticas.json de semanas anteriores) y la base medida; λ = (suma últimos 5 + 2·base) / (n + 2), y λ = base sin historial. La base es la media global de córners por equipo por partido (98 partidos con datos, 996 córners, 5.08 a 1 dic 2026) y se recalcula en cada corrida. λ_local, λ_visita, λ_total, n y base se publican en el mercado para auditoría. Los 4 mercados solo se publican en partidos no terminados con momio BSD; sin momio no hay EV. Nombres de pick idénticos en generar_resultados.py (_candidatos/_evaluar_pick) y en partido.html.
+
 Uso:
     python3 scripts/calcular_ev.py --config scripts/config/semana-2.json
 """
 
 import argparse
+import glob
 import json
 import os
 import sys
@@ -134,6 +137,67 @@ def fmt_dec(valor):
     return f"{valor:.2f}"
 
 
+def cargar_corners_por_equipo(raiz_repo, excluir_dir):
+    """Córners por equipo desde estadisticas.json de semanas anteriores.
+
+    Lee data/*/estadisticas.json (todas las semanas menos la actual,
+    excluir_dir) en orden cronológico (fecha_calculo del archivo y
+    orden dentro del archivo) y devuelve (por_equipo, base):
+    por_equipo: {nombre: [córners a favor en cada partido terminado,
+    en orden cronológico]}; base: media global de córners por equipo
+    por partido. Un partido sin el dato de córners no aporta a ese
+    equipo ni a la base: nada inventado.
+    """
+    archivos = []
+    for ruta in sorted(glob.glob(os.path.join(
+            raiz_repo, 'data', '*', 'estadisticas.json'))):
+        if os.path.abspath(os.path.dirname(ruta)) == os.path.abspath(
+                excluir_dir):
+            continue
+        try:
+            datos = json.load(open(ruta))
+        except (OSError, ValueError):
+            continue
+        archivos.append((datos.get('fecha_calculo', ''), ruta, datos))
+    archivos.sort(key=lambda t: (t[0], t[1]))
+    por_equipo = {}
+    total = 0
+    n_partidos = 0
+    for _fecha, _ruta, datos in archivos:
+        for partido in datos.get('partidos', []):
+            corners = None
+            for est in partido.get('estadisticas', []):
+                if est.get('clave') == 'corners':
+                    corners = est
+                    break
+            if corners is None:
+                continue
+            loc = corners.get('local')
+            vis = corners.get('visita')
+            if not isinstance(loc, (int, float)):
+                continue
+            if not isinstance(vis, (int, float)):
+                continue
+            for lado, equipo in (('local', partido.get('local')),
+                                 ('visita', partido.get('visita'))):
+                if equipo:
+                    por_equipo.setdefault(equipo, []).append(
+                        float(corners[lado]))
+            total += loc + vis
+            n_partidos += 1
+    base = total / (2 * n_partidos) if n_partidos else 5.0
+    return por_equipo, base
+
+
+def lambda_corners(historial, base, ultimos=5):
+    """λ de córners de un equipo: media de sus últimos 5 partidos
+    contraída hacia la base (2 partidos ficticios con la base).
+    Sin historial, λ = base."""
+    ult = historial[-ultimos:] if historial else []
+    n = len(ult)
+    return (sum(ult) + 2 * base) / (n + 2)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--config', required=True)
@@ -148,6 +212,12 @@ def main():
     res = json.load(open(os.path.join(rawdir, 'poisson_result.json')))
     momios = json.load(open(os.path.join(rawdir, 'momios.json')))
     xg_por_partido = {(r['home'], r['away']): r for r in res['matches']}
+    # Córners: historial por equipo de semanas anteriores (E2, 1 dic
+    # 2026; ver cargar_corners_por_equipo). Se carga una sola vez.
+    raiz_repo = os.path.dirname(os.path.dirname(
+        os.path.abspath(__file__)))
+    corners_por_equipo, base_corners = cargar_corners_por_equipo(
+        raiz_repo, os.path.join(raiz_repo, 'data', f'semana-{semana}'))
     DIAS = {'2026-11-24': '11/24 nov', '2026-11-25': '11/25 nov',
             '2026-11-26': '11/26 nov', '2026-11-27': '11/27 nov',
             '2026-11-28': '11/28 nov',
@@ -157,6 +227,23 @@ def main():
     filas = []
     for m in momios['partidos']:
         home, away = m['home'], m['away']
+        if (home, away) not in xg_por_partido:
+            # Partido excluido del Poisson (E2, 2 dic 2026; TBD sin
+            # ultimos 5): sin probabilidades, sin EV; queda pendiente
+            # sin inventar nada.
+            fila = {'fecha': m['fecha'], 'fecha_txt': DIAS.get(m['fecha'], m['fecha']),
+                'hora': m['fecha_cst'][11:], 'liga': m['liga_nombre'],
+                'home': home, 'away': away, 'proveedor': m['proveedor'],
+                'estado': m['estado'],
+                'estado_partido': m.get('estado_partido', 'pre'),
+                'marcador': m.get('marcador'),
+                'prob_cruda': None,
+                'mejor_pick': None, 'mejor_ev': None,
+                'mejor_decimal': None, 'mejor_prob': None,
+                'semaforo': None, 'mercados': {}}
+            filas.append(fila)
+            print(f"PENDIENTE {home} vs {away}: sin Poisson, sin EV.")
+            continue
         r = xg_por_partido[(home, away)]
         # Probabilidades CALIBRADAS (ver docstring): se usan en todos los
         # mercados y en el EV; la cruda queda en prob_cruda para diagnóstico.
@@ -258,6 +345,99 @@ def main():
             else:
                 print(f"AVISO {home} vs {away}: AH BSD sin línea .5 o sin "
                       "momios; no se publica.")
+        if m.get('estado_partido') != 'post':
+            # Doble oportunidad con momio BSD (E2, 1 dic 2026; Tarea 1
+            # del jefe): las probabilidades se derivan EXACTAMENTE del 1X2
+            # calibrado (1X = 100 - p2, 12 = 100 - pX, X2 = 100 - p1);
+            # nada de Poisson directo: el mismo evento no puede tener
+            # dos probabilidades distintas. Solo con los tres momios BSD.
+            dob_bsd = bsd.get('double_chance') if isinstance(bsd, dict) else None
+            if isinstance(dob_bsd, dict):
+                m_1x = dob_bsd.get('1X')
+                m_12 = dob_bsd.get('12')
+                m_x2 = dob_bsd.get('X2')
+                if (m_1x is not None and m_12 is not None
+                        and m_x2 is not None):
+                    p_dob = {'1X': 100 - p2c, '12': 100 - pxc,
+                             'X2': 100 - p1c}
+                    fila['mercados']['double_chance'] = {
+                        'prob': p_dob,
+                        'momios': {'1X': float(m_1x), '12': float(m_12),
+                                   'X2': float(m_x2)},
+                        'ev': {'1X': ev(p_dob['1X'], float(m_1x)),
+                               '12': ev(p_dob['12'], float(m_12)),
+                               'X2': ev(p_dob['X2'], float(m_x2))}}
+            # Draw no bet con momio BSD (E2, 1 dic 2026): p1/(p1+p2) y
+            # p2/(p1+p2) desde el 1X2 calibrado (el empate devuelve la
+            # apuesta, así que no entra en el denominador).
+            dnb_bsd = bsd.get('draw_no_bet') if isinstance(bsd, dict) else None
+            if isinstance(dnb_bsd, dict):
+                m_dnb_l = dnb_bsd.get('home')
+                m_dnb_v = dnb_bsd.get('away')
+                if m_dnb_l is not None and m_dnb_v is not None:
+                    suma_dnb = p1c + p2c
+                    if suma_dnb > 0:
+                        p_dnb = {'local': p1c / suma_dnb * 100,
+                                 'visitante': p2c / suma_dnb * 100}
+                        fila['mercados']['draw_no_bet'] = {
+                            'prob': p_dnb,
+                            'momios': {'local': float(m_dnb_l),
+                                       'visitante': float(m_dnb_v)},
+                            'ev': {'local': ev(p_dnb['local'], float(m_dnb_l)),
+                                   'visitante': ev(p_dnb['visitante'],
+                                                  float(m_dnb_v))}}
+            # Totales 1.5 y 3.5 con momio BSD (E2, 1 dic 2026): mismo
+            # Poisson de goles (p_over); crudos, porque solo la línea 2.5
+            # se calibra (ver docstring). La línea BSD debe ser la exacta.
+            for clave_ou, linea_ou in (('over_under_15', 1.5),
+                                        ('over_under_35', 3.5)):
+                ou_bsd = bsd.get(clave_ou) if isinstance(bsd, dict) else None
+                if not isinstance(ou_bsd, dict):
+                    continue
+                linea_ou_bsd = ou_bsd.get('line')
+                m_ou_over = ou_bsd.get('over')
+                m_ou_under = ou_bsd.get('under')
+                if (linea_ou_bsd != linea_ou or m_ou_over is None
+                        or m_ou_under is None):
+                    continue
+                p_over_ou = p_over(r['xgh'], r['xga'], linea_ou)
+                fila['mercados'][clave_ou] = {
+                    'linea': linea_ou,
+                    'p_over': p_over_ou,
+                    'momios': {'over': float(m_ou_over),
+                               'under': float(m_ou_under)},
+                    'ev': {'mas': ev(p_over_ou, float(m_ou_over)),
+                           'menos': ev(100 - p_over_ou, float(m_ou_under))}}
+            # Total de córners con momio BSD (E2, 1 dic 2026): Poisson de
+            # córners con λ de los últimos 5 partidos de cada equipo
+            # (ver cargar_corners_por_equipo / lambda_corners).
+            cor_bsd = bsd.get('corners') if isinstance(bsd, dict) else None
+            if isinstance(cor_bsd, dict):
+                linea_cor = cor_bsd.get('line')
+                m_cor_over = cor_bsd.get('over')
+                m_cor_under = cor_bsd.get('under')
+                if (isinstance(linea_cor, (int, float))
+                        and m_cor_over is not None
+                        and m_cor_under is not None):
+                    hist_l = corners_por_equipo.get(home, [])
+                    hist_v = corners_por_equipo.get(away, [])
+                    lam_l = lambda_corners(hist_l, base_corners)
+                    lam_v = lambda_corners(hist_v, base_corners)
+                    p_over_cor = p_over(lam_l, lam_v, float(linea_cor))
+                    fila['mercados']['total_corners'] = {
+                        'linea': float(linea_cor),
+                        'p_over': p_over_cor,
+                        'momios': {'over': float(m_cor_over),
+                                   'under': float(m_cor_under)},
+                        'ev': {'mas': ev(p_over_cor, float(m_cor_over)),
+                               'menos': ev(100 - p_over_cor,
+                                           float(m_cor_under))},
+                        'lambda_local': lam_l,
+                        'lambda_visita': lam_v,
+                        'lambda_total': lam_l + lam_v,
+                        'n_local': min(5, len(hist_l)),
+                        'n_visita': min(5, len(hist_v)),
+                        'base': base_corners}
         if m['estado'] != 'con_momio':
             # 1X2 y total del MODELO solo para los partidos sin momio
             # (orden del jefe, 25 nov 2026; mismo precedente que
@@ -354,9 +534,32 @@ def main():
             pc_ah = ah.get('p_cubre_local')
             if la is not None and pc_ah is not None:
                 candidatos += [(f"AH local {la:+.1f}",
-                                ah['ev']['local']),
-                               (f"AH visitante {-la:+.1f}",
-                                ah['ev']['visitante'])]
+                            ah['ev']['local']),
+                           (f"AH visitante {-la:+.1f}",
+                            ah['ev']['visitante'])]
+        # Doble oportunidad, DNB, totales 1.5/3.5 y córners (E2, 1 dic
+        # 2026): entran al mejor pick con los mismos nombres que
+        # _candidatos/_evaluar_pick esperan (generar_resultados.py).
+        dob = fila['mercados'].get('double_chance')
+        if isinstance(dob, dict) and isinstance(dob.get('ev'), dict):
+            candidatos += [('Doble 1X', dob['ev']['1X']),
+                           ('Doble 12', dob['ev']['12']),
+                           ('Doble X2', dob['ev']['X2'])]
+        dnb = fila['mercados'].get('draw_no_bet')
+        if isinstance(dnb, dict) and isinstance(dnb.get('ev'), dict):
+            candidatos += [('DNB local', dnb['ev']['local']),
+                           ('DNB visitante', dnb['ev']['visitante'])]
+        for clave_ou in ('over_under_15', 'over_under_35'):
+            ou = fila['mercados'].get(clave_ou)
+            if isinstance(ou, dict) and isinstance(ou.get('ev'), dict):
+                lt = '%g' % ou['linea']
+                candidatos += [(f"Total {lt} más", ou['ev']['mas']),
+                               (f"Total {lt} menos", ou['ev']['menos'])]
+        cor = fila['mercados'].get('total_corners')
+        if isinstance(cor, dict) and isinstance(cor.get('ev'), dict):
+            lc = '%g' % cor['linea']
+            candidatos += [(f"Córners más {lc}", cor['ev']['mas']),
+                           (f"Córners menos {lc}", cor['ev']['menos'])]
         if not candidatos:
             # No hay ningun mercado con EV (no deberia pasar: el momio
             # solo es "con_momio" si trae al menos un mercado). Se deja
@@ -381,34 +584,65 @@ def main():
         elif mejor_nombre == 'Visita':
             fila['mejor_decimal'] = ml['away'] if ml is not None else None
             fila['mejor_prob'] = p2c
+        elif mejor_nombre.startswith('Doble '):
+            lado = mejor_nombre.split()[-1]
+            fila['mejor_decimal'] = (fila['mercados']['double_chance']
+                                     ['momios'][lado])
+            fila['mejor_prob'] = (fila['mercados']['double_chance']
+                                  ['prob'][lado])
+        elif mejor_nombre.startswith('DNB '):
+            lado = 'local' if mejor_nombre == 'DNB local' else 'visitante'
+            fila['mejor_decimal'] = (fila['mercados']['draw_no_bet']
+                                     ['momios'][lado])
+            fila['mejor_prob'] = (fila['mercados']['draw_no_bet']
+                                  ['prob'][lado])
+        elif mejor_nombre.startswith('Total '):
+            linea_txt = mejor_nombre.split()[1]
+            clave_ou = ('over_under_15' if linea_txt == '1.5'
+                        else 'over_under_35')
+            mercado_ou = fila['mercados'][clave_ou]
+            if mejor_nombre.endswith('más'):
+                fila['mejor_decimal'] = mercado_ou['momios']['over']
+                fila['mejor_prob'] = mercado_ou['p_over']
+            else:
+                fila['mejor_decimal'] = mercado_ou['momios']['under']
+                fila['mejor_prob'] = 100 - mercado_ou['p_over']
+        elif mejor_nombre.startswith('Córners '):
+            mercado_cor = fila['mercados']['total_corners']
+            if mejor_nombre.startswith('Córners más'):
+                fila['mejor_decimal'] = mercado_cor['momios']['over']
+                fila['mejor_prob'] = mercado_cor['p_over']
+            else:
+                fila['mejor_decimal'] = mercado_cor['momios']['under']
+                fila['mejor_prob'] = 100 - mercado_cor['p_over']
         elif mejor_nombre.startswith('Más '):
             # Aqui tot es el total crudo {linea, over, under}, sin 'momios'.
             fila['mejor_decimal'] = tot['over'] if tot else None
             fila['mejor_prob'] = (fila['mercados']['total']['p_over']
-                                  if tot else None)
+                                    if tot else None)
         elif mejor_nombre.startswith('Menos '):
             fila['mejor_decimal'] = tot['under'] if tot else None
             fila['mejor_prob'] = (100 - fila['mercados']['total']['p_over']
-                                  if tot else None)
+                                    if tot else None)
         elif mejor_nombre.startswith('Spread local '):
             # Aqui spr es el spread crudo {home_linea, home, ...}.
             fila['mejor_decimal'] = spr['home'] if spr else None
             fila['mejor_prob'] = (fila['mercados']['spread']['p_cubre_local']
-                                  if spr else None)
+                                    if spr else None)
         elif mejor_nombre.startswith('Spread visitante '):
             fila['mejor_decimal'] = spr['away'] if spr else None
             fila['mejor_prob'] = (100 - fila['mercados']['spread']
-                                  ['p_cubre_local'] if spr else None)
+                                    ['p_cubre_local'] if spr else None)
         elif mejor_nombre.startswith('AH local '):
             fila['mejor_decimal'] = (fila['mercados']['asian_handicap']
-                                     ['momios']['local'])
+                                        ['momios']['local'])
             fila['mejor_prob'] = (fila['mercados']['asian_handicap']
-                                  ['p_cubre_local'])
+                                    ['p_cubre_local'])
         elif mejor_nombre.startswith('AH visitante '):
             fila['mejor_decimal'] = (fila['mercados']['asian_handicap']
-                                     ['momios']['visitante'])
+                                        ['momios']['visitante'])
             fila['mejor_prob'] = (100 - fila['mercados']['asian_handicap']
-                                  ['p_cubre_local'])
+                                    ['p_cubre_local'])
         else:
             fila['mejor_decimal'] = None
             fila['mejor_prob'] = None
@@ -474,7 +708,8 @@ def main():
     L.append("|---|---|---|---|---|---|---|---|---|---|---|")
     for f in filas:
         if f['estado'] != 'con_momio':
-            btts_p = f['mercados']['btts']['p_btts']
+            btts_p = f['mercados'].get('btts', {}).get('p_btts')
+            btts_txt = f"{btts_p:.1f}%" if btts_p is not None else '—'
             if f.get('estado_partido') == 'post' and f.get('marcador'):
                 marc = f['marcador']
                 partido_txt = (f"{f['home']} vs {f['away']} "
@@ -485,7 +720,7 @@ def main():
                 estado_txt = '⏳ Pendiente'
             L.append(f"| {f['fecha_txt']} | {partido_txt} | "
                      "pendiente | — | — | — | — | — | "
-                     f"{btts_p:.1f}% | — | — | {estado_txt} |")
+                     f"{btts_txt} | — | — | {estado_txt} |")
             continue
         m1x2 = f['mercados'].get('1X2')
         if m1x2 is not None:
@@ -527,6 +762,12 @@ def main():
     n_post_sin_momio = sum(1 for f in filas
                            if f['estado'] != 'con_momio'
                            and f.get('estado_partido') == 'post')
+    n_dob = sum(1 for f in filas if 'double_chance' in f['mercados'])
+    n_dnb = sum(1 for f in filas if 'draw_no_bet' in f['mercados'])
+    n_ou = sum(1 for f in filas
+               if 'over_under_15' in f['mercados']
+               or 'over_under_35' in f['mercados'])
+    n_cor = sum(1 for f in filas if 'total_corners' in f['mercados'])
     L.append("")
     L.append(f"**Resumen:** {n_verde} verdes, {n_amar} amarillos, "
              f"{n_rojo} rojos, {n_pend} pendientes, "
@@ -548,6 +789,9 @@ def main():
     print(f"\nOK - {n_verde} verdes, {n_amar} amarillos, {n_rojo} rojos, "
           f"{n_pend} pendientes, {n_post_sin_momio} terminados sin momio. "
           f"Escrito {out} y {outdir}/ev.json")
+    print(f"Mercados nuevos (E2, 1 dic): {n_dob} doble oportunidad, "
+          f"{n_dnb} DNB, {n_ou} OU 1.5/3.5, {n_cor} córners "
+          f"(base {base_corners:.2f} por equipo).")
 
 
 if __name__ == '__main__':

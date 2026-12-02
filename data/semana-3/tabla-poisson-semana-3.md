@@ -4,7 +4,7 @@
 **Método:** modelo Poisson con goles esperados (xG) por equipo, distribución completa (0–20 goles), P(1)/P(X)/P(2) suman 100%.
 **Fecha de cálculo:** 2026-12-03. Últimos 5 partidos por equipo: partidos de liga completados hasta el 2026-12-03.
 
-## (a) Tabla de los 84 partidos
+## (a) Tabla de los 85 partidos
 
 | Fecha | Hora (CST) | Liga | Local | Visitante | xG local | xG visit. | P(1) | P(X) | P(2) | P(+2.5) | P(ambos anotan) |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -16,7 +16,7 @@
 | Vie 4 dic | 14:00 | LaLiga | Alavés | Espanyol | 0.28 | 0.80 | 12.4% | 41.9% | 45.7% | 9.7% | 13.6% |
 | Vie 4 dic | 14:15 | Portuguese Primeira Liga | Sporting CP | Maritimo | 3.59 | 0.46 | 91.8% | 6.1% | 2.1% | 76.9% | 36.1% |
 | Sáb 5 dic | 04:30 | Turkish Super Lig | Konyaspor | Gaziantep FK | 1.45 | 0.55 | 59.3% | 26.7% | 13.9% | 32.1% | 32.1% |
-| Sáb 5 dic | 06:30 | Premier League | Chelsea | Liverpool | 0.40 | 2.26 | 5.2% | 15.0% | 79.9% | 49.6% | 29.7% |
+| Sáb 5 dic | 06:30 | Premier League | Chelsea | Liverpool | 0.42 | 2.23 | 5.5% | 15.3% | 79.2% | 49.4% | 30.4% |
 | Sáb 5 dic | 07:00 | LaLiga | Racing Santander | Deportivo | 2.03 | 0.95 | 62.4% | 20.7% | 16.8% | 57.3% | 53.3% |
 | Sáb 5 dic | 07:00 | Turkish Super Lig | Amed SFK | Alanyaspor | 3.76 | 0.74 | 89.4% | 7.1% | 3.5% | 82.6% | 50.9% |
 | Sáb 5 dic | 08:00 | Serie A | Monza | Como | 0.58 | 1.94 | 10.1% | 20.0% | 69.9% | 46.0% | 37.5% |
@@ -25,10 +25,10 @@
 | Sáb 5 dic | 08:30 | Bundesliga | FC Augsburg | FC Cologne | 1.29 | 1.31 | 36.1% | 26.4% | 37.5% | 48.2% | 52.9% |
 | Sáb 5 dic | 08:30 | Bundesliga | RB Leipzig | Mainz | 6.84 | 0.64 | 99.0% | 0.7% | 0.2% | 97.9% | 47.2% |
 | Sáb 5 dic | 08:30 | Bundesliga | SC Freiburg | TSG Hoffenheim | 1.87 | 0.55 | 69.3% | 20.7% | 10.1% | 43.5% | 35.7% |
-| Sáb 5 dic | 09:00 | Premier League | AFC Bournemouth | Hull City | 1.77 | 0.36 | 72.4% | 20.8% | 6.9% | 35.9% | 25.1% |
-| Sáb 5 dic | 09:00 | Premier League | Aston Villa | Crystal Palace | 3.14 | 0.90 | 81.0% | 11.6% | 7.4% | 76.8% | 56.9% |
-| Sáb 5 dic | 09:00 | Premier League | Leeds United | Ipswich Town | 1.93 | 0.41 | 74.3% | 18.9% | 6.8% | 41.4% | 28.5% |
-| Sáb 5 dic | 09:00 | Premier League | Manchester United | Coventry City | 1.07 | 2.68 | 12.7% | 15.8% | 71.5% | 72.4% | 61.3% |
+| Sáb 5 dic | 09:00 | Premier League | AFC Bournemouth | Hull City | 1.83 | 0.36 | 73.7% | 19.8% | 6.5% | 37.5% | 25.3% |
+| Sáb 5 dic | 09:00 | Premier League | Aston Villa | Crystal Palace | 3.25 | 0.89 | 82.4% | 10.8% | 6.7% | 78.2% | 56.8% |
+| Sáb 5 dic | 09:00 | Premier League | Leeds United | Ipswich Town | 2.22 | 0.34 | 81.0% | 14.7% | 4.3% | 47.1% | 25.4% |
+| Sáb 5 dic | 09:00 | Premier League | Manchester United | Coventry City | 1.00 | 3.42 | 7.1% | 10.5% | 82.4% | 81.7% | 61.1% |
 | Sáb 5 dic | 09:15 | LaLiga | Rayo Vallecano | Levante | 0.65 | 0.45 | 34.8% | 43.8% | 21.4% | 9.9% | 17.2% |
 | Sáb 5 dic | 09:30 | Eredivisie | Willem II | Feyenoord Rotterdam | 0.77 | 3.02 | 6.4% | 11.5% | 82.1% | 73.0% | 51.0% |
 | Sáb 5 dic | 09:30 | Portuguese Primeira Liga | C.D. Nacional | Benfica | 0.77 | 1.85 | 14.9% | 21.9% | 63.2% | 48.7% | 45.2% |
@@ -36,7 +36,7 @@
 | Sáb 5 dic | 10:00 | Danish Superliga | AGF | Randers FC | 2.85 | 0.46 | 86.0% | 10.3% | 3.7% | 64.3% | 34.8% |
 | Sáb 5 dic | 10:15 | Ligue 1 | Lille | AJ Auxerre | 1.35 | 0.42 | 60.5% | 28.1% | 11.3% | 26.0% | 25.2% |
 | Sáb 5 dic | 11:00 | Serie A | Frosinone | Internazionale | 2.96 | 1.78 | 61.9% | 16.6% | 21.5% | 85.2% | 78.8% |
-| Sáb 5 dic | 11:30 | Premier League | Nottingham Forest | Brighton & Hove Albion | 0.94 | 0.54 | 43.7% | 35.9% | 20.4% | 18.6% | 25.5% |
+| Sáb 5 dic | 11:30 | Premier League | Nottingham Forest | Brighton & Hove Albion | 0.97 | 0.54 | 45.0% | 35.3% | 19.7% | 19.3% | 25.8% |
 | Sáb 5 dic | 11:30 | LaLiga | Villarreal | Real Sociedad | 1.62 | 1.42 | 42.4% | 23.9% | 33.7% | 58.8% | 61.0% |
 | Sáb 5 dic | 11:30 | Bundesliga | Eintracht Frankfurt | Werder Bremen | 1.40 | 1.31 | 39.2% | 25.7% | 35.1% | 51.1% | 55.1% |
 | Sáb 5 dic | 11:45 | Eredivisie | Sparta Rotterdam | NEC Nijmegen | 1.40 | 1.87 | 28.9% | 22.5% | 48.6% | 63.3% | 63.6% |
@@ -47,7 +47,7 @@
 | Sáb 5 dic | 13:45 | Ligue 1 | Lens | Le Havre AC | 4.13 | 1.16 | 86.5% | 7.9% | 5.5% | 89.8% | 67.6% |
 | Sáb 5 dic | 13:45 | Ligue 1 | Paris FC | Le Mans | 1.70 | 0.78 | 59.5% | 23.7% | 16.8% | 45.0% | 44.1% |
 | Sáb 5 dic | 13:45 | Ligue 1 | Strasbourg | Lorient | 1.21 | 0.75 | 47.2% | 30.0% | 22.8% | 31.3% | 37.0% |
-| Sáb 5 dic | 14:00 | Premier League | Brentford | Manchester City | 2.66 | 0.34 | 86.4% | 10.6% | 3.0% | 57.5% | 26.7% |
+| Sáb 5 dic | 14:00 | Premier League | Brentford | Manchester City | 2.75 | 0.34 | 87.4% | 9.9% | 2.7% | 59.6% | 26.7% |
 | Sáb 5 dic | 14:00 | LaLiga | Barcelona | Celta Vigo | 2.42 | 0.42 | 81.8% | 13.5% | 4.7% | 53.8% | 31.0% |
 | Sáb 5 dic | 14:00 | Eredivisie | Fortuna Sittard | PEC Zwolle | 0.42 | 0.78 | 18.2% | 40.9% | 40.9% | 12.0% | 18.5% |
 | Sáb 5 dic | 14:30 | Portuguese Primeira Liga | Braga | Arouca | 0.26 | 0.37 | 16.3% | 58.6% | 25.1% | 2.6% | 7.0% |
@@ -63,8 +63,8 @@
 | Dom 6 dic | 07:00 | Greek Super League | Kalamata | Levadiakos | 0.62 | 1.18 | 19.6% | 31.0% | 49.4% | 27.0% | 32.2% |
 | Dom 6 dic | 07:30 | Eredivisie | Ajax Amsterdam | FC Utrecht | 2.20 | 0.98 | 65.1% | 19.3% | 15.6% | 61.5% | 55.5% |
 | Dom 6 dic | 07:30 | Eredivisie | Go Ahead Eagles | FC Twente | 0.21 | 3.91 | 0.5% | 3.3% | 96.2% | 77.9% | 18.5% |
-| Dom 6 dic | 08:00 | Premier League | Everton | Fulham | 0.67 | 0.90 | 25.7% | 35.3% | 39.0% | 21.0% | 29.0% |
-| Dom 6 dic | 08:00 | Premier League | Newcastle United | Sunderland | 0.80 | 0.18 | 49.1% | 43.0% | 7.9% | 7.8% | 9.1% |
+| Dom 6 dic | 08:00 | Premier League | Everton | Fulham | 0.69 | 0.89 | 26.7% | 35.2% | 38.1% | 21.4% | 29.6% |
+| Dom 6 dic | 08:00 | Premier League | Newcastle United | Sunderland | 0.83 | 0.18 | 50.4% | 42.0% | 7.6% | 8.3% | 9.3% |
 | Dom 6 dic | 08:00 | Serie A | Lazio | Atalanta | 5.38 | 0.88 | 95.7% | 2.9% | 1.4% | 94.9% | 58.3% |
 | Dom 6 dic | 08:00 | Ligue 1 | Troyes | Lyon | 1.13 | 0.66 | 46.9% | 31.6% | 21.5% | 26.9% | 32.9% |
 | Dom 6 dic | 08:00 | Greek Super League | Asteras Tripoli | Kifisia | 0.94 | 0.94 | 33.8% | 32.0% | 34.2% | 29.1% | 37.1% |
@@ -78,22 +78,23 @@
 | Dom 6 dic | 10:00 | Turkish Super Lig | Trabzonspor | Çorum FK | 3.13 | 0.41 | 89.5% | 8.0% | 2.5% | 68.7% | 32.1% |
 | Dom 6 dic | 10:00 | Greek Super League | OFI Crete | Iraklis | 1.87 | 0.64 | 67.0% | 21.1% | 11.9% | 45.9% | 39.9% |
 | Dom 6 dic | 10:15 | Ligue 1 | Stade Rennais | Brest | 0.49 | 2.13 | 7.1% | 17.1% | 75.8% | 48.6% | 33.9% |
-| Dom 6 dic | 10:30 | Premier League | Tottenham Hotspur | Arsenal | 0.86 | 0.18 | 51.4% | 41.1% | 7.5% | 8.8% | 9.5% |
+| Dom 6 dic | 10:30 | Premier League | Tottenham Hotspur | Arsenal | 0.89 | 0.18 | 52.7% | 40.1% | 7.3% | 9.3% | 9.6% |
 | Dom 6 dic | 10:30 | Bundesliga | SV Elversberg | VfB Stuttgart | 1.02 | 2.14 | 17.1% | 20.0% | 62.8% | 61.1% | 56.5% |
 | Dom 6 dic | 11:00 | Serie A | Juventus | Udinese | 2.46 | 0.69 | 76.4% | 15.3% | 8.4% | 60.8% | 45.4% |
 | Dom 6 dic | 11:00 | Danish Superliga | AC Horsens | F.C. København | 1.38 | 0.69 | 53.5% | 27.8% | 18.7% | 34.3% | 37.4% |
+| Dom 6 dic | 11:00 | MLS | Charlotte FC | FC Cincinnati | 1.44 | 0.73 | 54.1% | 27.0% | 19.0% | 37.0% | 39.6% |
 | Dom 6 dic | 11:30 | LaLiga | Getafe | Valencia | 0.37 | 1.19 | 11.4% | 31.4% | 57.2% | 20.5% | 21.3% |
 | Dom 6 dic | 11:30 | Greek Super League | PAOK | Volos NFC | 3.12 | 0.17 | 93.2% | 5.9% | 0.9% | 63.8% | 14.6% |
 | Dom 6 dic | 12:00 | Portuguese Primeira Liga | Estoril | Vitória de Guimaraes | 0.85 | 3.25 | 6.3% | 10.6% | 83.1% | 77.6% | 55.2% |
 | Dom 6 dic | 13:45 | Serie A | AC Milan | Parma | 5.00 | 0.69 | 95.8% | 3.0% | 1.2% | 92.2% | 49.3% |
 | Dom 6 dic | 13:45 | Ligue 1 | Marseille | Nice | 2.27 | 2.91 | 30.5% | 17.4% | 52.1% | 88.9% | 84.7% |
 | Dom 6 dic | 14:00 | LaLiga | Atlético Madrid | Real Betis | 0.61 | 0.59 | 29.5% | 41.9% | 28.5% | 12.1% | 20.4% |
-| Dom 6 dic | 14:00 | Argentine Liga Profesional de Fútbol | River Plate | Independiente | 1.37 | 0.35 | 63.2% | 27.6% | 9.2% | 24.6% | 21.8% |
-| Dom 6 dic | 14:00 | Argentine Liga Profesional de Fútbol | Rosario Central | Boca Juniors | 0.47 | 0.81 | 19.8% | 39.5% | 40.6% | 13.7% | 20.7% |
 | Dom 6 dic | 14:30 | Portuguese Primeira Liga | FC Famalicao | Académico de Viseu | 1.54 | 2.38 | 24.3% | 19.4% | 56.4% | 74.9% | 71.2% |
+| Dom 6 dic | 16:00 | Argentine Liga Profesional de Fútbol | River Plate | Independiente | 1.37 | 0.35 | 63.2% | 27.6% | 9.2% | 24.6% | 21.8% |
+| Dom 6 dic | 19:00 | Argentine Liga Profesional de Fútbol | Rosario Central | Boca Juniors | 0.47 | 0.81 | 19.8% | 39.5% | 40.6% | 13.7% | 20.7% |
 | Dom 6 dic | 20:07 | Liga MX | Guadalajara | Monterrey | 1.38 | 0.90 | 48.0% | 27.5% | 24.5% | 39.8% | 44.4% |
 
-Promedios de la tabla: xG local 1.76, xG visitante 1.22; P(1) media 47.4%, P(X) media 21.2%, P(2) media 31.4%.
+Promedios de la tabla: xG local 1.76, xG visitante 1.22; P(1) media 47.6%, P(X) media 21.1%, P(2) media 31.3%.
 
 ## (b) Tabla de cálculo por equipo (últimos 5 partidos de liga)
 
@@ -115,26 +116,26 @@ GF = goles a favor, GA = goles en contra en los últimos 5. Ataque = (GF/5) / pr
 | Danish Superliga | Odense Boldklub | 10 | 6 | 2.00 | 1.20 | 1.440 | 0.864 | 11-30 H vs FC Nordsjælland 2-1; 11-22 A vs Sønderjyske Fodbold 2-1; 11-07 H vs Viborg FF 1-2; 11-01 H vs Silkeborg IF 4-1; 10-26 A vs F.C. København 1-1 |
 | Danish Superliga | Randers FC | 4 | 11 | 0.80 | 2.20 | 0.576 | 1.584 | 11-29 H vs AC Horsens 1-0; 11-22 A vs Viborg FF 0-0; 11-08 H vs FC Nordsjælland 1-6; 10-30 A vs Lyngby Boldklub 1-2; 10-23 H vs Brøndby IF 1-3 |
 | Danish Superliga | Silkeborg IF | 4 | 11 | 0.80 | 2.20 | 0.576 | 1.584 | 11-29 H vs AGF 0-3; 11-22 A vs AC Horsens 1-3; 11-06 H vs Lyngby Boldklub 1-0; 11-01 A vs Odense Boldklub 1-4; 10-25 H vs FC Nordsjælland 1-1 |
-| Premier League | AFC Bournemouth | 11 | 2 | 2.20 | 0.40 | 1.358 | 0.247 | 11-29 A vs Fulham 2-1; 11-21 H vs Nottingham Forest 2-0; 11-08 A vs Ipswich Town 2-1; 10-31 H vs Leeds United 2-0; 10-25 A vs Manchester United 3-0 |
-| Premier League | Arsenal | 8 | 4 | 1.60 | 0.80 | 0.988 | 0.494 | 11-29 H vs Manchester City 2-2; 11-21 A vs Newcastle United 2-2; 11-07 H vs Hull City 1-0; 11-01 A vs Liverpool 1-0; 10-24 H vs Everton 2-0 |
-| Premier League | Aston Villa | 9 | 8 | 1.80 | 1.60 | 1.111 | 0.988 | 11-28 A vs Ipswich Town 2-2; 11-21 H vs Sunderland 0-0; 11-08 A vs Manchester United 4-4; 10-31 H vs Fulham 1-1; 10-24 H vs Manchester City 2-1 |
-| Premier League | Brentford | 11 | 3 | 2.20 | 0.60 | 1.358 | 0.370 | 11-28 A vs Manchester United 4-0; 11-23 H vs Everton 4-0; 11-08 A vs Brighton & Hove Albion 0-2; 10-31 H vs Nottingham Forest 2-0; 10-25 A vs Hull City 1-1 |
-| Premier League | Brighton & Hove Albion | 3 | 5 | 0.60 | 1.00 | 0.370 | 0.617 | 11-29 H vs Newcastle United 0-1; 11-22 A vs Hull City 0-2; 11-08 H vs Brentford 2-0; 10-31 A vs Manchester City 1-0; 10-25 A vs Liverpool 0-2 |
-| Premier League | Chelsea | 5 | 10 | 1.00 | 2.00 | 0.617 | 1.235 | 11-27 A vs Nottingham Forest 2-3; 11-21 H vs Leeds United 1-4; 11-08 A vs Sunderland 0-1; 10-31 H vs Manchester United 2-0; 10-24 H vs Tottenham Hotspur 0-2 |
-| Premier League | Coventry City | 7 | 10 | 1.40 | 2.00 | 0.864 | 1.235 | 11-28 A vs Leeds United 0-3; 11-21 H vs Crystal Palace 3-2; 11-06 A vs Everton 1-3; 10-31 H vs Sunderland 3-1; 10-24 H vs Fulham 0-1 |
-| Premier League | Crystal Palace | 5 | 13 | 1.00 | 2.60 | 0.617 | 1.605 | 11-29 H vs Hull City 2-3; 11-21 A vs Coventry City 2-3; 11-08 H vs Liverpool 1-3; 10-31 A vs Tottenham Hotspur 0-2; 10-25 H vs Newcastle United 0-2 |
-| Premier League | Everton | 5 | 8 | 1.00 | 1.60 | 0.617 | 0.988 | 11-29 H vs Liverpool 1-1; 11-23 A vs Brentford 0-4; 11-06 H vs Coventry City 3-1; 11-02 A vs Newcastle United 1-0; 10-24 A vs Arsenal 0-2 |
-| Premier League | Fulham | 5 | 5 | 1.00 | 1.00 | 0.617 | 0.617 | 11-29 H vs AFC Bournemouth 1-2; 11-21 A vs Manchester City 1-1; 11-07 H vs Newcastle United 1-1; 10-31 A vs Aston Villa 1-1; 10-24 A vs Coventry City 1-0 |
-| Premier League | Hull City | 8 | 6 | 1.60 | 1.20 | 0.988 | 0.741 | 11-29 A vs Crystal Palace 3-2; 11-22 H vs Brighton & Hove Albion 2-0; 11-07 A vs Arsenal 0-1; 10-31 H vs Ipswich Town 2-2; 10-25 H vs Brentford 1-1 |
-| Premier League | Ipswich Town | 6 | 9 | 1.20 | 1.80 | 0.741 | 1.111 | 11-28 H vs Aston Villa 2-2; 11-21 A vs Tottenham Hotspur 0-2; 11-08 H vs AFC Bournemouth 1-2; 10-31 A vs Hull City 2-2; 10-23 H vs Nottingham Forest 1-1 |
-| Premier League | Leeds United | 8 | 3 | 1.60 | 0.60 | 0.988 | 0.370 | 11-28 H vs Coventry City 3-0; 11-21 A vs Chelsea 4-1; 11-07 H vs Tottenham Hotspur 1-0; 10-31 A vs AFC Bournemouth 0-2; 10-25 A vs Sunderland 0-0 |
-| Premier League | Liverpool | 10 | 3 | 2.00 | 0.60 | 1.235 | 0.370 | 11-29 A vs Everton 1-1; 11-22 H vs Manchester United 4-0; 11-08 A vs Crystal Palace 3-1; 11-01 H vs Arsenal 0-1; 10-25 H vs Brighton & Hove Albion 2-0 |
-| Premier League | Manchester City | 5 | 9 | 1.00 | 1.80 | 0.617 | 1.111 | 11-29 A vs Arsenal 2-2; 11-21 H vs Fulham 1-1; 11-07 A vs Nottingham Forest 1-3; 10-31 H vs Brighton & Hove Albion 0-1; 10-24 A vs Aston Villa 1-2 |
-| Premier League | Manchester United | 4 | 17 | 0.80 | 3.40 | 0.494 | 2.099 | 11-28 H vs Brentford 0-4; 11-22 A vs Liverpool 0-4; 11-08 H vs Aston Villa 4-4; 10-31 A vs Chelsea 0-2; 10-25 H vs AFC Bournemouth 0-3 |
-| Premier League | Newcastle United | 6 | 4 | 1.20 | 0.80 | 0.741 | 0.494 | 11-29 A vs Brighton & Hove Albion 1-0; 11-21 H vs Arsenal 2-2; 11-07 A vs Fulham 1-1; 11-02 H vs Everton 0-1; 10-25 A vs Crystal Palace 2-0 |
-| Premier League | Nottingham Forest | 7 | 8 | 1.40 | 1.60 | 0.864 | 0.988 | 11-27 H vs Chelsea 3-2; 11-21 A vs AFC Bournemouth 0-2; 11-07 H vs Manchester City 3-1; 10-31 A vs Brentford 0-2; 10-23 A vs Ipswich Town 1-1 |
-| Premier League | Sunderland | 2 | 5 | 0.40 | 1.00 | 0.247 | 0.617 | 11-29 H vs Tottenham Hotspur 0-2; 11-21 A vs Aston Villa 0-0; 11-08 H vs Chelsea 1-0; 10-31 A vs Coventry City 1-3; 10-25 H vs Leeds United 0-0 |
-| Premier League | Tottenham Hotspur | 8 | 1 | 1.60 | 0.20 | 0.988 | 0.123 | 11-29 A vs Sunderland 2-0; 11-21 H vs Ipswich Town 2-0; 11-07 A vs Leeds United 0-1; 10-31 H vs Crystal Palace 2-0; 10-24 A vs Chelsea 2-0 |
+| Premier League | AFC Bournemouth | 11 | 2 | 2.20 | 0.40 | 1.378 | 0.251 | 11-29 A vs Fulham 2-1; 11-21 H vs Nottingham Forest 2-0; 11-08 A vs Ipswich Town 2-1; 10-31 H vs Leeds United 2-0; 10-25 A vs Manchester United 3-0 |
+| Premier League | Arsenal | 8 | 4 | 1.60 | 0.80 | 1.002 | 0.501 | 11-29 H vs Manchester City 2-2; 11-21 A vs Newcastle United 2-2; 11-07 H vs Hull City 1-0; 11-01 A vs Liverpool 1-0; 10-24 H vs Everton 2-0 |
+| Premier League | Aston Villa | 9 | 8 | 1.80 | 1.60 | 1.128 | 1.002 | 11-28 A vs Ipswich Town 2-2; 11-21 H vs Sunderland 0-0; 11-08 A vs Manchester United 4-4; 10-31 H vs Fulham 1-1; 10-24 H vs Manchester City 2-1 |
+| Premier League | Brentford | 11 | 3 | 2.20 | 0.60 | 1.378 | 0.376 | 11-28 A vs Manchester United 4-0; 11-23 H vs Everton 4-0; 11-08 A vs Brighton & Hove Albion 0-2; 10-31 H vs Nottingham Forest 2-0; 10-25 A vs Hull City 1-1 |
+| Premier League | Brighton & Hove Albion | 3 | 5 | 0.60 | 1.00 | 0.376 | 0.627 | 11-29 H vs Newcastle United 0-1; 11-22 A vs Hull City 0-2; 11-08 H vs Brentford 2-0; 10-31 A vs Manchester City 1-0; 10-25 A vs Liverpool 0-2 |
+| Premier League | Chelsea | 5 | 10 | 1.00 | 2.00 | 0.627 | 1.253 | 11-27 A vs Nottingham Forest 2-3; 11-21 H vs Leeds United 1-4; 11-08 A vs Sunderland 0-1; 10-31 H vs Manchester United 2-0; 10-24 H vs Tottenham Hotspur 0-2 |
+| Premier League | Coventry City | 9 | 9 | 1.80 | 1.80 | 1.128 | 1.128 | 12-01 H vs Ipswich Town 2-0; 11-28 A vs Leeds United 0-3; 11-21 H vs Crystal Palace 3-2; 11-06 A vs Everton 1-3; 10-31 H vs Sunderland 3-1 |
+| Premier League | Crystal Palace | 5 | 13 | 1.00 | 2.60 | 0.627 | 1.629 | 11-29 H vs Hull City 2-3; 11-21 A vs Coventry City 2-3; 11-08 H vs Liverpool 1-3; 10-31 A vs Tottenham Hotspur 0-2; 10-25 H vs Newcastle United 0-2 |
+| Premier League | Everton | 5 | 8 | 1.00 | 1.60 | 0.627 | 1.002 | 11-29 H vs Liverpool 1-1; 11-23 A vs Brentford 0-4; 11-06 H vs Coventry City 3-1; 11-02 A vs Newcastle United 1-0; 10-24 A vs Arsenal 0-2 |
+| Premier League | Fulham | 5 | 5 | 1.00 | 1.00 | 0.627 | 0.627 | 11-29 H vs AFC Bournemouth 1-2; 11-21 A vs Manchester City 1-1; 11-07 H vs Newcastle United 1-1; 10-31 A vs Aston Villa 1-1; 10-24 A vs Coventry City 1-0 |
+| Premier League | Hull City | 8 | 6 | 1.60 | 1.20 | 1.002 | 0.752 | 11-29 A vs Crystal Palace 3-2; 11-22 H vs Brighton & Hove Albion 2-0; 11-07 A vs Arsenal 0-1; 10-31 H vs Ipswich Town 2-2; 10-25 H vs Brentford 1-1 |
+| Premier League | Ipswich Town | 5 | 10 | 1.00 | 2.00 | 0.627 | 1.253 | 12-01 A vs Coventry City 0-2; 11-28 H vs Aston Villa 2-2; 11-21 A vs Tottenham Hotspur 0-2; 11-08 H vs AFC Bournemouth 1-2; 10-31 A vs Hull City 2-2 |
+| Premier League | Leeds United | 8 | 3 | 1.60 | 0.60 | 1.002 | 0.376 | 11-28 H vs Coventry City 3-0; 11-21 A vs Chelsea 4-1; 11-07 H vs Tottenham Hotspur 1-0; 10-31 A vs AFC Bournemouth 0-2; 10-25 A vs Sunderland 0-0 |
+| Premier League | Liverpool | 10 | 3 | 2.00 | 0.60 | 1.253 | 0.376 | 11-29 A vs Everton 1-1; 11-22 H vs Manchester United 4-0; 11-08 A vs Crystal Palace 3-1; 11-01 H vs Arsenal 0-1; 10-25 H vs Brighton & Hove Albion 2-0 |
+| Premier League | Manchester City | 5 | 9 | 1.00 | 1.80 | 0.627 | 1.128 | 11-29 A vs Arsenal 2-2; 11-21 H vs Fulham 1-1; 11-07 A vs Nottingham Forest 1-3; 10-31 H vs Brighton & Hove Albion 0-1; 10-24 A vs Aston Villa 1-2 |
+| Premier League | Manchester United | 4 | 17 | 0.80 | 3.40 | 0.501 | 2.130 | 11-28 H vs Brentford 0-4; 11-22 A vs Liverpool 0-4; 11-08 H vs Aston Villa 4-4; 10-31 A vs Chelsea 0-2; 10-25 H vs AFC Bournemouth 0-3 |
+| Premier League | Newcastle United | 6 | 4 | 1.20 | 0.80 | 0.752 | 0.501 | 11-29 A vs Brighton & Hove Albion 1-0; 11-21 H vs Arsenal 2-2; 11-07 A vs Fulham 1-1; 11-02 H vs Everton 0-1; 10-25 A vs Crystal Palace 2-0 |
+| Premier League | Nottingham Forest | 7 | 8 | 1.40 | 1.60 | 0.877 | 1.002 | 11-27 H vs Chelsea 3-2; 11-21 A vs AFC Bournemouth 0-2; 11-07 H vs Manchester City 3-1; 10-31 A vs Brentford 0-2; 10-23 A vs Ipswich Town 1-1 |
+| Premier League | Sunderland | 2 | 5 | 0.40 | 1.00 | 0.251 | 0.627 | 11-29 H vs Tottenham Hotspur 0-2; 11-21 A vs Aston Villa 0-0; 11-08 H vs Chelsea 1-0; 10-31 A vs Coventry City 1-3; 10-25 H vs Leeds United 0-0 |
+| Premier League | Tottenham Hotspur | 8 | 1 | 1.60 | 0.20 | 1.002 | 0.125 | 11-29 A vs Sunderland 2-0; 11-21 H vs Ipswich Town 2-0; 11-07 A vs Leeds United 0-1; 10-31 H vs Crystal Palace 2-0; 10-24 A vs Chelsea 2-0 |
 | LaLiga | Alavés | 7 | 9 | 1.40 | 1.80 | 0.875 | 1.125 | 11-28 A vs Real Madrid 2-1; 11-21 H vs Deportivo 3-1; 11-06 A vs Sevilla 0-0; 10-31 A vs Barcelona 1-6; 10-23 H vs Málaga 1-1 |
 | LaLiga | Athletic Club | 11 | 6 | 2.20 | 1.20 | 1.375 | 0.750 | 11-28 A vs Málaga 4-3; 11-20 H vs Espanyol 0-1; 11-07 A vs Osasuna 1-1; 11-01 H vs Real Sociedad 2-1; 10-25 H vs Getafe 4-0 |
 | LaLiga | Atlético Madrid | 10 | 4 | 2.00 | 0.80 | 1.250 | 0.500 | 11-28 A vs Elche 3-2; 11-22 A vs Getafe 3-0; 11-08 H vs Barcelona 1-2; 10-31 A vs Levante 2-0; 10-24 H vs Deportivo 1-0 |
@@ -269,6 +270,11 @@ GF = goles a favor, GA = goles en contra en los últimos 5. Ataque = (GF/5) / pr
 | Turkish Super Lig | Samsunspor | 8 | 10 | 1.60 | 2.00 | 1.027 | 1.284 | 11-28 H vs Genclerbirligi 3-1; 11-21 A vs Galatasaray 1-2; 11-07 H vs Konyaspor 1-0; 11-01 A vs Istanbul Basaksehir 2-5; 10-24 H vs Amed SFK 1-2 |
 | Turkish Super Lig | Trabzonspor | 10 | 3 | 2.00 | 0.60 | 1.284 | 0.385 | 11-30 A vs Goztepe 1-0; 11-22 H vs Eyupspor 1-0; 11-08 A vs Alanyaspor 2-0; 11-01 H vs Gaziantep FK 2-0; 10-26 A vs Caykur Rizespor 4-3 |
 | Turkish Super Lig | Çorum FK | 5 | 13 | 1.00 | 2.60 | 0.642 | 1.669 | 11-29 H vs Kocaelispor 0-1; 11-23 A vs Istanbul Basaksehir 2-4; 11-08 H vs Fenerbahce 0-5; 10-31 A vs Erzurum BB 3-1; 10-25 A vs Goztepe 0-2 |
+| MLS | Charlotte FC | 15 | 5 | 3.00 | 1.00 | 2.114 | 0.705 | 11-28 H vs Chicago Fire FC 2-1; 11-22 A vs Chicago Fire FC 2-1; 11-07 A vs Inter Miami CF 3-3; 10-31 H vs Orlando City SC 4-0; 10-28 H vs CF Montréal 4-0 |
+| MLS | Columbus Crew | 13 | 3 | 2.60 | 0.60 | 1.832 | 0.423 | 11-28 H vs Inter Miami CF 1-0; 11-21 A vs Inter Miami CF 3-0; 11-07 A vs Chicago Fire FC 4-3; 10-31 H vs D.C. United 3-0; 10-29 A vs FC Dallas 2-0 |
+| MLS | FC Cincinnati | 6 | 3 | 1.20 | 0.60 | 0.845 | 0.423 | 11-28 H vs Nashville SC 1-0; 11-22 A vs Nashville SC 1-0; 11-20 A vs Orlando City SC 3-1; 11-07 H vs Nashville SC 0-2; 10-31 H vs Philadelphia Union 1-0 |
+| MLS | FC Dallas | 10 | 4 | 2.00 | 0.80 | 1.409 | 0.564 | 11-21 H vs Portland Timbers 3-0; 11-08 H vs Colorado Rapids 3-1; 10-31 A vs Sporting Kansas City 1-1; 10-29 H vs Columbus Crew 0-2; 10-25 H vs San Jose Earthquakes 3-0 |
+| MLS | Vancouver Whitecaps | 14 | 2 | 2.80 | 0.40 | 1.973 | 0.282 | 11-28 A vs Real Salt Lake 1-0; 11-23 H vs Real Salt Lake 2-0; 11-07 A vs CF Montréal 2-0; 11-01 H vs Seattle Sounders FC 5-1; 10-29 H vs San Diego FC 4-1 |
 
 ## (c) Promedios de liga usados y cómo se calcularon
 
@@ -278,9 +284,9 @@ Los promedios se calcularon desde los scoreboards de las últimas ~3 jornadas co
 |---|---|---|---|---|---|---|---|---|
 | Argentine Liga Profesional de Fútbol | 20261107, 20261108, 20261120, 20261121, 20261122, 20261123, 20261125, 20261128, 20261129 | 14 | 19 | 14 | 2.357 | 1.357 | 1.000 | 1.179 |
 | Brazilian Serie A | 20261122, 20261123, 20261124, 20261125, 20261126, 20261127, 20261128, 20261129, 20261202 | 17 | 28 | 23 | 3.000 | 1.647 | 1.353 | 1.500 |
-| Colombian Primera A | 20261120, 20261121, 20261124, 20261125, 20261127, 20261128, 20261129, 20261201, 20261202 | 12 | 18 | 7 | 2.083 | 1.500 | 0.583 | 1.042 |
+| Colombian Primera A | 20261120, 20261121, 20261124, 20261125, 20261127, 20261128, 20261129, 20261201, 20261202 | 14 | 22 | 9 | 2.214 | 1.571 | 0.643 | 1.107 |
 | Danish Superliga | 20261106, 20261107, 20261108, 20261120, 20261122, 20261123, 20261127, 20261129, 20261130 | 18 | 25 | 25 | 2.778 | 1.389 | 1.389 | 1.389 |
-| Premier League | 20261108, 20261121, 20261122, 20261123, 20261127, 20261128, 20261129, 20261201, 20261202 | 25 | 44 | 37 | 3.240 | 1.760 | 1.480 | 1.620 |
+| Premier League | 20261108, 20261121, 20261122, 20261123, 20261127, 20261128, 20261129, 20261201, 20261202 | 26 | 46 | 37 | 3.192 | 1.769 | 1.423 | 1.596 |
 | LaLiga | 20261120, 20261121, 20261122, 20261123, 20261127, 20261128, 20261129, 20261130, 20261202 | 20 | 26 | 38 | 3.200 | 1.300 | 1.900 | 1.600 |
 | Ligue 1 | 20261106, 20261107, 20261108, 20261120, 20261121, 20261122, 20261127, 20261128, 20261129 | 27 | 39 | 40 | 2.926 | 1.444 | 1.481 | 1.463 |
 | Bundesliga | 20261106, 20261107, 20261108, 20261120, 20261121, 20261122, 20261127, 20261128, 20261129 | 27 | 56 | 35 | 3.370 | 2.074 | 1.296 | 1.685 |
@@ -302,13 +308,13 @@ Los promedios se calcularon desde los scoreboards de las últimas ~3 jornadas co
 ## (d) Fuentes ESPN consultadas (API pública, sin clave)
 
 - Scoreboard por liga y día, 2026-12-04 al 2026-12-06: `site.api.espn.com/apis/site/v2/sports/soccer/{{liga}}/scoreboard?dates={{AAAAMMDD}}` — los {n_partidos} partidos aparecen como STATUS_SCHEDULED con la fecha y hora exactas de la configuración (horas convertidas de UTC a CST, UTC-6).
-- Schedule por equipo (últimos partidos completados): `site.api.espn.com/apis/site/v2/sports/soccer/{liga}/teams/{id}/schedule` — 168 equipos, 5 partidos completados cada uno, todos de liga, hasta el cutoff.
+- Schedule por equipo (últimos partidos completados): `site.api.espn.com/apis/site/v2/sports/soccer/{liga}/teams/{id}/schedule` — 173 equipos, 5 partidos completados cada uno, todos de liga, hasta el cutoff.
 - Scoreboards de jornadas pasadas para promedios de liga: 9 fechas por liga (ver tabla c).
 - Los archivos JSON crudos de todas estas consultas están en `raw/` dentro de esta misma carpeta.
 
 ## (e) Datos no verificados y partidos excluidos
 
-- **Ningún partido quedó fuera:** los 84 partidos de la lista se verificaron en el scoreboard de ESPN con fecha, hora y equipos exactos antes de calcular.
+- **Ningún partido quedó fuera:** los 85 partidos de la lista se verificaron en el scoreboard de ESPN con fecha, hora y equipos exactos antes de calcular.
 - **Valores extremos por muestra corta (5 partidos, sin tope aplicado):** son correctos según los datos, pero una muestra de 5 partidos exagera rachas; conviene leer los favoritos más extremos con cautela.
 - **Últimos 5 = solo liga:** el schedule de ESPN por liga devuelve partidos de esa liga; no se mezclaron otras competiciones.
 - **Sin momios ni cuotas en esta tabla:** solo probabilidades propias (Poisson). Los momios y el EV están en la tabla de momios de la misma semana.

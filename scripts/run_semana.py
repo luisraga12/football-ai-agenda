@@ -202,6 +202,12 @@ def main():
     evr = json.load(open(os.path.join(rawdir, 'ev_result.json')))
     problemas = []
     for name, t in teams.items():
+        if name not in res['teams']:
+            # (E2, 2 dic 2026) Equipo sin datos de ultimos 5 (p. ej. TBD):
+            # el Poisson ya lo excluyo; no es un fallo de datos.
+            print(f"AVISO: {name}: sin Poisson (sin ultimos 5); se excluye "
+                "de la validacion.")
+            continue
         if t['n'] < 4:
             problemas.append(f"{name}: ultimo-5 con {t['n']} partidos, "
                              "menos de 4")
