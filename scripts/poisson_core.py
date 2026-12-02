@@ -112,5 +112,5 @@ def attack_defense(gf, ga, avg_por_equipo, n=5):
     # tumbaban toda la actualizacion: sin partidos ni promedio de liga
     # se usa ataque y defensa neutros (1.0, promedio de la liga).
     if n == 0 or avg_por_equipo == 0:
-            return (1.0, 1.0)
-        return (gf / n) / avg_por_equipo, (ga / n) / avg_por_equipo
+        return (1.0, 1.0)
+    return (gf / n) / avg_por_equipo, (ga / n) / avg_por_equipo
