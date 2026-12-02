@@ -4,7 +4,7 @@
 **Método:** modelo Poisson con goles esperados (xG) por equipo, distribución completa (0–20 goles), P(1)/P(X)/P(2) suman 100%.
 **Fecha de cálculo:** 2026-12-03. Últimos 5 partidos por equipo: partidos de liga completados hasta el 2026-12-03.
 
-## (a) Tabla de los 85 partidos
+## (a) Tabla de los 89 partidos
 
 | Fecha | Hora (CST) | Liga | Local | Visitante | xG local | xG visit. | P(1) | P(X) | P(2) | P(+2.5) | P(ambos anotan) |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -50,6 +50,8 @@
 | Sáb 5 dic | 14:00 | Premier League | Brentford | Manchester City | 2.75 | 0.34 | 87.4% | 9.9% | 2.7% | 59.6% | 26.7% |
 | Sáb 5 dic | 14:00 | LaLiga | Barcelona | Celta Vigo | 2.42 | 0.42 | 81.8% | 13.5% | 4.7% | 53.8% | 31.0% |
 | Sáb 5 dic | 14:00 | Eredivisie | Fortuna Sittard | PEC Zwolle | 0.42 | 0.78 | 18.2% | 40.9% | 40.9% | 12.0% | 18.5% |
+| Sáb 5 dic | 14:00 | Colombian Primera A | Atlético Bucaramanga | Millonarios | 0.46 | 1.17 | 14.5% | 31.5% | 53.9% | 22.6% | 25.5% |
+| Sáb 5 dic | 14:00 | Colombian Primera A | Deportivo Cali | América de Cali | 1.03 | 1.13 | 32.6% | 29.4% | 38.0% | 36.6% | 43.5% |
 | Sáb 5 dic | 14:30 | Portuguese Primeira Liga | Braga | Arouca | 0.26 | 0.37 | 16.3% | 58.6% | 25.1% | 2.6% | 7.0% |
 | Sáb 5 dic | 21:00 | Liga MX | Cruz Azul | Toluca | 2.07 | 1.80 | 44.7% | 20.9% | 34.3% | 74.1% | 72.9% |
 | Dom 6 dic | 04:30 | Turkish Super Lig | Erzurum BB | Kocaelispor | 0.36 | 1.91 | 6.1% | 18.8% | 75.1% | 39.6% | 25.8% |
@@ -89,12 +91,14 @@
 | Dom 6 dic | 13:45 | Serie A | AC Milan | Parma | 5.00 | 0.69 | 95.8% | 3.0% | 1.2% | 92.2% | 49.3% |
 | Dom 6 dic | 13:45 | Ligue 1 | Marseille | Nice | 2.27 | 2.91 | 30.5% | 17.4% | 52.1% | 88.9% | 84.7% |
 | Dom 6 dic | 14:00 | LaLiga | Atlético Madrid | Real Betis | 0.61 | 0.59 | 29.5% | 41.9% | 28.5% | 12.1% | 20.4% |
+| Dom 6 dic | 14:00 | Colombian Primera A | Independiente Medellín | Atlético Nacional | 2.15 | 0.57 | 74.2% | 17.4% | 8.4% | 51.1% | 38.2% |
+| Dom 6 dic | 14:00 | Colombian Primera A | Once Caldas | Independiente Santa Fe | 0.21 | 1.15 | 6.5% | 32.1% | 61.3% | 15.7% | 12.7% |
 | Dom 6 dic | 14:30 | Portuguese Primeira Liga | FC Famalicao | Académico de Viseu | 1.54 | 2.38 | 24.3% | 19.4% | 56.4% | 74.9% | 71.2% |
 | Dom 6 dic | 16:00 | Argentine Liga Profesional de Fútbol | River Plate | Independiente | 1.37 | 0.35 | 63.2% | 27.6% | 9.2% | 24.6% | 21.8% |
 | Dom 6 dic | 19:00 | Argentine Liga Profesional de Fútbol | Rosario Central | Boca Juniors | 0.47 | 0.81 | 19.8% | 39.5% | 40.6% | 13.7% | 20.7% |
 | Dom 6 dic | 20:07 | Liga MX | Guadalajara | Monterrey | 1.38 | 0.90 | 48.0% | 27.5% | 24.5% | 39.8% | 44.4% |
 
-Promedios de la tabla: xG local 1.76, xG visitante 1.22; P(1) media 47.6%, P(X) media 21.1%, P(2) media 31.3%.
+Promedios de la tabla: xG local 1.73, xG visitante 1.21; P(1) media 46.9%, P(X) media 21.4%, P(2) media 31.8%.
 
 ## (b) Tabla de cálculo por equipo (últimos 5 partidos de liga)
 
@@ -106,6 +110,14 @@ GF = goles a favor, GA = goles en contra en los últimos 5. Ataque = (GF/5) / pr
 | Argentine Liga Profesional de Fútbol | Independiente | 6 | 5 | 1.20 | 1.00 | 1.018 | 0.848 | 11-21 A vs Argentinos Juniors 2-1; 11-06 H vs Deportivo Riestra 2-1; 11-02 A vs Defensa y Justicia 1-1; 10-25 H vs Boca Juniors 0-1; 10-18 A vs Racing Club 1-1 |
 | Argentine Liga Profesional de Fútbol | River Plate | 7 | 2 | 1.40 | 0.40 | 1.188 | 0.339 | 11-29 A vs Instituto (Córdoba) 1-0; 11-22 H vs Lanús 3-1; 11-05 A vs Aldosivi 2-0; 11-01 A vs Boca Juniors 0-1; 10-25 H vs Racing Club 1-0 |
 | Argentine Liga Profesional de Fútbol | Rosario Central | 12 | 4 | 2.40 | 0.80 | 2.036 | 0.679 | 11-22 H vs Gimnasia (Mendoza) 3-1; 11-07 H vs Estudiantes de Río Cuarto 2-0; 10-31 A vs Sarmiento (Junín) 2-1; 10-25 H vs Huracán 2-0; 10-17 A vs Atlético Tucumán 3-2 |
+| Colombian Primera A | América de Cali | 6 | 4 | 1.20 | 0.80 | 1.084 | 0.723 | 12-02 H vs Millonarios 0-1; 11-28 A vs Millonarios 0-0; 11-25 H vs Deportivo Cali 2-1; 11-20 A vs Atlético Bucaramanga 2-2; 11-14 A vs Deportivo Pereira 2-0 |
+| Colombian Primera A | Atlético Bucaramanga | 9 | 8 | 1.80 | 1.60 | 1.626 | 1.445 | 12-01 H vs Deportivo Cali 4-1; 11-27 A vs Deportivo Cali 1-1; 11-24 A vs Millonarios 1-4; 11-20 H vs América de Cali 2-2; 11-14 H vs Fortaleza CEIF 1-0 |
+| Colombian Primera A | Atlético Nacional | 9 | 6 | 1.80 | 1.20 | 1.626 | 1.084 | 11-29 A vs Independiente Santa Fe 1-1; 11-26 H vs Independiente Medellín 3-1; 11-22 A vs Once Caldas 0-0; 11-14 H vs Once Caldas 1-1; 11-07 H vs Deportivo Pereira 4-3 |
+| Colombian Primera A | Deportivo Cali | 5 | 9 | 1.00 | 1.80 | 0.903 | 1.626 | 12-01 A vs Atlético Bucaramanga 1-4; 11-27 H vs Atlético Bucaramanga 1-1; 11-25 A vs América de Cali 1-2; 11-21 H vs Millonarios 0-0; 11-14 H vs Deportes Tolima 2-2 |
+| Colombian Primera A | Independiente Medellín | 7 | 3 | 1.40 | 0.60 | 1.265 | 0.542 | 11-29 H vs Once Caldas 1-0; 11-26 A vs Atlético Nacional 1-3; 11-20 H vs Independiente Santa Fe 1-0; 11-14 A vs Águilas Doradas 1-0; 11-07 A vs Fortaleza CEIF 3-0 |
+| Colombian Primera A | Independiente Santa Fe | 11 | 2 | 2.20 | 0.40 | 1.987 | 0.361 | 11-29 H vs Atlético Nacional 1-1; 11-25 H vs Once Caldas 3-0; 11-20 A vs Independiente Medellín 0-1; 11-14 A vs Internacional de Bogotá 2-0; 11-08 H vs Deportivo Pasto 5-0 |
+| Colombian Primera A | Millonarios | 7 | 1 | 1.40 | 0.20 | 1.265 | 0.181 | 12-02 A vs América de Cali 1-0; 11-28 H vs América de Cali 0-0; 11-24 H vs Atlético Bucaramanga 4-1; 11-21 A vs Deportivo Cali 0-0; 11-14 H vs Alianza FC 2-0 |
+| Colombian Primera A | Once Caldas | 2 | 5 | 0.40 | 1.00 | 0.361 | 0.903 | 11-29 A vs Independiente Medellín 0-1; 11-25 A vs Independiente Santa Fe 0-3; 11-22 H vs Atlético Nacional 0-0; 11-14 A vs Atlético Nacional 1-1; 11-07 H vs Águilas Doradas 1-0 |
 | Danish Superliga | AC Horsens | 8 | 6 | 1.60 | 1.20 | 1.152 | 0.864 | 11-29 A vs Randers FC 0-1; 11-22 H vs Silkeborg IF 3-1; 11-08 A vs AGF 0-2; 11-01 A vs Viborg FF 0-1; 10-25 H vs Sønderjyske Fodbold 5-1 |
 | Danish Superliga | AGF | 9 | 4 | 1.80 | 0.80 | 1.296 | 0.576 | 11-29 A vs Silkeborg IF 3-0; 11-20 H vs Lyngby Boldklub 2-1; 11-08 H vs AC Horsens 2-0; 11-01 A vs Brøndby IF 0-2; 10-25 H vs Viborg FF 2-1 |
 | Danish Superliga | Brøndby IF | 6 | 5 | 1.20 | 1.00 | 0.864 | 0.720 | 11-27 A vs Sønderjyske Fodbold 1-1; 11-23 H vs FC Midtjylland 0-2; 11-08 A vs F.C. København 0-1; 11-01 H vs AGF 2-0; 10-23 A vs Randers FC 3-1 |
@@ -308,13 +320,13 @@ Los promedios se calcularon desde los scoreboards de las últimas ~3 jornadas co
 ## (d) Fuentes ESPN consultadas (API pública, sin clave)
 
 - Scoreboard por liga y día, 2026-12-04 al 2026-12-06: `site.api.espn.com/apis/site/v2/sports/soccer/{{liga}}/scoreboard?dates={{AAAAMMDD}}` — los {n_partidos} partidos aparecen como STATUS_SCHEDULED con la fecha y hora exactas de la configuración (horas convertidas de UTC a CST, UTC-6).
-- Schedule por equipo (últimos partidos completados): `site.api.espn.com/apis/site/v2/sports/soccer/{liga}/teams/{id}/schedule` — 173 equipos, 5 partidos completados cada uno, todos de liga, hasta el cutoff.
+- Schedule por equipo (últimos partidos completados): `site.api.espn.com/apis/site/v2/sports/soccer/{liga}/teams/{id}/schedule` — 181 equipos, 5 partidos completados cada uno, todos de liga, hasta el cutoff.
 - Scoreboards de jornadas pasadas para promedios de liga: 9 fechas por liga (ver tabla c).
 - Los archivos JSON crudos de todas estas consultas están en `raw/` dentro de esta misma carpeta.
 
 ## (e) Datos no verificados y partidos excluidos
 
-- **Ningún partido quedó fuera:** los 85 partidos de la lista se verificaron en el scoreboard de ESPN con fecha, hora y equipos exactos antes de calcular.
+- **Ningún partido quedó fuera:** los 89 partidos de la lista se verificaron en el scoreboard de ESPN con fecha, hora y equipos exactos antes de calcular.
 - **Valores extremos por muestra corta (5 partidos, sin tope aplicado):** son correctos según los datos, pero una muestra de 5 partidos exagera rachas; conviene leer los favoritos más extremos con cautela.
 - **Últimos 5 = solo liga:** el schedule de ESPN por liga devuelve partidos de esa liga; no se mezclaron otras competiciones.
 - **Sin momios ni cuotas en esta tabla:** solo probabilidades propias (Poisson). Los momios y el EV están en la tabla de momios de la misma semana.
