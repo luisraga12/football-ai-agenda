@@ -14,7 +14,8 @@ Lee la configuracion de la semana (scripts/config/semana-N.json) y:
      guarda los scoreboards crudos en data/semana-N/raw/odds_*.json.
   4. Segunda fuente (Bzzoiro, BSD, plan gratis): despues del bucle
      ESPN, recolectar_bsd() agrega por partido la clave 'bsd' con
-     btts, asian_handicap y total_corners (consenso, proveedor
+     btts, asian_handicap, total_corners, double_chance, draw_no_bet
+    y over_under (consenso, proveedor
      "BSD-consensus"). Si un partido no tiene momio BSD, queda
      registrado en 'sin_momio', nunca se inventa una cuota. Sin
      credencial BSD (secreto BSD_TOKEN en Actions o conector
@@ -243,7 +244,7 @@ BSD_LEAGUE_IDS = {"eng.1": 1, "esp.1": 3, "ger.1": 5, "ita.1": 4,
                   "ned.1": 10, "tur.1": 11, "usa.1": 18, "fra.1": 6,
                   "por.1": 2, "den.1": 84, "gre.1": 24, "arg.1": 85,
                   "bra.1": 9, "col.1": 80}
-BSD_MARKETS = ["btts", "asian_handicap", "total_corners"]
+BSD_MARKETS = ["btts", "asian_handicap", "total_corners", "double_chance", "draw_no_bet", "over_under"]
 BSD_DIAS_COBERTURA = 7  # updated_after = hoy - 7 dias
 
 # Normalizacion de nombres de equipo (ESPN vs BSD traen variantes).
@@ -452,19 +453,104 @@ def _bsd_elegir_corners(filas):
             "bookmakers": g["casas"]}
 
 
+def _bsd_elegir_doble(filas):
+    """Filas double_chance -> {'1X', '12', 'X2'} o None.
+
+    Los nombres de outcome de BSD varian por casa; se normalizan
+    (mayusculas, sin espacios ni guiones) y se aceptan las formas
+    '1X'/'12'/'X2' y 'home/draw', 'home/away', 'draw/away'.
+    """
+    alias = {"1X": {"1X", "HOMEDRAW", "HOMEORDRAW", "LOCALEMPATE"},
+             "12": {"12", "HOMEAWAY", "HOMEORAWAY", "LOCALVISITA"},
+             "X2": {"X2", "DRAWAWAY", "DRAWORAWAY", "EMPATEVISITA"}}
+    vals = {}
+    casas = 0
+    for r in filas:
+        if r.get("bookmaker_slug") != "consensus":
+            continue
+        nombre = str(r.get("outcome") or "").upper()
+        nombre = nombre.replace(" ", "").replace("_", "").replace("-", "")
+        nombre = nombre.replace("/", "")
+        if not nombre or not r.get("decimal_odds"):
+            continue
+        for clave, formas in alias.items():
+            if nombre in formas and clave not in vals:
+                vals[clave] = float(r["decimal_odds"])
+        casas = max(casas, int(r.get("bookmaker_count") or 0))
+    if not all(k in vals for k in ("1X", "12", "X2")):
+        return None
+    return {"1X": vals["1X"], "12": vals["12"], "X2": vals["X2"],
+            "bookmakers": casas}
+
+
+def _bsd_elegir_dnb(filas):
+    """Filas draw_no_bet -> {'home', 'away'} o None.
+
+    Misma convencion que el handicap asiatico: outcome HOME/AWAY.
+    """
+    vals = {}
+    casas = 0
+    for r in filas:
+        if r.get("bookmaker_slug") != "consensus":
+            continue
+        nombre = str(r.get("outcome") or "").strip().upper()
+        if nombre not in ("HOME", "AWAY"):
+            continue
+        if not r.get("decimal_odds"):
+            continue
+        clave = "home" if nombre == "HOME" else "away"
+        if clave not in vals:
+            vals[clave] = float(r["decimal_odds"])
+        casas = max(casas, int(r.get("bookmaker_count") or 0))
+    if "home" not in vals or "away" not in vals:
+        return None
+    return {"home": vals["home"], "away": vals["away"],
+            "bookmakers": casas}
+
+
+def _bsd_elegir_over_under(filas, linea_objetivo):
+    """Filas over_under -> {'line', 'over', 'under'} o None.
+
+    Igual que los corners, pero con la linea exacta pedida
+    (1.5 o 3.5); si BSD no trae esa linea, no hay mercado.
+    """
+    por_linea = {}
+    for r in filas:
+        if r.get("bookmaker_slug") != "consensus":
+            continue
+        linea = r.get("line")
+        if linea is None:
+            continue
+        g = por_linea.setdefault(float(linea), {"over": None, "under": None,
+                                                "casas": 0})
+        if r.get("outcome") == "over" and r.get("decimal_odds"):
+            g["over"] = float(r["decimal_odds"])
+        elif r.get("outcome") == "under" and r.get("decimal_odds"):
+            g["under"] = float(r["decimal_odds"])
+        g["casas"] = max(g["casas"], int(r.get("bookmaker_count") or 0))
+    g = por_linea.get(float(linea_objetivo))
+    if not g or not g["over"] or not g["under"]:
+        return None
+    return {"line": float(linea_objetivo), "over": g["over"],
+            "under": g["under"], "bookmakers": g["casas"]}
+
+
 def recolectar_bsd(resultados, ligas, fechas):
     """Agrega la segunda fuente (BSD) a los partidos de `resultados`.
 
     No toca la parte ESPN. Por partido agrega la clave 'bsd':
     {'proveedor': 'BSD-consensus', 'bsd_event_id': int,
      'btts': {...}|None, 'asian_handicap': {...}|None,
-     'corners': {...}|None, 'sin_momio': [mercados sin fila]}.
+     'corners': {...}|None, 'double_chance': {...}|None,
+    'draw_no_bet': {...}|None, 'over_under_15': {...}|None,
+    'over_under_35': {...}|None, 'sin_momio': [mercados sin fila]}.
     Si un partido no tiene evento BSD o BSD falla, 'bsd' queda None y
     se reporta; nunca se inventa un momio. Devuelve un resumen.
     """
     resumen = {"llamadas_bsd": 0, "partidos": len(resultados),
                "con_evento": 0, "sin_evento": [],
-               "con_btts": 0, "con_ah": 0, "con_corners": 0}
+               "con_btts": 0, "con_ah": 0, "con_corners": 0,
+               "con_doble": 0, "con_dnb": 0, "con_ou15": 0, "con_ou35": 0}
     headers = _bsd_headers()
     if headers is None:
         for r in resultados:
@@ -543,14 +629,34 @@ def recolectar_bsd(resultados, ligas, fechas):
         cor = _bsd_elegir_corners(
             filas_por_evento.get((r["liga"], "total_corners"), {})
             .get(eid, []))
+        dob = _bsd_elegir_doble(
+            filas_por_evento.get((r["liga"], "double_chance"), {})
+            .get(eid, []))
+        dnb = _bsd_elegir_dnb(
+            filas_por_evento.get((r["liga"], "draw_no_bet"), {})
+            .get(eid, []))
+        ou15 = _bsd_elegir_over_under(
+            filas_por_evento.get((r["liga"], "over_under"), {})
+            .get(eid, []), 1.5)
+        ou35 = _bsd_elegir_over_under(
+            filas_por_evento.get((r["liga"], "over_under"), {})
+            .get(eid, []), 3.5)
         sin = [m for m, v in (("btts", btts), ("asian_handicap", ah),
-                              ("corners", cor)) if v is None]
+                              ("corners", cor), ("double_chance", dob),
+                              ("draw_no_bet", dnb), ("over_under_15", ou15),
+                              ("over_under_35", ou35)) if v is None]
         r["bsd"] = {"proveedor": "BSD-consensus", "bsd_event_id": eid,
                     "btts": btts, "asian_handicap": ah, "corners": cor,
+                    "double_chance": dob, "draw_no_bet": dnb,
+                    "over_under_15": ou15, "over_under_35": ou35,
                     "sin_momio": sin}
         resumen["con_btts"] += bool(btts)
         resumen["con_ah"] += bool(ah)
         resumen["con_corners"] += bool(cor)
+        resumen["con_doble"] += bool(dob)
+        resumen["con_dnb"] += bool(dnb)
+        resumen["con_ou15"] += bool(ou15)
+        resumen["con_ou35"] += bool(ou35)
     resumen["llamadas_bsd"] = contador[0]
     return resumen
 
@@ -696,6 +802,8 @@ def main():
           f"con evento | btts {resumen_bsd['con_btts']} | "
           f"asian_handicap {resumen_bsd['con_ah']} | "
           f"corners {resumen_bsd['con_corners']} | "
+          f"doble {resumen_bsd['con_doble']} | dnb {resumen_bsd['con_dnb']} | "
+          f"ou15 {resumen_bsd['con_ou15']} | ou35 {resumen_bsd['con_ou35']} | "
           f"{resumen_bsd['llamadas_bsd']} llamadas")
 
     with open(os.path.join(rawdir, 'momios.json'), 'w') as f:
