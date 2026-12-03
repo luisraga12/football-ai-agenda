@@ -493,11 +493,21 @@ def main():
 
     semana, partidos = cargar_configs(args.config)
     numero = str(semana).split("-")[0]
-    # Directorios de datos de la semana: fin de semana + entre semana.
-    dirs = [f"data/semana-{numero}"]
-    entresemana_dir = f"data/semana-{numero}-entresemana"
-    if os.path.isdir(entresemana_dir):
-        dirs.append(entresemana_dir)
+    # Datos de cada semana cargada: la entresemana mezcla
+    # semana-actual.json; sin su ev.json, esos partidos quedan sin hora.
+    numeros = [numero]
+    actual = os.path.join(os.path.dirname(args.config), "semana-actual.json")
+    if os.path.isfile(actual):
+        with open(actual, encoding="utf-8") as f:
+            n_actual = str(json.load(f).get("semana") or "").split("-")[0]
+        if n_actual and n_actual not in numeros:
+            numeros.append(n_actual)
+    dirs = []
+    for n in numeros:
+        dirs.append(f"data/semana-{n}")
+        entresemana_dir = f"data/semana-{n}-entresemana"
+        if os.path.isdir(entresemana_dir):
+            dirs.append(entresemana_dir)
 
     ev_por_partido = {}
     for d in dirs:
