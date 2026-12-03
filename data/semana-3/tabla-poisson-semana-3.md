@@ -4,7 +4,7 @@
 **Método:** modelo Poisson con goles esperados (xG) por equipo, distribución completa (0–20 goles), P(1)/P(X)/P(2) suman 100%.
 **Fecha de cálculo:** 2026-12-03. Últimos 5 partidos por equipo: partidos de liga completados hasta el 2026-12-03.
 
-## (a) Tabla de los 89 partidos
+## (a) Tabla de los 92 partidos
 
 | Fecha | Hora (CST) | Liga | Local | Visitante | xG local | xG visit. | P(1) | P(X) | P(2) | P(+2.5) | P(ambos anotan) |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -53,6 +53,7 @@
 | Sáb 5 dic | 14:30 | Portuguese Primeira Liga | Braga | Arouca | 0.26 | 0.37 | 16.3% | 58.6% | 25.1% | 2.6% | 7.0% |
 | Sáb 5 dic | 15:45 | Colombian Primera A | Deportivo Cali | América de Cali | 0.99 | 1.17 | 30.7% | 29.3% | 40.1% | 36.7% | 43.3% |
 | Sáb 5 dic | 18:15 | Colombian Primera A | Atlético Bucaramanga | Millonarios | 0.44 | 1.22 | 13.5% | 30.7% | 55.7% | 23.3% | 25.3% |
+| Sáb 5 dic | 18:30 | MLS | New England Revolution | Columbus Crew | 0.50 | 1.53 | 11.7% | 25.2% | 63.1% | 33.2% | 30.7% |
 | Sáb 5 dic | 21:00 | Liga MX | Cruz Azul | Toluca | 1.58 | 2.04 | 30.1% | 21.3% | 48.6% | 70.1% | 69.1% |
 | Dom 6 dic | 04:30 | Turkish Super Lig | Erzurum BB | Kocaelispor | 0.36 | 1.91 | 6.1% | 18.8% | 75.1% | 39.6% | 25.8% |
 | Dom 6 dic | 05:15 | Eredivisie | Heerenveen | SC Cambuur | 2.44 | 2.64 | 37.5% | 18.1% | 44.4% | 88.3% | 84.8% |
@@ -84,7 +85,7 @@
 | Dom 6 dic | 10:30 | Bundesliga | SV Elversberg | VfB Stuttgart | 1.02 | 2.14 | 17.1% | 20.0% | 62.8% | 61.1% | 56.5% |
 | Dom 6 dic | 11:00 | Serie A | Juventus | Udinese | 2.46 | 0.69 | 76.4% | 15.3% | 8.4% | 60.8% | 45.4% |
 | Dom 6 dic | 11:00 | Danish Superliga | AC Horsens | F.C. København | 1.38 | 0.69 | 53.5% | 27.8% | 18.7% | 34.3% | 37.4% |
-| Dom 6 dic | 11:00 | MLS | Charlotte FC | FC Cincinnati | 1.49 | 0.73 | 55.3% | 26.3% | 18.3% | 38.2% | 40.1% |
+| Dom 6 dic | 11:00 | MLS | Charlotte FC | FC Cincinnati | 1.49 | 0.71 | 55.9% | 26.3% | 17.8% | 37.6% | 39.3% |
 | Dom 6 dic | 11:30 | LaLiga | Getafe | Valencia | 0.35 | 1.20 | 10.8% | 31.1% | 58.1% | 20.5% | 20.7% |
 | Dom 6 dic | 11:30 | Greek Super League | PAOK | Volos NFC | 3.12 | 0.17 | 93.2% | 5.9% | 0.9% | 63.8% | 14.6% |
 | Dom 6 dic | 12:00 | Portuguese Primeira Liga | Estoril | Vitória de Guimaraes | 0.85 | 3.25 | 6.3% | 10.6% | 83.1% | 77.6% | 55.2% |
@@ -92,13 +93,15 @@
 | Dom 6 dic | 13:45 | Ligue 1 | Marseille | Nice | 2.27 | 2.91 | 30.5% | 17.4% | 52.1% | 88.9% | 84.7% |
 | Dom 6 dic | 14:00 | LaLiga | Atlético Madrid | Real Betis | 0.59 | 0.90 | 22.7% | 36.2% | 41.1% | 18.8% | 26.3% |
 | Dom 6 dic | 14:30 | Portuguese Primeira Liga | FC Famalicao | Académico de Viseu | 1.54 | 2.38 | 24.3% | 19.4% | 56.4% | 74.9% | 71.2% |
+| Dom 6 dic | 14:30 | MLS | FC Dallas | St. Louis CITY SC | 2.31 | 0.57 | 76.8% | 15.8% | 7.4% | 55.0% | 39.0% |
 | Dom 6 dic | 14:30 | Colombian Primera A | Once Caldas | Independiente Santa Fe | 0.44 | 0.91 | 17.3% | 37.3% | 45.4% | 15.6% | 21.5% |
 | Dom 6 dic | 16:00 | Argentine Liga Profesional de Fútbol | River Plate | Independiente | 1.37 | 0.35 | 63.2% | 27.6% | 9.2% | 24.6% | 21.8% |
+| Dom 6 dic | 17:30 | MLS | Vancouver Whitecaps | San Jose Earthquakes | 4.16 | 0.47 | 94.6% | 4.0% | 1.3% | 84.1% | 37.1% |
 | Dom 6 dic | 17:30 | Colombian Primera A | Independiente Medellín | Atlético Nacional | 0.99 | 0.65 | 42.4% | 34.1% | 23.5% | 22.7% | 30.1% |
 | Dom 6 dic | 19:00 | Argentine Liga Profesional de Fútbol | Rosario Central | Boca Juniors | 0.47 | 0.81 | 19.8% | 39.5% | 40.6% | 13.7% | 20.7% |
 | Dom 6 dic | 20:07 | Liga MX | Guadalajara | Monterrey | 1.39 | 0.88 | 49.0% | 27.4% | 23.6% | 39.5% | 43.8% |
 
-Promedios de la tabla: xG local 1.73, xG visitante 1.22; P(1) media 46.6%, P(X) media 21.4%, P(2) media 31.9%.
+Promedios de la tabla: xG local 1.75, xG visitante 1.21; P(1) media 47.1%, P(X) media 21.2%, P(2) media 31.7%.
 
 ## (b) Tabla de cálculo por equipo (últimos 5 partidos de liga)
 
@@ -282,11 +285,14 @@ GF = goles a favor, GA = goles en contra en los últimos 5. Ataque = (GF/5) / pr
 | Turkish Super Lig | Samsunspor | 8 | 10 | 1.60 | 2.00 | 1.027 | 1.284 | 11-28 H vs Genclerbirligi 3-1; 11-21 A vs Galatasaray 1-2; 11-07 H vs Konyaspor 1-0; 11-01 A vs Istanbul Basaksehir 2-5; 10-24 H vs Amed SFK 1-2 |
 | Turkish Super Lig | Trabzonspor | 10 | 3 | 2.00 | 0.60 | 1.284 | 0.385 | 11-30 A vs Goztepe 1-0; 11-22 H vs Eyupspor 1-0; 11-08 A vs Alanyaspor 2-0; 11-01 H vs Gaziantep FK 2-0; 10-26 A vs Caykur Rizespor 4-3 |
 | Turkish Super Lig | Çorum FK | 5 | 13 | 1.00 | 2.60 | 0.642 | 1.669 | 11-29 H vs Kocaelispor 0-1; 11-23 A vs Istanbul Basaksehir 2-4; 11-08 H vs Fenerbahce 0-5; 10-31 A vs Erzurum BB 3-1; 10-25 A vs Goztepe 0-2 |
-| MLS | Charlotte FC | 15 | 5 | 3.00 | 1.00 | 2.152 | 0.717 | 11-28 H vs Chicago Fire FC 2-1; 11-22 A vs Chicago Fire FC 2-1; 11-07 A vs Inter Miami CF 3-3; 10-31 H vs Orlando City SC 4-0; 10-28 H vs CF Montréal 4-0 |
-| MLS | Columbus Crew | 13 | 3 | 2.60 | 0.60 | 1.865 | 0.430 | 11-28 H vs Inter Miami CF 1-0; 11-21 A vs Inter Miami CF 3-0; 11-07 A vs Chicago Fire FC 4-3; 10-31 H vs D.C. United 3-0; 10-29 A vs FC Dallas 2-0 |
-| MLS | FC Cincinnati | 6 | 3 | 1.20 | 0.60 | 0.861 | 0.430 | 11-28 H vs Nashville SC 1-0; 11-22 A vs Nashville SC 1-0; 11-20 A vs Orlando City SC 3-1; 11-07 H vs Nashville SC 0-2; 10-31 H vs Philadelphia Union 1-0 |
-| MLS | FC Dallas | 10 | 4 | 2.00 | 0.80 | 1.435 | 0.574 | 11-21 H vs Portland Timbers 3-0; 11-08 H vs Colorado Rapids 3-1; 10-31 A vs Sporting Kansas City 1-1; 10-29 H vs Columbus Crew 0-2; 10-25 H vs San Jose Earthquakes 3-0 |
-| MLS | Vancouver Whitecaps | 14 | 2 | 2.80 | 0.40 | 2.009 | 0.287 | 11-28 A vs Real Salt Lake 1-0; 11-23 H vs Real Salt Lake 2-0; 11-07 A vs CF Montréal 2-0; 11-01 H vs Seattle Sounders FC 5-1; 10-29 H vs San Diego FC 4-1 |
+| MLS | Charlotte FC | 15 | 5 | 3.00 | 1.00 | 2.125 | 0.708 | 11-28 H vs Chicago Fire FC 2-1; 11-22 A vs Chicago Fire FC 2-1; 11-07 A vs Inter Miami CF 3-3; 10-31 H vs Orlando City SC 4-0; 10-28 H vs CF Montréal 4-0 |
+| MLS | Columbus Crew | 13 | 3 | 2.60 | 0.60 | 1.842 | 0.425 | 11-28 H vs Inter Miami CF 1-0; 11-21 A vs Inter Miami CF 3-0; 11-07 A vs Chicago Fire FC 4-3; 10-31 H vs D.C. United 3-0; 10-29 A vs FC Dallas 2-0 |
+| MLS | FC Cincinnati | 6 | 3 | 1.20 | 0.60 | 0.850 | 0.425 | 11-28 H vs Nashville SC 1-0; 11-22 A vs Nashville SC 1-0; 11-20 A vs Orlando City SC 3-1; 11-07 H vs Nashville SC 0-2; 10-31 H vs Philadelphia Union 1-0 |
+| MLS | FC Dallas | 10 | 4 | 2.00 | 0.80 | 1.417 | 0.567 | 11-21 H vs Portland Timbers 3-0; 11-08 H vs Colorado Rapids 3-1; 10-31 A vs Sporting Kansas City 1-1; 10-29 H vs Columbus Crew 0-2; 10-25 H vs San Jose Earthquakes 3-0 |
+| MLS | New England Revolution | 5 | 5 | 1.00 | 1.00 | 0.708 | 0.708 | 12-03 H vs Philadelphia Union 2-1; 11-28 A vs Philadelphia Union 0-1; 11-21 H vs Philadelphia Union 2-0; 11-07 A vs Orlando City SC 0-1; 11-02 H vs Inter Miami CF 1-2 |
+| MLS | San Jose Earthquakes | 10 | 9 | 2.00 | 1.80 | 1.417 | 1.275 | 12-03 H vs Houston Dynamo FC 3-1; 11-28 A vs Houston Dynamo FC 2-3; 11-25 H vs Houston Dynamo FC 2-1; 11-08 A vs Minnesota United FC 1-3; 10-31 H vs Real Salt Lake 2-1 |
+| MLS | St. Louis CITY SC | 6 | 7 | 1.20 | 1.40 | 0.850 | 0.992 | 12-03 H vs LAFC 1-0; 11-29 A vs LAFC 1-4; 11-24 H vs LAFC 3-2; 11-08 A vs Houston Dynamo FC 1-0; 10-31 H vs San Diego FC 0-1 |
+| MLS | Vancouver Whitecaps | 14 | 2 | 2.80 | 0.40 | 1.983 | 0.283 | 11-28 A vs Real Salt Lake 1-0; 11-23 H vs Real Salt Lake 2-0; 11-07 A vs CF Montréal 2-0; 11-01 H vs Seattle Sounders FC 5-1; 10-29 H vs San Diego FC 4-1 |
 
 ## (c) Promedios de liga usados y cómo se calcularon
 
@@ -308,7 +314,7 @@ Los promedios se calcularon desde los scoreboards de las últimas ~3 jornadas co
 | Eredivisie | 20261101, 20261106, 20261107, 20261108, 20261121, 20261122, 20261127, 20261128, 20261129 | 31 | 55 | 70 | 4.032 | 1.774 | 2.258 | 2.016 |
 | Portuguese Primeira Liga | 20261101, 20261102, 20261106, 20261107, 20261108, 20261127, 20261128, 20261129, 20261130 | 23 | 29 | 21 | 2.174 | 1.261 | 0.913 | 1.087 |
 | Turkish Super Lig | 20261107, 20261108, 20261121, 20261122, 20261123, 20261127, 20261128, 20261129, 20261130 | 26 | 38 | 43 | 3.115 | 1.462 | 1.654 | 1.558 |
-| MLS | 20261107, 20261119, 20261121, 20261122, 20261123, 20261124, 20261127, 20261128, 20261202 | 33 | 53 | 39 | 2.788 | 1.606 | 1.182 | 1.394 |
+| MLS | 20261107, 20261119, 20261121, 20261122, 20261123, 20261124, 20261127, 20261128, 20261202 | 34 | 56 | 40 | 2.824 | 1.647 | 1.176 | 1.412 |
 
 **Fórmulas aplicadas:**
 
@@ -320,13 +326,13 @@ Los promedios se calcularon desde los scoreboards de las últimas ~3 jornadas co
 ## (d) Fuentes ESPN consultadas (API pública, sin clave)
 
 - Scoreboard por liga y día, 2026-12-04 al 2026-12-06: `site.api.espn.com/apis/site/v2/sports/soccer/{{liga}}/scoreboard?dates={{AAAAMMDD}}` — los {n_partidos} partidos aparecen como STATUS_SCHEDULED con la fecha y hora exactas de la configuración (horas convertidas de UTC a CST, UTC-6).
-- Schedule por equipo (últimos partidos completados): `site.api.espn.com/apis/site/v2/sports/soccer/{liga}/teams/{id}/schedule` — 181 equipos, 5 partidos completados cada uno, todos de liga, hasta el cutoff.
+- Schedule por equipo (últimos partidos completados): `site.api.espn.com/apis/site/v2/sports/soccer/{liga}/teams/{id}/schedule` — 184 equipos, 5 partidos completados cada uno, todos de liga, hasta el cutoff.
 - Scoreboards de jornadas pasadas para promedios de liga: 9 fechas por liga (ver tabla c).
 - Los archivos JSON crudos de todas estas consultas están en `raw/` dentro de esta misma carpeta.
 
 ## (e) Datos no verificados y partidos excluidos
 
-- **Ningún partido quedó fuera:** los 89 partidos de la lista se verificaron en el scoreboard de ESPN con fecha, hora y equipos exactos antes de calcular.
+- **Ningún partido quedó fuera:** los 92 partidos de la lista se verificaron en el scoreboard de ESPN con fecha, hora y equipos exactos antes de calcular.
 - **Valores extremos por muestra corta (5 partidos, sin tope aplicado):** son correctos según los datos, pero una muestra de 5 partidos exagera rachas; conviene leer los favoritos más extremos con cautela.
 - **Últimos 5 = solo liga:** el schedule de ESPN por liga devuelve partidos de esa liga; no se mezclaron otras competiciones.
 - **Sin momios ni cuotas en esta tabla:** solo probabilidades propias (Poisson). Los momios y el EV están en la tabla de momios de la misma semana.

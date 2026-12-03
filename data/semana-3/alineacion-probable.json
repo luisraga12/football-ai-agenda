@@ -1,7 +1,7 @@
 {
  "semana": "Semana 3",
  "config": "semana-actual.json",
- "fecha_calculo": "2026-12-02",
+ "fecha_calculo": "2026-12-03",
  "metodo": "XI más frecuente por posición de los últimos partidos + formación más usada; siempre PROBABLE (ESPN no publica XI probable). Ventana: últimos 5 de liga doméstica (fin de semana) o últimos 4 de la competición UEFA (entre semana), antes de la fecha del partido. Fuerza por XI: 0.40·goles+asistencias + 0.30·minutos + 0.30·puntos, cada componente en % vs el mejor XI posible en ese componente con la misma formación del XI probable (corrección 25 nov 2026: antes era un solo mejor XI 1-4-4-2 por minutos y el XI podía superarlo, p. ej. Atlas 65/63), con fracciones; calculada con nombres ESPN antes del MAPEO.",
  "verificacion_nombres": "Los ~50 nombres señalados por el jefe el 24 nov 2026 fueron verificados uno por uno: los 60 son jugadores reales del equipo asignado (fichajes del verano 2026, con fuentes en EMPLEADO-1.md). No se añadió ningún reemplazo al MAPEO.",
  "partidos": [
@@ -23705,13 +23705,148 @@
   {
    "fecha": "2026-12-05",
    "liga": "usa.1",
-   "local": "TBD Home",
+   "local": "New England Revolution",
    "visita": "Columbus Crew",
    "local_xi": {
-    "equipo": "TBD Home",
+    "equipo": "New England Revolution",
     "liga": "usa.1",
-    "pendiente": "sin partidos previos en la ventana",
-    "probable": null
+    "ventana_partidos": 5,
+    "ventana": [
+     {
+      "fecha": "2026-12-03",
+      "event_id": "401933719",
+      "rivales": [
+       "New England Revolution",
+       "Philadelphia Union"
+      ],
+      "formacion": "4-3-3"
+     },
+     {
+      "fecha": "2026-11-28",
+      "event_id": "401933723",
+      "rivales": [
+       "Philadelphia Union",
+       "New England Revolution"
+      ],
+      "formacion": "4-5-1"
+     },
+     {
+      "fecha": "2026-11-21",
+      "event_id": "401933733",
+      "rivales": [
+       "New England Revolution",
+       "Philadelphia Union"
+      ],
+      "formacion": "4-5-1"
+     },
+     {
+      "fecha": "2026-11-07",
+      "event_id": "761940",
+      "rivales": [
+       "Orlando City SC",
+       "New England Revolution"
+      ],
+      "formacion": "4-5-1"
+     },
+     {
+      "fecha": "2026-11-02",
+      "event_id": "761932",
+      "rivales": [
+       "New England Revolution",
+       "Inter Miami CF"
+      ],
+      "formacion": "4-5-1"
+     }
+    ],
+    "formacion": "4-5-1",
+    "jugadores": [
+     {
+      "jugador": "Matt Turner",
+      "pos": "G",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "William Sands",
+      "pos": "D",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Ilay Feingold",
+      "pos": "D",
+      "titularidades": 5,
+      "minutos": 436
+     },
+     {
+      "jugador": "Ethan Kohler",
+      "pos": "D",
+      "titularidades": 5,
+      "minutos": 405
+     },
+     {
+      "jugador": "Joshua Wynder",
+      "pos": "D",
+      "titularidades": 4,
+      "minutos": 360
+     },
+     {
+      "jugador": "Carles Gil",
+      "pos": "M",
+      "titularidades": 5,
+      "minutos": 420
+     },
+     {
+      "jugador": "Matt Polster",
+      "pos": "M",
+      "titularidades": 5,
+      "minutos": 402
+     },
+     {
+      "jugador": "Brooklyn Raines",
+      "pos": "M",
+      "titularidades": 4,
+      "minutos": 360
+     },
+     {
+      "jugador": "Peyton Miller",
+      "pos": "M",
+      "titularidades": 4,
+      "minutos": 360
+     },
+     {
+      "jugador": "Dániel Gazdag",
+      "pos": "M",
+      "titularidades": 4,
+      "minutos": 299
+     },
+     {
+      "jugador": "Dor Turgeman",
+      "pos": "F",
+      "titularidades": 5,
+      "minutos": 392
+     }
+    ],
+    "fuerza": {
+     "valor": 100.0,
+     "A_goles": 100,
+     "B_minutos": 100,
+     "C_puntos": 100,
+     "goles_asist": 6.0,
+     "minutos": 4417,
+     "puntos": 66,
+     "mejor": {
+      "goles_asist": 6.0,
+      "minutos": 4417,
+      "puntos": 66
+     }
+    },
+    "revisiones": [
+     "Matt Turner (G): ESPN lo pone en el XI pero no está en la plantilla de temporada del equipo; nombre por confirmar, no se inventa reemplazo.",
+     "Carles Gil (M): ESPN lo pone en el XI pero no está en la plantilla de temporada del equipo; nombre por confirmar, no se inventa reemplazo."
+    ],
+    "fallos_summary": [],
+    "probable": true
    },
    "visita_xi": {
     "equipo": "Columbus Crew",
@@ -24140,7 +24275,7 @@
    "fecha": "2026-12-06",
    "liga": "usa.1",
    "local": "FC Dallas",
-   "visita": "TBD Away",
+   "visita": "St. Louis CITY SC",
    "local_xi": {
     "equipo": "FC Dallas",
     "liga": "usa.1",
@@ -24282,17 +24417,149 @@
     "probable": true
    },
    "visita_xi": {
-    "equipo": "TBD Away",
+    "equipo": "St. Louis CITY SC",
     "liga": "usa.1",
-    "pendiente": "sin partidos previos en la ventana",
-    "probable": null
+    "ventana_partidos": 5,
+    "ventana": [
+     {
+      "fecha": "2026-12-03",
+      "event_id": "401933735",
+      "rivales": [
+       "St. Louis CITY SC",
+       "LAFC"
+      ],
+      "formacion": "3-4-3"
+     },
+     {
+      "fecha": "2026-11-29",
+      "event_id": "401933726",
+      "rivales": [
+       "LAFC",
+       "St. Louis CITY SC"
+      ],
+      "formacion": "3-5-2"
+     },
+     {
+      "fecha": "2026-11-24",
+      "event_id": "401933728",
+      "rivales": [
+       "St. Louis CITY SC",
+       "LAFC"
+      ],
+      "formacion": "3-4-3"
+     },
+     {
+      "fecha": "2026-11-08",
+      "event_id": "761944",
+      "rivales": [
+       "Houston Dynamo FC",
+       "St. Louis CITY SC"
+      ],
+      "formacion": "3-4-3"
+     },
+     {
+      "fecha": "2026-10-31",
+      "event_id": "761926",
+      "rivales": [
+       "St. Louis CITY SC",
+       "San Diego FC"
+      ],
+      "formacion": "3-5-2"
+     }
+    ],
+    "formacion": "3-4-3",
+    "jugadores": [
+     {
+      "jugador": "Roman Bürki",
+      "pos": "G",
+      "titularidades": 3,
+      "minutos": 270
+     },
+     {
+      "jugador": "Timo Baumgartl",
+      "pos": "D",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Dante Polvara",
+      "pos": "D",
+      "titularidades": 5,
+      "minutos": 443
+     },
+     {
+      "jugador": "Lukas MacNaughton",
+      "pos": "D",
+      "titularidades": 5,
+      "minutos": 439
+     },
+     {
+      "jugador": "Christopher Durkin",
+      "pos": "M",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Tomas Totland",
+      "pos": "M",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Conrad Wallem",
+      "pos": "M",
+      "titularidades": 5,
+      "minutos": 418
+     },
+     {
+      "jugador": "Daniel Edelman",
+      "pos": "M",
+      "titularidades": 4,
+      "minutos": 331
+     },
+     {
+      "jugador": "Rafael Navarro",
+      "pos": "F",
+      "titularidades": 5,
+      "minutos": 385
+     },
+     {
+      "jugador": "Jeong Sang-Bin",
+      "pos": "F",
+      "titularidades": 4,
+      "minutos": 258
+     },
+     {
+      "jugador": "Alexandru Matan",
+      "pos": "F",
+      "titularidades": 2,
+      "minutos": 180
+     }
+    ],
+    "fuerza": {
+     "valor": 100.0,
+     "A_goles": 100,
+     "B_minutos": 100,
+     "C_puntos": 100,
+     "goles_asist": 8.0,
+     "minutos": 4074,
+     "puntos": 87,
+     "mejor": {
+      "goles_asist": 8.0,
+      "minutos": 4074,
+      "puntos": 87
+     }
+    },
+    "revisiones": [],
+    "fallos_summary": [],
+    "probable": true
    }
   },
   {
    "fecha": "2026-12-06",
    "liga": "usa.1",
    "local": "Vancouver Whitecaps",
-   "visita": "TBD Away",
+   "visita": "San Jose Earthquakes",
    "local_xi": {
     "equipo": "Vancouver Whitecaps",
     "liga": "usa.1",
@@ -24432,10 +24699,144 @@
     "probable": true
    },
    "visita_xi": {
-    "equipo": "TBD Away",
+    "equipo": "San Jose Earthquakes",
     "liga": "usa.1",
-    "pendiente": "sin partidos previos en la ventana",
-    "probable": null
+    "ventana_partidos": 5,
+    "ventana": [
+     {
+      "fecha": "2026-12-03",
+      "event_id": "401933715",
+      "rivales": [
+       "San Jose Earthquakes",
+       "Houston Dynamo FC"
+      ],
+      "formacion": "4-5-1"
+     },
+     {
+      "fecha": "2026-11-28",
+      "event_id": "401933724",
+      "rivales": [
+       "Houston Dynamo FC",
+       "San Jose Earthquakes"
+      ],
+      "formacion": "3-4-3"
+     },
+     {
+      "fecha": "2026-11-25",
+      "event_id": "401933738",
+      "rivales": [
+       "San Jose Earthquakes",
+       "Houston Dynamo FC"
+      ],
+      "formacion": "5-4-1"
+     },
+     {
+      "fecha": "2026-11-08",
+      "event_id": "761945",
+      "rivales": [
+       "Minnesota United FC",
+       "San Jose Earthquakes"
+      ],
+      "formacion": "4-5-1"
+     },
+     {
+      "fecha": "2026-10-31",
+      "event_id": "761929",
+      "rivales": [
+       "San Jose Earthquakes",
+       "Real Salt Lake"
+      ],
+      "formacion": "3-4-2"
+     }
+    ],
+    "formacion": "4-5-1",
+    "jugadores": [
+     {
+      "jugador": "Earl Edwards",
+      "pos": "G",
+      "titularidades": 4,
+      "minutos": 360
+     },
+     {
+      "jugador": "Reid Roberts",
+      "pos": "D",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Daniel Munie",
+      "pos": "D",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Jamar Ricketts",
+      "pos": "D",
+      "titularidades": 4,
+      "minutos": 340
+     },
+     {
+      "jugador": "Dave Romney",
+      "pos": "D",
+      "titularidades": 2,
+      "minutos": 135
+     },
+     {
+      "jugador": "Niko Tsakiris",
+      "pos": "M",
+      "titularidades": 5,
+      "minutos": 420
+     },
+     {
+      "jugador": "Ousseni Bouda",
+      "pos": "M",
+      "titularidades": 4,
+      "minutos": 360
+     },
+     {
+      "jugador": "Benjamin Kikanovic",
+      "pos": "M",
+      "titularidades": 4,
+      "minutos": 360
+     },
+     {
+      "jugador": "Ronaldo Vieira",
+      "pos": "M",
+      "titularidades": 4,
+      "minutos": 321
+     },
+     {
+      "jugador": "Timo Werner",
+      "pos": "M",
+      "titularidades": 3,
+      "minutos": 235
+     },
+     {
+      "jugador": "Preston Judd",
+      "pos": "F",
+      "titularidades": 5,
+      "minutos": 416
+     }
+    ],
+    "fuerza": {
+     "valor": 93.4,
+     "A_goles": 88.2,
+     "B_minutos": 96.8,
+     "C_puntos": 96.9,
+     "goles_asist": 15.0,
+     "minutos": 3940,
+     "puntos": 93,
+     "mejor": {
+      "goles_asist": 17.0,
+      "minutos": 4071,
+      "puntos": 96
+     }
+    },
+    "revisiones": [
+     "Daniel Munie (D): ESPN lo pone en el XI pero no está en la plantilla de temporada del equipo; nombre por confirmar, no se inventa reemplazo."
+    ],
+    "fallos_summary": [],
+    "probable": true
    }
   },
   {
