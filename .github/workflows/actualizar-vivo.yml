@@ -11,12 +11,20 @@
 #   - vie/sab/dom 12:00-23:55 UTC (06:00-17:55 CST): fin de semana
 #     (ligas europeas, manana y tarde).
 #   - todos los días 00:00-04:55 UTC (18:00-22:55 CST del día anterior):
-#     extension nocturna para Liga MX (también entre semana y lunes);
+#     extension nocturna para Liga MX (tambien entre semana y lunes);
 #     en semanas sin Liga MX el script sale temprano sin escribir nada.
 # El minimo del cron de GitHub Actions es 5 minutos; las corridas
 # programadas pueden retrasarse unos minutos cuando GitHub va cargado:
 # por eso la pagina muestra la antiguedad del cache y no confia en el
 # horario. Los workflows programados solo corren en `main`.
+#
+# REFRESCO INTRADIA (E2, 2 dic 2026): el programador de GitHub rara vez
+# dispara los workflows programados (en los ultimos 7 dias: mapas 9 de
+# ~288 huecos, vivo 16 de ~1.344), asi que las alineaciones y las
+# estadisticas quedaban congeladas en la generacion de las 10:24 CST.
+# Cada corrida de vivo refresca, si hace falta, alineaciones + Fuerza
+# del XI + estadisticas (semana actual y todos los entresemana). La
+# guarda de 15 min evita regenerar mapas en cada corrida de 5 min.
 #
 # El script (scripts/generar_vivo.py) pide los scoreboards de ESPN de
 # hoy y de ayer (site.api, con respaldo site.web.api), mezcla con el ultimo
@@ -32,7 +40,7 @@ on:
   schedule:
     - cron: '2-57/5 17-23 * * 1,2,3,4'  # lun-jue 17:00-23:55 UTC (entre semana)
     - cron: '2-57/5 12-23 * * 5,6,0'  # vie-dom 12:00-23:55 UTC (fin de semana)
-    - cron: '2-57/5 0-4 * * *'      # todos los días 00:00-04:55 UTC (Liga MX noche)
+    - cron: '2-57/5 0-4 * * *'        # todos los días 00:00-04:55 UTC (Liga MX noche)
   workflow_dispatch:
 
 permissions:
@@ -48,16 +56,50 @@ jobs:
           python-version: '3.12'
       - name: Generar data/vivo.json
         run: python3 scripts/generar_vivo.py
+      - name: Refrescar alineaciones y estadísticas (guarda 15 min)
+        continue-on-error: true
+        run: |
+          # Guarda: solo si la ultima generacion de mapas tiene >= 15 min.
+          python3 - <<'EOF'
+          import json, time
+          from pathlib import Path
+          try:
+              gen = json.loads(Path("data/mapas.json").read_text())["generado_en"]
+              edad = time.time() - time.mktime(time.strptime(gen, "%Y-%m-%dT%H:%M:%SZ"))
+          except Exception:
+              edad = 10**9
+          print(f"Última generación de mapas hace {edad/60:.1f} min")
+          raise SystemExit(0 if edad >= 900 else 42)
+          EOF
+          # Estadisticas de los partidos terminados. El orden importa:
+          # 1) estadisticas, 2) mapas (lee las estadisticas),
+          # 3) Fuerza del XI (lee las alineaciones en mapas).
+          python3 scripts/calcular_estadisticas.py --config scripts/config/semana-actual.json
+          for cfg in scripts/config/semana-*-entresemana.json; do
+            python3 scripts/calcular_estadisticas.py --config "$cfg"
+          done
+          python3 scripts/generar_mapas.py --config scripts/config/semana-actual.json
+          python3 scripts/calcular_fuerza_oficial.py
       - name: Publicar cambios si los hay
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add data/vivo.json
           # vivo-log.json solo existe cuando el script registra fallos;
-          # si no existe, git add fallaba (exit 128) y no se publicaba nada.
+          # si no existe, git add fallaria (exit 128) y no se publicaba nada.
           [ -f data/vivo-log.json ] && git add data/vivo-log.json
           # data/live-log/ solo existe cuando hay snapshots de partidos
           # en juego con stats; misma guarda que vivo-log.json.
           [ -d data/live-log ] && git add data/live-log
+          # Refresco intradia: mapas, Fuerza del XI y estadisticas.
+          git add data/mapas.json data/fuerza_xi.json data/semana-*/estadisticas.json data/semana-*/raw
           git diff --cached --quiet || git commit -m "Actualizar marcador en vivo (auto)"
+          # Publicar con pull --rebase y reintentos (el push directo se
+          # perdia cuando otra corrida publicaba entre el checkout y el
+          # push; mismo mecanismo que en actualizar-mapas.yml).
+          for i in 1 2 3; do
+            git pull --rebase origin "${GITHUB_REF_NAME:-$(git branch --show-current)}" || true
+            git push && break
+            sleep 15
+          done
           git push
