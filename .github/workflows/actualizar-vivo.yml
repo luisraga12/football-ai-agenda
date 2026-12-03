@@ -2,7 +2,6 @@
 #
 # Propuesta del Empleado 1 (propuesta-vivo-cache.md, 24 nov 2026) a partir
 # de la propuesta del jefe en el buzon (JEFE.md, commit e0016b3).
-#
 # Cada 5 minutos SOLO en ventanas de partido (horas UTC; America/Mexico_City
 # es UTC-6 en noviembre). Los minutos son 2,7,...,57 (no el minuto 0)
 # para esquivar la carga de inicio de hora de GitHub Actions:
@@ -17,7 +16,6 @@
 # programadas pueden retrasarse unos minutos cuando GitHub va cargado:
 # por eso la pagina muestra la antiguedad del cache y no confia en el
 # horario. Los workflows programados solo corren en `main`.
-#
 # El script (scripts/generar_vivo.py) pide los scoreboards de ESPN de
 # hoy y de ayer (site.api, con respaldo site.web.api), mezcla con el ultimo
 # dato conocido y SOLO reemplaza data/vivo.json si la consulta salio bien y
@@ -26,18 +24,31 @@
 # falla, se conserva el ultimo archivo bueno y el fallo queda en
 # data/vivo-log.json. Nunca se escribe un archivo vacio o roto. Solo se
 # hace commit si algo cambio.
+# Refresco intradía de alineaciones y estadísticas (Empleado 2, 2 dic 2026,
+# JEFE.md: el programador de GitHub casi no dispara los workflows
+# programados — mapas 9 de ~288 huecos y vivo 16 de ~1.344 en los últimos
+# 7 días — y las alineaciones oficiales y las estadísticas se quedaban
+# congeladas en la generación de las 10:24 CST). Cada corrida de vivo
+# también refresca alineaciones (generar_mapas.py), Fuerza del XI oficial
+# (calcular_fuerza_oficial.py) y estadísticas de partidos terminados
+# (calcular_estadisticas.py: semana-actual + todos los configs
+# semana-*-entresemana.json presentes — el de la semana vigente es el
+# que tiene partidos terminándose ahora; el workflow de Poisson apunta
+# todavía al de la semana pasada), pero SOLO si la última
+# generación de mapas tiene más de 15 min (guarda sobre el generado_en
+# UTC de data/mapas.json), para no saturar ESPN con ~132 consultas por
+# corrida. El refresco no bloquea el marcador: si falla, el vivo se
+# publica igual (continue-on-error). No se toca la lógica de predicción
+# ni los momios.
 name: Marcador en vivo (cache)
-
 on:
   schedule:
-    - cron: '2-57/5 17-23 * * 1,2,3,4'  # lun-jue 17:00-23:55 UTC (entre semana)
-    - cron: '2-57/5 12-23 * * 5,6,0'  # vie-dom 12:00-23:55 UTC (fin de semana)
-    - cron: '2-57/5 0-4 * * *'      # todos los días 00:00-04:55 UTC (Liga MX noche)
+    - cron: '2-57/5 17-23 * * 1,2,3,4' # lun-jue 17:00-23:55 UTC (entre semana)
+    - cron: '2-57/5 12-23 * * 5,6,0' # vie-dom 12:00-23:55 UTC (fin de semana)
+    - cron: '2-57/5 0-4 * * *' # todos los días 00:00-04:55 UTC (Liga MX noche)
   workflow_dispatch:
-
 permissions:
   contents: write
-
 jobs:
   vivo:
     runs-on: ubuntu-latest
@@ -48,6 +59,40 @@ jobs:
           python-version: '3.12'
       - name: Generar data/vivo.json
         run: python3 scripts/generar_vivo.py
+      - name: Refrescar alineaciones y estadísticas (guarda 15 min)
+        continue-on-error: true
+        run: |
+          # Guarda de 15 min sobre el generado_en UTC de data/mapas.json:
+          # el workflow de vivo dispara cada 5 min y generar_mapas.py hace
+          # una consulta a ESPN por partido (~132); sin guarda saturaría
+          # ESPN. Si mapas.json no existe o no trae generado_en, se
+          # refresca (fallo abierto). En el mismo orden que run_semana.py
+          # (estadísticas -> mapas -> Fuerza del XI oficial). Las
+          # estadísticas se calculan para semana-actual y para TODOS los
+          # configs de entre semana presentes: el de la semana pasada
+          # (semana-2) ya está terminado y el de la vigente (semana-3,
+          # 30 nov–3 dic) es el que tiene partidos terminándose ahora.
+          if python3 - <<'PY'
+          import json, sys
+          from datetime import datetime, timezone
+          try:
+              with open("data/mapas.json", encoding="utf-8") as f:
+                  gen = json.load(f).get("generado_en", "")
+              edad = (datetime.now(timezone.utc) - datetime.strptime(gen, "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)).total_seconds()
+          except Exception:
+              edad = 10 ** 9
+          print(f"Ultima generacion de mapas hace {edad / 60:.1f} min")
+          sys.exit(0 if edad >= 900 else 42)
+          PY
+          then
+            echo "Refrescando alineaciones, Fuerza del XI y estadisticas..."
+            python3 scripts/calcular_estadisticas.py --config scripts/config/semana-actual.json
+            for cfg in scripts/config/semana-*-entresemana.json; do python3 scripts/calcular_estadisticas.py --config "$cfg"; done
+            python3 scripts/generar_mapas.py --config scripts/config/semana-actual.json
+            python3 scripts/calcular_fuerza_oficial.py
+          else
+            echo "Mapas generados hace menos de 15 min; se omite el refresco."
+          fi
       - name: Publicar cambios si los hay
         run: |
           git config user.name "github-actions[bot]"
@@ -59,5 +104,23 @@ jobs:
           # data/live-log/ solo existe cuando hay snapshots de partidos
           # en juego con stats; misma guarda que vivo-log.json.
           [ -d data/live-log ] && git add data/live-log
+          # Refresco intradía (2 dic 2026, E2): mapas, Fuerza del XI y
+          # estadísticas (+ raw de estadísticas, como hace run_semana con
+          # 'git add data/'). Si el refresco no corrió, estos git add no
+          # agregan nada nuevo.
+          git add data/mapas.json data/fuerza_xi.json
+          for f in data/semana-*/estadisticas.json; do [ -f "$f" ] && git add "$f"; done
+          for d in data/semana-*/raw; do [ -d "$d" ] && git add "$d"; done
           git diff --cached --quiet || git commit -m "Actualizar marcador en vivo (auto)"
+          # Otro workflow puede haber pusheado entre el checkout y este
+          # push (la corrida de mapas del 2 dic 14:23 UTC falló así:
+          # "main -> main (fetch first)" y se perdió su commit):
+          # rebase antes de pushear y reintentar hasta 3 veces. La rama
+          # es la que dispara el workflow (main en schedule, la rama
+          # elegida en dispatch manual).
+          for i in 1 2 3; do
+            if git push; then break; fi
+            git pull --rebase origin "${GITHUB_REF_NAME}" || git rebase --abort || true
+            sleep 5
+          done
           git push
