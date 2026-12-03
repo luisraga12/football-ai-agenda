@@ -64,7 +64,19 @@ jobs:
       - name: Actualizar datos y Poisson (semana)
         run: python3 scripts/run_semana.py --config scripts/config/semana-actual.json
       - name: Actualizar datos y Poisson (entresemana)
-        run: python3 scripts/run_semana.py --config scripts/config/semana-2-entresemana.json
+        # A2 (3 dic 2026): el config de entresemana se deriva de la semana
+        # vigente en scripts/config/semana-actual.json (campo "semana": N).
+        # Si no existe scripts/config/semana-<N>-entresemana.json, la
+        # corrida sigue solo con el fin de semana.
+        run: |
+          N=$(python3 -c "import json; print(json.load(open('scripts/config/semana-actual.json'))['semana'])")
+          CFG="scripts/config/semana-${N}-entresemana.json"
+          if [ -f "$CFG" ]; then
+            echo "Entresemana: semana $N ($CFG)"
+            python3 scripts/run_semana.py --config "$CFG"
+          else
+            echo "Sin entresemana para la semana $N ($CFG no existe); sigue solo el fin de semana."
+          fi
       - name: Medir factores (alineación, entrenador y mercado)
         run: python3 scripts/medir_factores.py
       - name: Publicar cambios
