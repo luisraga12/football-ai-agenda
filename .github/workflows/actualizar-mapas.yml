@@ -20,22 +20,20 @@
 # script deja estadio en null y alineacion_publicada en false
 # (fail-soft) y no se escribe nada roto.
 #
-# E2 (2 dic 2026): la corrida de mapas de las 14:23 UTC perdió el
-# commit 6f4faaf ("Actualizar mapas: estadio y alineación oficial
-# (auto)") por un "main -> main (fetch first)": el push directo se
-# pierde si otra corrida publica entre el checkout y el push. Por
-# eso este paso hace pull --rebase y reintenta el push hasta 3
-# veces antes de rendirse.
+# Publicación (2 dic 2026, E2): la corrida del 2 dic 14:23 UTC regeneró
+# los mapas pero falló en "Publicar cambios" con "main -> main (fetch
+# first)": otro workflow (vivo/Poisson) había pusheado entre el checkout
+# y el push, y el commit local (6f4faaf, mapas y Fuerza) se perdió. Por
+# eso el push ahora hace pull --rebase de la rama que dispara el
+# workflow y reintenta hasta 3 veces antes de fallar.
 name: Actualizar mapas (estadio y alineación)
 
 on:
   schedule:
     - cron: '*/15 0-4,17-23 * * 0,2,3,4,5,6'
   workflow_dispatch:
-
 permissions:
   contents: write
-
 jobs:
   mapas:
     runs-on: ubuntu-latest
@@ -59,8 +57,8 @@ jobs:
           # perdia cuando otra corrida publicaba entre el checkout y el
           # push; mismo mecanismo que en actualizar-vivo.yml).
           for i in 1 2 3; do
-            git pull --rebase origin "${GITHUB_REF_NAME:-$(git branch --show-current)}" || true
-            git push && break
-            sleep 15
+            if git push; then break; fi
+            git pull --rebase origin "${GITHUB_REF_NAME}" || git rebase --abort || true
+            sleep 5
           done
           git push
