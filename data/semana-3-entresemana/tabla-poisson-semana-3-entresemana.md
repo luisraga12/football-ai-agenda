@@ -4,7 +4,7 @@
 **Método:** modelo Poisson con goles esperados (xG) por equipo, distribución completa (0–20 goles), P(1)/P(X)/P(2) suman 100%.
 **Fecha de cálculo:** 2026-11-29. Últimos 5 partidos por equipo: partidos de liga completados hasta el 2026-11-29.
 
-## (a) Tabla de los 40 partidos
+## (a) Tabla de los 39 partidos
 
 | Fecha | Hora (CST) | Liga | Local | Visitante | xG local | xG visit. | P(1) | P(X) | P(2) | P(+2.5) | P(ambos anotan) |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -41,7 +41,6 @@
 | 2026-12-02 | 18:30 | Brazilian Serie A | Remo | Corinthians | 0.49 | 4.14 | 1.4% | 4.2% | 94.3% | 84.1% | 38.4% |
 | 2026-12-02 | 18:30 | Brazilian Serie A | Santos | Botafogo | 1.39 | 0.71 | 53.3% | 27.7% | 19.1% | 35.0% | 38.1% |
 | 2026-12-02 | 18:30 | Brazilian Serie A | Vasco da Gama | Vitória | 3.06 | 0.80 | 82.0% | 11.4% | 6.6% | 74.0% | 52.4% |
-| 2026-12-02 | 19:00 | MLS | FC Dallas | Portland Timbers | 2.41 | 0.96 | 69.3% | 17.4% | 13.3% | 65.4% | 56.2% |
 | 2026-12-02 | 19:30 | Colombian Primera A | Atlético Nacional | Independiente Santa Fe | 0.90 | 2.11 | 15.0% | 19.8% | 65.2% | 57.9% | 52.1% |
 | 2026-12-02 | 19:30 | MLS | St. Louis CITY SC | LAFC | 2.31 | 2.19 | 42.7% | 19.4% | 38.0% | 82.7% | 80.0% |
 | 2026-12-02 | 20:00 | Liga MX | Toluca | Cruz Azul | 1.37 | 2.25 | 22.7% | 19.9% | 57.4% | 70.1% | 66.7% |
@@ -49,7 +48,7 @@
 | 2026-12-03 | 14:00 | Premier League | Tottenham Hotspur | Fulham | 1.27 | 0.10 | 68.3% | 28.8% | 2.9% | 15.9% | 6.9% |
 | 2026-12-03 | 21:00 | Liga MX | Monterrey | Guadalajara | 0.68 | 1.00 | 24.4% | 33.6% | 42.0% | 23.9% | 31.4% |
 
-Promedios de la tabla: xG local 1.52, xG visitante 1.34; P(1) media 43.5%, P(X) media 22.7%, P(2) media 33.8%.
+Promedios de la tabla: xG local 1.49, xG visitante 1.35; P(1) media 42.8%, P(X) media 22.9%, P(2) media 34.3%.
 
 ## (b) Tabla de cálculo por equipo (últimos 5 partidos de liga)
 
@@ -129,12 +128,10 @@ GF = goles a favor, GA = goles en contra en los últimos 5. Ataque = (GF/5) / pr
 | Turkish Super Lig | Galatasaray | 13 | 5 | 2.60 | 1.00 | 1.595 | 0.613 | 11-21 H vs Samsunspor 2-1; 11-07 H vs Amed SFK 4-3; 10-30 A vs Konyaspor 4-0; 10-26 H vs Fenerbahce 2-1; 10-17 A vs Genclerbirligi 1-0 |
 | Turkish Super Lig | Goztepe | 8 | 4 | 1.60 | 0.80 | 0.981 | 0.491 | 11-22 A vs Erzurum BB 1-0; 11-07 H vs Istanbul Basaksehir 1-2; 10-31 A vs Fenerbahce 2-1; 10-25 H vs Çorum FK 2-0; 10-18 A vs Kocaelispor 2-1 |
 | Turkish Super Lig | Trabzonspor | 11 | 3 | 2.20 | 0.60 | 1.349 | 0.368 | 11-22 H vs Eyupspor 1-0; 11-08 A vs Alanyaspor 2-0; 11-01 H vs Gaziantep FK 2-0; 10-26 A vs Caykur Rizespor 4-3; 10-19 H vs Besiktas 2-0 |
-| MLS | FC Dallas | 10 | 4 | 2.00 | 0.80 | 1.298 | 0.519 | 11-21 H vs Portland Timbers 3-0; 11-08 H vs Colorado Rapids 3-1; 10-31 A vs Sporting Kansas City 1-1; 10-29 H vs Columbus Crew 0-2; 10-25 H vs San Jose Earthquakes 3-0 |
 | MLS | Houston Dynamo FC | 6 | 8 | 1.20 | 1.60 | 0.779 | 1.039 | 11-28 H vs San Jose Earthquakes 3-2; 11-25 A vs San Jose Earthquakes 1-2; 11-08 H vs St. Louis CITY SC 0-1; 11-02 A vs Portland Timbers 1-3; 10-29 A vs Seattle Sounders FC 1-0 |
 | MLS | LAFC | 10 | 11 | 2.00 | 2.20 | 1.298 | 1.428 | 11-29 H vs St. Louis CITY SC 4-1; 11-24 A vs St. Louis CITY SC 2-3; 11-08 A vs Seattle Sounders FC 1-2; 11-02 H vs Minnesota United FC 1-3; 10-26 H vs LA Galaxy 2-2 |
 | MLS | New England Revolution | 6 | 6 | 1.20 | 1.20 | 0.779 | 0.779 | 11-28 A vs Philadelphia Union 0-1; 11-21 H vs Philadelphia Union 2-0; 11-07 A vs Orlando City SC 0-1; 11-02 H vs Inter Miami CF 1-2; 10-28 H vs Red Bull New York 3-2 |
 | MLS | Philadelphia Union | 5 | 4 | 1.00 | 0.80 | 0.649 | 0.519 | 11-28 H vs New England Revolution 1-0; 11-21 A vs New England Revolution 0-2; 11-07 H vs Toronto FC 4-1; 10-31 A vs FC Cincinnati 0-1; 10-29 A vs Nashville SC 0-0 |
-| MLS | Portland Timbers | 11 | 8 | 2.20 | 1.60 | 1.428 | 1.039 | 11-21 A vs FC Dallas 0-3; 11-08 A vs Austin FC 2-0; 11-02 H vs Houston Dynamo FC 3-1; 10-29 A vs St. Louis CITY SC 3-2; 10-25 H vs Charlotte FC 3-2 |
 | MLS | San Jose Earthquakes | 9 | 10 | 1.80 | 2.00 | 1.168 | 1.298 | 11-28 A vs Houston Dynamo FC 2-3; 11-25 H vs Houston Dynamo FC 2-1; 11-08 A vs Minnesota United FC 1-3; 10-31 H vs Real Salt Lake 2-1; 10-29 H vs Colorado Rapids 2-2 |
 | MLS | St. Louis CITY SC | 7 | 10 | 1.40 | 2.00 | 0.909 | 1.298 | 11-29 A vs LAFC 1-4; 11-24 H vs LAFC 3-2; 11-08 A vs Houston Dynamo FC 1-0; 10-31 H vs San Diego FC 0-1; 10-29 H vs Portland Timbers 2-3 |
 
@@ -172,13 +169,13 @@ Los promedios se calcularon desde los scoreboards de las últimas ~3 jornadas co
 ## (d) Fuentes ESPN consultadas (API pública, sin clave)
 
 - Scoreboard por liga y día, 2026-11-30 al 2026-12-03: `site.api.espn.com/apis/site/v2/sports/soccer/{{liga}}/scoreboard?dates={{AAAAMMDD}}` — los {n_partidos} partidos aparecen como STATUS_SCHEDULED con la fecha y hora exactas de la configuración (horas convertidas de UTC a CST, UTC-6).
-- Schedule por equipo (últimos partidos completados): `site.api.espn.com/apis/site/v2/sports/soccer/{liga}/teams/{id}/schedule` — 80 equipos, 5 partidos completados cada uno, todos de liga, hasta el cutoff.
+- Schedule por equipo (últimos partidos completados): `site.api.espn.com/apis/site/v2/sports/soccer/{liga}/teams/{id}/schedule` — 78 equipos, 5 partidos completados cada uno, todos de liga, hasta el cutoff.
 - Scoreboards de jornadas pasadas para promedios de liga: 9 fechas por liga (ver tabla c).
 - Los archivos JSON crudos de todas estas consultas están en `raw/` dentro de esta misma carpeta.
 
 ## (e) Datos no verificados y partidos excluidos
 
-- **Ningún partido quedó fuera:** los 40 partidos de la lista se verificaron en el scoreboard de ESPN con fecha, hora y equipos exactos antes de calcular.
+- **Ningún partido quedó fuera:** los 39 partidos de la lista se verificaron en el scoreboard de ESPN con fecha, hora y equipos exactos antes de calcular.
 - **Valores extremos por muestra corta (5 partidos, sin tope aplicado):** son correctos según los datos, pero una muestra de 5 partidos exagera rachas; conviene leer los favoritos más extremos con cautela.
 - **Últimos 5 = solo liga:** el schedule de ESPN por liga devuelve partidos de esa liga; no se mezclaron otras competiciones.
 - **Sin momios ni cuotas en esta tabla:** solo probabilidades propias (Poisson). Los momios y el EV están en la tabla de momios de la misma semana.
