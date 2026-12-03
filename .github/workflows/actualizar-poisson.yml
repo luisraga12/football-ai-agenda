@@ -44,12 +44,21 @@
 # (token pelado de Bzzoiro; si no existe, recolectar_momios.py salta la
 # segunda fuente sin romper nada y los datos siguen viniendo de ESPN).
 # Ninguna clave se publica: los datos se consultan en privado.
+#
+# E2 (2 dic 2026): el programador de GitHub casi nunca dispara los
+# workflows programados (en 7 días: 6 de ~60 corridas horarias), así
+# que Poisson quedaba congelado entre el cálculo diario y el siguiente
+# y los momios/EV de los partidos en juego se quedaban viejos. Por eso
+# este workflow corre cada hora todos los días (lun-dom), no solo los
+# días de partido: la carga real está en el paso "Actualizar datos y
+# Poisson (semana)", que regenera los datos de la semana vigente
+# (semana-3) aunque el cron no dispare.
 name: Actualizar datos, Poisson, momios y EV
 
 on:
   schedule:
-    - cron: '17 13 * * *'        # diario, 13:17 UTC (07:17 CST)
-    - cron: '0 * * * 5,6,0'     # cada hora vie/sáb/dom (días de partido)
+    - cron: '17 13 * * *'  # diario, 13:17 UTC (07:17 CST)
+    - cron: '0 * * * *'    # cada hora, todos los días (lun-dom)
   workflow_dispatch:
 
 permissions:
@@ -62,28 +71,16 @@ jobs:
       BSD_TOKEN: ${{ secrets.BSD_TOKEN }}
     steps:
       - uses: actions/checkout@v4
-      - name: Registrar hora de arranque
+      - name: Actualizar datos y Poisson (semana)
         run: |
-          echo "schedule=${{ github.event.schedule}}"
-          date -u +"%Y-%m-%d %H:%M:%S UTC"
-          date +"%Y-%m-%d %H:%M:%S %Z"
-      - uses: actions/setup-python@v5
-        with:
-          python-version: '3.12'
-      - name: Detectar cambio de semana (Luis, 29 nov 2026)
-        run: python3 scripts/cambiar_semana.py
-      - name: Calcular semana actual
-        run: python3 scripts/run_semana.py --config scripts/config/semana-actual.json
-      - name: Calcular entre semana (si hay config)
+          python3 scripts/run_semana.py --config scripts/config/semana-actual.json
+      - name: Actualizar datos y Poisson (entresemana)
         run: |
-          SEMANA=$(python3 -c "import json; print(json.load(open('scripts/config/semana-actual.json'))['semana'])")
-          CFG="scripts/config/semana-${SEMANA}-entresemana.json"
-          if [ -f "$CFG" ]; then
-            python3 scripts/run_semana.py --config "$CFG"
-          else
-            echo "Sin config entre semana para semana ${SEMANA}; solo fin de semana."
-          fi
-      - name: Publicar cambios si los hay
+          python3 scripts/run_semana.py --config scripts/config/semana-2-entresemana.json
+      - name: Medir factores (alineación, entrenador y mercado)
+        run: |
+          python3 scripts/medir_factores.py
+      - name: Publicar cambios
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
