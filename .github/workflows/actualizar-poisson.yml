@@ -25,7 +25,7 @@
 # re-agregaron y el pipeline los sacó del ev.json. Sin el commit del
 # config, el descubrimiento solo dura una corrida.
 # La semana que se calcula es la de `scripts/config/semana-actual.json`.
-# Para cambiar de semana, ese archivo debe apuntar la configuración
+# Para cambiar de semana, ese archivo debe apuntar a la configuración
 # nueva (p. ej. copiar `semana-2.json` sobre `semana-actual.json`).
 # Si existe el config de entre semana de esa semana
 # (`scripts/config/semana-<N>-entresemana.json`), se calcula también
@@ -42,7 +42,7 @@
 # El workflow usa `GITHUB_TOKEN` y el secreto opcional `BSD_TOKEN`
 # (token pelado de Bzzoiro; si no existe, recolectar_momios.py salta la
 # segunda fuente sin romper nada y los datos siguen viniendo de ESPN).
-# Ninguna clave se publica: los datos se consultan en modo privado.
+# Ninguna clave se publica: los datos se consultan en privado.
 name: Actualizar datos, Poisson, momios y EV
 on:
   schedule:
