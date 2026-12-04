@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado_en": "2026-12-04T18:12:08Z",
+  "generado_en": "2026-12-04T18:41:50Z",
   "semana": "3",
   "fuente": "config + ev.json + verified_events.json + teams_last5.json + schedule_*.json + DETAIL embebido en partido.html (preservado) + summary ESPN por evento (estadio + alineacion oficial + standings + h2h; tabla regular MX para Liguilla; tabla UEL (apis/v2) para partidos UEL terminados)",
   "partidos_vivo": {
@@ -5289,7 +5289,7 @@
           "local": [],
           "visita": []
         },
-        "jugadores_en_roster": 0
+        "jugadores_en_roster": 40
       },
       "estadio": {
         "nombre": "Allianz Arena",
@@ -10044,12 +10044,124 @@
         }
       },
       "lineup": {
-        "alineacion_publicada": false,
+        "alineacion_publicada": true,
         "jugadores": {
-          "local": [],
-          "visita": []
+          "local": [
+            {
+              "jugador": "Ronald Koeman",
+              "pos": "G",
+              "dorsal": "1"
+            },
+            {
+              "jugador": "Sem Valk",
+              "pos": "CD",
+              "dorsal": "16"
+            },
+            {
+              "jugador": "Marvin Peersman",
+              "pos": "CD-L",
+              "dorsal": "43"
+            },
+            {
+              "jugador": "Abdelnour Soualhia",
+              "pos": "CD-R",
+              "dorsal": "4"
+            },
+            {
+              "jugador": "Nils Rossen",
+              "pos": "CM-L",
+              "dorsal": "17"
+            },
+            {
+              "jugador": "Isaiah Ahmed",
+              "pos": "CM-R",
+              "dorsal": "6"
+            },
+            {
+              "jugador": "Jeff Hardeveld",
+              "pos": "LM",
+              "dorsal": "2"
+            },
+            {
+              "jugador": "Gerald Alders",
+              "pos": "RM",
+              "dorsal": "3"
+            },
+            {
+              "jugador": "Nökkvi Thórisson",
+              "pos": "F",
+              "dorsal": "11"
+            },
+            {
+              "jugador": "Patrick Brouwer",
+              "pos": "CF-L",
+              "dorsal": "27"
+            },
+            {
+              "jugador": "Ar'jany Martha",
+              "pos": "CF-R",
+              "dorsal": "42"
+            }
+          ],
+          "visita": [
+            {
+              "jugador": "Etienne Vaessen",
+              "pos": "G",
+              "dorsal": "1"
+            },
+            {
+              "jugador": "Hans Hateboer",
+              "pos": "CD-L",
+              "dorsal": "33"
+            },
+            {
+              "jugador": "Thijmen Blokzijl",
+              "pos": "CD-R",
+              "dorsal": "3"
+            },
+            {
+              "jugador": "Wouter Prins",
+              "pos": "LB",
+              "dorsal": "2"
+            },
+            {
+              "jugador": "Jorg Schreuders",
+              "pos": "RB",
+              "dorsal": "14"
+            },
+            {
+              "jugador": "Thom Van Bergen",
+              "pos": "AM",
+              "dorsal": "26"
+            },
+            {
+              "jugador": "Tika De Jonge",
+              "pos": "LM",
+              "dorsal": "8"
+            },
+            {
+              "jugador": "Tygo Land",
+              "pos": "RM",
+              "dorsal": "18"
+            },
+            {
+              "jugador": "Brynjólfur Willumsson",
+              "pos": "F",
+              "dorsal": "9"
+            },
+            {
+              "jugador": "Pelle Clement",
+              "pos": "AM-L",
+              "dorsal": "24"
+            },
+            {
+              "jugador": "David Van Der Werff",
+              "pos": "AM-R",
+              "dorsal": "17"
+            }
+          ]
         },
-        "jugadores_en_roster": 0
+        "jugadores_en_roster": 43
       },
       "estadio": {
         "nombre": "711 Stadion",
@@ -30338,7 +30450,7 @@
     "detalle_generado": 131,
     "detalle_preservado_embebido": 0,
     "detalle_con_estadio": 131,
-    "detalle_con_alineacion_oficial": 40,
+    "detalle_con_alineacion_oficial": 41,
     "detalle_con_standings": 118,
     "detalle_con_h2h": 125,
     "avisos": [
