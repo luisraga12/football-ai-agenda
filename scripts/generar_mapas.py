@@ -28,15 +28,22 @@ solos a los partidos descubiertos:
     (seasonseries, "Last 5 Matchups"). Para la Liguilla MX el
     summary no trae tabla (fase final sin tabla): se usa la tabla
     regular final (Apertura 2026) del summary de un partido de la
-    ultima jornada regular (9 nov 2026).
+    ultima jornada regular (9 nov 2026). Para la Europa League el
+    summary trae la tabla SOLO antes del partido: una vez terminado,
+    groups viene vacio (verificado 3 dic 2026 en los 4 partidos del
+    26 nov: Marseille-Levski, Juventus-Omonia, NEC-Rennes y
+    Sunderland-Jagiellonia); el respaldo es el endpoint ESPN apis/v2
+    (sin «site»), que trae la tabla de 36 equipos tambien despues
+    del partido (ver tabla_europa_league).
 
 Reglas (nada inventado, orden del jefe):
   1. Lo que no tiene fuente queda en null y la pagina lo muestra
      como pendiente. h2h y standings SI tienen fuente: el summary
      de ESPN por evento (tabla en standings.groups, historial en
-     seasonseries). El endpoint /standings de ESPN no responde
-     (404), no se usa. Si alguna fuente falla, el campo queda en
-     null y se avisa, nunca se inventa.
+     seasonseries). El endpoint /standings de site/v2 no responde
+     (404), no se usa; la excepcion es apis/v2 (sin «site») como
+     respaldo UEL (ver tabla_europa_league). Si alguna fuente falla,
+     el campo queda en null y se avisa, nunca se inventa.
   2. Las 28 entradas que ya existen embebidas en partido.html se
      PRESERVAN tal cual (con su h2h, sus standings y sus ultimos 5
      con copas, que el generador no puede reproducir desde
@@ -73,7 +80,7 @@ from datetime import date, datetime, timezone
 
 # Modulo hermano (scripts/): los scripts siempre se corren como
 # `python3 scripts/*.py` desde la raiz del repo, asi que resuelve.
-from http_resiliente import descargar_json
+from http_resiliente import descargar_json, descargar_json_o_none
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -169,6 +176,13 @@ ESPN_BASES = [
     "https://site.api.espn.com/apis/site/v2/sports/soccer",
     "https://site.web.api.espn.com/apis/site/v2/sports/soccer",
 ]
+
+# Endpoint ESPN apis/v2 (SIN «site»): el /standings de site/v2
+# devuelve 404 para TODAS las ligas (verificado 3 dic 2026, tambien
+# eng.1), pero apis/v2 si trae la tabla completa. Solo se usa como
+# respaldo UEL (ver tabla_europa_league); las demas ligas siguen con
+# el summary, que si trae su tabla.
+ESPN_V2_BASE = "https://site.api.espn.com/apis/v2/sports/soccer"
 
 
 def fetch_summary(liga, event_id):
@@ -417,6 +431,63 @@ def tabla_mx_regular():
     return None
 
 
+_TABLA_UEL = None  # cache por corrida: (entries, header) o False
+
+
+def tabla_europa_league():
+    """Tabla UEL 2026-27 (36 equipos, fase de liga) desde ESPN apis/v2.
+
+    El summary ESPN trae la tabla UEL solo ANTES del partido; una vez
+    terminado, standings.groups viene vacio (verificado 3 dic 2026:
+    los 4 partidos del 26 nov 2026 — Marseille-Levski 401915507,
+    Juventus-Omonia 401915502, NEC-Rennes 401915505 y
+    Sunderland-Jagiellonia 401915513 — devuelven groups=[]; el
+    control con eng.1 post-partido si trae su tabla, asi que es un
+    hueco propio de la UEL, no del summary en general). El endpoint
+    site/v2 .../standings devuelve 404 para TODAS las ligas, pero
+    apis/v2 (sin «site») si responde: children[0].standings.entries
+    con los 36 equipos y los mismos stats del summary (rank, points,
+    gamesPlayed, wins, ties, losses, pointDifferential). Se convierte
+    cada entry al formato del summary ({id, team, stats}) para
+    reutilizar _fila_tabla tal cual. Cache por corrida, como
+    tabla_mx_regular. Devuelve (entries, header) o None si falla
+    (la tabla UEL queda en null, nunca se inventa). Verificado
+    contra la tabla oficial de la UEFA (standings.uefa.com, 3 dic
+    2026): los 8 equipos de los 4 partidos coinciden en pos/pts/pj/
+    G/E/P/DG en ambas fuentes.
+    """
+    global _TABLA_UEL
+    if _TABLA_UEL is not None:
+        return _TABLA_UEL or None
+    _TABLA_UEL = False
+    doc = descargar_json_o_none(
+        f"{ESPN_V2_BASE}/uefa.europa/standings", timeout=20)
+    if not doc:
+        print("AVISO: tabla UEL (apis/v2) no disponible")
+        return None
+    try:
+        children = doc.get("children") or []
+        st = (children[0].get("standings") or {}) if children else {}
+        entries = st.get("entries") or []
+        if not entries:
+            print("AVISO: tabla UEL (apis/v2) sin entries")
+            return None
+        filas = []
+        for e in entries:
+            t = e.get("team") or {}
+            filas.append({"id": t.get("id"),
+                          "team": t.get("displayName"),
+                          "stats": e.get("stats") or []})
+        nombre = re.sub(r"^\d{4}-\d{2} ", "",
+                        st.get("seasonDisplayName") or "")
+        header = (nombre or "UEFA Europa League") + " Standings"
+        _TABLA_UEL = (filas, header)
+        return _TABLA_UEL
+    except (AttributeError, IndexError, TypeError) as exc:
+        print(f"AVISO: tabla UEL (apis/v2) ilegible ({exc})")
+        return None
+
+
 def resumen_partido(liga, event_id, home, away, home_id, away_id,
                     dirs, avisos, key):
     """(estadio, lineup, summary) del partido desde el summary ESPN.
@@ -647,6 +718,23 @@ def main():
             else:
                 avisos.append(f"{home} vs {away}: sin tabla regular MX "
                               "(standings pendiente)")
+        if standings is None and p["liga"] == "uefa.europa":
+            # UEL: el summary trae la tabla solo antes del partido;
+            # terminado, groups viene vacio. Respaldo apis/v2.
+            ref = tabla_europa_league()
+            if ref is not None:
+                entries_uel, header_uel = ref
+                casa = _fila_tabla(entries_uel, p["home_id"], home)
+                fuera = _fila_tabla(entries_uel, p["away_id"], away)
+                if casa and fuera:
+                    standings = {"home": casa, "away": fuera}
+                    header_tabla = header_uel
+                else:
+                    avisos.append(f"{home} vs {away}: equipos sin "
+                                  "fila en la tabla UEL (apis/v2)")
+            else:
+                avisos.append(f"{home} vs {away}: sin tabla UEL "
+                              "(apis/v2) (standings pendiente)")
         h2h = extraer_h2h(summary)
         if standings is None:
             avisos.append(f"{home} vs {away}: sin standings ESPN "
@@ -707,7 +795,8 @@ def main():
                    "teams_last5.json + schedule_*.json + DETAIL "
                    "embebido en partido.html (preservado) + summary "
                    "ESPN por evento (estadio + alineacion oficial + "
-                   "standings + h2h; tabla regular MX para Liguilla)"),
+                   "standings + h2h; tabla regular MX para Liguilla; "
+                   "tabla UEL (apis/v2) para partidos UEL terminados)"),
         "partidos_vivo": partidos_vivo,
         "detalle": detalle,
         "resumen": {

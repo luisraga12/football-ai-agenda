@@ -1,0 +1,24 @@
+# Football AI Agenda — regla 7 (R1, 3 dic 2026)
+#
+# data/*/raw/ es CACHE de trabajo regenerable en cada corrida (JSON crudos
+# de ESPN: summary_*, schedule_*, avg_*, scoreboard_*, odds_* e intermedios
+# poisson_result.json / ev_result.json / verified_events.json /
+# league_avgs.json / descubrimiento_vistos.json). NO se commitea: a 3 dic
+# 2026 son 3.004 archivos y 727,2 MB, el 99,0 % del checkout (ver
+# MEDICION.md en e1-plan-terminacion/R1/).
+#
+# EXCEPCION: la pagina lee en vivo dos archivos de raw/ y esos SI se
+# commitean: teams_last5.json (Radiografia, index.html y partido.html)
+# y momios.json (momios). Entre todas las semanas suman ~0,6 MB. Los
+# workflows hacen `git add` selectivo con esos dos archivos nombrados;
+# el resto de raw/ nunca se agrega.
+#
+# OJO: .gitignore NO des-trackea lo ya commiteado. Los raw/ viejos siguen
+# en el arbol y en el historial hasta que el jefe decida quitarlos (ver
+# NOTA-docstrings-historial.md); lo que impide que se SIGAN actualizando
+# es el `git add` selectivo de los workflows, no este archivo. Verificado
+# en repo de prueba: con un summary_* ya trackeado, `git add data/` lo
+# vuelve a stagear pese al .gitignore.
+data/*/raw/*
+!data/*/raw/teams_last5.json
+!data/*/raw/momios.json

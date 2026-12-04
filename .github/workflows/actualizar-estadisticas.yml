@@ -1,0 +1,81 @@
+# Estadísticas de partidos terminados (Football AI Agenda)
+#
+# X2 (3 dic 2026, Empleado 1): workflow DEDICADO a publicar las
+# estadísticas de los partidos terminados en el detalle (partido.html).
+# Antes, las estadísticas solo se refrescaban dentro de otros dos
+# caminos, y los dos tenían huecos:
+#   - run_semana.py (paso 9) dentro de actualizar-poisson.yml: corre
+#     cada hora (el puntero al config de entre semana ya se deriva
+#     de la semana vigente — A2, PR #188, 3 dic 2026), PERO si
+#     cualquier paso 0-8 falla o la validación final falla,
+#     el paso de publicación no corre y las estadísticas escritas por el
+#     paso 9 nunca llegan a main.
+#   - El refresco del workflow vivo (actualizar-vivo.yml): cubre los dos
+#     configs, PERO solo si mapas.json tiene más de 15 min y solo cuando
+#     el programador de GitHub dispara la corrida (documentado: dispara
+#     una fracción pequeña de las programadas).
+# Este workflow corre SOLO calcular_estadisticas.py para los dos configs
+# de la semana vigente (fin de semana + entre semana) y publica SOLO
+# estadisticas.json (los raw/summary son cache de la corrida: se
+# regeneran desde ESPN y NO se commitean, regla 7 R1). No toca Poisson,
+# momios, EV, mapas ni Fuerza del XI: un fallo aquí no arrastra nada
+# más, y un fallo en run_semana.py tampoco bloquea las estadísticas.
+# Cadencia: cada 30 min en ventanas de partido (mismas ventanas que el
+# workflow vivo), para que un partido terminado tenga sus estadísticas
+# como mucho ~30 min después del final. Cada corrida hace ~110 consultas
+# de scoreboard (una por liga y fecha) + un summary por partido
+# terminado; con la fusión de calcular_estadisticas.py (X2), una corrida
+# con ESPN fallando para una liga conserva lo ya publicado en vez de
+# borrarlo.
+# El config de entre semana se deriva de la semana vigente (A2,
+# PR #188, 3 dic 2026): al cambiar de semana no hay que mover ningún
+# puntero, el workflow lo calcula solo.
+# Los workflows programados (`schedule`) solo corren en `main`.
+name: Estadísticas partidos terminados
+on:
+  schedule:
+    - cron: '2,32 17-23 * * 1,2,3,4' # lun-jue 17:00-23:55 UTC (entre semana)
+    - cron: '2,32 12-23 * * 5,6,0' # vie-dom 12:00-23:55 UTC (fin de semana)
+    - cron: '2,32 0-4 * * *' # todos los días 00:00-04:55 UTC (Liga MX noche)
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  estadisticas:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Estadísticas partidos terminados (semana actual + entre semana)
+        run: |
+          python3 scripts/calcular_estadisticas.py --config scripts/config/semana-actual.json
+          # A2 (3 dic 2026): el config de entre semana se deriva de la semana
+          # vigente en scripts/config/semana-actual.json (campo "semana": N).
+          N=$(python3 -c "import json; print(json.load(open('scripts/config/semana-actual.json'))['semana'])")
+          CFG="scripts/config/semana-${N}-entresemana.json"
+          if [ -f "$CFG" ]; then
+            echo "Entresemana: semana $N ($CFG)"
+            python3 scripts/calcular_estadisticas.py --config "$CFG"
+          else
+            echo "Sin entresemana para la semana $N ($CFG no existe); sigue solo el fin de semana."
+          fi
+      - name: Publicar cambios si los hay
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          for f in data/semana-*/estadisticas.json; do [ -f "$f" ] && git add "$f"; done
+          # Regla 7 (R1): NO se agrega data/semana-*/raw — los summary_* son
+          # cache de la corrida (se re-descargan de ESPN en cada corrida);
+          # commitearlos volvería a engordar el repo (~618 MB).
+          git diff --cached --quiet || git commit -m "Actualizar estadísticas partidos terminados (auto)"
+          # Otro workflow puede haber pusheado entre el checkout y este
+          # push: rebase antes de pushear y reintentar hasta 3 veces
+          # (mismo patrón que actualizar-vivo.yml).
+          for i in 1 2 3; do
+            if git push; then break; fi
+            git pull --rebase origin "${GITHUB_REF_NAME}" || git rebase --abort || true
+            sleep 5
+          done
+          git push

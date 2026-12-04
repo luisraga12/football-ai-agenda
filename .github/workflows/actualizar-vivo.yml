@@ -33,13 +33,28 @@
 # (calcular_fuerza_oficial.py) y estadísticas de partidos terminados
 # (calcular_estadisticas.py: semana-actual + todos los configs
 # semana-*-entresemana.json presentes — el de la semana vigente es el
-# que tiene partidos terminándose ahora; el workflow de Poisson apunta
-# todavía al de la semana pasada), pero SOLO si la última
+# que tiene partidos terminándose ahora; el workflow de Poisson deriva
+# el config de entre semana de la semana vigente (A2, PR #188,
+# 3 dic 2026), pero SOLO si la última
 # generación de mapas tiene más de 15 min (guarda sobre el generado_en
 # UTC de data/mapas.json), para no saturar ESPN con ~132 consultas por
 # corrida. El refresco no bloquea el marcador: si falla, el vivo se
 # publica igual (continue-on-error). No se toca la lógica de predicción
 # ni los momios.
+# M3 (Empleado 1, 3 dic 2026): el log de snapshots (data/live-log) es
+# append-only y ahora guarda UN snapshot por partido en juego por
+# corrida + un cierre por partido terminado (ver
+# scripts/generar_vivo.py reglas 8-10). ADVERTENCIA HONESTA: el
+# cron de 5 min es solo la INTENCION — GitHub casi no dispara los
+# workflows programados (vivo 16 de ~1.344 huecos en 7 dias, dato del
+# propio encabezado de abajo). Ningun cambio a este archivo hace que
+# GitHub dispare mas; la cadencia real depende del programador o de
+# un disparo externo (disparador de Muse cada 15 min,
+# docs/disparador-externo.md — en vivo desde 3 dic 2026). Lo que SI arregla este archivo: (1) concurrency, para
+# que dos corridas retrasadas no se solapen escribiendo el mismo
+# .jsonl y peleando en el push; (2) observabilidad: cada corrida
+# imprime cuantos snapshots hay en el log, para ver en el log de
+# Actions si el log se llena o no.
 name: Marcador en vivo (cache)
 on:
   schedule:
@@ -49,6 +64,14 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+# M3: serializa las corridas (cancel-in-progress: false = se encolan,
+# no se cancelan). Sin esto, dos corridas retrasadas por GitHub pueden
+# correr a la vez: ambas anaden lineas al mismo .jsonl y ambas intentan
+# pushear, y el rebase del segundo push puede conflictuar y perder el
+# commit con los snapshots. Con concurrency solo hay una escritora.
+concurrency:
+  group: marcador-vivo
+  cancel-in-progress: false
 jobs:
   vivo:
     runs-on: ubuntu-latest
@@ -59,6 +82,20 @@ jobs:
           python-version: '3.12'
       - name: Generar data/vivo.json
         run: python3 scripts/generar_vivo.py
+      - name: Mostrar estado del log de snapshots (M3)
+        run: |
+          # Observabilidad: cuantos snapshots hay por dia y cuantos
+          # partidos distintos cubren. No falla nunca: solo informa.
+          # Si el numero no sube durante un partido en juego, el
+          # programador no disparo (ver DIAGNOSTICO.md de M3).
+          if [ -d data/live-log ]; then
+            for f in data/live-log/*.jsonl; do
+              [ -f "$f" ] || continue
+              echo "$f: $(wc -l < "$f") snapshots, $(python3 -c "import json,sys; print(len({json.loads(l).get('evento') for l in open(sys.argv[1]) if l.strip()}))" "$f") partidos"
+            done
+          else
+            echo "Sin data/live-log todavia (ningun partido en juego con snapshot)."
+          fi
       - name: Refrescar alineaciones y estadísticas (guarda 15 min)
         continue-on-error: true
         run: |
@@ -102,15 +139,27 @@ jobs:
           # si no existe, git add fallaba (exit 128) y no se publicaba nada.
           [ -f data/vivo-log.json ] && git add data/vivo-log.json
           # data/live-log/ solo existe cuando hay snapshots de partidos
-          # en juego con stats; misma guarda que vivo-log.json.
+          # en juego (M3: uno por corrida por partido en juego + un
+          # cierre por partido terminado); misma guarda que vivo-log.json.
+          # El log es append-only: el commit publica las lineas nuevas
+          # sin tocar las anteriores.
           [ -d data/live-log ] && git add data/live-log
           # Refresco intradía (2 dic 2026, E2): mapas, Fuerza del XI y
-          # estadísticas (+ raw de estadísticas, como hace run_semana con
-          # 'git add data/'). Si el refresco no corrió, estos git add no
+          # estadísticas. Si el refresco no corrió, estos git add no
           # agregan nada nuevo.
+          # Regla 7 (R1, 3 dic 2026): ELIMINADO el bucle que hacia
+          # `git add data/semana-*/raw` — commiteaba los summary_*
+          # crudos que calcular_estadisticas.py guarda como cache
+          # (1.523 archivos, 618,0 MB). Los summary se regeneran en
+          # cada corrida desde ESPN; lo que la pagina necesita de este
+          # refresco es solo estadisticas.json (+ mapas y Fuerza).
+          # Tampoco se agregan raw/teams_last5.json ni raw/momios.json
+          # aqui: este workflow no los regenera (los commitea Poisson).
           git add data/mapas.json data/fuerza_xi.json
           for f in data/semana-*/estadisticas.json; do [ -f "$f" ] && git add "$f"; done
-          for d in data/semana-*/raw; do [ -d "$d" ] && git add "$d"; done
+          # Diagnostico R1: lo que quede modificado sin stagear es un
+          # archivo que este `git add` no cubre; revisarlo en el log.
+          git status --porcelain
           git diff --cached --quiet || git commit -m "Actualizar marcador en vivo (auto)"
           # Otro workflow puede haber pusheado entre el checkout y este
           # push (la corrida de mapas del 2 dic 14:23 UTC falló así:

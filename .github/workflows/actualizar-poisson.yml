@@ -15,8 +15,18 @@
 #   en los últimos 7 días — así que no se deja ningún día con partido
 #   fuera del horario.)
 # - Manual (`workflow_dispatch`): para probar o forzar una corrida.
-# El paso "Publicar cambios" hace `git add data/ scripts/config/`:
-# el config TAMBIÉN se commitea, porque el descubrimiento (paso 0)
+# El paso "Publicar cambios" hace `git add` SELECTIVO (regla 7, R1,
+# 3 dic 2026): solo los archivos de datos que la pagina necesita y
+# scripts/config/. NUNCA `git add data/`: data/semana-*/raw/ es cache
+# regenerable (a 3 dic 2026: 3.004 archivos, 727,2 MB, 99,0 % del
+# checkout) y `git add data/` lo commiteaba en cada corrida (p. ej.
+# commit 4cf75e8, 3 dic: 300 archivos, 294 de raw/). EXCEPCION: la
+# pagina lee en vivo data/<config>/raw/teams_last5.json (Radiografia)
+# y data/<config>/raw/momios.json (momios), asi que esos dos SI se
+# agregan por nombre. El resto de raw/ queda fuera por .gitignore
+# (y, ojo, .gitignore solo no bastaria: los raw/ viejos ya estan
+# trackeados y `git add data/` los volveria a stagear).
+# El config TAMBIÉN se commitea, porque el descubrimiento (paso 0)
 # lo modifica cuando ESPN publica un partido tarde. Lección de la
 # Liguilla, 24 nov 2026 (Semana 7): la corrida c892956 descubrió los
 # 8 cuartos de final y los puso en el ev.json, pero el workflow solo
@@ -83,6 +93,34 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/ scripts/config/
+          # git add SELECTIVO (regla 7, R1, 3 dic 2026): solo lo que la
+          # pagina necesita. NUNCA `git add data/`: commiteaba raw/
+          # (cache regenerable, 727,2 MB). La lista cubre todo lo que
+          # run_semana.py + medir_factores.py escriben: por semana los
+          # procesados (ev, movimientos, tendencias, XI probable,
+          # estadisticas, tablas .md, fragmentos, historial) + los DOS
+          # archivos de raw/ que la pagina lee en vivo (teams_last5 y
+          # momios); en data/ raiz resultados, mapas, Fuerza del XI y
+          # parlay. Los globs valen para semanas futuras (semana-4...).
+          # Si un patron no casa con ningun archivo, se salta sin
+          # romper la corrida ([ -e ... ]). Si un paso futuro escribe
+          # un archivo procesado NUEVO, hay que anadirlo aqui: el
+          # `git status` de abajo lo deja visible en el log.
+          for patron in \
+            "data/resultados.json" "data/mapas.json" "data/fuerza_xi.json" "data/parlay-del-dia.json" \
+            "data/semana-*/ev.json" "data/semana-*/ev-ayer.json" "data/semana-*/ev-ayer-fecha.txt" \
+            "data/semana-*/movimientos.json" "data/semana-*/tendencias.json" \
+            "data/semana-*/alineacion-probable.json" "data/semana-*/estadisticas.json" \
+            "data/semana-*/tabla-*.md" "data/semana-*/fragmento-momios.html" \
+            "data/semana-*/fragmento-momios.css" "data/semana-*/historial.json" \
+            "data/semana-*/historial.html" "data/semana-*/resultados_verificados.json" \
+            "data/semana-*/raw/teams_last5.json" "data/semana-*/raw/momios.json"; do
+            for f in $patron; do [ -e "$f" ] && git add "$f"; done
+          done
+          git add scripts/config/
+          # Diagnostico R1: lo que quede modificado sin stagear (o sin
+          # seguimiento y sin ignorar) es un archivo que este `git add`
+          # no cubre; revisarlo antes de dar el cambio por bueno.
+          git status --porcelain
           git diff --cached --quiet || git commit -m "Actualizar datos y Poisson (auto)"
           git push

@@ -42,9 +42,33 @@ Reglas (orden del jefe, 24 nov 2026; propuesta-vivo-cache.md):
      summary falla, se conservan las ultimas conocidas y el fallo
      queda en vivo-log.json; la corrida no falla. Un partido
      terminado conserva sus ultimas stats (las finales).
-  8. Log de snapshots: cada cambio de un partido en juego con stats
-     anade una linea JSONL a data/live-log/YYYY-MM-DD.jsonl (fecha de
-     Mexico), para calibrar el modelo en vivo; nunca se reescribe.
+  8. Log de snapshots (M3, 3 dic 2026 — cambia la regla anterior):
+     CADA partido en juego deja UN snapshot por corrida en
+     data/live-log/YYYY-MM-DD.jsonl (fecha de Mexico, append-only),
+     tenga o no stats nuevas: minuto, marcador, TDA, posesion, tiros,
+     corners, rojas y cambios. Antes solo se guardaba si el contenido
+     habia cambiado y habia al menos un stat, asi que el log quedaba
+     con 1-2 snapshots por partido (ver DIAGNOSTICO.md: 46 lineas
+     para 39 partidos; 28 de 37 terminados sin ningun snapshot).
+     Los duplicados exactos se evitan leyendo el archivo del dia
+     (y el de ayer) antes de escribir: no se repite un snapshot con
+     mismo (evento, minuto, marcador, TDA). Nunca se borra ni se
+     reescribe el archivo: solo se anade al final.
+  9. Snapshot de cierre: cuando un partido pasa de "in" a "post" en
+     esta corrida se pide el summary una ultima vez y se guarda un
+     snapshot con cierre=true y las stats FINALES. Sin esto el ultimo
+     snapshot podia ser del 45' o del 76' y nunca habia estado final.
+     El cierre no se duplica: si ya existe uno para ese evento, no se
+     escribe otro. Los snapshots de cierre son para calibrar (punto
+     final), no para la prediccion en vivo mostrada (ver el parche de
+     generar_resultados.py en M3).
+  10. Procedencia de las stats: cada snapshot lleva stats_de =
+      "summary" (frescas de esta corrida), "anterior" (heredadas
+      porque el summary fallo) o "ninguna" (sin stats: se guarda
+      igual minuto+marcador, con nulls, nunca 0 inventado). La
+      calibracion solo usa stats_de="summary" para la regresion;
+      "anterior"/"ninguna" solo valen para la trayectoria de
+      minuto+marcador. stats_completas=true exige TDA de ambos lados.
 
 Uso:
     python3 scripts/generar_vivo.py [--config scripts/config/semana-actual.json]
@@ -281,22 +305,156 @@ def contenido_igual(a, b):
     return True
 
 
-def registrar_snapshots(snapshots, log_dir, fecha_mx):
-    """Anade snapshots de partidos en juego a
-    data/live-log/YYYY-MM-DD.jsonl (fecha de Mexico, append-only).
+def _minuto_num(txt):
+    """Minuto como entero ("45'+2'" -> 45, "90'+8'" -> 90, "" -> None).
 
-    Solo se llama con snapshots de partidos en juego con stats cuyo
-    contenido cambio en esta corrida; si no hay snapshots no se crea
-    nada. Cada linea lleva "cuando" (ISO UTC) para que dos snapshots
-    iguales sean distinguibles.
+    La calibracion ordena por minuto numerico; el texto original se
+    conserva en el snapshot como "minuto".
+    """
+    m = re.match(r"^\s*(\d+)", str(txt or ""))
+    return int(m.group(1)) if m else None
+
+
+def _armar_snapshot(cuando_iso, semana, liga, ext, stats, stats_de,
+                    cierre=False, backfill=False):
+    """Un snapshot v2 (compatible con v1: conserva todos sus campos).
+
+    Campos nuevos: semana, fecha_partido (para rearmar la trayectoria
+    de un partido que cruza la medianoche de Mexico), minuto_num,
+    cambios, stats_de, stats_completas, cierre, backfill. Los valores
+    que ESPN no trae son null, nunca 0 inventado. backfill=true solo
+    lo pone scripts/backfill_cierre.py (snapshot final rescatado
+    despues, no observado en vivo)."""
+    st = stats if isinstance(stats, dict) else {}
+    completas = (stats_de == "summary"
+                 and st.get("tda_h") is not None
+                 and st.get("tda_a") is not None)
+    return {
+        "cuando": cuando_iso, "evento": ext.get("evento_id"),
+        "liga": liga, "semana": semana,
+        "fecha_partido": ext.get("fecha"),
+        "home": ext["home"], "away": ext["away"],
+        "minuto": ext.get("minuto", ""),
+        "minuto_num": _minuto_num(ext.get("minuto", "")),
+        "marcador": [ext.get("marcador_local"),
+                     ext.get("marcador_visita")],
+        "tiros": [st.get("tiros_h"), st.get("tiros_a")],
+        "tda": [st.get("tda_h"), st.get("tda_a")],
+        "pos": [st.get("pos_h"), st.get("pos_a")],
+        "corners": [st.get("corn_h"), st.get("corn_a")],
+        "rojas": ext.get("rojas", []),
+        "cambios": ext.get("cambios", {"local": [], "visita": []}),
+        "stats_de": stats_de,
+        "stats_completas": completas,
+        "cierre": cierre,
+        "backfill": backfill,
+    }
+
+
+def _clave_snapshot(s):
+    """Clave anti-duplicado: mismo evento, minuto, marcador y TDA.
+
+    Dos corridas en el mismo minuto con los mismos datos son el mismo
+    estado del partido: no se guarda dos veces. Si cambia CUALQUIERA
+    de los cuatro (minuto, marcador o TDA de un lado), es un estado
+    nuevo y si se guarda. El "cuando" NO entra en la clave: dos
+    corridas con 5 min de diferencia que ven lo mismo no duplican.
+    """
+    tda = s.get("tda") or [None, None]
+    marc = s.get("marcador") or [None, None]
+    return (str(s.get("evento")), str(s.get("minuto")),
+            marc[0], marc[1], tda[0], tda[1], bool(s.get("cierre")))
+
+
+def _claves_existentes(log_dir, fechas):
+    """Claves de snapshots ya guardadas en los archivos de esas fechas.
+
+    Se leen el archivo de hoy y el de ayer (un partido que cruza la
+    medianoche de Mexico reparte sus snapshots en dos archivos). Los
+    archivos son pequenos (decenas de lineas/dia a cadencia real,
+    ~200/dia a cadencia ideal de 5 min); leerlos enteros es barato.
+    Las lineas rotas se saltan, nunca tumban la corrida.
+    """
+    claves = set()
+    for fecha in fechas:
+        path = os.path.join(log_dir, f"{fecha}.jsonl")
+        if not os.path.isfile(path):
+            continue
+        try:
+            with open(path, encoding="utf-8") as f:
+                for linea in f:
+                    linea = linea.strip()
+                    if not linea:
+                        continue
+                    try:
+                        claves.add(_clave_snapshot(json.loads(linea)))
+                    except ValueError:
+                        continue
+        except OSError:
+            continue
+    return claves
+
+
+def _ya_hay_cierre(log_dir, evento_id):
+    """True si ya existe un snapshot de cierre para ese evento.
+
+    Se revisan TODOS los .jsonl del directorio (son pocos archivos,
+    uno por dia). El cierre se escribe una sola vez por partido.
+    """
+    if not os.path.isdir(log_dir):
+        return False
+    for nombre in sorted(os.listdir(log_dir)):
+        if not nombre.endswith(".jsonl"):
+            continue
+        try:
+            with open(os.path.join(log_dir, nombre),
+                      encoding="utf-8") as f:
+                for linea in f:
+                    linea = linea.strip()
+                    if not linea:
+                        continue
+                    try:
+                        s = json.loads(linea)
+                    except ValueError:
+                        continue
+                    if (str(s.get("evento")) == str(evento_id)
+                            and s.get("cierre")):
+                        return True
+        except OSError:
+            continue
+    return False
+
+
+def registrar_snapshots(snapshots, log_dir, fecha_mx, fecha_ayer_mx=None):
+    """Anade snapshots a data/live-log/YYYY-MM-DD.jsonl (fecha de
+    Mexico, append-only). Devuelve cuantos se escribieron.
+
+    M3 (3 dic 2026): se escribe UN snapshot por partido en juego por
+    corrida, tenga o no stats nuevas, y un snapshot de cierre por
+    partido terminado. Anti-duplicado: antes de escribir se leen las
+    claves ya guardadas (hoy + ayer) y se salta el snapshot cuya
+    clave ya existe. Nunca se borra ni se reescribe el archivo: solo
+    se anade al final (open "a" + flush + fsync). Si no hay snapshots
+    no se crea nada.
     """
     if not snapshots:
-        return
+        return 0
+    fechas = [fecha_mx] + ([fecha_ayer_mx] if fecha_ayer_mx else [])
+    vistas = _claves_existentes(log_dir, fechas)
     os.makedirs(log_dir, exist_ok=True)
     path = os.path.join(log_dir, f"{fecha_mx}.jsonl")
+    escritos = 0
     with open(path, "a", encoding="utf-8") as f:
         for s in snapshots:
+            clave_s = _clave_snapshot(s)
+            if clave_s in vistas:
+                continue
+            vistas.add(clave_s)
             f.write(json.dumps(s, ensure_ascii=False) + "\n")
+            escritos += 1
+        f.flush()
+        os.fsync(f.fileno())
+    return escritos
 
 
 def registrar_fallos(fallos, log_path):
@@ -383,6 +541,7 @@ def main():
     nuevos = dict(previos)
     fallos = []
     snapshots = []
+    cierres = []  # M3: partidos que en esta corrida pasan in -> post
     consultados = 0
     encontrados = 0
     for liga, fecha in pares:
@@ -416,6 +575,10 @@ def main():
             # conocidas y el fallo queda en vivo-log.json; la corrida
             # no falla. Un partido terminado conserva sus ultimas
             # stats (las finales).
+            # M3: stats_de registra DE DONDE salen las stats de este
+            # snapshot: "summary" (frescas), "anterior" (heredadas
+            # porque el summary fallo) o "ninguna" (sin stats).
+            stats_de = "ninguna"
             if ext["estado"] == "in" and ext.get("evento_id"):
                 sumario = None
                 try:
@@ -433,6 +596,7 @@ def main():
                     ext["rojas"] = rojas
                     ext["stats"] = stats
                     ext["cambios"] = cambios
+                    stats_de = "summary" if stats is not None else "ninguna"
                     min_ef = minuto_sum or ext.get("minuto") or ""
                     if stats is not None:
                         stats["min"] = min_ef
@@ -442,34 +606,34 @@ def main():
                     for campo in ("rojas", "stats", "cambios"):
                         if campo in anterior:
                             ext[campo] = anterior[campo]
+                    stats_de = ("anterior"
+                                if anterior.get("stats") is not None
+                                else "ninguna")
             elif anterior is not None:
                 # No en juego (o sin evento): conserva sus ultimas
                 # rojas/stats (las finales de un terminado).
                 for campo in ("rojas", "stats", "cambios"):
                     if campo in anterior:
                         ext[campo] = anterior[campo]
-            # Snapshot para el log en vivo: solo si esta en juego,
-            # tiene al menos un dato de stats y su informacion cambio
-            # en esta corrida.
-            st = ext.get("stats")
-            tiene_stats = (isinstance(st, dict)
-                           and any(v is not None
-                                   for k, v in st.items() if k != "min"))
-            if ext["estado"] == "in" and tiene_stats:
-                if anterior is None or not contenido_igual(anterior, ext):
-                    snapshots.append({
-                        "cuando": ahora_iso, "evento": ext.get("evento_id"),
-                        "liga": liga, "home": ext["home"],
-                        "away": ext["away"],
-                        "minuto": ext.get("minuto", ""),
-                        "marcador": [ext.get("marcador_local"),
-                                     ext.get("marcador_visita")],
-                        "tiros": [st.get("tiros_h"), st.get("tiros_a")],
-                        "tda": [st.get("tda_h"), st.get("tda_a")],
-                        "pos": [st.get("pos_h"), st.get("pos_a")],
-                        "corners": [st.get("corn_h"), st.get("corn_a")],
-                        "rojas": ext.get("rojas", []),
-                    })
+            # M3: snapshot para el log en vivo: UNO por corrida por
+            # cada partido en juego, tenga o no stats nuevas. Antes
+            # solo se guardaba si habia stats Y el contenido habia
+            # cambiado: con el programador de GitHub disparando tan
+            # poco, eso dejo 28 de 37 terminados sin ningun snapshot.
+            # Sin stats se guarda igual (minuto+marcador, nulls en
+            # stats, nunca 0 inventado); el anti-duplicado de
+            # registrar_snapshots evita repetir el mismo estado.
+            if ext["estado"] == "in":
+                snapshots.append(_armar_snapshot(
+                    ahora_iso, semana, liga, ext, ext.get("stats"),
+                    stats_de))
+            # M3: transicion in -> post: se marca para el snapshot de
+            # cierre (summary final despues del bucle). Sin esto el
+            # ultimo snapshot podia ser del 45' o del 76'.
+            if (anterior is not None and anterior.get("estado") == "in"
+                    and ext["estado"] == "post"):
+                cierres.append({"liga": liga, "ext": dict(ext),
+                                "anterior": anterior})
             if anterior is not None and contenido_igual(anterior, ext):
                 # Sin cambio real: se conserva la entrada tal cual (con
                 # su actualizado_en), para no reescribir cada 5 minutos.
@@ -479,6 +643,43 @@ def main():
             encontrados += 1
         print(f"OK {liga} {fecha} via {host.split('/')[2]}: "
               f"{len(eventos)} eventos en el scoreboard.")
+
+    # M3: snapshots de cierre. Por cada partido que en esta corrida
+    # paso de "in" a "post" se pide el summary una ultima vez y se
+    # guarda un snapshot con cierre=true y las stats FINALES (FT).
+    # Si el summary falla, se cierra con las ultimas stats conocidas
+    # y stats_de="anterior" (nunca se inventa un 0). Si el partido
+    # nunca se vio "in" (el programador no disparo en todo el
+    # partido), aqui NO se inventa trayectoria: esos casos los cubre
+    # el backfill aparte (scripts/backfill_cierre.py, M3).
+    for c in cierres:
+        ext_c = c["ext"]
+        evento_c = ext_c.get("evento_id")
+        if evento_c and _ya_hay_cierre(args.live_log_dir, str(evento_c)):
+            continue
+        stats_c = ext_c.get("stats")
+        stats_de_c = "anterior" if stats_c is not None else "ninguna"
+        if evento_c:
+            try:
+                sum_c = summary(c["liga"], evento_c)
+                rojas_c, stats_n, cambios_c, _min_c = extraer_rojas_stats(
+                    sum_c, ext_c["home_id"], ext_c["away_id"])
+                if stats_n is not None:
+                    stats_c = stats_n
+                    stats_de_c = "summary"
+                    ext_c["rojas"] = rojas_c
+                    ext_c["cambios"] = cambios_c
+            except Exception as e:  # noqa: BLE001 - fail-soft
+                fallos.append({"cuando": ahora_iso, "liga": c["liga"],
+                               "fecha": ext_c.get("fecha"),
+                               "error": "summary de cierre no disponible: "
+                                        f"{ext_c['home']} vs "
+                                        f"{ext_c['away']}: "
+                                        f"{type(e).__name__}: {e}"})
+                print(f"AVISO summary cierre {c['liga']} {evento_c}: {e}")
+        snapshots.append(_armar_snapshot(
+            ahora_iso, semana, c["liga"], ext_c, stats_c, stats_de_c,
+            cierre=True))
 
     # Siembra: todo partido del config sin entrada recibe una entrada
     # programada (estado 'pre', sin marcador, origen 'config'). Asi
@@ -513,9 +714,12 @@ def main():
     # fallos quedan en vivo-log.json.
 
     lista = [nuevos[k] for k in sorted(nuevos)]
-    # Log de snapshots en vivo (append-only, solo si hubo cambios en
-    # partidos en juego con stats).
-    registrar_snapshots(snapshots, args.live_log_dir, hoy_mx)
+    # Log de snapshots en vivo (append-only, uno por partido en juego
+    # por corrida + un cierre por partido terminado; M3). Se escribe
+    # ANTES del early-return de "sin cambios": un snapshot nuevo se
+    # publica aunque vivo.json no haya cambiado.
+    n_snaps = registrar_snapshots(snapshots, args.live_log_dir, hoy_mx,
+                                  ayer_mx)
     previos_lista = (viejo.get("partidos")
                      if isinstance(viejo, dict) else None)
     if previos_lista == lista:
@@ -525,7 +729,8 @@ def main():
         if fallos:
             registrar_fallos(fallos, args.log)
         print(f"vivo.json: sin cambios ({len(lista)} partidos, "
-              f"{len(fallos)} fallo(s) en esta corrida).")
+              f"{len(fallos)} fallo(s), "
+              f"{n_snaps} snapshot(s) en esta corrida).")
         return 0
     advertencia = None
     if fallos:
@@ -561,7 +766,8 @@ def main():
     print(f"vivo.json: {len(lista)} partidos "
           f"({encontrados} actualizados en esta corrida, "
           f"{sembrados} sembrados del config, "
-          f"{len(fallos)} fallo(s)).")
+          f"{len(fallos)} fallo(s), "
+          f"{n_snaps} snapshot(s) en esta corrida).")
     return 0
 
 
