@@ -1,0 +1,54 @@
+# Historial del modelo, rutina de los lunes (Football AI Agenda)
+#
+# Calcula "Cómo le fue al modelo" de la semana cerrada y, si los datos
+# cambiaron, hace commit de los archivos generados en `data/`.
+# - Lunes 13:00 UTC (07:00 CST): la semana (lunes-domingo) cerró el
+#   domingo; el script detecta sola cuál es la semana cerrada desde
+#   scripts/config/semana-actual.json (si la rotación a la semana nueva
+#   ya ocurrió, es N-1; si todavía no, es N porque su última fecha ya
+#   pasó). Lee los ev.json CONGELADOS de esa semana (fin de semana +
+#   entre semana) y los scoreboards en raw/; los partidos que sigan sin
+#   resultado final se cierran con ESPN en vivo (scoreboard keyless).
+# - Manual (`workflow_dispatch`): para probar o forzar una corrida.
+#
+# NO va en actualizar-poisson.yml ni en run_semana.py (flujo diario):
+# ahí los partidos aún no se juegan y el historial saldría vacío o
+# parcial. Es su propio workflow porque corre sobre la semana CERRADA,
+# no sobre la semana en curso.
+#
+# Lo que publica: data/semana-N/historial.json + data/semana-N/historial.html
+# (mismo esquema que el historial manual + la recomendación por mercado).
+# NO toca index.html: el jefe porta el fragmento HISTORIAL-INICIO/FIN a
+# la página (mismo paso manual que hoy, pero ya sin calcular nada a mano).
+#
+# Si la semana sigue parcial (algún partido sin resultado final en raw,
+# ev.json ni ESPN), el script falla con exit 2 SIN escribir nada: la
+# tabla vieja sigue visible y no se publica un parcial como cerrado.
+# NOTA: los workflows programados (`schedule`) solo corren en la rama
+# por defecto (`main`).
+name: Historial del modelo (lunes)
+on:
+  schedule:
+    - cron: '0 13 * * 1' # lunes, 13:00 UTC (07:00 CST)
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  historial:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0 # la arqueología git necesita el historial
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Historial de la semana cerrada
+        run: python3 -u scripts/run_historial_auto.py
+      - name: Publicar cambios
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/semana-*/historial.json data/semana-*/historial.html
+          git diff --cached --quiet || git commit -m "Historial de la semana cerrada (auto, lunes)"
+          git push
