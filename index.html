@@ -3122,10 +3122,10 @@ var key = norm(m.home) + "-vs-" + norm(m.away);
     p.textContent = "Semáforo encendido con momios DraftKings (ESPN). Cada tarjeta muestra su mejor pick y su EV; el botón «Solo con valor (EV+)» ya filtra las " + conValor + " tarjetas con valor (de ellas, " + verdes + " verdes: " + verMW + " de " + totMW + " entre semana y " + verFS + " de " + totFS + " el fin de semana). Hamburg–Bayern usa momios Bet365 porque DraftKings no publicó ese partido en ESPN.";
   }
 
-  /* ---------- Actualizado hace X (defectos visibles, orden del jefe) ----------
+  /* ---------- Actualizado hace X (A5: edad del cálculo Poisson) ----------
      La antigüedad se calcula igual que en el módulo de vivo
-     (MarcadorEnVivo._test.edadMin) desde generado_en de data/vivo.json,
-     el JSON que ya carga el índice. Se repinta cada minuto. */
+     (MarcadorEnVivo._test.edadMin) desde fecha_calculo de data/resultados.json,
+     la fecha del cálculo Poisson. Se repinta cada minuto. */
   var actualizadoTs = null;
   function edadMinLocal(ts){
     if (typeof MarcadorEnVivo !== "undefined" && MarcadorEnVivo._test && typeof MarcadorEnVivo._test.edadMin === "function") return MarcadorEnVivo._test.edadMin(ts);
@@ -3137,17 +3137,23 @@ var key = norm(m.home) + "-vs-" + norm(m.away);
     if (!el) return;
     if (!actualizadoTs){ el.textContent = "Actualización de datos no disponible."; return; }
     var age = edadMinLocal(actualizadoTs);
-    el.textContent = age < 1 ? "Actualizado hace menos de 1 min" : "Actualizado hace " + age + " min";
+      var txt;
+  if (age < 1) txt = "Actualizado hace menos de 1 min";
+  else if (age < 60) txt = "Actualizado hace " + age + " min";
+  else if (age < 1440) txt = "Actualizado hace " + Math.floor(age / 60) + " h";
+  else txt = "Actualizado hace " + Math.floor(age / 1440) + " d";
+  el.textContent = txt;
   }
-  function cargarActualizado(){
-    fetchJSON("data/vivo.json").then(function(j){
-      if (j && (j.generado_en || j.actualizado_en)){
-        var t = Date.parse(j.actualizado_en || j.generado_en);
+  function cargarActualizado(res){
+    if (res && res.fecha_calculo){
+      /* A5: fecha_calculo es la fecha (AAAA-MM-DD, hora de México) del cálculo Poisson;
+    sin hora en el archivo, la edad se cuenta desde el inicio de ese día (00:00 MX). */
+        var t = Date.parse(res.fecha_calculo + "T00:00:00-06:00");
         if (!isNaN(t)) actualizadoTs = t;
       }
       pintarActualizado();
-    });
-  }
+}
+    
   setInterval(pintarActualizado, 60000);
 
   function cargar(){
@@ -3201,7 +3207,7 @@ var key = norm(m.home) + "-vs-" + norm(m.away);
       } else { errores.push("ev fin de semana"); }
       /* Novena ronda P0-1/P1-1: superponer vivo.json (ESPN, cada hora) sobre estado_partido de ev.json (corrida diaria). Solo se promueve a "post" o "in"; un "post" de ev.json nunca se degrada. Así los terminados no muestran semáforo, picks, parlay ni BSD, y el panel cuenta solo los vigentes. */ var vivo = res[6]; if (vivo && Array.isArray(vivo.partidos)){ var porVivo = {}; vivo.partidos.forEach(function(v){ if (!v || !v.home || !v.away) return; porVivo[norm(v.home) + "|" + norm(v.away)] = v; }); partidos.forEach(function(p){ var v = porVivo[norm(p.home) + "|" + norm(p.away)]; if (!v) return; if (v.estado === "post"){ p.estado_partido = "post"; if (typeof v.marcador_local === "number" && typeof v.marcador_visita === "number") p.marcador = {local: v.marcador_local, visita: v.marcador_visita}; } else if (v.estado === "in" && p.estado_partido !== "post"){ p.estado_partido = "in"; if (typeof v.minuto === "string") p._minuto = v.minuto; if (typeof v.marcador_local === "number" && typeof v.marcador_visita === "number") p.marcador = {local: v.marcador_local, visita: v.marcador_visita}; } }); } renderPartidos(partidos);
       actualizarSemaforo(partidos);
-      cargarActualizado();
+      cargarActualizado(res[7]); /* A5: res[7] = data/resultados.json (resP en cargar) */
       /* REBASE e3a1220: pintar en vivo/final en las tarjetas nuevas. La base
          trae pintarMarcadores() global (fuera del IIFE de s4): lee
          data/vivo.json y ESPN y pone el marcador en cada tarjeta. Al cargar
