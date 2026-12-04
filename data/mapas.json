@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado_en": "2026-12-04T02:42:02Z",
+  "generado_en": "2026-12-04T03:12:14Z",
   "semana": "3",
   "fuente": "config + ev.json + verified_events.json + teams_last5.json + schedule_*.json + DETAIL embebido en partido.html (preservado) + summary ESPN por evento (estadio + alineacion oficial + standings + h2h; tabla regular MX para Liguilla; tabla UEL (apis/v2) para partidos UEL terminados)",
   "partidos_vivo": {
@@ -18538,10 +18538,122 @@
         }
       },
       "lineup": {
-        "alineacion_publicada": false,
+        "alineacion_publicada": true,
         "jugadores": {
-          "local": [],
-          "visita": []
+          "local": [
+            {
+              "jugador": "Luis Cárdenas",
+              "pos": "G",
+              "dorsal": "22"
+            },
+            {
+              "jugador": "Cesar Garza",
+              "pos": "CD",
+              "dorsal": "18"
+            },
+            {
+              "jugador": "Óliver Torres",
+              "pos": "CD-L",
+              "dorsal": "8"
+            },
+            {
+              "jugador": "Stefan Medina",
+              "pos": "CD-R",
+              "dorsal": "33"
+            },
+            {
+              "jugador": "Fidel Ambríz",
+              "pos": "CM-L",
+              "dorsal": "5"
+            },
+            {
+              "jugador": "Jorge Rodríguez",
+              "pos": "CM-R",
+              "dorsal": "30"
+            },
+            {
+              "jugador": "Luca Orellano",
+              "pos": "AM",
+              "dorsal": "10"
+            },
+            {
+              "jugador": "Gerardo Arteaga",
+              "pos": "LM",
+              "dorsal": "3"
+            },
+            {
+              "jugador": "Lucas Ocampos",
+              "pos": "RM",
+              "dorsal": "7"
+            },
+            {
+              "jugador": "Jesús Corona",
+              "pos": "CF-L",
+              "dorsal": "17"
+            },
+            {
+              "jugador": "Roberto de la Rosa",
+              "pos": "CF-R",
+              "dorsal": "27"
+            }
+          ],
+          "visita": [
+            {
+              "jugador": "Raúl Rangel",
+              "pos": "G",
+              "dorsal": "1"
+            },
+            {
+              "jugador": "Diego Campillo",
+              "pos": "CD",
+              "dorsal": "3"
+            },
+            {
+              "jugador": "José Castillo",
+              "pos": "CD-L",
+              "dorsal": "2"
+            },
+            {
+              "jugador": "Daniel Aguirre",
+              "pos": "CD-R",
+              "dorsal": "23"
+            },
+            {
+              "jugador": "Omar Govea",
+              "pos": "CM-L",
+              "dorsal": "6"
+            },
+            {
+              "jugador": "Fernando Gonzalez",
+              "pos": "CM-R",
+              "dorsal": "28"
+            },
+            {
+              "jugador": "Luis Romo",
+              "pos": "LM",
+              "dorsal": "7"
+            },
+            {
+              "jugador": "Roberto Alvarado",
+              "pos": "RM",
+              "dorsal": "25"
+            },
+            {
+              "jugador": "Ricardo Marín",
+              "pos": "F",
+              "dorsal": "17"
+            },
+            {
+              "jugador": "Ángel Sepúlveda",
+              "pos": "CF-L",
+              "dorsal": "9"
+            },
+            {
+              "jugador": "Santiago Sandoval",
+              "pos": "CF-R",
+              "dorsal": "30"
+            }
+          ]
         },
         "jugadores_en_roster": 42
       },
@@ -26493,7 +26605,7 @@
         "pais": "England"
       },
       "sources": {
-        "standings_header": "English Premier League Standings"
+        "standings_header": "null Standings"
       },
       "fuente_detalle": "generado"
     },
@@ -30114,7 +30226,7 @@
     "detalle_generado": 131,
     "detalle_preservado_embebido": 0,
     "detalle_con_estadio": 131,
-    "detalle_con_alineacion_oficial": 38,
+    "detalle_con_alineacion_oficial": 39,
     "detalle_con_standings": 118,
     "detalle_con_h2h": 125,
     "avisos": [
