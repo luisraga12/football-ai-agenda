@@ -402,9 +402,25 @@ def _parse_minuto(txt):
 
 
 def _leer_log_vivo(log_dir):
-    """Último snapshot por partido (clave: nombres normalizados).
-    El log es append-only JSONL por fecha; si no existe, {}."""
+    """Último snapshot EN JUEGO por partido (clave: nombres normalizados).
+    El log es append-only JSONL por fecha; si no existe, {}.
+
+    M3 (3 dic 2026): el log ahora trae dos clases de snapshot que NO
+    deben usarse para la columna en vivo mostrada:
+      - cierre=true: snapshot final (FT). Una "prediccion" calculada
+        en el 90' con el marcador final ya conocido no es una
+        prediccion: inflaria el acierto en vivo a ~100%. Los cierres
+        son para calibrar (punto final), no para mostrar.
+      - stats_de != "summary": snapshot sin stats frescas (minuto +
+        marcador con nulls, o stats heredadas de una corrida anterior
+        porque el summary fallo). Si el ultimo snapshot no trae TDA
+        fresco, se usa el ultimo anterior que si lo traiga; solo si
+        no hay ninguno con stats se usa el ultimo tal cual.
+    Sin este parche, los 28 partidos rescatados por backfill_cierre.py
+    y todos los cierres futuros aparecerian con prediccion en vivo
+    calculada a posteriori."""
     ultimo = {}
+    ultimo_con_stats = {}
     if not os.path.isdir(log_dir):
         return ultimo
     for nombre in sorted(os.listdir(log_dir)):
@@ -420,14 +436,27 @@ def _leer_log_vivo(log_dir):
                         s = json.loads(linea)
                     except json.JSONDecodeError:
                         continue
+                    if s.get("cierre"):
+                        continue
                     clave = (_norm(s.get("home")), _norm(s.get("away")))
                     if not all(clave):
                         continue
                     cuando = s.get("cuando", "")
                     if clave not in ultimo or cuando >= ultimo[clave].get("cuando", ""):
                         ultimo[clave] = s
+                    # Snapshot usable para la prediccion: con TDA de
+                    # ambos lados. Los v1 (sin stats_completas) se
+                    # aceptan si traen tda no nulo en ambos lados.
+                    tda = s.get("tda") or [None, None]
+                    con_stats = (s.get("stats_completas") is True or
+                                 (tda[0] is not None and tda[1] is not None))
+                    if con_stats and (clave not in ultimo_con_stats or
+                                      cuando >= ultimo_con_stats[clave].get("cuando", "")):
+                        ultimo_con_stats[clave] = s
         except OSError:
             continue
+    for clave, s in ultimo_con_stats.items():
+        ultimo[clave] = s
     return ultimo
 
 

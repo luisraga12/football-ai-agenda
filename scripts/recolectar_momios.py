@@ -15,7 +15,7 @@ Lee la configuracion de la semana (scripts/config/semana-N.json) y:
   4. Segunda fuente (Bzzoiro, BSD, plan gratis): despues del bucle
      ESPN, recolectar_bsd() agrega por partido la clave 'bsd' con
      btts, asian_handicap, total_corners, double_chance, draw_no_bet
-    y over_under (consenso, proveedor
+    y over_under_15 / over_under_35 (consenso, proveedor
      "BSD-consensus"). Si un partido no tiene momio BSD, queda
      registrado en 'sin_momio', nunca se inventa una cuota. Sin
      credencial BSD (secreto BSD_TOKEN en Actions o conector
@@ -236,6 +236,24 @@ def extraer_estado_marcador(comp):
 #   agrega otro prefijo). Si no hay ni secreto ni conector, BSD se salta
 #   con aviso y el resto del script sigue (la fuente ESPN no depende de
 #   BSD). El token NUNCA se imprime ni se guarda en archivos.
+# - D2 (3 dic 2026, E1): el mercado "over_under" NO EXISTE en BSD.
+#   GET /odds/?market=over_under devuelve HTTP 400: "Invalid market
+#   'over_under'. Valid: 1x2, btts, over_under_05, over_under_15,
+#   over_under_25, over_under_35, double_chance, draw_no_bet,
+#   european_handicap, asian_handicap, total_corners, corners_1x2,
+#   total_red_cards, red_card." Por eso over_under_15/35 salian
+#   siempre en null (88/88 partidos con BSD en semana 3) aunque el
+#   resto de mercados BSD funcionaba (btts 84/88). La consulta
+#   correcta es market=over_under_15 (linea 1.5) y
+#   market=over_under_35 (linea 3.5): HTTP 200, filas consenso con
+#   line 1.5/3.5 y outcomes over/under. Verificado en vivo 3 dic
+#   2026: Premier League 30/30 pares over/under completos por linea;
+#   Liga MX 4/4 eventos de la semana 3 con par completo en 1.5 y
+#   3.5 (incl. Cruz Azul vs Toluca, evento 656563). BSD_MARKETS usa
+#   esos dos nombres y el paso 4 los busca por su nombre propio.
+#   Sin cambios en calcular_ev.py: ya lee bsd.over_under_15/35
+#   (lineas 392-412) y publica mercados.over_under_15/35 en ev.json,
+#   dentro del guard de no-publicar BSD en partidos terminados.
 # ----------------------------------------------------------------------
 
 BSD_BASE = "https://sports.bzzoiro.com/api/v2"
@@ -244,7 +262,7 @@ BSD_LEAGUE_IDS = {"eng.1": 1, "esp.1": 3, "ger.1": 5, "ita.1": 4,
                   "ned.1": 10, "tur.1": 11, "usa.1": 18, "fra.1": 6,
                   "por.1": 2, "den.1": 84, "gre.1": 24, "arg.1": 85,
                   "bra.1": 9, "col.1": 80}
-BSD_MARKETS = ["btts", "asian_handicap", "total_corners", "double_chance", "draw_no_bet", "over_under"]
+BSD_MARKETS = ["btts", "asian_handicap", "total_corners", "double_chance", "draw_no_bet", "over_under_15", "over_under_35"]
 BSD_DIAS_COBERTURA = 7  # updated_after = hoy - 7 dias
 
 # Normalizacion de nombres de equipo (ESPN vs BSD traen variantes).
@@ -509,9 +527,10 @@ def _bsd_elegir_dnb(filas):
 
 
 def _bsd_elegir_over_under(filas, linea_objetivo):
-    """Filas over_under -> {'line', 'over', 'under'} o None.
+    """Filas over_under_15 / over_under_35 -> {'line', 'over', 'under'}.
 
-    Igual que los corners, pero con la linea exacta pedida
+    D2: cada mercado trae UNA sola linea (over_under_15 -> 1.5,
+    over_under_35 -> 3.5); se exige la linea exacta pedida
     (1.5 o 3.5); si BSD no trae esa linea, no hay mercado.
     """
     por_linea = {}
@@ -636,10 +655,10 @@ def recolectar_bsd(resultados, ligas, fechas):
             filas_por_evento.get((r["liga"], "draw_no_bet"), {})
             .get(eid, []))
         ou15 = _bsd_elegir_over_under(
-            filas_por_evento.get((r["liga"], "over_under"), {})
+            filas_por_evento.get((r["liga"], "over_under_15"), {})
             .get(eid, []), 1.5)
         ou35 = _bsd_elegir_over_under(
-            filas_por_evento.get((r["liga"], "over_under"), {})
+            filas_por_evento.get((r["liga"], "over_under_35"), {})
             .get(eid, []), 3.5)
         sin = [m for m, v in (("btts", btts), ("asian_handicap", ah),
                               ("corners", cor), ("double_chance", dob),

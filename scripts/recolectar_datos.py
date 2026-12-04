@@ -13,7 +13,9 @@ Lee la configuracion de la semana (scripts/config/semana-N.json) y:
      ultimas ~3 jornadas completadas antes del cutoff.
 
 Todo desde la API publica de ESPN, sin clave ni credenciales.
-Los JSON crudos quedan en data/semana-N/raw/ para poder auditarlos.
+Los JSON crudos quedan en data/semana-N/raw/ como cache de la corrida
+(no se commitea, salvo teams_last5.json y momios.json, que la pagina
+lee en vivo).
 
 Uso:
     python3 scripts/recolectar_datos.py --config scripts/config/semana-1.json

@@ -52,7 +52,8 @@ Reglas (orden del jefe, 22 nov 2026):
   binarios 0.24-0.27. Reajustar ALFA y las bases cada semana con los
   partidos nuevos; no fijarlas para siempre.
 
-Mercados nuevos (E2, 1 dic 2026; Tarea 1 del jefe): doble oportunidad, draw no bet, totales 1.5/3.5 y total de córners, todos con momio BSD y todos candidatos al mejor pick (mismo patrón que el AH). Doble oportunidad: probabilidades derivadas EXACTAMENTE del 1X2 calibrado (1X = 100 - p2, 12 = 100 - pX, X2 = 100 - p1); nada de Poisson directo. Draw no bet: p1/(p1+p2) y p2/(p1+p2) desde el 1X2 calibrado. Totales 1.5 y 3.5: mismo Poisson de goles (p_over); crudos, porque solo la línea 2.5 se calibra. Total de córners: Poisson de córners con los córners de los últimos 5 partidos terminados de cada equipo (estadisticas.json de semanas anteriores) y la base medida; λ = (suma últimos 5 + 2·base) / (n + 2), y λ = base sin historial. La base es la media global de córners por equipo por partido (98 partidos con datos, 996 córners, 5.08 a 1 dic 2026) y se recalcula en cada corrida. λ_local, λ_visita, λ_total, n y base se publican en el mercado para auditoría. Los 4 mercados solo se publican en partidos no terminados con momio BSD; sin momio no hay EV. Nombres de pick idénticos en generar_resultados.py (_candidatos/_evaluar_pick) y en partido.html.
+Mercados nuevos (E2, 1 dic 2026; Tarea 1 del jefe): doble oportunidad, draw no bet, totales 1.5/3.5 y total de córners, todos con momio BSD y todos candidatos al mejor pick (mismo patrón que el AH). Doble oportunidad: probabilidades derivadas EXACTAMENTE del 1X2 calibrado (1X = 100 - p2, 12 = 100 - pX, X2 = 100 - p1); nada de Poisson directo. Draw no bet: p1/(p1+p2) y p2/(p1+p2) desde el 1X2 calibrado. Totales 1.5 y 3.5: mismo Poisson de goles (p_over); crudos, porque solo la línea 2.5 se calibra. Total de córners: Poisson de córners con los córners de los últimos 5 partidos terminados de cada equipo (estadisticas.json de semanas anteriores) y la base medida; λ = (suma últimos 5 + 2·base) / (n + 2), y λ = base sin historial. La base es la media global de córners por equipo por partido (98 partidos con datos, 996 córners, 5.08 a 1 dic 2026) y se recalcula en cada corrida. λ_local, λ_visita, λ_total, n y base se publican en el mercado para auditoría. Los 4 mercados solo se publican en partidos no terminados con momio BSD; sin momio no hay EV.
+  Derivación sin BSD (E1, 3 dic 2026, D3): la PROBABILIDAD de doble oportunidad y de DNB se publica para TODOS los partidos no terminados con Poisson, aunque no haya momio BSD (verificado en semana 3: las fórmulas reproducen EXACTAS las 83 doble y 57 DNB publicadas con BSD). Con momio BSD completo, prob + momios + EV como antes; sin él, solo la probabilidad, con 'momios': None y 'ev': None — el mismo patrón que el 1X2/total sin momio, y a propósito NO un dict de Nones (ver la trampa en el bloque de doble oportunidad: los candidatos comprueban isinstance(ev, dict) y un dict con None rompería max() y el '%g' de la línea de córners). Sin momio no hay EV ni semáforo para estos mercados y no entran al mejor pick. Córners sin línea BSD: no hay p_over ni EV — la línea la publica el proveedor y varía por partido (semana 3: 9.5 en 75, 8.5 en 3, 10.5 en 2; ESPN/DraftKings no trae momio de córners) — así que se publican solo las λ (local/visita/total, n y base) como dato informativo, con 'solo_lambda': True, para que la página pueda mostrar los córners esperados sin inventar línea ni momio. Nombres de pick idénticos en generar_resultados.py (_candidatos/_evaluar_pick) y en partido.html.
 
 Uso:
     python3 scripts/calcular_ev.py --config scripts/config/semana-2.json
@@ -346,11 +347,21 @@ def main():
                 print(f"AVISO {home} vs {away}: AH BSD sin línea .5 o sin "
                       "momios; no se publica.")
         if m.get('estado_partido') != 'post':
-            # Doble oportunidad con momio BSD (E2, 1 dic 2026; Tarea 1
-            # del jefe): las probabilidades se derivan EXACTAMENTE del 1X2
-            # calibrado (1X = 100 - p2, 12 = 100 - pX, X2 = 100 - p1);
-            # nada de Poisson directo: el mismo evento no puede tener
-            # dos probabilidades distintas. Solo con los tres momios BSD.
+            # Doble oportunidad (E2, 1 dic 2026; Tarea 1 del jefe;
+            # D3, 3 dic 2026): las probabilidades se derivan EXACTAMENTE
+            # del 1X2 calibrado (1X = 100 - p2, 12 = 100 - pX,
+            # X2 = 100 - p1); nada de Poisson directo: el mismo evento
+            # no puede tener dos probabilidades distintas. D3: la
+            # probabilidad se publica para TODOS los partidos no
+            # terminados, aunque no haya momio BSD; con los tres momios
+            # BSD, prob + momios + EV como antes; sin ellos, solo la
+            # probabilidad (momios None, EV None, mismo patrón que el
+            # BTTS/1X2 sin momio). TRAMPA: el EV es None y NO un dict
+            # de Nones: el bloque de candidatos de abajo comprueba
+            # isinstance(ev, dict) sin comprobar los valores, y un dict
+            # {'1X': None, ...} metería None en candidatos y rompería
+            # max(). Sin momio no hay EV: no entra al mejor pick.
+            p_dob = {'1X': 100 - p2c, '12': 100 - pxc, 'X2': 100 - p1c}
             dob_bsd = bsd.get('double_chance') if isinstance(bsd, dict) else None
             if isinstance(dob_bsd, dict):
                 m_1x = dob_bsd.get('1X')
@@ -358,8 +369,6 @@ def main():
                 m_x2 = dob_bsd.get('X2')
                 if (m_1x is not None and m_12 is not None
                         and m_x2 is not None):
-                    p_dob = {'1X': 100 - p2c, '12': 100 - pxc,
-                             'X2': 100 - p1c}
                     fila['mercados']['double_chance'] = {
                         'prob': p_dob,
                         'momios': {'1X': float(m_1x), '12': float(m_12),
@@ -367,25 +376,37 @@ def main():
                         'ev': {'1X': ev(p_dob['1X'], float(m_1x)),
                                '12': ev(p_dob['12'], float(m_12)),
                                'X2': ev(p_dob['X2'], float(m_x2))}}
-            # Draw no bet con momio BSD (E2, 1 dic 2026): p1/(p1+p2) y
-            # p2/(p1+p2) desde el 1X2 calibrado (el empate devuelve la
-            # apuesta, así que no entra en el denominador).
+            if 'double_chance' not in fila['mercados']:
+                fila['mercados']['double_chance'] = {
+                    'prob': p_dob, 'momios': None, 'ev': None}
+            # Draw no bet (E2, 1 dic 2026; D3, 3 dic 2026): p1/(p1+p2)
+            # y p2/(p1+p2) desde el 1X2 calibrado (el empate devuelve la
+            # apuesta, así que no entra en el denominador). D3: igual que
+            # la doble oportunidad — probabilidad para TODOS los partidos
+            # no terminados; con los dos momios BSD, prob + momios + EV;
+            # sin ellos, solo la probabilidad (momios None, EV None; ver
+            # la trampa del EV en el bloque anterior: nunca un dict de
+            # Nones). Sin momio no hay EV: no entra al mejor pick.
+            suma_dnb = p1c + p2c
+            p_dnb = ({'local': p1c / suma_dnb * 100,
+                      'visitante': p2c / suma_dnb * 100}
+                     if suma_dnb > 0 else None)
             dnb_bsd = bsd.get('draw_no_bet') if isinstance(bsd, dict) else None
-            if isinstance(dnb_bsd, dict):
+            if isinstance(dnb_bsd, dict) and p_dnb is not None:
                 m_dnb_l = dnb_bsd.get('home')
                 m_dnb_v = dnb_bsd.get('away')
                 if m_dnb_l is not None and m_dnb_v is not None:
-                    suma_dnb = p1c + p2c
-                    if suma_dnb > 0:
-                        p_dnb = {'local': p1c / suma_dnb * 100,
-                                 'visitante': p2c / suma_dnb * 100}
-                        fila['mercados']['draw_no_bet'] = {
-                            'prob': p_dnb,
-                            'momios': {'local': float(m_dnb_l),
-                                       'visitante': float(m_dnb_v)},
-                            'ev': {'local': ev(p_dnb['local'], float(m_dnb_l)),
-                                   'visitante': ev(p_dnb['visitante'],
-                                                  float(m_dnb_v))}}
+                    fila['mercados']['draw_no_bet'] = {
+                        'prob': p_dnb,
+                        'momios': {'local': float(m_dnb_l),
+                                   'visitante': float(m_dnb_v)},
+                        'ev': {'local': ev(p_dnb['local'], float(m_dnb_l)),
+                               'visitante': ev(p_dnb['visitante'],
+                                              float(m_dnb_v))}}
+            if ('draw_no_bet' not in fila['mercados']
+                    and p_dnb is not None):
+                fila['mercados']['draw_no_bet'] = {
+                    'prob': p_dnb, 'momios': None, 'ev': None}
             # Totales 1.5 y 3.5 con momio BSD (E2, 1 dic 2026): mismo
             # Poisson de goles (p_over); crudos, porque solo la línea 2.5
             # se calibra (ver docstring). La línea BSD debe ser la exacta.
@@ -411,6 +432,22 @@ def main():
             # Total de córners con momio BSD (E2, 1 dic 2026): Poisson de
             # córners con λ de los últimos 5 partidos de cada equipo
             # (ver cargar_corners_por_equipo / lambda_corners).
+            # D3, 3 dic 2026: sin línea BSD NO se puede publicar p_over
+            # ni EV — la línea la publica el proveedor y varía por
+            # partido (semana 3: 9.5 en 75, 8.5 en 3, 10.5 en 2), y
+            # ESPN/DraftKings no trae momio de córners (solo moneyline,
+            # total y spread). Lo que SÍ existe sin BSD es la λ: el
+            # historial de córners ya está en estadisticas.json de
+            # semanas anteriores (mismo cargar_corners_por_equipo), así
+            # que sin BSD se publican solo las λ (local/visita/total,
+            # n y base) con 'solo_lambda': True, 'linea': None,
+            # 'p_over': None, 'momios': None y 'ev': None — dato
+            # informativo ("córners esperados"), sin línea inventada,
+            # sin EV, y sin entrar al mejor pick (el EV None no pasa
+            # la guarda isinstance(ev, dict) de candidatos; un dict de
+            # Nones rompería además el '%g' de la línea). Con línea BSD
+            # completa, el mercado se publica como antes, sin cambios.
+            cor_publicado = False
             cor_bsd = bsd.get('corners') if isinstance(bsd, dict) else None
             if isinstance(cor_bsd, dict):
                 linea_cor = cor_bsd.get('line')
@@ -438,6 +475,24 @@ def main():
                         'n_local': min(5, len(hist_l)),
                         'n_visita': min(5, len(hist_v)),
                         'base': base_corners}
+                    cor_publicado = True
+            if not cor_publicado:
+                hist_l = corners_por_equipo.get(home, [])
+                hist_v = corners_por_equipo.get(away, [])
+                lam_l = lambda_corners(hist_l, base_corners)
+                lam_v = lambda_corners(hist_v, base_corners)
+                fila['mercados']['total_corners'] = {
+                    'linea': None,
+                    'p_over': None,
+                    'momios': None,
+                    'ev': None,
+                    'lambda_local': lam_l,
+                    'lambda_visita': lam_v,
+                    'lambda_total': lam_l + lam_v,
+                    'n_local': min(5, len(hist_l)),
+                    'n_visita': min(5, len(hist_v)),
+                    'base': base_corners,
+                    'solo_lambda': True}
         if m['estado'] != 'con_momio':
             # 1X2 y total del MODELO solo para los partidos sin momio
             # (orden del jefe, 25 nov 2026; mismo precedente que
@@ -470,7 +525,15 @@ def main():
             evs_1x2 = {'1': ev(p1c, ml['home']),
                        'X': ev(pxc, ml['draw']),
                        '2': ev(p2c, ml['away'])}
-            fila['mercados']['1X2'] = {'momios': ml, 'ev': evs_1x2}
+            # D3, 3 dic 2026: se añade 'prob' (1X2 calibrado) también
+            # en el camino con momio — el camino pendiente ya lo trae —
+            # para que ev.json sea la única fuente de la probabilidad
+            # (la página hoy la reconstruye invirtiendo EV/momio) y
+            # para que la derivación de doble/DNB se pueda auditar
+            # directamente desde ev.json sin recalcular la calibración.
+            fila['mercados']['1X2'] = {
+                'prob': {'1': p1c, 'X': pxc, '2': p2c},
+                'momios': ml, 'ev': evs_1x2}
             candidatos += [('Local', evs_1x2['1']), ('Empate', evs_1x2['X']),
                            ('Visita', evs_1x2['2'])]
         else:
@@ -767,7 +830,12 @@ def main():
     n_ou = sum(1 for f in filas
                if 'over_under_15' in f['mercados']
                or 'over_under_35' in f['mercados'])
-    n_cor = sum(1 for f in filas if 'total_corners' in f['mercados'])
+    n_cor = sum(1 for f in filas
+                if 'total_corners' in f['mercados']
+                and not f['mercados']['total_corners'].get('solo_lambda'))
+    n_cor_lambda = sum(1 for f in filas
+                       if f['mercados'].get('total_corners', {}).get(
+                           'solo_lambda'))
     L.append("")
     L.append(f"**Resumen:** {n_verde} verdes, {n_amar} amarillos, "
              f"{n_rojo} rojos, {n_pend} pendientes, "
@@ -789,8 +857,9 @@ def main():
     print(f"\nOK - {n_verde} verdes, {n_amar} amarillos, {n_rojo} rojos, "
           f"{n_pend} pendientes, {n_post_sin_momio} terminados sin momio. "
           f"Escrito {out} y {outdir}/ev.json")
-    print(f"Mercados nuevos (E2, 1 dic): {n_dob} doble oportunidad, "
-          f"{n_dnb} DNB, {n_ou} OU 1.5/3.5, {n_cor} córners "
+    print(f"Mercados nuevos (E2, 1 dic; D3, 3 dic): {n_dob} doble "
+          f"oportunidad, {n_dnb} DNB, {n_ou} OU 1.5/3.5, {n_cor} córners "
+          f"(+{n_cor_lambda} solo λ, sin línea BSD) "
           f"(base {base_corners:.2f} por equipo).")
 
 

@@ -29,7 +29,19 @@ dia). Un partido terminado sin resumen, o sin boxscore, queda FUERA
 del archivo (la pagina muestra "Estadisticas pendientes", sin ceros
 inventados). Los resumenes crudos se guardan en
 data/<config>/raw/summary_<liga>_<id>.json como cache auditable
-(raw/ SÍ se sube: el workflow lo incluye en el commit con `git add data/`).
+(raw/ NO se sube: el workflow solo commitea estadisticas.json; el
+summary se vuelve a descargar de ESPN en cada corrida).
+
+Fusion con lo ya publicado (X2, 3 dic 2026): el archivo se reescribe
+entero en cada corrida; si ESPN falla en seco para una liga (el
+scoreboard no responde), los partidos ya publicados de esa liga
+desaparecerian del archivo hasta la siguiente corrida buena y el
+detalle mostraria "Estadisticas pendientes". Por eso, antes de
+escribir se conservan las entradas ya publicadas cuyo slug siga en
+el config y no se re-derivaron en esta corrida; las frescas
+sobrescriben por slug. Un partido 'post' es terminal: una entrada
+publicada nunca deja de ser valida. Si el config ya no trae un
+partido (p. ej. obsoleto eliminado), su entrada tampoco se conserva.
 
 Uso:
     python3 scripts/calcular_estadisticas.py --config scripts/config/semana-2-entresemana.json
@@ -186,6 +198,34 @@ def main():
               f"{len(lista)} estadisticas.")
         time.sleep(0.2)
 
+    # Fusion con lo ya publicado (X2, 3 dic 2026; ver docstring):
+    # una corrida con ESPN fallando para una liga no debe borrar
+    # las estadisticas ya publicadas de esa liga.
+    outpath = os.path.join(outdir, 'estadisticas.json')
+    conservados = 0
+    if os.path.exists(outpath):
+        try:
+            previo = json.load(open(outpath))
+            slugs_cfg = {norm(p['home']) + '-vs-' + norm(p['away'])
+                         for p in cfg['partidos']}
+            frescos = {p['slug'] for p in partidos_out}
+            for p in previo.get('partidos', []):
+                if (p.get('slug') in slugs_cfg
+                        and p.get('slug') not in frescos):
+                    partidos_out.append(p)
+                    conservados += 1
+            if conservados:
+                print(f"  .. se conservan {conservados} partido(s) ya "
+                      f"publicados no re-derivados en esta corrida.")
+        except Exception as ex:
+            print(f"  !! no se pudo leer el estadisticas.json previo "
+                  f"({ex}): se publica solo lo de esta corrida.")
+    # Orden estable: el del config; las conservadas van al final
+    # en ese mismo orden (buscarStats las encuentra igual).
+    orden = {norm(p['home']) + '-vs-' + norm(p['away']): i
+             for i, p in enumerate(cfg['partidos'])}
+    partidos_out.sort(key=lambda p: orden.get(p['slug'], 10 ** 9))
+
     out = {
         'config': f"semana-{semana}",
         'fecha_calculo': datetime.now(CST).strftime('%Y-%m-%d'),
@@ -195,7 +235,8 @@ def main():
         json.dump(out, f, indent=1, ensure_ascii=False)
     print(f"\n{len(partidos_out)} partido(s) terminado(s) con "
           f"estadisticas ({terminados} terminados en ESPN, "
-          f"{sin_resumen} sin resumen/boxscore). "
+          f"{sin_resumen} sin resumen/boxscore, {conservados} "
+          f"conservados de la publicacion anterior). "
           "duelos_ganados no se publica: ESPN no lo trae.")
     print("OK -", os.path.join(outdir, 'estadisticas.json'))
 
