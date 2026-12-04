@@ -12,8 +12,8 @@
    "estado_partido": "pre",
    "marcador": null,
    "mejor_pick": "Córners menos 9.5",
-   "mejor_ev": 0.33706069083614465,
-   "mejor_decimal": 2.15,
+   "mejor_ev": 0.2686529345608071,
+   "mejor_decimal": 2.04,
    "mejor_prob": 62.18886934121604,
    "prob_cruda": {
     "1": 24.372283945599882,
@@ -28,12 +28,24 @@
      "p_btts": 47.17835566069403,
      "p_no_btts": 52.82164433930597,
      "momios": {
-      "si": 1.704,
-      "no": 2.05
+      "si": 1.81,
+      "no": 1.923
      },
      "ev": {
-      "si": -0.1960808195417737,
-      "no": 0.08284370895577231
+      "si": -0.14607176254143794,
+      "no": 0.01576022064485394
+     }
+    },
+    "asian_handicap": {
+     "linea": -0.5,
+     "momios": {
+      "local": 2.58,
+      "visitante": 1.462
+     },
+     "p_cubre_local": 36.24385788858754,
+     "ev": {
+      "local": -0.06490846647444137,
+      "visitante": -0.06788520233114981
      }
     },
     "double_chance": {
@@ -59,24 +71,24 @@
       "visitante": 46.708968980344004
      },
      "momios": {
-      "local": 1.667,
-      "visitante": 2.1
+      "local": 1.886,
+      "visitante": 1.821
      },
      "ev": {
-      "local": -0.11163851290233462,
-      "visitante": -0.019111651412775932
+      "local": 0.0050688450307119215,
+      "visitante": -0.1494296748679358
      }
     },
     "total_corners": {
      "linea": 9.5,
      "p_over": 37.81113065878396,
      "momios": {
-      "over": 1.6,
-      "under": 2.15
+      "over": 1.7,
+      "under": 2.04
      },
      "ev": {
-      "mas": -0.3950219094594566,
-      "menos": 0.33706069083614465
+      "mas": -0.35721077880067276,
+      "menos": 0.2686529345608071
      },
      "lambda_local": 5.030555555555555,
      "lambda_visita": 3.7074074074074073,
@@ -87,61 +99,61 @@
     },
     "1X2": {
      "momios": {
-      "home": 2.3,
-      "draw": 3.35,
-      "away": 3.0
+      "home": 2.8,
+      "draw": 3.25,
+      "away": 2.5
      },
      "ev": {
-      "1": -0.16639126856248654,
-      "X": 0.07162554179174085,
-      "2": -0.04698040094873712
+      "1": 0.01482802088045121,
+      "X": 0.039636719648703744,
+      "2": -0.20581700079061427
      }
     },
     "total": {
      "linea": 2.5,
      "momios": {
       "linea": 2.5,
-      "over": 1.9090909090909092,
-      "under": 1.8
+      "over": 2.1,
+      "under": 1.6666666666666665
      },
      "p_over": 46.260134209856524,
      "ev": {
-      "mas": -0.11685198326637547,
-      "menos": -0.032682415777417484
+      "mas": -0.028537181593012995,
+      "menos": -0.10433557016427553
      }
     },
     "spread": {
-     "home_linea": -0.5,
+     "home_linea": 0.5,
      "momios": {
-      "home_linea": -0.5,
-      "home": 2.2,
-      "away_linea": 0.5,
-      "away": 1.5555555555555556
+      "home_linea": 0.5,
+      "home": 1.5128205128205128,
+      "away_linea": -0.5,
+      "away": 2.4
      },
-     "p_cubre_local": 36.24385788858754,
+     "p_cubre_local": 68.23268003162457,
      "ev": {
-      "local": -0.20263512645107395,
-      "visitante": -0.008237789378028326
+      "local": 0.032237979965602515,
+      "visitante": -0.23758432075898972
      }
     }
    },
    "momios": {
     "proveedor": "DraftKings",
     "moneyline": {
-     "home": 2.3,
-     "draw": 3.35,
-     "away": 3.0
+     "home": 2.8,
+     "draw": 3.25,
+     "away": 2.5
     },
     "total": {
      "linea": 2.5,
-     "over": 1.9090909090909092,
-     "under": 1.8
+     "over": 2.1,
+     "under": 1.6666666666666665
     },
     "spread": {
-     "home_linea": -0.5,
-     "home": 2.2,
-     "away_linea": 0.5,
-     "away": 1.5555555555555556
+     "home_linea": 0.5,
+     "home": 1.5128205128205128,
+     "away_linea": -0.5,
+     "away": 2.4
     }
    }
   },
@@ -153,12 +165,15 @@
    "liga": "Liga MX",
    "proveedor": "DraftKings",
    "estado": "con_momio",
-   "estado_partido": "pre",
-   "marcador": null,
-   "mejor_pick": "DNB visitante",
-   "mejor_ev": 0.17275771046262478,
-   "mejor_decimal": 2.298,
-   "mejor_prob": 51.033842927007164,
+   "estado_partido": "post",
+   "marcador": {
+    "local": 2,
+    "visita": 1
+   },
+   "mejor_pick": "Visita",
+   "mejor_ev": 0.15159955041926199,
+   "mejor_decimal": 3.1,
+   "mejor_prob": 37.148372594169736,
    "prob_cruda": {
     "1": 22.657434199459082,
     "X": 19.930491080584318,
@@ -172,74 +187,25 @@
      "p_btts": 59.55852266300036,
      "p_no_btts": 40.44147733699964,
      "momios": {
-      "si": 1.476,
-      "no": 2.532
+      "si": 1.47,
+      "no": 2.54
      },
      "ev": {
-      "si": -0.12091620549411475,
-      "no": 0.023978206172830863
+      "si": -0.12448971685389476,
+      "no": 0.027213524359790853
      }
     },
     "asian_handicap": {
      "linea": -0.5,
      "momios": {
-      "local": 2.053,
-      "visitante": 1.71
+      "local": 2.1,
+      "visitante": 1.681
      },
      "p_cubre_local": 35.643270095373396,
      "ev": {
-      "local": -0.26824366494198415,
-      "visitante": 0.10050008136911504
+      "local": -0.2514913279971587,
+      "visitante": 0.08183662969677341
      }
-    },
-    "double_chance": {
-     "prob": {
-      "1X": 62.851627405830264,
-      "12": 72.79164268954314,
-      "X2": 64.3567299046266
-     },
-     "momios": {
-      "1X": 1.3,
-      "12": 1.25,
-      "X2": 1.727
-     },
-     "ev": {
-      "1X": -0.18292884372420648,
-      "12": -0.09010446638071079,
-      "X2": 0.11144072545290151
-     }
-    },
-    "draw_no_bet": {
-     "prob": {
-      "local": 48.966157072992836,
-      "visitante": 51.033842927007164
-     },
-     "momios": {
-      "local": 1.56,
-      "visitante": 2.298
-     },
-     "ev": {
-      "local": -0.2361279496613118,
-      "visitante": 0.17275771046262478
-     }
-    },
-    "total_corners": {
-     "linea": 9.5,
-     "p_over": 71.0012672961605,
-     "momios": {
-      "over": 1.525,
-      "under": 2.3
-     },
-     "ev": {
-      "mas": 0.08276932626644773,
-      "menos": -0.3330291478116918
-     },
-     "lambda_local": 6.780555555555555,
-     "lambda_visita": 4.707407407407407,
-     "lambda_total": 11.487962962962962,
-     "n_local": 2,
-     "n_visita": 1,
-     "base": 5.061111111111111
     },
     "1X2": {
      "momios": {
@@ -639,8 +605,11 @@
    "liga": "Brazilian Serie A",
    "proveedor": "DraftKings",
    "estado": "con_momio",
-   "estado_partido": "pre",
-   "marcador": null,
+   "estado_partido": "post",
+   "marcador": {
+    "local": 1,
+    "visita": 1
+   },
    "mejor_pick": "Visita",
    "mejor_ev": 1.869734719290074,
    "mejor_decimal": 7.5,
@@ -664,37 +633,6 @@
      "ev": {
       "si": 0.08617126052327673,
       "no": -0.17717126052327659
-     }
-    },
-    "double_chance": {
-     "prob": {
-      "1X": 61.73687040946568,
-      "12": 72.64609462285406,
-      "X2": 65.61703496768027
-     },
-     "momios": {
-      "1X": 1.182,
-      "12": 1.286,
-      "X2": 2.15
-     },
-     "ev": {
-      "1X": -0.2702701917601157,
-      "12": -0.06577122315009676,
-      "X2": 0.4107662518051256
-     }
-    },
-    "draw_no_bet": {
-     "prob": {
-      "local": 47.329405951993245,
-      "visitante": 52.67059404800675
-     },
-     "momios": {
-      "local": 1.286,
-      "visitante": 3.5
-     },
-     "ev": {
-      "local": -0.39134383945736684,
-      "visitante": 0.8434707916802362
      }
     },
     "1X2": {
@@ -765,8 +703,11 @@
    "liga": "Brazilian Serie A",
    "proveedor": "DraftKings",
    "estado": "con_momio",
-   "estado_partido": "pre",
-   "marcador": null,
+   "estado_partido": "post",
+   "marcador": {
+    "local": 2,
+    "visita": 1
+   },
    "mejor_pick": "Menos 2.5",
    "mejor_ev": 0.34418206564634946,
    "mejor_decimal": 2.35,
@@ -784,74 +725,25 @@
      "p_btts": 40.52700509286743,
      "p_no_btts": 59.47299490713257,
      "momios": {
-      "si": 1.51,
-      "no": 2.417
+      "si": 1.509,
+      "no": 2.422
      },
      "ev": {
-      "si": -0.38804222309770187,
-      "no": 0.4374622869053941
+      "si": -0.3884474931486306,
+      "no": 0.44043593665075087
      }
     },
     "asian_handicap": {
      "linea": -0.5,
      "momios": {
-      "local": 1.83,
-      "visitante": 1.903
+      "local": 1.922,
+      "visitante": 1.813
      },
      "p_cubre_local": 48.319652370306635,
      "ev": {
-      "local": -0.11575036162338848,
-      "visitante": -0.01652298460693513
+      "local": -0.0712962814427065,
+      "visitante": -0.06303529747365921
      }
-    },
-    "double_chance": {
-     "prob": {
-      "1X": 80.49070106391716,
-      "12": 67.82895130638948,
-      "X2": 51.680347629693365
-     },
-     "momios": {
-      "1X": 1.254,
-      "12": 1.254,
-      "X2": 1.822
-     },
-     "ev": {
-      "1X": 0.009353391341521133,
-      "12": -0.14942495061787586,
-      "X2": -0.05838406618698677
-     }
-    },
-    "draw_no_bet": {
-     "prob": {
-      "local": 71.23750469330184,
-      "visitante": 28.76249530669815
-     },
-     "momios": {
-      "local": 1.405,
-      "visitante": 2.747
-     },
-     "ev": {
-      "local": 0.0008869409408909235,
-      "visitante": -0.20989425392500183
-     }
-    },
-    "total_corners": {
-     "linea": 9.5,
-     "p_over": 55.726487382897396,
-     "momios": {
-      "over": 1.365,
-      "under": 2.7
-     },
-     "ev": {
-      "mas": -0.23933344722345062,
-      "menos": 0.19538484066177042
-     },
-     "lambda_local": 5.061111111111111,
-     "lambda_visita": 5.061111111111111,
-     "lambda_total": 10.122222222222222,
-     "n_local": 0,
-     "n_visita": 0,
-     "base": 5.061111111111111
     },
     "1X2": {
      "momios": {
@@ -921,8 +813,11 @@
    "liga": "Brazilian Serie A",
    "proveedor": "DraftKings",
    "estado": "con_momio",
-   "estado_partido": "pre",
-   "marcador": null,
+   "estado_partido": "post",
+   "marcador": {
+    "local": 3,
+    "visita": 2
+   },
    "mejor_pick": "Local",
    "mejor_ev": 0.1443932282228233,
    "mejor_decimal": 2.1,
@@ -940,38 +835,24 @@
      "p_btts": 52.52805100184355,
      "p_no_btts": 47.47194899815645,
      "momios": {
-      "si": 1.471,
-      "no": 2.54
+      "si": 1.457,
+      "no": 2.576
      },
      "ev": {
-      "si": -0.22731236976288138,
-      "no": 0.20578750455317385
+      "si": -0.23466629690313956,
+      "no": 0.22287740619251006
      }
     },
     "asian_handicap": {
      "linea": -0.5,
      "momios": {
-      "local": 2.035,
-      "visitante": 1.726
+      "local": 1.959,
+      "visitante": 1.784
      },
      "p_cubre_local": 54.494915629658244,
      "ev": {
-      "local": 0.10897153306354546,
-      "visitante": -0.21458224376790136
-     }
-    },
-    "draw_no_bet": {
-     "prob": {
-      "local": 73.14755423695439,
-      "visitante": 26.852445763045612
-     },
-     "momios": {
-      "local": 1.557,
-      "visitante": 2.305
-     },
-     "ev": {
-      "local": 0.1389074194693798,
-      "visitante": -0.3810511251617986
+      "local": 0.06755539718500514,
+      "visitante": -0.1881892948331031
      }
     },
     "1X2": {
@@ -1042,8 +923,11 @@
    "liga": "Brazilian Serie A",
    "proveedor": "DraftKings",
    "estado": "con_momio",
-   "estado_partido": "pre",
-   "marcador": null,
+   "estado_partido": "post",
+   "marcador": {
+    "local": 0,
+    "visita": 0
+   },
    "mejor_pick": "Visita",
    "mejor_ev": 3.1766319923969872,
    "mejor_decimal": 21.0,
@@ -1061,74 +945,25 @@
      "p_btts": 55.721822792408304,
      "p_no_btts": 44.278177207591696,
      "momios": {
-      "si": 2.0,
-      "no": 1.732
+      "si": 1.923,
+      "no": 1.799
      },
      "ev": {
-      "si": 0.11443645584816609,
-      "no": -0.2331019707645119
+      "si": 0.0715306522980117,
+      "no": -0.20343559203542538
      }
     },
     "asian_handicap": {
      "linea": -2.5,
      "momios": {
-      "local": 1.678,
-      "visitante": 2.103
+      "local": 1.626,
+      "visitante": 2.189
      },
      "p_cubre_local": 37.4429922424126,
      "ev": {
-      "local": -0.37170659017231666,
-      "visitante": 0.3155738731420632
+      "local": -0.3911769461383712,
+      "visitante": 0.36937289981358834
      }
-    },
-    "double_chance": {
-     "prob": {
-      "1X": 80.11127622668101,
-      "12": 75.34425715739074,
-      "X2": 44.54446661592824
-     },
-     "momios": {
-      "1X": 1.02,
-      "12": 1.033,
-      "X2": 8.667
-     },
-     "ev": {
-      "1X": -0.18286498248785366,
-      "12": -0.22169382356415368,
-      "X2": 2.8606689216025005
-     }
-    },
-    "draw_no_bet": {
-     "prob": {
-      "local": 73.60286699519469,
-      "visitante": 26.39713300480532
-     },
-     "momios": {
-      "local": 1.017,
-      "visitante": 15.675
-     },
-     "ev": {
-      "local": -0.2514588426588701,
-      "visitante": 3.137750598503234
-     }
-    },
-    "total_corners": {
-     "linea": 9.5,
-     "p_over": 55.726487382897396,
-     "momios": {
-      "over": 1.4,
-      "under": 2.575
-     },
-     "ev": {
-      "mas": -0.21982917663943657,
-      "menos": 0.14004294989039212
-     },
-     "lambda_local": 5.061111111111111,
-     "lambda_visita": 5.061111111111111,
-     "lambda_total": 10.122222222222222,
-     "n_local": 0,
-     "n_visita": 0,
-     "base": 5.061111111111111
     },
     "1X2": {
      "momios": {
@@ -1198,12 +1033,15 @@
    "liga": "Brazilian Serie A",
    "proveedor": "DraftKings",
    "estado": "con_momio",
-   "estado_partido": "pre",
-   "marcador": null,
-   "mejor_pick": "Córners menos 9.5",
-   "mejor_ev": 0.5982653574657668,
-   "mejor_decimal": 2.407,
-   "mejor_prob": 66.4007211244606,
+   "estado_partido": "post",
+   "marcador": {
+    "local": 1,
+    "visita": 0
+   },
+   "mejor_pick": "Visita",
+   "mejor_ev": 0.25570315062795457,
+   "mejor_decimal": 4.2,
+   "mejor_prob": 29.897694062570345,
    "prob_cruda": {
     "1": 28.47105963278123,
     "X": 34.819624477419694,
@@ -1211,80 +1049,31 @@
     "over25": 22.389442188019633,
     "btts": 30.78179882590974
    },
-   "semaforo": "verde",
+   "semaforo": "amarillo",
    "mercados": {
     "btts": {
      "p_btts": 46.97862958906841,
      "p_no_btts": 53.02137041093159,
      "momios": {
-      "si": 1.861,
-      "no": 1.859
+      "si": 1.816,
+      "no": 1.909
      },
      "ev": {
-      "si": -0.12572770334743688,
-      "no": -0.014332724060781787
+      "si": -0.1468680866625176,
+      "no": 0.012177961144684168
      }
     },
     "asian_handicap": {
      "linea": -0.5,
      "momios": {
-      "local": 1.784,
-      "visitante": 1.958
+      "local": 1.771,
+      "visitante": 1.968
      },
      "p_cubre_local": 37.67936245707053,
      "ev": {
-      "local": -0.3278001737658617,
-      "visitante": 0.22023808309055903
+      "local": -0.3326984908852809,
+      "visitante": 0.226470146844852
      }
-    },
-    "double_chance": {
-     "prob": {
-      "1X": 70.10230593742966,
-      "12": 67.57705651964088,
-      "X2": 62.32063754292947
-     },
-     "momios": {
-      "1X": 1.198,
-      "12": 1.25,
-      "X2": 1.978
-     },
-     "ev": {
-      "1X": -0.16017437486959263,
-      "12": -0.15528679350448904,
-      "X2": 0.23270221059914498
-     }
-    },
-    "draw_no_bet": {
-     "prob": {
-      "local": 55.75762603113566,
-      "visitante": 44.24237396886435
-     },
-     "momios": {
-      "local": 1.334,
-      "visitante": 3.073
-     },
-     "ev": {
-      "local": -0.2561932687446503,
-      "visitante": 0.3595681520632015
-     }
-    },
-    "total_corners": {
-     "linea": 9.5,
-     "p_over": 33.599278875539405,
-     "momios": {
-      "over": 1.48,
-      "under": 2.407
-     },
-     "ev": {
-      "mas": -0.5027306726420168,
-      "menos": 0.5982653574657668
-     },
-     "lambda_local": 4.04074074074074,
-     "lambda_visita": 4.374074074074074,
-     "lambda_total": 8.414814814814815,
-     "n_local": 1,
-     "n_visita": 1,
-     "base": 5.061111111111111
     },
     "1X2": {
      "momios": {
@@ -1354,12 +1143,15 @@
    "liga": "Brazilian Serie A",
    "proveedor": "DraftKings",
    "estado": "con_momio",
-   "estado_partido": "pre",
-   "marcador": null,
-   "mejor_pick": "DNB local",
-   "mejor_ev": 0.2035363530753349,
-   "mejor_decimal": 2.107,
-   "mejor_prob": 57.1208520681222,
+   "estado_partido": "post",
+   "marcador": {
+    "local": 1,
+    "visita": 1
+   },
+   "mejor_pick": "Empate",
+   "mejor_ev": 0.11438371373068223,
+   "mejor_decimal": 3.6,
+   "mejor_prob": 30.955103159185615,
    "prob_cruda": {
     "1": 33.49542289522539,
     "X": 30.628520977520417,
@@ -1373,74 +1165,25 @@
      "p_btts": 50.36926152885794,
      "p_no_btts": 49.63073847114206,
      "momios": {
-      "si": 1.537,
-      "no": 2.344
+      "si": 1.539,
+      "no": 2.337
      },
      "ev": {
-      "si": -0.22582445030145337,
-      "no": 0.16334450976356973
+      "si": -0.2248170650708763,
+      "no": 0.15987035807059002
      }
     },
     "asian_handicap": {
-     "linea": 0.5,
+     "linea": -0.5,
      "momios": {
-      "local": 1.608,
-      "visitante": 2.206
+      "local": 2.098,
+      "visitante": 1.699
      },
-     "p_cubre_local": 70.39413654421477,
+     "p_cubre_local": 39.439033385029155,
      "ev": {
-      "local": 0.13193771563097356,
-      "visitante": -0.34689465216537796
+      "local": -0.17256907958208845,
+      "visitante": 0.028930822788354682
      }
-    },
-    "double_chance": {
-     "prob": {
-      "1X": 70.39413654421477,
-      "12": 69.04489684081439,
-      "X2": 60.560966614970845
-     },
-     "momios": {
-      "1X": 1.504,
-      "12": 1.23,
-      "X2": 1.842
-     },
-     "ev": {
-      "1X": 0.05872781362499002,
-      "12": -0.15074776885798313,
-      "X2": 0.11553300504776298
-     }
-    },
-    "draw_no_bet": {
-     "prob": {
-      "local": 57.1208520681222,
-      "visitante": 42.87914793187782
-     },
-     "momios": {
-      "local": 2.107,
-      "visitante": 1.663
-     },
-     "ev": {
-      "local": 0.2035363530753349,
-      "visitante": -0.28691976989287193
-     }
-    },
-    "total_corners": {
-     "linea": 9.5,
-     "p_over": 55.726487382897396,
-     "momios": {
-      "over": 1.43,
-      "under": 2.48
-     },
-     "ev": {
-      "mas": -0.20311123042456736,
-      "menos": 0.09798311290414463
-     },
-     "lambda_local": 5.061111111111111,
-     "lambda_visita": 5.061111111111111,
-     "lambda_total": 10.122222222222222,
-     "n_local": 0,
-     "n_visita": 0,
-     "base": 5.061111111111111
     },
     "1X2": {
      "momios": {
@@ -1510,12 +1253,15 @@
    "liga": "Brazilian Serie A",
    "proveedor": "DraftKings",
    "estado": "con_momio",
-   "estado_partido": "pre",
-   "marcador": null,
-   "mejor_pick": "DNB visitante",
-   "mejor_ev": 0.8126146825063953,
-   "mejor_decimal": 3.745,
-   "mejor_prob": 48.40092610163939,
+   "estado_partido": "post",
+   "marcador": {
+    "local": 2,
+    "visita": 1
+   },
+   "mejor_pick": "Visita",
+   "mejor_ev": 0.6758302552813518,
+   "mejor_decimal": 5.25,
+   "mejor_prob": 31.920576291073367,
    "prob_cruda": {
     "1": 18.05041815056757,
     "X": 39.46435923090624,
@@ -1529,38 +1275,24 @@
      "p_btts": 43.12172321437199,
      "p_no_btts": 56.87827678562801,
      "momios": {
-      "si": 1.661,
-      "no": 2.109
+      "si": 1.558,
+      "no": 2.31
      },
      "ev": {
-      "si": -0.28374817740928127,
-      "no": 0.1995628574088948
+      "si": -0.32816355232008443,
+      "no": 0.31388819374800714
      }
     },
     "asian_handicap": {
      "linea": -0.5,
      "momios": {
-      "local": 1.585,
-      "visitante": 2.265
+      "local": 1.542,
+      "visitante": 2.365
      },
      "p_cubre_local": 34.029765700403914,
      "ev": {
-      "local": -0.46062821364859796,
-      "visitante": 0.4942258068858514
-     }
-    },
-    "draw_no_bet": {
-     "prob": {
-      "local": 51.59907389836063,
-      "visitante": 48.40092610163939
-     },
-     "momios": {
-      "local": 1.241,
-      "visitante": 3.745
-     },
-     "ev": {
-      "local": -0.3596554929213446,
-      "visitante": 0.8126146825063953
+      "local": -0.47526101289977163,
+      "visitante": 0.5601960411854476
      }
     },
     "1X2": {
@@ -1631,8 +1363,11 @@
    "liga": "Brazilian Serie A",
    "proveedor": "DraftKings",
    "estado": "con_momio",
-   "estado_partido": "pre",
-   "marcador": null,
+   "estado_partido": "post",
+   "marcador": {
+    "local": 0,
+    "visita": 3
+   },
    "mejor_pick": "Más 2.5",
    "mejor_ev": 0.31431248275990287,
    "mejor_decimal": 1.9523809523809523,
@@ -1650,74 +1385,25 @@
      "p_btts": 49.63712206109833,
      "p_no_btts": 50.36287793890167,
      "momios": {
-      "si": 1.932,
-      "no": 1.791
+      "si": 1.949,
+      "no": 1.785
      },
      "ev": {
-      "si": -0.041010801779580275,
-      "no": -0.09800085611427112
+      "si": -0.03257249102919346,
+      "no": -0.1010226287906052
      }
     },
     "asian_handicap": {
      "linea": 0.5,
      "momios": {
-      "local": 2.06,
-      "visitante": 1.7
+      "local": 1.942,
+      "visitante": 1.789
      },
      "p_cubre_local": 49.92592555187363,
      "ev": {
-      "local": 0.02847406636859695,
-      "visitante": -0.14874073438185176
+      "local": -0.03043852578261408,
+      "visitante": -0.10417480812301927
      }
-    },
-    "double_chance": {
-     "prob": {
-      "1X": 49.92592555187363,
-      "12": 78.2840376723737,
-      "X2": 71.79003677575267
-     },
-     "momios": {
-      "1X": 2.146,
-      "12": 1.234,
-      "X2": 1.154
-     },
-     "ev": {
-      "1X": 0.07141036234320808,
-      "12": -0.03397497512290859,
-      "X2": -0.17154297560781429
-     }
-    },
-    "draw_no_bet": {
-     "prob": {
-      "local": 36.035396311964334,
-      "visitante": 63.96460368803565
-     },
-     "momios": {
-      "local": 3.48,
-      "visitante": 1.271
-     },
-     "ev": {
-      "local": 0.2540317916563588,
-      "visitante": -0.18700988712506694
-     }
-    },
-    "total_corners": {
-     "linea": 9.5,
-     "p_over": 51.27956518853938,
-     "momios": {
-      "over": 1.6,
-      "under": 2.173
-     },
-     "ev": {
-      "mas": -0.17952695698336996,
-      "menos": 0.0586950484530393
-     },
-     "lambda_local": 5.061111111111111,
-     "lambda_visita": 4.707407407407407,
-     "lambda_total": 9.768518518518519,
-     "n_local": 0,
-     "n_visita": 1,
-     "base": 5.061111111111111
     },
     "1X2": {
      "momios": {
@@ -1787,8 +1473,11 @@
    "liga": "Brazilian Serie A",
    "proveedor": "DraftKings",
    "estado": "con_momio",
-   "estado_partido": "pre",
-   "marcador": null,
+   "estado_partido": "post",
+   "marcador": {
+    "local": 4,
+    "visita": 0
+   },
    "mejor_pick": "Menos 3.5",
    "mejor_ev": 0.34708211678066325,
    "mejor_decimal": 1.606060606060606,
@@ -1806,74 +1495,25 @@
      "p_btts": 49.55662656056622,
      "p_no_btts": 50.44337343943378,
      "momios": {
-      "si": 1.513,
-      "no": 2.407
+      "si": 1.523,
+      "no": 2.39
      },
      "ev": {
-      "si": -0.2502082401386331,
-      "no": 0.21417199868717107
+      "si": -0.24525257748257645,
+      "no": 0.20559662520246746
      }
     },
     "asian_handicap": {
      "linea": -0.5,
      "momios": {
-      "local": 1.697,
-      "visitante": 2.071
+      "local": 1.685,
+      "visitante": 2.094
      },
      "p_cubre_local": 46.364038761159634,
      "ev": {
-      "local": -0.213202262223121,
-      "visitante": 0.11080075725638405
+      "local": -0.21876594687446016,
+      "visitante": 0.12313702834131734
      }
-    },
-    "double_chance": {
-     "prob": {
-      "1X": 76.2787929456051,
-      "12": 70.08524581555453,
-      "X2": 53.635961238840366
-     },
-     "momios": {
-      "1X": 1.202,
-      "12": 1.212,
-      "X2": 2.062
-     },
-     "ev": {
-      "1X": -0.08312890879382673,
-      "12": -0.1505668207154791,
-      "X2": 0.10597352074488842
-     }
-    },
-    "draw_no_bet": {
-     "prob": {
-      "local": 66.15377918938499,
-      "visitante": 33.846220810615
-     },
-     "momios": {
-      "local": 1.318,
-      "visitante": 3.177
-     },
-     "ev": {
-      "local": -0.12809319028390587,
-      "visitante": 0.07529443515323853
-     }
-    },
-    "total_corners": {
-     "linea": 9.5,
-     "p_over": 55.726487382897396,
-     "momios": {
-      "over": 1.505,
-      "under": 2.3
-     },
-     "ev": {
-      "mas": -0.16131636488739431,
-      "menos": 0.018290790193359774
-     },
-     "lambda_local": 5.061111111111111,
-     "lambda_visita": 5.061111111111111,
-     "lambda_total": 10.122222222222222,
-     "n_local": 0,
-     "n_visita": 0,
-     "base": 5.061111111111111
     },
     "1X2": {
      "momios": {
@@ -1943,8 +1583,11 @@
    "liga": "Brazilian Serie A",
    "proveedor": "DraftKings",
    "estado": "con_momio",
-   "estado_partido": "pre",
-   "marcador": null,
+   "estado_partido": "post",
+   "marcador": {
+    "local": 3,
+    "visita": 0
+   },
    "mejor_pick": "Visita",
    "mejor_ev": 0.2574339154277838,
    "mejor_decimal": 6.5,
@@ -1962,38 +1605,24 @@
      "p_btts": 54.54142172874418,
      "p_no_btts": 45.45857827125582,
      "momios": {
-      "si": 1.799,
-      "no": 1.917
+      "si": 1.733,
+      "no": 1.998
      },
      "ev": {
-      "si": -0.018799823099892143,
-      "no": -0.12855905454002592
+      "si": -0.05479716144086322,
+      "no": -0.09173760614030879
      }
     },
     "asian_handicap": {
      "linea": -1.5,
      "momios": {
-      "local": 2.199,
-      "visitante": 1.615
+      "local": 2.146,
+      "visitante": 1.653
      },
      "p_cubre_local": 45.953354103609584,
      "ev": {
-      "local": 0.010514256738374694,
-      "visitante": -0.12714666877329484
-     }
-    },
-    "draw_no_bet": {
-     "prob": {
-      "local": 74.46940914314924,
-      "visitante": 25.530590856850765
-     },
-     "momios": {
-      "local": 1.161,
-      "visitante": 4.809
-     },
-     "ev": {
-      "local": -0.1354101598480374,
-      "visitante": 0.22776611430595328
+      "local": -0.013841020936538384,
+      "visitante": -0.10660894333266646
      }
     },
     "1X2": {
@@ -2284,12 +1913,15 @@
    "liga": "Colombian Primera A",
    "proveedor": "DraftKings",
    "estado": "con_momio",
-   "estado_partido": "pre",
-   "marcador": null,
-   "mejor_pick": "DNB visitante",
-   "mejor_ev": 0.35758060682159964,
-   "mejor_decimal": 2.5,
-   "mejor_prob": 54.30322427286398,
+   "estado_partido": "post",
+   "marcador": {
+    "local": 2,
+    "visita": 1
+   },
+   "mejor_pick": "Visita",
+   "mejor_ev": 0.27785292488194924,
+   "mejor_decimal": 3.45,
+   "mejor_prob": 37.03921521396954,
    "prob_cruda": {
     "1": 9.881878806025604,
     "X": 33.01772198231592,
@@ -2303,74 +1935,25 @@
      "p_btts": 42.311470553551864,
      "p_no_btts": 57.688529446448136,
      "momios": {
-      "si": 1.83,
-      "no": 1.878
+      "si": 1.825,
+      "no": 1.88
      },
      "ev": {
-      "si": -0.22570008887000081,
-      "no": 0.0833905830042958
+      "si": -0.22781566239767848,
+      "no": 0.08454435359322487
      }
     },
     "asian_handicap": {
      "linea": -0.5,
      "momios": {
-      "local": 2.04,
-      "visitante": 1.718
+      "local": 2.12,
+      "visitante": 1.655
      },
      "p_cubre_local": 31.16891737840493,
      "ev": {
-      "local": -0.3641540854805394,
-      "visitante": 0.18251799943900338
+      "local": -0.33921895157781545,
+      "visitante": 0.13915441738739842
      }
-    },
-    "double_chance": {
-     "prob": {
-      "1X": 62.96078478603046,
-      "12": 68.20813259237447,
-      "X2": 68.83108262159507
-     },
-     "momios": {
-      "1X": 1.254,
-      "12": 1.284,
-      "X2": 1.71
-     },
-     "ev": {
-      "1X": -0.21047175878317814,
-      "12": -0.12420757751391176,
-      "X2": 0.17701151282927574
-     }
-    },
-    "draw_no_bet": {
-     "prob": {
-      "local": 45.69677572713602,
-      "visitante": 54.30322427286398
-     },
-     "momios": {
-      "local": 1.48,
-      "visitante": 2.5
-     },
-     "ev": {
-      "local": -0.3236877192383869,
-      "visitante": 0.35758060682159964
-     }
-    },
-    "total_corners": {
-     "linea": 9.5,
-     "p_over": 55.726487382897396,
-     "momios": {
-      "over": 1.87,
-      "under": 1.84
-     },
-     "ev": {
-      "mas": 0.042085314060181345,
-      "menos": -0.18536736784531205
-     },
-     "lambda_local": 5.061111111111111,
-     "lambda_visita": 5.061111111111111,
-     "lambda_total": 10.122222222222222,
-     "n_local": 0,
-     "n_visita": 0,
-     "base": 5.061111111111111
     },
     "1X2": {
      "momios": {
@@ -2440,12 +2023,15 @@
    "liga": "Colombian Primera A",
    "proveedor": "DraftKings",
    "estado": "con_momio",
-   "estado_partido": "pre",
-   "marcador": null,
-   "mejor_pick": "DNB visitante",
-   "mejor_ev": 1.4035562531081993,
-   "mejor_decimal": 4.389,
-   "mejor_prob": 54.763186445846415,
+   "estado_partido": "post",
+   "marcador": {
+    "local": 1,
+    "visita": 1
+   },
+   "mejor_pick": "Visita",
+   "mejor_ev": 1.2937606636234058,
+   "mejor_decimal": 5.75,
+   "mejor_prob": 39.89148980214619,
    "prob_cruda": {
     "1": 14.973473239526742,
     "X": 19.782068663972797,
@@ -2460,73 +2046,24 @@
      "p_no_btts": 45.54788382519216,
      "momios": {
       "si": 1.818,
-      "no": 1.885
+      "no": 1.882
      },
      "ev": {
       "si": -0.010060527941993413,
-      "no": -0.1414223898951278
+      "no": -0.14278882640988366
      }
     },
     "asian_handicap": {
      "linea": -1.5,
      "momios": {
-      "local": 2.37,
-      "visitante": 1.525
+      "local": 2.368,
+      "visitante": 1.526
      },
      "p_cubre_local": 25.329340563225706,
      "ev": {
-      "local": -0.3996946286515508,
-      "visitante": 0.13872755641080792
+      "local": -0.4002012154628153,
+      "visitante": 0.13947426300517574
      }
-    },
-    "double_chance": {
-     "prob": {
-      "1X": 60.10851019785381,
-      "12": 72.84362432341959,
-      "X2": 67.0478654787266
-     },
-     "momios": {
-      "1X": 1.104,
-      "12": 1.182,
-      "X2": 2.41
-     },
-     "ev": {
-      "1X": -0.3364020474156938,
-      "12": -0.13898836049718055,
-      "X2": 0.6158535580373115
-     }
-    },
-    "draw_no_bet": {
-     "prob": {
-      "local": 45.236813554153585,
-      "visitante": 54.763186445846415
-     },
-     "momios": {
-      "local": 1.185,
-      "visitante": 4.389
-     },
-     "ev": {
-      "local": -0.4639437593832799,
-      "visitante": 1.4035562531081993
-     }
-    },
-    "total_corners": {
-     "linea": 9.5,
-     "p_over": 55.726487382897396,
-     "momios": {
-      "over": 1.935,
-      "under": 1.78
-     },
-     "ev": {
-      "mas": 0.07830753085906461,
-      "menos": -0.21193147541557356
-     },
-     "lambda_local": 5.061111111111111,
-     "lambda_visita": 5.061111111111111,
-     "lambda_total": 10.122222222222222,
-     "n_local": 0,
-     "n_visita": 0,
-     "base": 5.061111111111111
     },
     "1X2": {
      "momios": {
@@ -2706,12 +2243,15 @@
    "liga": "Premier League",
    "proveedor": "DraftKings",
    "estado": "con_momio",
-   "estado_partido": "pre",
-   "marcador": null,
-   "mejor_pick": "Córners menos 9.5",
-   "mejor_ev": 0.36358214856011806,
-   "mejor_decimal": 2.017,
-   "mejor_prob": 67.60446943778473,
+   "estado_partido": "post",
+   "marcador": {
+    "local": 2,
+    "visita": 1
+   },
+   "mejor_pick": "Empate",
+   "mejor_ev": 0.18074015601330373,
+   "mejor_decimal": 4.3,
+   "mejor_prob": 27.45907339565823,
    "prob_cruda": {
     "1": 61.56266478387601,
     "X": 20.6463571370027,
@@ -2719,80 +2259,31 @@
     "over25": 59.297120234644105,
     "btts": 55.54608568962463
    },
-   "semaforo": "verde",
+   "semaforo": "amarillo",
    "mercados": {
     "btts": {
      "p_btts": 55.646129991368625,
      "p_no_btts": 44.353870008631375,
      "momios": {
-      "si": 1.557,
-      "no": 2.319
+      "si": 1.57,
+      "no": 2.298
      },
      "ev": {
-      "si": -0.1335897560343906,
-      "no": 0.028566245500161624
+      "si": -0.12635575913551267,
+      "no": 0.019251932798348914
      }
     },
     "asian_handicap": {
      "linea": -0.5,
      "momios": {
-      "local": 1.579,
-      "visitante": 2.293
+      "local": 1.606,
+      "visitante": 2.246
      },
      "p_cubre_local": 49.26895749672967,
      "ev": {
-      "local": -0.22204316112663847,
-      "visitante": 0.16326280459998865
+      "local": -0.2087405426025214,
+      "visitante": 0.13941921462345164
      }
-    },
-    "double_chance": {
-     "prob": {
-      "1X": 76.72803089238789,
-      "12": 72.54092660434176,
-      "X2": 50.73104250327033
-     },
-     "momios": {
-      "1X": 1.182,
-      "12": 1.2,
-      "X2": 2.3
-     },
-     "ev": {
-      "1X": -0.09307467485197518,
-      "12": -0.1295088807478989,
-      "X2": 0.16681397757521754
-     }
-    },
-    "draw_no_bet": {
-     "prob": {
-      "local": 67.91884223571634,
-      "visitante": 32.08115776428366
-     },
-     "momios": {
-      "local": 1.259,
-      "visitante": 3.57
-     },
-     "ev": {
-      "local": -0.14490177625233136,
-      "visitante": 0.14529733218492646
-     }
-    },
-    "total_corners": {
-     "linea": 9.5,
-     "p_over": 32.39553056221528,
-     "momios": {
-      "over": 1.73,
-      "under": 2.017
-     },
-     "ev": {
-      "mas": -0.43955732127367564,
-      "menos": 0.36358214856011806
-     },
-     "lambda_local": 4.04074074074074,
-     "lambda_visita": 4.280555555555555,
-     "lambda_total": 8.321296296296296,
-     "n_local": 1,
-     "n_visita": 2,
-     "base": 5.061111111111111
     },
     "1X2": {
      "momios": {
@@ -2862,8 +2353,11 @@
    "liga": "Premier League",
    "proveedor": "DraftKings",
    "estado": "con_momio",
-   "estado_partido": "pre",
-   "marcador": null,
+   "estado_partido": "post",
+   "marcador": {
+    "local": 1,
+    "visita": 1
+   },
    "mejor_pick": "Local",
    "mejor_ev": 1.066613074928525,
    "mejor_decimal": 4.1,
@@ -2881,74 +2375,25 @@
      "p_btts": 53.61249930277695,
      "p_no_btts": 46.38750069722305,
      "momios": {
-      "si": 1.828,
-      "no": 1.905
+      "si": 1.878,
+      "no": 1.862
      },
      "ev": {
-      "si": -0.019963512745237333,
-      "no": -0.11631811171790096
+      "si": 0.0068427369061510035,
+      "no": -0.13626473701770692
      }
     },
     "asian_handicap": {
      "linea": 0.5,
      "momios": {
-      "local": 1.833,
-      "visitante": 1.911
+      "local": 1.846,
+      "visitante": 1.904
      },
      "p_cubre_local": 77.77043258778497,
      "ev": {
-      "local": 0.4255320293340983,
-      "visitante": -0.5751929667525707
+      "local": 0.4356421855705106,
+      "visitante": -0.5767490364714258
      }
-    },
-    "double_chance": {
-     "prob": {
-      "1X": 77.77043258778497,
-      "12": 72.63476436169127,
-      "X2": 49.59480305052377
-     },
-     "momios": {
-      "1X": 1.909,
-      "12": 1.286,
-      "X2": 1.25
-     },
-     "ev": {
-      "1X": 0.4846375581008151,
-      "12": -0.0659169303086502,
-      "X2": -0.38006496186845284
-     }
-    },
-    "draw_no_bet": {
-     "prob": {
-      "local": 69.39541608268883,
-      "visitante": 30.604583917311178
-     },
-     "momios": {
-      "local": 2.779,
-      "visitante": 1.401
-     },
-     "ev": {
-      "local": 0.9284986129379222,
-      "visitante": -0.5712297793184704
-     }
-    },
-    "total_corners": {
-     "linea": 9.5,
-     "p_over": 37.944825012049,
-     "momios": {
-      "over": 1.88,
-      "under": 1.87
-     },
-     "ev": {
-      "mas": -0.2866372897734788,
-      "menos": 0.16043177227468375
-     },
-     "lambda_local": 5.04074074074074,
-     "lambda_visita": 3.7074074074074073,
-     "lambda_total": 8.748148148148147,
-     "n_local": 1,
-     "n_visita": 1,
-     "base": 5.061111111111111
     },
     "1X2": {
      "momios": {
@@ -3018,8 +2463,11 @@
    "liga": "Premier League",
    "proveedor": "DraftKings",
    "estado": "con_momio",
-   "estado_partido": "pre",
-   "marcador": null,
+   "estado_partido": "post",
+   "marcador": {
+    "local": 2,
+    "visita": 1
+   },
    "mejor_pick": "Visita",
    "mejor_ev": 0.9735556126386264,
    "mejor_decimal": 11.0,
@@ -3037,74 +2485,25 @@
      "p_btts": 39.38743617702052,
      "p_no_btts": 60.61256382297948,
      "momios": {
-      "si": 1.98,
-      "no": 1.772
+      "si": 2.093,
+      "no": 1.68
      },
      "ev": {
-      "si": -0.2201287636949938,
-      "no": 0.07405463094319642
+      "si": -0.1756209608149606,
+      "no": 0.018291072226055194
      }
     },
     "asian_handicap": {
      "linea": -1.5,
      "momios": {
-      "local": 1.843,
-      "visitante": 1.929
+      "local": 1.838,
+      "visitante": 1.937
      },
      "p_cubre_local": 39.05881982699786,
      "ev": {
-      "local": -0.2801459505884295,
-      "visitante": 0.1755553655372113
+      "local": -0.2820988915797793,
+      "visitante": 0.18043065995105145
      }
-    },
-    "double_chance": {
-     "prob": {
-      "1X": 82.05858533964886,
-      "12": 72.13398639643094,
-      "X2": 45.807428263920215
-     },
-     "momios": {
-      "1X": 1.1,
-      "12": 1.182,
-      "X2": 2.75
-     },
-     "ev": {
-      "1X": -0.09735556126386247,
-      "12": -0.1473762807941864,
-      "X2": 0.25970427725780576
-     }
-    },
-    "draw_no_bet": {
-     "prob": {
-      "local": 75.12765402739635,
-      "visitante": 24.87234597260364
-     },
-     "momios": {
-      "local": 1.085,
-      "visitante": 7.165
-     },
-     "ev": {
-      "local": -0.1848649538027496,
-      "visitante": 0.7821035889370509
-     }
-    },
-    "total_corners": {
-     "linea": 9.5,
-     "p_over": 61.00288433267406,
-     "momios": {
-      "over": 1.623,
-      "under": 2.187
-     },
-     "ev": {
-      "mas": -0.009923187280700074,
-      "menos": -0.1471330803555817
-     },
-     "lambda_local": 5.780555555555555,
-     "lambda_visita": 4.780555555555555,
-     "lambda_total": 10.56111111111111,
-     "n_local": 2,
-     "n_visita": 2,
-     "base": 5.061111111111111
     },
     "1X2": {
      "momios": {
@@ -3174,8 +2573,11 @@
    "liga": "Premier League",
    "proveedor": "DraftKings",
    "estado": "con_momio",
-   "estado_partido": "pre",
-   "marcador": null,
+   "estado_partido": "post",
+   "marcador": {
+    "local": 2,
+    "visita": 0
+   },
    "mejor_pick": "Visita",
    "mejor_ev": 0.9317953524873877,
    "mejor_decimal": 5.0,
@@ -3193,74 +2595,25 @@
      "p_btts": 46.367607961350686,
      "p_no_btts": 53.632392038649314,
      "momios": {
-      "si": 1.638,
-      "no": 2.165
+      "si": 1.678,
+      "no": 2.1
      },
      "ev": {
-      "si": -0.2404985815930758,
-      "no": 0.16114128763675772
+      "si": -0.22195153840853554,
+      "no": 0.1262802328116357
      }
     },
     "asian_handicap": {
      "linea": -0.5,
      "momios": {
-      "local": 1.629,
-      "visitante": 2.197
+      "local": 1.587,
+      "visitante": 2.279
      },
      "p_cubre_local": 31.895996316118946,
      "ev": {
-      "local": -0.48041422001042233,
-      "visitante": 0.4962449609348665
+      "local": -0.49381053846319234,
+      "visitante": 0.552090243955649
      }
-    },
-    "double_chance": {
-     "prob": {
-      "1X": 61.36409295025225,
-      "12": 70.5319033658667,
-      "X2": 68.10400368388105
-     },
-     "momios": {
-      "1X": 1.167,
-      "12": 1.2,
-      "X2": 2.375
-     },
-     "ev": {
-      "1X": -0.2838810352705563,
-      "12": -0.15361715960959965,
-      "X2": 0.6174700874921748
-     }
-    },
-    "draw_no_bet": {
-     "prob": {
-      "local": 45.222083616071444,
-      "visitante": 54.77791638392856
-     },
-     "momios": {
-      "local": 1.288,
-      "visitante": 3.39
-     },
-     "ev": {
-      "local": -0.4175395630249997,
-      "visitante": 0.8569713654151783
-     }
-    },
-    "total_corners": {
-     "linea": 9.5,
-     "p_over": 74.91724945027278,
-     "momios": {
-      "over": 1.793,
-      "under": 1.97
-     },
-     "ev": {
-      "mas": 0.343266282643391,
-      "menos": -0.5058698141703737
-     },
-     "lambda_local": 5.530555555555555,
-     "lambda_visita": 6.374074074074073,
-     "lambda_total": 11.904629629629628,
-     "n_local": 2,
-     "n_visita": 1,
-     "base": 5.061111111111111
     },
     "1X2": {
      "momios": {
@@ -3330,12 +2683,15 @@
    "liga": "Premier League",
    "proveedor": "DraftKings",
    "estado": "con_momio",
-   "estado_partido": "pre",
-   "marcador": null,
-   "mejor_pick": "Córners menos 9.5",
-   "mejor_ev": 0.21942578081522846,
-   "mejor_decimal": 1.927,
-   "mejor_prob": 63.281047265969306,
+   "estado_partido": "post",
+   "marcador": {
+    "local": 0,
+    "visita": 0
+   },
+   "mejor_pick": "AH local -0.5",
+   "mejor_ev": 0.28734328793088215,
+   "mejor_decimal": 2.327,
+   "mejor_prob": 55.32201495190727,
    "prob_cruda": {
     "1": 78.84587326339577,
     "X": 18.940161949794135,
@@ -3349,74 +2705,25 @@
      "p_btts": 39.50764816937853,
      "p_no_btts": 60.49235183062147,
      "momios": {
-      "si": 1.589,
-      "no": 2.264
+      "si": 1.598,
+      "no": 2.239
      },
      "ev": {
-      "si": -0.3722234705885752,
-      "no": 0.36954684544526994
+      "si": -0.3686677822533311,
+      "no": 0.35442375748761457
      }
     },
     "asian_handicap": {
      "linea": -0.5,
      "momios": {
-      "local": 2.076,
-      "visitante": 1.703
+      "local": 2.327,
+      "visitante": 1.57
      },
      "p_cubre_local": 55.32201495190727,
      "ev": {
-      "local": 0.148485030401595,
-      "visitante": -0.23913391463098077
+      "local": 0.28734328793088215,
+      "visitante": -0.2985556347449442
      }
-    },
-    "double_chance": {
-     "prob": {
-      "1X": 82.18353162016959,
-      "12": 73.13848333173769,
-      "X2": 44.67798504809273
-     },
-     "momios": {
-      "1X": 1.444,
-      "12": 1.286,
-      "X2": 1.533
-     },
-     "ev": {
-      "1X": 0.1867301965952488,
-      "12": -0.059439104353853245,
-      "X2": -0.3150864892127385
-     }
-    },
-    "draw_no_bet": {
-     "prob": {
-      "local": 75.64009045823468,
-      "visitante": 24.359909541765326
-     },
-     "momios": {
-      "local": 1.544,
-      "visitante": 2.333
-     },
-     "ev": {
-      "local": 0.1678829966751434,
-      "visitante": -0.4316833103906149
-     }
-    },
-    "total_corners": {
-     "linea": 9.5,
-     "p_over": 36.718952734030694,
-     "momios": {
-      "over": 1.823,
-      "under": 1.927
-     },
-     "ev": {
-      "mas": -0.3306134916586204,
-      "menos": 0.21942578081522846
-     },
-     "lambda_local": 4.280555555555555,
-     "lambda_visita": 4.374074074074074,
-     "lambda_total": 8.654629629629628,
-     "n_local": 2,
-     "n_visita": 1,
-     "base": 5.061111111111111
     },
     "1X2": {
      "momios": {
@@ -3486,12 +2793,15 @@
    "liga": "Premier League",
    "proveedor": "DraftKings",
    "estado": "con_momio",
-   "estado_partido": "pre",
-   "marcador": null,
-   "mejor_pick": "Córners menos 9.5",
-   "mejor_ev": 0.08153446825513244,
-   "mejor_decimal": 2.11,
-   "mejor_prob": 51.25755773721007,
+   "estado_partido": "post",
+   "marcador": {
+    "local": 2,
+    "visita": 1
+   },
+   "mejor_pick": "Más 2.5",
+   "mejor_ev": 0.058366164169537216,
+   "mejor_decimal": 1.8,
+   "mejor_prob": 58.798120231640965,
    "prob_cruda": {
     "1": 70.60465811780739,
     "X": 17.697717267742217,
@@ -3505,74 +2815,25 @@
      "p_btts": 53.64769977549805,
      "p_no_btts": 46.35230022450195,
      "momios": {
-      "si": 1.668,
-      "no": 2.118
+      "si": 1.689,
+      "no": 2.077
      },
      "ev": {
-      "si": -0.10515636774469261,
-      "no": -0.01825828124504869
+      "si": -0.09389035079183794,
+      "no": -0.03726272433709443
      }
     },
     "asian_handicap": {
      "linea": -0.5,
      "momios": {
-      "local": 1.9,
-      "visitante": 1.853
+      "local": 1.888,
+      "visitante": 1.867
      },
      "p_cubre_local": 52.435713555044764,
      "ev": {
-      "local": -0.003721442454149626,
-      "visitante": -0.1186337721749795
+      "local": -0.010013728080754958,
+      "visitante": -0.1119747720726858
      }
-    },
-    "double_chance": {
-     "prob": {
-      "1X": 78.86209174457844,
-      "12": 73.57362181046634,
-      "X2": 47.564286444955236
-     },
-     "momios": {
-      "1X": 1.286,
-      "12": 1.286,
-      "X2": 1.8
-     },
-     "ev": {
-      "1X": 0.014166499835278623,
-      "12": -0.053843223517402894,
-      "X2": -0.14384284399080582
-     }
-    },
-    "draw_no_bet": {
-     "prob": {
-      "local": 71.26971904431304,
-      "visitante": 28.730280955686972
-     },
-     "momios": {
-      "local": 1.42,
-      "visitante": 2.709
-     },
-     "ev": {
-      "local": 0.01203001042924523,
-      "visitante": -0.22169668891043992
-     }
-    },
-    "total_corners": {
-     "linea": 9.5,
-     "p_over": 48.74244226278993,
-     "momios": {
-      "over": 1.67,
-      "under": 2.11
-     },
-     "ev": {
-      "mas": -0.18600121421140814,
-      "menos": 0.08153446825513244
-     },
-     "lambda_local": 4.530555555555555,
-     "lambda_visita": 5.04074074074074,
-     "lambda_total": 9.571296296296296,
-     "n_local": 2,
-     "n_visita": 1,
-     "base": 5.061111111111111
     },
     "1X2": {
      "momios": {
@@ -3642,12 +2903,15 @@
    "liga": "Premier League",
    "proveedor": "DraftKings",
    "estado": "con_momio",
-   "estado_partido": "pre",
-   "marcador": null,
-   "mejor_pick": "DNB local",
-   "mejor_ev": 0.8536842848018449,
-   "mejor_decimal": 2.675,
-   "mejor_prob": 69.29660877763907,
+   "estado_partido": "post",
+   "marcador": {
+    "local": 1,
+    "visita": 1
+   },
+   "mejor_pick": "Local",
+   "mejor_ev": 0.8230131332041102,
+   "mejor_decimal": 3.75,
+   "mejor_prob": 48.613683552109606,
    "prob_cruda": {
     "1": 59.691670450859235,
     "X": 27.46443142738438,
@@ -3655,80 +2919,31 @@
     "over25": 29.113250409531666,
     "btts": 28.94229610523552
    },
-   "semaforo": "verde",
+   "semaforo": "amarillo",
    "mercados": {
     "btts": {
      "p_btts": 46.33480363683243,
      "p_no_btts": 53.66519636316757,
      "momios": {
-      "si": 1.672,
-      "no": 2.105
+      "si": 1.663,
+      "no": 2.13
      },
      "ev": {
-      "si": -0.2252820831921617,
-      "no": 0.12965238344467722
+      "si": -0.2294522155194766,
+      "no": 0.143068682535469
      }
     },
     "asian_handicap": {
      "linea": 0.5,
      "momios": {
-      "local": 1.817,
-      "visitante": 1.927
+      "local": 1.816,
+      "visitante": 1.928
      },
      "p_cubre_local": 78.46063507018087,
      "ev": {
-      "local": 0.42562973922518643,
-      "visitante": -0.5849364378023854
+      "local": 0.42484513287448467,
+      "visitante": -0.5847210441530872
      }
-    },
-    "double_chance": {
-     "prob": {
-      "1X": 78.46063507018087,
-      "12": 70.15304848192872,
-      "X2": 51.386316447890394
-     },
-     "momios": {
-      "1X": 1.95,
-      "12": 1.286,
-      "X2": 1.222
-     },
-     "ev": {
-      "1X": 0.5299823838685269,
-      "12": -0.0978317965223966,
-      "X2": -0.37205921300677947
-     }
-    },
-    "draw_no_bet": {
-     "prob": {
-      "local": 69.29660877763907,
-      "visitante": 30.70339122236095
-     },
-     "momios": {
-      "local": 2.675,
-      "visitante": 1.427
-     },
-     "ev": {
-      "local": 0.8536842848018449,
-      "visitante": -0.5618626072569093
-     }
-    },
-    "total_corners": {
-     "linea": 9.5,
-     "p_over": 66.71747432706226,
-     "momios": {
-      "over": 1.88,
-      "under": 1.873
-     },
-     "ev": {
-      "mas": 0.25428851734877056,
-      "menos": -0.3766182941458762
-     },
-     "lambda_local": 5.04074074074074,
-     "lambda_visita": 6.030555555555555,
-     "lambda_total": 11.071296296296296,
-     "n_local": 1,
-     "n_visita": 2,
-     "base": 5.061111111111111
     },
     "1X2": {
      "momios": {
@@ -3798,8 +3013,11 @@
    "liga": "Premier League",
    "proveedor": "DraftKings",
    "estado": "con_momio",
-   "estado_partido": "pre",
-   "marcador": null,
+   "estado_partido": "post",
+   "marcador": {
+    "local": 2,
+    "visita": 1
+   },
    "mejor_pick": "Local",
    "mejor_ev": 0.4345844370921419,
    "mejor_decimal": 2.4,
@@ -3817,74 +3035,25 @@
      "p_btts": 45.50562624685574,
      "p_no_btts": 54.49437375314426,
      "momios": {
-      "si": 1.449,
-      "no": 2.609
+      "si": 1.452,
+      "no": 2.602
      },
      "ev": {
-      "si": -0.3406234756830603,
-      "no": 0.4217582112195335
+      "si": -0.3392583068956546,
+      "no": 0.4179436050568135
      }
     },
     "asian_handicap": {
      "linea": -0.5,
      "momios": {
-      "local": 2.294,
-      "visitante": 1.58
+      "local": 2.283,
+      "visitante": 1.586
      },
      "p_cubre_local": 59.77435154550591,
      "ev": {
-      "local": 0.37122362445390555,
-      "visitante": -0.3644347544189933
+      "local": 0.3646484457838999,
+      "visitante": -0.3620212155117237
      }
-    },
-    "double_chance": {
-     "prob": {
-      "1X": 82.35323977686281,
-      "12": 77.42111176864309,
-      "X2": 40.22564845449409
-     },
-     "momios": {
-      "1X": 1.533,
-      "12": 1.286,
-      "X2": 1.5
-     },
-     "ev": {
-      "1X": 0.26247516577930674,
-      "12": -0.004364502655249791,
-      "X2": -0.3966152731825887
-     }
-    },
-    "draw_no_bet": {
-     "prob": {
-      "local": 77.20678530699628,
-      "visitante": 22.793214693003712
-     },
-     "momios": {
-      "local": 1.751,
-      "visitante": 1.981
-     },
-     "ev": {
-      "local": 0.35189081072550477,
-      "visitante": -0.5484664169315965
-     }
-    },
-    "total_corners": {
-     "linea": 9.5,
-     "p_over": 45.484487733023386,
-     "momios": {
-      "over": 1.6,
-      "under": 2.193
-     },
-     "ev": {
-      "mas": -0.2722481962716258,
-      "menos": 0.19552518401479735
-     },
-     "lambda_local": 5.04074074074074,
-     "lambda_visita": 4.280555555555555,
-     "lambda_total": 9.321296296296296,
-     "n_local": 1,
-     "n_visita": 2,
-     "base": 5.061111111111111
     },
     "1X2": {
      "momios": {
@@ -3954,12 +3123,15 @@
    "liga": "Premier League",
    "proveedor": "DraftKings",
    "estado": "con_momio",
-   "estado_partido": "pre",
-   "marcador": null,
-   "mejor_pick": "Córners menos 9.5",
-   "mejor_ev": 0.1887649772166755,
-   "mejor_decimal": 2.427,
-   "mejor_prob": 48.980839605137014,
+   "estado_partido": "post",
+   "marcador": {
+    "local": 1,
+    "visita": 1
+   },
+   "mejor_pick": "Empate",
+   "mejor_ev": 0.15184767321296455,
+   "mejor_decimal": 3.8,
+   "mejor_prob": 30.311780874025384,
    "prob_cruda": {
     "1": 68.32650449326138,
     "X": 28.791652047020744,
@@ -3973,62 +3145,25 @@
      "p_btts": 38.62601495819636,
      "p_no_btts": 61.37398504180364,
      "momios": {
-      "si": 1.736,
-      "no": 2.016
+      "si": 1.76,
+      "no": 1.96
      },
      "ev": {
-      "si": -0.3294523803257112,
-      "no": 0.23729953844276164
+      "si": -0.32018213673574414,
+      "no": 0.20293010681935142
      }
     },
-    "double_chance": {
-     "prob": {
-      "1X": 81.94962204342698,
-      "12": 69.68821912597461,
-      "X2": 48.36215883059839
-     },
+    "asian_handicap": {
+     "linea": -0.5,
      "momios": {
-      "1X": 1.222,
-      "12": 1.286,
-      "X2": 1.909
+      "local": 1.804,
+      "visitante": 1.966
      },
+     "p_cubre_local": 51.63784116940161,
      "ev": {
-      "1X": 0.0014243813706777964,
-      "12": -0.10380950203996642,
-      "X2": -0.07676638792387669
+      "local": -0.06845334530399494,
+      "visitante": -0.0491999573904357
      }
-    },
-    "draw_no_bet": {
-     "prob": {
-      "local": 74.09837963581255,
-      "visitante": 25.901620364187444
-     },
-     "momios": {
-      "local": 1.364,
-      "visitante": 3.0
-     },
-     "ev": {
-      "local": 0.010701898232483353,
-      "visitante": -0.22295138907437662
-     }
-    },
-    "total_corners": {
-     "linea": 9.5,
-     "p_over": 51.019160394862986,
-     "momios": {
-      "over": 1.47,
-      "under": 2.427
-     },
-     "ev": {
-      "mas": -0.2500183421955141,
-      "menos": 0.1887649772166755
-     },
-     "lambda_local": 5.374074074074073,
-     "lambda_visita": 4.374074074074074,
-     "lambda_total": 9.748148148148147,
-     "n_local": 1,
-     "n_visita": 1,
-     "base": 5.061111111111111
     },
     "1X2": {
      "momios": {
@@ -4046,13 +3181,13 @@
      "linea": 2.5,
      "momios": {
       "linea": 2.5,
-      "over": 1.8333333333333335,
-      "under": 1.9523809523809523
+      "over": 1.8695652173913042,
+      "under": 1.9090909090909092
      },
      "p_over": 43.46665138733798,
      "ev": {
-      "mas": -0.20311139123213684,
-      "menos": 0.1037463300567345
+      "mas": -0.18736260449759423,
+      "menos": 0.07927301896900207
      }
     },
     "spread": {
@@ -4079,8 +3214,8 @@
     },
     "total": {
      "linea": 2.5,
-     "over": 1.8333333333333335,
-     "under": 1.9523809523809523
+     "over": 1.8695652173913042,
+     "under": 1.9090909090909092
     },
     "spread": {
      "home_linea": -0.5,
@@ -4208,8 +3343,11 @@
    "liga": "LaLiga",
    "proveedor": "DraftKings",
    "estado": "con_momio",
-   "estado_partido": "pre",
-   "marcador": null,
+   "estado_partido": "post",
+   "marcador": {
+    "local": 0,
+    "visita": 4
+   },
    "mejor_pick": "Local",
    "mejor_ev": 0.7425498558029926,
    "mejor_decimal": 6.0,
@@ -4227,74 +3365,25 @@
      "p_btts": 56.17658800654833,
      "p_no_btts": 43.82341199345167,
      "momios": {
-      "si": 1.433,
-      "no": 2.647
+      "si": 1.441,
+      "no": 2.634
      },
      "ev": {
-      "si": -0.19498949386616238,
-      "no": 0.16000571546666564
+      "si": -0.1904953668256385,
+      "no": 0.15430867190751707
      }
     },
     "asian_handicap": {
      "linea": 1.5,
      "momios": {
-      "local": 1.754,
-      "visitante": 2.023
+      "local": 1.801,
+      "visitante": 1.975
      },
      "p_cubre_local": 51.696514217576336,
      "ev": {
-      "local": -0.09324314062371097,
-      "visitante": -0.022820482621569216
+      "local": -0.06894577894145015,
+      "visitante": -0.04600615579713252
      }
-    },
-    "double_chance": {
-     "prob": {
-      "1X": 51.696514217576336,
-      "12": 77.3459833791402,
-      "X2": 70.95750240328346
-     },
-     "momios": {
-      "1X": 2.75,
-      "12": 1.167,
-      "X2": 1.111
-     },
-     "ev": {
-      "1X": 0.4216541409833494,
-      "12": -0.09737237396543397,
-      "X2": -0.2116621482995208
-     }
-    },
-    "draw_no_bet": {
-     "prob": {
-      "local": 37.548811622646134,
-      "visitante": 62.45118837735387
-     },
-     "momios": {
-      "local": 4.473,
-      "visitante": 1.181
-     },
-     "ev": {
-      "local": 0.6795583438809616,
-      "visitante": -0.26245146526345076
-     }
-    },
-    "total_corners": {
-     "linea": 9.5,
-     "p_over": 71.71577416237557,
-     "momios": {
-      "over": 1.543,
-      "under": 2.307
-     },
-     "ev": {
-      "mas": 0.10657439532545498,
-      "menos": -0.3474829099260044
-     },
-     "lambda_local": 4.780555555555555,
-     "lambda_visita": 6.780555555555555,
-     "lambda_total": 11.56111111111111,
-     "n_local": 2,
-     "n_visita": 2,
-     "base": 5.061111111111111
     },
     "1X2": {
      "momios": {
@@ -4364,12 +3453,15 @@
    "liga": "LaLiga",
    "proveedor": "DraftKings",
    "estado": "con_momio",
-   "estado_partido": "pre",
-   "marcador": null,
-   "mejor_pick": "DNB visitante",
-   "mejor_ev": 1.4316192477425687,
-   "mejor_decimal": 4.991,
-   "mejor_prob": 48.72008110083287,
+   "estado_partido": "post",
+   "marcador": {
+    "local": 2,
+    "visita": 1
+   },
+   "mejor_pick": "Visita",
+   "mejor_ev": 1.3181110473564548,
+   "mejor_decimal": 6.5,
+   "mejor_prob": 35.663246882406995,
    "prob_cruda": {
     "1": 28.0647337577799,
     "X": 18.763649750946136,
@@ -4383,74 +3475,25 @@
      "p_btts": 63.37638598758994,
      "p_no_btts": 36.62361401241006,
      "momios": {
-      "si": 1.519,
-      "no": 2.428
+      "si": 1.467,
+      "no": 2.568
      },
      "ev": {
-      "si": -0.0373126968485088,
-      "no": -0.11077865177868373
+      "si": -0.07026841756205549,
+      "no": -0.05950559216130957
      }
     },
     "asian_handicap": {
      "linea": -1.5,
      "momios": {
-      "local": 1.954,
-      "visitante": 1.817
+      "local": 1.996,
+      "visitante": 1.771
      },
      "p_cubre_local": 28.576137890142178,
      "ev": {
-      "local": -0.4416222656266219,
-      "visitante": 0.2977715745361167
+      "local": -0.42962028771276217,
+      "visitante": 0.2649165979655821
      }
-    },
-    "double_chance": {
-     "prob": {
-      "1X": 64.336753117593,
-      "12": 73.20030278397326,
-      "X2": 62.462944098433745
-     },
-     "momios": {
-      "1X": 1.143,
-      "12": 1.167,
-      "X2": 2.75
-     },
-     "ev": {
-      "1X": -0.2646309118659119,
-      "12": -0.14575246651103202,
-      "X2": 0.7177309627069282
-     }
-    },
-    "draw_no_bet": {
-     "prob": {
-      "local": 51.27991889916712,
-      "visitante": 48.72008110083287
-     },
-     "momios": {
-      "local": 1.152,
-      "visitante": 4.991
-     },
-     "ev": {
-      "local": -0.4092553342815948,
-      "visitante": 1.4316192477425687
-     }
-    },
-    "total_corners": {
-     "linea": 9.5,
-     "p_over": 58.03382911489785,
-     "momios": {
-      "over": 1.76,
-      "under": 1.943
-     },
-     "ev": {
-      "mas": 0.02139539242220212,
-      "menos": -0.1845972997024652
-     },
-     "lambda_local": 6.030555555555555,
-     "lambda_visita": 4.280555555555555,
-     "lambda_total": 10.31111111111111,
-     "n_local": 2,
-     "n_visita": 2,
-     "base": 5.061111111111111
     },
     "1X2": {
      "momios": {
@@ -4740,12 +3783,15 @@
    "liga": "MLS",
    "proveedor": "DraftKings",
    "estado": "con_momio",
-   "estado_partido": "pre",
-   "marcador": null,
-   "mejor_pick": "DNB local",
-   "mejor_ev": 0.18734396590876434,
-   "mejor_decimal": 2.009,
-   "mejor_prob": 59.10124270327349,
+   "estado_partido": "post",
+   "marcador": {
+    "local": 2,
+    "visita": 1
+   },
+   "mejor_pick": "Menos 2.5",
+   "mejor_ev": 0.15756823181993385,
+   "mejor_decimal": 2.05,
+   "mejor_prob": 56.46674301560654,
    "prob_cruda": {
     "1": 32.66076499067577,
     "X": 38.646723924955026,
@@ -4759,55 +3805,24 @@
      "p_btts": 44.859201188987505,
      "p_no_btts": 55.140798811012495,
      "momios": {
-      "si": 1.534,
-      "no": 2.344
+      "si": 1.58,
+      "no": 2.259
      },
      "ev": {
-      "si": -0.3118598537609316,
-      "no": 0.2925003241301327
+      "si": -0.2912246212139974,
+      "no": 0.24563064514077215
      }
     },
     "asian_handicap": {
      "linea": 0.5,
      "momios": {
-      "local": 1.573,
-      "visitante": 2.278
+      "local": 1.553,
+      "visitante": 2.319
      },
      "p_cubre_local": 72.91001262867943,
      "ev": {
-      "local": 0.14687449864912727,
-      "visitante": -0.3828900876813174
-     }
-    },
-    "double_chance": {
-     "prob": {
-      "1X": 72.91001262867943,
-      "12": 66.23670048157877,
-      "X2": 60.85328688974182
-     },
-     "momios": {
-      "1X": 1.571,
-      "12": 1.286,
-      "X2": 1.444
-     },
-     "ev": {
-      "1X": 0.14541629839655368,
-      "12": -0.148196031806897,
-      "X2": -0.12127853731212812
-     }
-    },
-    "draw_no_bet": {
-     "prob": {
-      "local": 59.10124270327349,
-      "visitante": 40.89875729672651
-     },
-     "momios": {
-      "local": 2.009,
-      "visitante": 1.719
-     },
-     "ev": {
-      "local": 0.18734396590876434,
-      "visitante": -0.2969503620692713
+      "local": 0.13229249612339133,
+      "visitante": -0.3717831928590759
      }
     },
     "1X2": {
@@ -4871,59 +3886,6 @@
    }
   },
   {
-   "home": "FC Dallas",
-   "away": "Portland Timbers",
-   "fecha": "2026-12-02",
-   "hora": "19:00",
-   "liga": "MLS",
-   "proveedor": null,
-   "estado": "pendiente",
-   "estado_partido": "post",
-   "marcador": {
-    "local": 0,
-    "visita": 0
-   },
-   "mejor_pick": null,
-   "mejor_ev": null,
-   "mejor_decimal": null,
-   "mejor_prob": null,
-   "prob_cruda": {
-    "1": 69.26064893274764,
-    "X": 17.419470896949196,
-    "2": 13.31988017028316,
-    "over25": 65.38980078523554,
-    "btts": 56.21328794636155
-   },
-   "semaforo": null,
-   "mercados": {
-    "btts": {
-     "p_btts": 55.879650781226545,
-     "p_no_btts": 44.120349218773455,
-     "momios": null,
-     "ev": {
-      "si": null,
-      "no": null
-     }
-    },
-    "1X2": {
-     "prob": {
-      "1": 51.965004379311864,
-      "X": 26.328928617535457,
-      "2": 21.706067003152672
-     },
-     "momios": null,
-     "ev": null
-    },
-    "total": {
-     "linea": 2.5,
-     "p_over": 60.78143027483243,
-     "momios": null,
-     "ev": null
-    }
-   },
-   "momios": null
-  },
-  {
    "home": "St. Louis CITY SC",
    "away": "LAFC",
    "fecha": "2026-12-02",
@@ -4931,8 +3893,11 @@
    "liga": "MLS",
    "proveedor": "DraftKings",
    "estado": "con_momio",
-   "estado_partido": "pre",
-   "marcador": null,
+   "estado_partido": "post",
+   "marcador": {
+    "local": 1,
+    "visita": 0
+   },
    "mejor_pick": "Más 2.5",
    "mejor_ev": 0.22513698706723795,
    "mejor_decimal": 1.8333333333333335,
@@ -5023,8 +3988,11 @@
    "liga": "MLS",
    "proveedor": "DraftKings",
    "estado": "con_momio",
-   "estado_partido": "pre",
-   "marcador": null,
+   "estado_partido": "post",
+   "marcador": {
+    "local": 3,
+    "visita": 1
+   },
    "mejor_pick": "Más 2.5",
    "mejor_ev": 0.2009657248485619,
    "mejor_decimal": 1.9523809523809523,
@@ -5042,55 +4010,24 @@
      "p_btts": 58.843661927985906,
      "p_no_btts": 41.156338072014094,
      "momios": {
-      "si": 1.659,
-      "no": 2.111
+      "si": 1.745,
+      "no": 1.983
      },
      "ev": {
-      "si": -0.023783648614713826,
-      "no": -0.1311897032997824
+      "si": 0.026821900643354102,
+      "no": -0.1838698160319605
      }
     },
     "asian_handicap": {
      "linea": -0.5,
      "momios": {
-      "local": 1.999,
-      "visitante": 1.75
+      "local": 1.97,
+      "visitante": 1.778
      },
      "p_cubre_local": 47.62535237361025,
      "ev": {
-      "local": -0.0479692060515311,
-      "visitante": -0.08344366653817947
-     }
-    },
-    "double_chance": {
-     "prob": {
-      "1X": 75.01969972636991,
-      "12": 72.60565264724033,
-      "X2": 52.37464762638975
-     },
-     "momios": {
-      "1X": 1.4,
-      "12": 1.286,
-      "X2": 1.667
-     },
-     "ev": {
-      "1X": 0.050275796169178655,
-      "12": -0.06629130695648922,
-      "X2": -0.12691462406808285
-     }
-    },
-    "draw_no_bet": {
-     "prob": {
-      "local": 65.59455171486628,
-      "visitante": 34.40544828513371
-     },
-     "momios": {
-      "local": 1.473,
-      "visitante": 2.511
-     },
-     "ev": {
-      "local": -0.033792253240019554,
-      "visitante": -0.13607919356029252
+      "local": -0.06178055823987816,
+      "visitante": -0.06877876520279025
      }
     },
     "1X2": {

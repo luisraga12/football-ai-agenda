@@ -1,12 +1,12 @@
 # Tabla de momios y valor esperado — Semana 3 entre semana (Football AI Agenda)
 
-**Partidos:** 2026-11-30 al 2026-12-03, horas de Monterrey (CST). **Fuente de momios:** ESPN (API pública sin clave), DraftKings salvo que se indique otro proveedor. **Fecha de consulta:** 2026-12-03.
+**Partidos:** 2026-11-30 al 2026-12-03, horas de Monterrey (CST). **Fuente de momios:** ESPN (API pública sin clave), DraftKings salvo que se indique otro proveedor. **Fecha de consulta:** 2026-12-04.
 
 **Método:** EV = probabilidad Poisson (tabla-poisson-semana-3-entresemana.md) × momio decimal − 1. Probabilidades calibradas (28 nov 2026): se encogen hacia las tasas base reales (α=0.35) antes de calcular el EV; la probabilidad cruda queda en prob_cruda de ev.json. Semáforo (base de Luis, regla v5): verde prob ≥ 60% y momio ≥ 2.0; amarillo EV ≥ 0 y prob ≥ 25% y momio < 8.0; rojo todo lo demás (EV < 0, prob < 25% o momio ≥ 8.0). La línea del total varía por partido (la publicada por DraftKings: 2.5, 3.5 o 4.5); el P(over) se calculó para esa línea desde los xG. BTTS: probabilidad Poisson completa (ambos anotan); el EV se calcula solo con momio BSD (llave 'bsd' en momios.json); sin esa llave no lleva EV porque ESPN/DraftKings no trae momio de BTTS en esta fuente.
 
 | Fecha | Partido | 1X2 (decimal) | EV 1 / X / 2 | Total (línea) | EV Más / Menos | Spread (línea local) | EV Spread local / visitante | P(BTTS) | Mejor pick | EV | Semáforo |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-03 | Monterrey vs Guadalajara | 2.80 / 3.25 / 2.50 | +1.5% / +4.0% / -20.6% | 2.5 (2.10 / 1.67) | -2.9% / -10.4% | +0.5 (1.51 / 2.40) | +3.2% / -23.8% | 47.2% | Córners menos 9.5 | +26.9% | 🟢 Verde |
+| 2026-12-03 | Monterrey vs Guadalajara | 2.80 / 3.25 / 2.50 | +1.5% / +4.0% / -20.6% | 2.5 (2.10 / 1.67) | -2.9% / -10.4% | +0.5 (1.51 / 2.40) | +3.2% / -23.8% | 47.2% | Empate | +4.0% | 🟡 Amarillo |
 | 2026-12-02 | Toluca vs Cruz Azul | 2.10 / 3.80 / 3.10 | -25.1% / +3.4% / +15.2% | 2.5 (1.56 / 2.35) | -2.9% / -11.7% | -0.5 (2.05 / 1.69) | -26.9% / +8.7% | 59.6% | Visita | +15.2% | 🟡 Amarillo |
 | 2026-11-30 | Benfica vs FC Famalicao | 1.15 / 8.00 / 14.00 | -49.3% / +114.4% / +309.8% | 3.5 (2.00 / 1.77) | +38.4% / -45.5% | -2.5 (2.20 / 1.59) | -33.2% / +10.6% | 64.8% | Visita | +309.8% | 🔴 Rojo |
 | 2026-11-30 | Casa Pia vs Braga | 7.00 / 4.30 / 1.48 | +187.8% / +29.7% / -57.6% | 2.5 (1.95 / 1.80) | +1.5% / -13.6% | +1.5 (1.51 / 2.40) | +7.8% / -31.1% | 52.5% | Local | +187.8% | 🟡 Amarillo |
@@ -46,7 +46,7 @@
 | 2026-11-30 | Goztepe vs Trabzonspor (Bet 365) | 11.00 / 4.00 / 1.36 | +283.4% / +27.3% / -54.5% | — | — | — | — | 46.5% | Local | +283.4% | 🔴 Rojo |
 | 2026-11-30 | Besiktas vs Galatasaray | 2.05 / 3.75 / 3.35 | -23.2% / +5.3% / +15.4% | 2.5 (1.67 / 2.15) | -0.0% / -14.0% | -0.5 (2.00 / 1.74) | -25.1% / +8.9% | 58.3% | Visita | +15.4% | 🟡 Amarillo |
 
-**Resumen:** 2 verdes, 32 amarillos, 5 rojos, 0 pendientes, 0 terminados sin momio.
+**Resumen:** 1 verdes, 33 amarillos, 5 rojos, 0 pendientes, 0 terminados sin momio.
 Único(s) sin valor: Benfica–FC Famalicao (mejor EV +309.8%, Visita), Flamengo–Chapecoense (mejor EV +317.7%, Visita), Vasco da Gama–Vitória (mejor EV +25.7%, Visita), Liverpool–Sunderland (mejor EV +97.4%, Visita), Goztepe–Trabzonspor (mejor EV +283.4%, Local).
 
 **Advertencia:** el modelo Poisson usa solo los últimos partidos por equipo y puede exagerar rachas; los EV extremos reflejan desacuerdo fuerte entre el modelo y el mercado, no una certeza.

@@ -51,8 +51,8 @@
 | Sáb 5 dic | 14:00 | LaLiga | Barcelona | Celta Vigo | 2.46 | 0.36 | 83.7% | 12.5% | 3.8% | 53.6% | 27.7% |
 | Sáb 5 dic | 14:00 | Eredivisie | Fortuna Sittard | PEC Zwolle | 0.42 | 0.78 | 18.2% | 40.9% | 40.9% | 12.0% | 18.5% |
 | Sáb 5 dic | 14:30 | Portuguese Primeira Liga | Braga | Arouca | 0.26 | 0.37 | 16.3% | 58.6% | 25.1% | 2.6% | 7.0% |
-| Sáb 5 dic | 15:45 | Colombian Primera A | Deportivo Cali | América de Cali | 0.99 | 1.17 | 30.7% | 29.3% | 40.1% | 36.7% | 43.3% |
-| Sáb 5 dic | 18:15 | Colombian Primera A | Atlético Bucaramanga | Millonarios | 0.44 | 1.22 | 13.5% | 30.7% | 55.7% | 23.3% | 25.3% |
+| Sáb 5 dic | 18:00 | Colombian Primera A | Atlético Bucaramanga | Millonarios | 0.44 | 1.22 | 13.5% | 30.7% | 55.7% | 23.3% | 25.3% |
+| Sáb 5 dic | 18:00 | Colombian Primera A | Deportivo Cali | América de Cali | 0.99 | 1.17 | 30.7% | 29.3% | 40.1% | 36.7% | 43.3% |
 | Sáb 5 dic | 18:30 | MLS | New England Revolution | Columbus Crew | 0.50 | 1.53 | 11.7% | 25.2% | 63.1% | 33.2% | 30.7% |
 | Sáb 5 dic | 21:00 | Liga MX | Cruz Azul | Toluca | 1.58 | 2.04 | 30.1% | 21.3% | 48.6% | 70.1% | 69.1% |
 | Dom 6 dic | 04:30 | Turkish Super Lig | Erzurum BB | Kocaelispor | 0.36 | 1.91 | 6.1% | 18.8% | 75.1% | 39.6% | 25.8% |
@@ -94,10 +94,10 @@
 | Dom 6 dic | 14:00 | LaLiga | Atlético Madrid | Real Betis | 0.59 | 0.90 | 22.7% | 36.2% | 41.1% | 18.8% | 26.3% |
 | Dom 6 dic | 14:30 | Portuguese Primeira Liga | FC Famalicao | Académico de Viseu | 1.54 | 2.38 | 24.3% | 19.4% | 56.4% | 74.9% | 71.2% |
 | Dom 6 dic | 14:30 | MLS | FC Dallas | St. Louis CITY SC | 2.31 | 0.57 | 76.8% | 15.8% | 7.4% | 55.0% | 39.0% |
-| Dom 6 dic | 14:30 | Colombian Primera A | Once Caldas | Independiente Santa Fe | 0.44 | 0.91 | 17.3% | 37.3% | 45.4% | 15.6% | 21.5% |
 | Dom 6 dic | 16:00 | Argentine Liga Profesional de Fútbol | River Plate | Independiente | 1.37 | 0.35 | 63.2% | 27.6% | 9.2% | 24.6% | 21.8% |
 | Dom 6 dic | 17:30 | MLS | Vancouver Whitecaps | San Jose Earthquakes | 4.16 | 0.47 | 94.6% | 4.0% | 1.3% | 84.1% | 37.1% |
 | Dom 6 dic | 17:30 | Colombian Primera A | Independiente Medellín | Atlético Nacional | 0.99 | 0.65 | 42.4% | 34.1% | 23.5% | 22.7% | 30.1% |
+| Dom 6 dic | 17:30 | Colombian Primera A | Once Caldas | Independiente Santa Fe | 0.44 | 0.91 | 17.3% | 37.3% | 45.4% | 15.6% | 21.5% |
 | Dom 6 dic | 19:00 | Argentine Liga Profesional de Fútbol | Rosario Central | Boca Juniors | 0.47 | 0.81 | 19.8% | 39.5% | 40.6% | 13.7% | 20.7% |
 | Dom 6 dic | 20:07 | Liga MX | Guadalajara | Monterrey | 1.39 | 0.88 | 49.0% | 27.4% | 23.6% | 39.5% | 43.8% |
 
