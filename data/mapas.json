@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado_en": "2026-12-04T19:41:43Z",
+  "generado_en": "2026-12-04T20:11:41Z",
   "semana": "3",
   "fuente": "config + ev.json + verified_events.json + teams_last5.json + schedule_*.json + DETAIL embebido en partido.html (preservado) + summary ESPN por evento (estadio + alineacion oficial + standings + h2h; tabla regular MX para Liguilla; tabla UEL (apis/v2) para partidos UEL terminados)",
   "partidos_vivo": {
@@ -3547,53 +3547,53 @@
               "dorsal": "1"
             },
             {
-              "jugador": "Nahuel Tenaglia",
-              "pos": "D",
-              "dorsal": "14"
-            },
-            {
-              "jugador": "Ville Koski",
-              "pos": "D",
-              "dorsal": "16"
-            },
-            {
               "jugador": "Jonny",
-              "pos": "D",
+              "pos": "CD-L",
               "dorsal": "17"
             },
             {
+              "jugador": "Ville Koski",
+              "pos": "CD-R",
+              "dorsal": "16"
+            },
+            {
               "jugador": "Abde Rebbach",
-              "pos": "D",
+              "pos": "LB",
               "dorsal": "21"
             },
             {
+              "jugador": "Nahuel Tenaglia",
+              "pos": "RB",
+              "dorsal": "14"
+            },
+            {
+              "jugador": "Pablo Ibáñez",
+              "pos": "CM-L",
+              "dorsal": "19"
+            },
+            {
               "jugador": "Antonio Blanco",
-              "pos": "M",
+              "pos": "CM-R",
               "dorsal": "8"
             },
             {
               "jugador": "Denis Suárez",
-              "pos": "M",
+              "pos": "LM",
               "dorsal": "4"
             },
             {
-              "jugador": "Pablo Ibáñez",
-              "pos": "M",
-              "dorsal": "19"
-            },
-            {
               "jugador": "Ángel Pérez",
-              "pos": "M",
+              "pos": "RM",
               "dorsal": "7"
             },
             {
               "jugador": "Lucas Boyé",
-              "pos": "F",
+              "pos": "CF-L",
               "dorsal": "15"
             },
             {
               "jugador": "Toni Martínez",
-              "pos": "F",
+              "pos": "CF-R",
               "dorsal": "11"
             }
           ],
@@ -3605,53 +3605,53 @@
             },
             {
               "jugador": "Vanja Drkusic",
-              "pos": "D",
+              "pos": "CD",
               "dorsal": "16"
             },
             {
               "jugador": "Omar El Hilali",
-              "pos": "D",
+              "pos": "CD-L",
               "dorsal": "23"
             },
             {
               "jugador": "Clemens Riedel",
-              "pos": "D",
+              "pos": "CD-R",
               "dorsal": "5"
             },
             {
-              "jugador": "Alejandro Santiago",
-              "pos": "M",
-              "dorsal": "36"
-            },
-            {
-              "jugador": "Tyrhys Dolan",
-              "pos": "M",
-              "dorsal": "24"
-            },
-            {
               "jugador": "Edu Expósito",
-              "pos": "M",
+              "pos": "CM-L",
               "dorsal": "8"
             },
             {
               "jugador": "Javi Hernandez",
-              "pos": "M",
+              "pos": "CM-R",
               "dorsal": "28"
             },
             {
               "jugador": "Gabriel Moscardo",
-              "pos": "M",
+              "pos": "AM",
               "dorsal": "20"
             },
             {
-              "jugador": "Pere Milla",
-              "pos": "F",
-              "dorsal": "11"
+              "jugador": "Tyrhys Dolan",
+              "pos": "LM",
+              "dorsal": "24"
+            },
+            {
+              "jugador": "Alejandro Santiago",
+              "pos": "RM",
+              "dorsal": "36"
             },
             {
               "jugador": "Roberto Fernández",
-              "pos": "F",
+              "pos": "CF-L",
               "dorsal": "9"
+            },
+            {
+              "jugador": "Pere Milla",
+              "pos": "CF-R",
+              "dorsal": "11"
             }
           ]
         },
@@ -7207,10 +7207,122 @@
         }
       },
       "lineup": {
-        "alineacion_publicada": false,
+        "alineacion_publicada": true,
         "jugadores": {
-          "local": [],
-          "visita": []
+          "local": [
+            {
+              "jugador": "Lukasz Skorupski",
+              "pos": "G",
+              "dorsal": "1"
+            },
+            {
+              "jugador": "Nicoló Casale",
+              "pos": "CD",
+              "dorsal": "16"
+            },
+            {
+              "jugador": "Arthur Theate",
+              "pos": "CD-L",
+              "dorsal": "3"
+            },
+            {
+              "jugador": "Matteo Darmian",
+              "pos": "CD-R",
+              "dorsal": "36"
+            },
+            {
+              "jugador": "Tommaso Pobega",
+              "pos": "CM-L",
+              "dorsal": "4"
+            },
+            {
+              "jugador": "Lewis Ferguson",
+              "pos": "CM-R",
+              "dorsal": "19"
+            },
+            {
+              "jugador": "Rahim Alhassane",
+              "pos": "LM",
+              "dorsal": "23"
+            },
+            {
+              "jugador": "Nadir Zortea",
+              "pos": "RM",
+              "dorsal": "20"
+            },
+            {
+              "jugador": "Jens Odgaard",
+              "pos": "F",
+              "dorsal": "21"
+            },
+            {
+              "jugador": "Nicolò Cambiaghi",
+              "pos": "CF-L",
+              "dorsal": "28"
+            },
+            {
+              "jugador": "Riccardo Orsolini",
+              "pos": "CF-R",
+              "dorsal": "7"
+            }
+          ],
+          "visita": [
+            {
+              "jugador": "Mile Svilar",
+              "pos": "G",
+              "dorsal": "99"
+            },
+            {
+              "jugador": "Leonardo Balerdi",
+              "pos": "CD",
+              "dorsal": "26"
+            },
+            {
+              "jugador": "Konstantinos Koulierakis",
+              "pos": "CD-L",
+              "dorsal": "3"
+            },
+            {
+              "jugador": "Gianluca Mancini",
+              "pos": "CD-R",
+              "dorsal": "23"
+            },
+            {
+              "jugador": "Marten de Roon",
+              "pos": "CM-L",
+              "dorsal": "15"
+            },
+            {
+              "jugador": "Bryan Cristante",
+              "pos": "CM-R",
+              "dorsal": "4"
+            },
+            {
+              "jugador": "Wesley",
+              "pos": "LM",
+              "dorsal": "43"
+            },
+            {
+              "jugador": "Nahuel Molina",
+              "pos": "RM",
+              "dorsal": "20"
+            },
+            {
+              "jugador": "Santiago Castro",
+              "pos": "F",
+              "dorsal": "9"
+            },
+            {
+              "jugador": "Rodrigo Mora",
+              "pos": "CF-L",
+              "dorsal": "86"
+            },
+            {
+              "jugador": "Paulo Dybala",
+              "pos": "CF-R",
+              "dorsal": "21"
+            }
+          ]
         },
         "jugadores_en_roster": 46
       },
@@ -12135,14 +12247,14 @@
               "dorsal": "16"
             },
             {
-              "jugador": "Seny Koumbassa",
+              "jugador": "Mark McKenzie",
               "pos": "CD-L",
-              "dorsal": "5"
+              "dorsal": "3"
             },
             {
-              "jugador": "Mark McKenzie",
+              "jugador": "Seny Koumbassa",
               "pos": "CD-R",
-              "dorsal": "3"
+              "dorsal": "5"
             },
             {
               "jugador": "Christ Tapé",
@@ -12192,14 +12304,14 @@
               "dorsal": "39"
             },
             {
-              "jugador": "Illia Zabarnyi",
+              "jugador": "Marquinhos",
               "pos": "CD-L",
-              "dorsal": "6"
+              "dorsal": "5"
             },
             {
-              "jugador": "Marquinhos",
+              "jugador": "Illia Zabarnyi",
               "pos": "CD-R",
-              "dorsal": "5"
+              "dorsal": "6"
             },
             {
               "jugador": "Nuno Mendes",
@@ -30898,7 +31010,7 @@
     "detalle_generado": 131,
     "detalle_preservado_embebido": 0,
     "detalle_con_estadio": 131,
-    "detalle_con_alineacion_oficial": 45,
+    "detalle_con_alineacion_oficial": 46,
     "detalle_con_standings": 118,
     "detalle_con_h2h": 125,
     "avisos": [
