@@ -124,9 +124,12 @@ jobs:
           git status --porcelain
           git diff --cached --quiet || git commit -m "Actualizar datos y Poisson (auto)"
           # Si main avanzo durante la corrida (p. ej. un commit auto de
-          # vivo), el push directo se rechaza: rebasear y reintentar.
-          # Si no habia nada que commitear, el push no hace nada y no
-          # falla (4 dic 2026: corridas 95 y 96 fallaron solo aqui).
-          git pull --rebase || git pull --rebase --autostash
-          git push || (git pull --rebase && git push)
-          
+          # vivo), rebasear: los archivos son generados por el pipeline,
+          # asi que en conflicto gana la version recien calculada
+          # (-X theirs). --autostash por los raw/ sin stagear.
+          # 5 dic 2026 06:59: el rebase sin -X theirs choco en
+          # data/fuerza_xi.json y data/mapas.json contra el commit vivo
+          # dbb16c9 de las 07:01. El || true deja pasar un pop de
+          # autostash fallido: el push igual publica el commit.
+          git pull --rebase --autostash -X theirs || true
+          git push || (git pull --rebase --autostash -X theirs && git push)
