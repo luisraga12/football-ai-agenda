@@ -28,13 +28,13 @@
 | Sáb 5 dic | 09:00 | Premier League | AFC Bournemouth | Hull City | 1.48 | 0.37 | 65.6% | 25.5% | 8.9% | 28.3% | 23.8% |
 | Sáb 5 dic | 09:00 | Premier League | Aston Villa | Crystal Palace | 3.62 | 1.10 | 82.9% | 10.0% | 7.1% | 85.0% | 64.9% |
 | Sáb 5 dic | 09:00 | Premier League | Leeds United | Ipswich Town | 2.47 | 0.57 | 79.1% | 14.3% | 6.6% | 58.7% | 40.0% |
-| Sáb 5 dic | 09:00 | Premier League | Manchester United | Coventry City | 1.39 | 3.30 | 12.5% | 13.3% | 74.3% | 84.7% | 72.4% |
 | Sáb 5 dic | 09:15 | LaLiga | Rayo Vallecano | Levante | 0.63 | 0.45 | 33.6% | 44.4% | 22.0% | 9.5% | 16.9% |
 | Sáb 5 dic | 09:30 | Eredivisie | Willem II | Feyenoord Rotterdam | 0.77 | 3.02 | 6.4% | 11.5% | 82.1% | 73.0% | 51.0% |
 | Sáb 5 dic | 09:30 | Portuguese Primeira Liga | C.D. Nacional | Benfica | 0.77 | 1.85 | 14.9% | 21.9% | 63.2% | 48.7% | 45.2% |
 | Sáb 5 dic | 10:00 | Turkish Super Lig | Istanbul Basaksehir | Fenerbahce | 2.31 | 2.62 | 35.5% | 18.3% | 46.1% | 86.9% | 83.5% |
 | Sáb 5 dic | 10:00 | Danish Superliga | AGF | Randers FC | 2.85 | 0.46 | 86.0% | 10.3% | 3.7% | 64.3% | 34.8% |
 | Sáb 5 dic | 10:15 | Ligue 1 | Lille | AJ Auxerre | 1.35 | 0.42 | 60.5% | 28.1% | 11.3% | 26.0% | 25.2% |
+| Sáb 5 dic | 10:35 | Premier League | Manchester United | Coventry City | 1.39 | 3.30 | 12.5% | 13.3% | 74.3% | 84.7% | 72.4% |
 | Sáb 5 dic | 11:00 | Serie A | Frosinone | Internazionale | 2.96 | 1.78 | 61.9% | 16.6% | 21.5% | 85.2% | 78.8% |
 | Sáb 5 dic | 11:30 | Premier League | Nottingham Forest | Brighton & Hove Albion | 0.65 | 0.55 | 32.2% | 41.9% | 25.9% | 12.0% | 20.2% |
 | Sáb 5 dic | 11:30 | LaLiga | Villarreal | Real Sociedad | 2.03 | 1.08 | 59.4% | 21.1% | 19.6% | 60.2% | 57.4% |
