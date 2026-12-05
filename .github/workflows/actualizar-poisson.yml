@@ -133,3 +133,4 @@ jobs:
           # autostash fallido: el push igual publica el commit.
           git pull --rebase --autostash -X theirs || true
           git push || (git pull --rebase --autostash -X theirs && git push)
+
