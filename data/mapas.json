@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado_en": "2026-12-05T13:01:32Z",
+  "generado_en": "2026-12-05T13:26:46Z",
   "semana": "3",
   "fuente": "config + ev.json + verified_events.json + teams_last5.json + schedule_*.json + DETAIL embebido en partido.html (preservado) + summary ESPN por evento (estadio + alineacion oficial + standings + h2h; tabla regular MX para Liguilla; tabla UEL (apis/v2) para partidos UEL terminados)",
   "partidos_vivo": {
@@ -3966,53 +3966,53 @@
             },
             {
               "jugador": "Jeanuël Belocian",
-              "pos": "D",
+              "pos": "CD-L",
               "dorsal": "24"
             },
             {
+              "jugador": "Pedro Felipe ",
+              "pos": "CD-R",
+              "dorsal": "22"
+            },
+            {
               "jugador": "Jorge Salinas",
-              "pos": "D",
+              "pos": "LB",
               "dorsal": "17"
             },
             {
               "jugador": "Pablo Ramon",
-              "pos": "D",
+              "pos": "RB",
               "dorsal": "5"
             },
             {
-              "jugador": "Pedro Felipe ",
-              "pos": "D",
-              "dorsal": "22"
-            },
-            {
               "jugador": "Sergio Canales",
-              "pos": "M",
+              "pos": "AM",
               "dorsal": "20"
             },
             {
-              "jugador": "Matteo Prati",
-              "pos": "M",
-              "dorsal": "18"
-            },
-            {
-              "jugador": "Iker Luque",
-              "pos": "M",
-              "dorsal": "19"
-            },
-            {
-              "jugador": "Iñigo Vicente",
-              "pos": "M",
-              "dorsal": "10"
-            },
-            {
               "jugador": "Iván Martín",
-              "pos": "M",
+              "pos": "LM",
               "dorsal": "23"
+            },
+            {
+              "jugador": "Matteo Prati",
+              "pos": "RM",
+              "dorsal": "18"
             },
             {
               "jugador": "Yassir Zabiri",
               "pos": "F",
               "dorsal": "21"
+            },
+            {
+              "jugador": "Iñigo Vicente",
+              "pos": "AM-L",
+              "dorsal": "10"
+            },
+            {
+              "jugador": "Iker Luque",
+              "pos": "AM-R",
+              "dorsal": "19"
             }
           ],
           "visita": [
@@ -4022,53 +4022,53 @@
               "dorsal": "13"
             },
             {
-              "jugador": "José María Giménez",
-              "pos": "D",
-              "dorsal": "20"
-            },
-            {
-              "jugador": "David Mella",
-              "pos": "D",
-              "dorsal": "11"
-            },
-            {
-              "jugador": "Adrià Altimira",
-              "pos": "D",
-              "dorsal": "2"
-            },
-            {
-              "jugador": "Giacomo Quagliata",
-              "pos": "D",
-              "dorsal": "12"
-            },
-            {
               "jugador": "Miguel Loureiro",
-              "pos": "D",
+              "pos": "CD-L",
               "dorsal": "15"
             },
             {
-              "jugador": "Mario Soriano Carreno",
-              "pos": "M",
-              "dorsal": "21"
+              "jugador": "José María Giménez",
+              "pos": "CD-R",
+              "dorsal": "20"
             },
             {
-              "jugador": "Lorenzo Amatucci",
-              "pos": "M",
-              "dorsal": "16"
+              "jugador": "Giacomo Quagliata",
+              "pos": "LB",
+              "dorsal": "12"
+            },
+            {
+              "jugador": "Adrià Altimira",
+              "pos": "RB",
+              "dorsal": "2"
             },
             {
               "jugador": "Marc Casadó",
-              "pos": "M",
+              "pos": "CM-L",
               "dorsal": "6"
             },
             {
+              "jugador": "Lorenzo Amatucci",
+              "pos": "CM-R",
+              "dorsal": "16"
+            },
+            {
+              "jugador": "Mario Soriano Carreno",
+              "pos": "LM",
+              "dorsal": "21"
+            },
+            {
+              "jugador": "David Mella",
+              "pos": "RM",
+              "dorsal": "11"
+            },
+            {
               "jugador": "Pierre-Emerick Aubameyang",
-              "pos": "F",
+              "pos": "CF-L",
               "dorsal": "7"
             },
             {
               "jugador": "Bil Nsongo",
-              "pos": "F",
+              "pos": "CF-R",
               "dorsal": "32"
             }
           ]
@@ -7730,12 +7730,124 @@
         }
       },
       "lineup": {
-        "alineacion_publicada": false,
+        "alineacion_publicada": true,
         "jugadores": {
-          "local": [],
-          "visita": []
+          "local": [
+            {
+              "jugador": "Demba Thiam",
+              "pos": "G",
+              "dorsal": "20"
+            },
+            {
+              "jugador": "Jan Ziólkowski",
+              "pos": "CD",
+              "dorsal": "4"
+            },
+            {
+              "jugador": "Lorenzo Lucchesi",
+              "pos": "CD-L",
+              "dorsal": "3"
+            },
+            {
+              "jugador": "Eddy Kouadio",
+              "pos": "CD-R",
+              "dorsal": "60"
+            },
+            {
+              "jugador": "Matteo Pessina",
+              "pos": "CM-L",
+              "dorsal": "32"
+            },
+            {
+              "jugador": "Leonardo Colombo",
+              "pos": "CM-R",
+              "dorsal": "21"
+            },
+            {
+              "jugador": "Ricardo Mangas",
+              "pos": "LM",
+              "dorsal": "7"
+            },
+            {
+              "jugador": "Samuele Birindelli",
+              "pos": "RM",
+              "dorsal": "19"
+            },
+            {
+              "jugador": "Gustavo Varela",
+              "pos": "F",
+              "dorsal": "9"
+            },
+            {
+              "jugador": "Jay Robinson",
+              "pos": "CF-L",
+              "dorsal": "46"
+            },
+            {
+              "jugador": "Dany Mota",
+              "pos": "CF-R",
+              "dorsal": "47"
+            }
+          ],
+          "visita": [
+            {
+              "jugador": "Jean Butez",
+              "pos": "G",
+              "dorsal": "1"
+            },
+            {
+              "jugador": "Trevoh Chalobah",
+              "pos": "CD-L",
+              "dorsal": "99"
+            },
+            {
+              "jugador": "Jacobo Ramón",
+              "pos": "CD-R",
+              "dorsal": "4"
+            },
+            {
+              "jugador": "Álex Valle",
+              "pos": "LB",
+              "dorsal": "3"
+            },
+            {
+              "jugador": "Yan Couto",
+              "pos": "RB",
+              "dorsal": "27"
+            },
+            {
+              "jugador": "Nico Paz",
+              "pos": "AM",
+              "dorsal": "10"
+            },
+            {
+              "jugador": "Samuele Ricci",
+              "pos": "LM",
+              "dorsal": "21"
+            },
+            {
+              "jugador": "Máximo Perrone",
+              "pos": "RM",
+              "dorsal": "5"
+            },
+            {
+              "jugador": "Tasos Douvikas",
+              "pos": "F",
+              "dorsal": "9"
+            },
+            {
+              "jugador": "Maxence Caqueret",
+              "pos": "AM-L",
+              "dorsal": "8"
+            },
+            {
+              "jugador": "Lucas Da Cunha",
+              "pos": "AM-R",
+              "dorsal": "7"
+            }
+          ]
         },
-        "jugadores_en_roster": 0
+        "jugadores_en_roster": 49
       },
       "estadio": {
         "nombre": "U-Power Stadium",
@@ -9751,6 +9863,11 @@
               "dorsal": "58"
             },
             {
+              "jugador": "Ianis Hagi",
+              "pos": "AM",
+              "dorsal": "10"
+            },
+            {
               "jugador": "Yusuf Ozdemir",
               "pos": "LM",
               "dorsal": "88"
@@ -9761,19 +9878,14 @@
               "dorsal": "94"
             },
             {
-              "jugador": "Iván Cédric",
-              "pos": "F",
-              "dorsal": "19"
-            },
-            {
               "jugador": "Hwang Ui-Jo",
               "pos": "CF-L",
               "dorsal": "16"
             },
             {
-              "jugador": "Ianis Hagi",
+              "jugador": "Iván Cédric",
               "pos": "CF-R",
-              "dorsal": "10"
+              "dorsal": "19"
             }
           ]
         },
@@ -31458,7 +31570,7 @@
     "detalle_generado": 131,
     "detalle_preservado_embebido": 0,
     "detalle_con_estadio": 131,
-    "detalle_con_alineacion_oficial": 50,
+    "detalle_con_alineacion_oficial": 51,
     "detalle_con_standings": 118,
     "detalle_con_h2h": 125,
     "avisos": [
