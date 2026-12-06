@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado_en": "2026-12-05T23:41:30Z",
+  "generado_en": "2026-12-06T00:12:06Z",
   "semana": "3",
   "fuente": "config + ev.json + verified_events.json + teams_last5.json + schedule_*.json + DETAIL embebido en partido.html (preservado) + summary ESPN por evento (estadio + alineacion oficial + standings + h2h; tabla regular MX para Liguilla; tabla UEL (apis/v2) para partidos UEL terminados)",
   "partidos_vivo": {
@@ -21865,12 +21865,124 @@
       },
       "standings": null,
       "lineup": {
-        "alineacion_publicada": false,
+        "alineacion_publicada": true,
         "jugadores": {
-          "local": [],
-          "visita": []
+          "local": [
+            {
+              "jugador": "Matt Turner",
+              "pos": "G",
+              "dorsal": "30"
+            },
+            {
+              "jugador": "Joshua Wynder",
+              "pos": "CD-L",
+              "dorsal": "66"
+            },
+            {
+              "jugador": "Ethan Kohler",
+              "pos": "CD-R",
+              "dorsal": "22"
+            },
+            {
+              "jugador": "William Sands",
+              "pos": "LB",
+              "dorsal": "23"
+            },
+            {
+              "jugador": "Ilay Feingold",
+              "pos": "RB",
+              "dorsal": "12"
+            },
+            {
+              "jugador": "Brooklyn Raines",
+              "pos": "CM",
+              "dorsal": "21"
+            },
+            {
+              "jugador": "Alhassan Yusuf",
+              "pos": "LM",
+              "dorsal": "80"
+            },
+            {
+              "jugador": "Carles Gil",
+              "pos": "RM",
+              "dorsal": "10"
+            },
+            {
+              "jugador": "Dor Turgeman",
+              "pos": "F",
+              "dorsal": "99"
+            },
+            {
+              "jugador": "Peyton Miller",
+              "pos": "LF",
+              "dorsal": "25"
+            },
+            {
+              "jugador": "Jack Harrison",
+              "pos": "RF",
+              "dorsal": "11"
+            }
+          ],
+          "visita": [
+            {
+              "jugador": "Patrick Schulte",
+              "pos": "G",
+              "dorsal": "28"
+            },
+            {
+              "jugador": "Sean Zawadzki",
+              "pos": "CD-L",
+              "dorsal": "25"
+            },
+            {
+              "jugador": "Steven Moreira",
+              "pos": "CD-R",
+              "dorsal": "31"
+            },
+            {
+              "jugador": "Malte Amundsen",
+              "pos": "LB",
+              "dorsal": "18"
+            },
+            {
+              "jugador": "Mohamed Farsi",
+              "pos": "RB",
+              "dorsal": "23"
+            },
+            {
+              "jugador": "Dylan Chambost",
+              "pos": "CM-L",
+              "dorsal": "7"
+            },
+            {
+              "jugador": "Taha Habroune",
+              "pos": "CM-R",
+              "dorsal": "16"
+            },
+            {
+              "jugador": "Santiago Rodríguez",
+              "pos": "LM",
+              "dorsal": "8"
+            },
+            {
+              "jugador": "Anass Zaroury",
+              "pos": "RM",
+              "dorsal": "21"
+            },
+            {
+              "jugador": "Gonzalo Tapia",
+              "pos": "CF-L",
+              "dorsal": "33"
+            },
+            {
+              "jugador": "Brais Méndez",
+              "pos": "CF-R",
+              "dorsal": "10"
+            }
+          ]
         },
-        "jugadores_en_roster": 0
+        "jugadores_en_roster": 40
       },
       "estadio": {
         "nombre": "Gillette Stadium",
@@ -22654,11 +22766,6 @@
               "dorsal": "4"
             },
             {
-              "jugador": "Leonai",
-              "pos": "SW",
-              "dorsal": "55"
-            },
-            {
               "jugador": "Danovis Banguero",
               "pos": "LB",
               "dorsal": "20"
@@ -22669,14 +22776,14 @@
               "dorsal": "34"
             },
             {
-              "jugador": "Francisco Chaverra",
-              "pos": "CM",
-              "dorsal": "13"
+              "jugador": "Julián Angulo",
+              "pos": "AM",
+              "dorsal": "24"
             },
             {
-              "jugador": "Julián Angulo",
+              "jugador": "Leonai",
               "pos": "LM",
-              "dorsal": "24"
+              "dorsal": "55"
             },
             {
               "jugador": "Mateo García",
@@ -22684,14 +22791,19 @@
               "dorsal": "19"
             },
             {
-              "jugador": "Darwin Quintero",
-              "pos": "CF-L",
-              "dorsal": "25"
+              "jugador": "Leonardo Castro",
+              "pos": "F",
+              "dorsal": "23"
             },
             {
-              "jugador": "Leonardo Castro",
-              "pos": "CF-R",
-              "dorsal": "23"
+              "jugador": "Francisco Chaverra",
+              "pos": "AM-L",
+              "dorsal": "13"
+            },
+            {
+              "jugador": "Darwin Quintero",
+              "pos": "AM-R",
+              "dorsal": "25"
             }
           ]
         },
@@ -22893,6 +23005,11 @@
               "dorsal": "1"
             },
             {
+              "jugador": "José David Moya",
+              "pos": "CD",
+              "dorsal": "2"
+            },
+            {
               "jugador": "Fernando Álvarez",
               "pos": "CD-L",
               "dorsal": "4"
@@ -22908,39 +23025,34 @@
               "dorsal": "28"
             },
             {
-              "jugador": "José David Moya",
+              "jugador": "Leyser Chaverra",
               "pos": "RB",
-              "dorsal": "2"
-            },
-            {
-              "jugador": "Nicolas Benedetti",
-              "pos": "AM",
-              "dorsal": "21"
+              "dorsal": "15"
             },
             {
               "jugador": "Gustavo Cuéllar",
-              "pos": "LM",
+              "pos": "CM-L",
               "dorsal": "5"
             },
             {
-              "jugador": "Leyser Chaverra",
+              "jugador": "Nicolas Benedetti",
+              "pos": "CM-R",
+              "dorsal": "21"
+            },
+            {
+              "jugador": "Steven Rodríguez",
+              "pos": "LM",
+              "dorsal": "23"
+            },
+            {
+              "jugador": "Fabián Viáfara",
               "pos": "RM",
-              "dorsal": "15"
+              "dorsal": "27"
             },
             {
               "jugador": "Juan Dinenno",
               "pos": "F",
               "dorsal": "9"
-            },
-            {
-              "jugador": "Steven Rodríguez",
-              "pos": "AM-L",
-              "dorsal": "23"
-            },
-            {
-              "jugador": "Fabián Viáfara",
-              "pos": "AM-R",
-              "dorsal": "27"
             }
           ],
           "visita": [
@@ -35266,7 +35378,7 @@
     "detalle_generado": 131,
     "detalle_preservado_embebido": 0,
     "detalle_con_estadio": 131,
-    "detalle_con_alineacion_oficial": 84,
+    "detalle_con_alineacion_oficial": 85,
     "detalle_con_standings": 118,
     "detalle_con_h2h": 125,
     "avisos": [
