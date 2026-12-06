@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado_en": "2026-12-06T02:01:38Z",
+  "generado_en": "2026-12-06T02:30:08Z",
   "semana": "3",
   "fuente": "config + ev.json + verified_events.json + teams_last5.json + schedule_*.json + DETAIL embebido en partido.html (preservado) + summary ESPN por evento (estadio + alineacion oficial + standings + h2h; tabla regular MX para Liguilla; tabla UEL (apis/v2) para partidos UEL terminados)",
   "partidos_vivo": {
@@ -1231,12 +1231,124 @@
         }
       },
       "lineup": {
-        "alineacion_publicada": false,
+        "alineacion_publicada": true,
         "jugadores": {
-          "local": [],
-          "visita": []
+          "local": [
+            {
+              "jugador": "Andrés Gudiño",
+              "pos": "G",
+              "dorsal": "1"
+            },
+            {
+              "jugador": "José Paradela",
+              "pos": "CD",
+              "dorsal": "20"
+            },
+            {
+              "jugador": "Gonzalo Piovi",
+              "pos": "CD-L",
+              "dorsal": "33"
+            },
+            {
+              "jugador": "Willer Ditta",
+              "pos": "CD-R",
+              "dorsal": "4"
+            },
+            {
+              "jugador": "Rodolfo Rotondi",
+              "pos": "LB",
+              "dorsal": "29"
+            },
+            {
+              "jugador": "Alan Mozo",
+              "pos": "RB",
+              "dorsal": "2"
+            },
+            {
+              "jugador": "Andres Montaño",
+              "pos": "CM",
+              "dorsal": "10"
+            },
+            {
+              "jugador": "Carlos Rodríguez",
+              "pos": "CM-L",
+              "dorsal": "19"
+            },
+            {
+              "jugador": "Érik Lira",
+              "pos": "CM-R",
+              "dorsal": "6"
+            },
+            {
+              "jugador": "Gabriel Fernandez",
+              "pos": "CF-L",
+              "dorsal": "21"
+            },
+            {
+              "jugador": "Nicolás Ibáñez",
+              "pos": "CF-R",
+              "dorsal": "7"
+            }
+          ],
+          "visita": [
+            {
+              "jugador": "Hugo González",
+              "pos": "G",
+              "dorsal": "1"
+            },
+            {
+              "jugador": "Federico Pereira",
+              "pos": "CD-L",
+              "dorsal": "6"
+            },
+            {
+              "jugador": "Bruno Méndez",
+              "pos": "CD-R",
+              "dorsal": "4"
+            },
+            {
+              "jugador": "Jesús Gallardo",
+              "pos": "LB",
+              "dorsal": "20"
+            },
+            {
+              "jugador": "Diego Zaragoza",
+              "pos": "RB",
+              "dorsal": "2"
+            },
+            {
+              "jugador": "Jorge Díaz",
+              "pos": "AM",
+              "dorsal": "29"
+            },
+            {
+              "jugador": "Víctor Guzmán",
+              "pos": "LM",
+              "dorsal": "7"
+            },
+            {
+              "jugador": "Franco Romero",
+              "pos": "RM",
+              "dorsal": "5"
+            },
+            {
+              "jugador": "Federico Viñas",
+              "pos": "F",
+              "dorsal": "16"
+            },
+            {
+              "jugador": "Everardo López",
+              "pos": "AM-L",
+              "dorsal": "25"
+            },
+            {
+              "jugador": "Jesús Angulo",
+              "pos": "AM-R",
+              "dorsal": "10"
+            }
+          ]
         },
-        "jugadores_en_roster": 0
+        "jugadores_en_roster": 42
       },
       "estadio": {
         "nombre": "Estadio Banorte",
@@ -22670,23 +22782,23 @@
       "standings": {
         "home": {
           "pos": "2",
-          "pts": "5",
-          "pj": "4",
-          "g": "1",
+          "pts": "8",
+          "pj": "5",
+          "g": "2",
           "e": "2",
           "p": "1",
-          "dg": "0",
-          "récord": "1-2-1"
+          "dg": "+1",
+          "récord": "2-2-1"
         },
         "away": {
           "pos": "1",
           "pts": "8",
-          "pj": "4",
+          "pj": "5",
           "g": "2",
           "e": "2",
-          "p": "0",
-          "dg": "+4",
-          "récord": "2-2-0"
+          "p": "1",
+          "dg": "+3",
+          "récord": "2-2-1"
         }
       },
       "lineup": {
@@ -28246,13 +28358,13 @@
       "standings": {
         "home": {
           "pos": "2",
-          "pts": "5",
-          "pj": "4",
-          "g": "1",
+          "pts": "8",
+          "pj": "5",
+          "g": "2",
           "e": "2",
           "p": "1",
-          "dg": "0",
-          "récord": "1-2-1"
+          "dg": "+1",
+          "récord": "2-2-1"
         },
         "away": {
           "pos": "4",
@@ -28563,12 +28675,12 @@
         "away": {
           "pos": "1",
           "pts": "8",
-          "pj": "4",
+          "pj": "5",
           "g": "2",
           "e": "2",
-          "p": "0",
-          "dg": "+4",
-          "récord": "2-2-0"
+          "p": "1",
+          "dg": "+3",
+          "récord": "2-2-1"
         }
       },
       "lineup": {
@@ -35378,7 +35490,7 @@
     "detalle_generado": 131,
     "detalle_preservado_embebido": 0,
     "detalle_con_estadio": 131,
-    "detalle_con_alineacion_oficial": 85,
+    "detalle_con_alineacion_oficial": 86,
     "detalle_con_standings": 118,
     "detalle_con_h2h": 125,
     "avisos": [
