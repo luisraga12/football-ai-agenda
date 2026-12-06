@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generado_en": "2026-12-06T21:28:45Z",
-  "generado_en_mx": "2026-12-06T15:28:51-06:00",
+  "generado_en": "2026-12-06T22:31:34Z",
+  "generado_en_mx": "2026-12-06T16:31:39-06:00",
   "semana": 3,
   "fuente": "ESPN scoreboard (site.api.espn.com, respaldo site.web.api.espn.com)",
   "partidos": [
@@ -57,13 +57,29 @@
       "away_id": 11,
       "home": "River Plate",
       "away": "Independiente",
-      "estado": "pre",
-      "detalle": "Sun, December 6th at 5:00 PM EST",
-      "minuto": "0'",
-      "marcador_local": 0,
+      "estado": "in",
+      "detalle": "29'",
+      "minuto": "29'",
+      "marcador_local": 1,
       "marcador_visita": 0,
-      "actualizado_en": "2026-12-06T06:54:16Z",
-      "evento_id": "401937453"
+      "actualizado_en": "2026-12-06T22:31:34Z",
+      "evento_id": "401937453",
+      "rojas": [],
+      "stats": {
+        "min": "29'",
+        "pos_h": 69.1,
+        "pos_a": 30.9,
+        "tiros_h": 2,
+        "tiros_a": 2,
+        "tda_h": 1,
+        "tda_a": 2,
+        "corn_h": 2,
+        "corn_a": 1
+      },
+      "cambios": {
+        "local": [],
+        "visita": []
+      }
     },
     {
       "liga": "arg.1",
@@ -1919,12 +1935,12 @@
       "away_id": 244,
       "home": "Atlético Madrid",
       "away": "Real Betis",
-      "estado": "in",
-      "detalle": "66'",
-      "minuto": "66'",
-      "marcador_local": 3,
-      "marcador_visita": 4,
-      "actualizado_en": "2026-12-06T21:28:45Z",
+      "estado": "post",
+      "detalle": "FT",
+      "minuto": "90'+10'",
+      "marcador_local": 5,
+      "marcador_visita": 6,
+      "actualizado_en": "2026-12-06T22:31:34Z",
       "evento_id": "401882784",
       "rojas": [],
       "stats": {
@@ -2373,12 +2389,12 @@
       "away_id": 2502,
       "home": "Marseille",
       "away": "Nice",
-      "estado": "in",
-      "detalle": "86'",
-      "minuto": "86'",
-      "marcador_local": 0,
+      "estado": "post",
+      "detalle": "FT",
+      "minuto": "90'+9'",
+      "marcador_local": 1,
       "marcador_visita": 0,
-      "actualizado_en": "2026-12-06T21:28:45Z",
+      "actualizado_en": "2026-12-06T22:31:34Z",
       "evento_id": "401876383",
       "rojas": [],
       "stats": {
@@ -3509,12 +3525,12 @@
       "away_id": 115,
       "home": "AC Milan",
       "away": "Parma",
-      "estado": "in",
-      "detalle": "86'",
-      "minuto": "86'",
+      "estado": "post",
+      "detalle": "FT",
+      "minuto": "90'+6'",
       "marcador_local": 1,
       "marcador_visita": 0,
-      "actualizado_en": "2026-12-06T21:28:45Z",
+      "actualizado_en": "2026-12-06T22:31:34Z",
       "evento_id": "401874995",
       "rojas": [],
       "stats": {
@@ -4461,12 +4477,12 @@
       "away_id": 21607,
       "home": "FC Famalicao",
       "away": "Académico de Viseu",
-      "estado": "in",
-      "detalle": "HT",
-      "minuto": "45'+4'",
-      "marcador_local": 1,
-      "marcador_visita": 0,
-      "actualizado_en": "2026-12-06T21:28:45Z",
+      "estado": "post",
+      "detalle": "FT",
+      "minuto": "90'+6'",
+      "marcador_local": 3,
+      "marcador_visita": 1,
+      "actualizado_en": "2026-12-06T22:31:34Z",
       "evento_id": "401885380",
       "rojas": [],
       "stats": {
@@ -5592,27 +5608,40 @@
       "home": "FC Dallas",
       "away": "St. Louis CITY SC",
       "estado": "in",
-      "detalle": "33'",
-      "minuto": "33'",
+      "detalle": "77'",
+      "minuto": "77'",
       "marcador_local": 0,
-      "marcador_visita": 0,
-      "actualizado_en": "2026-12-06T21:28:45Z",
+      "marcador_visita": 1,
+      "actualizado_en": "2026-12-06T22:31:34Z",
       "evento_id": "401937600",
-      "rojas": [],
+      "rojas": [
+        {
+          "equipo": "H",
+          "minuto": "65'",
+          "jugador": "Osaze Urhoghide"
+        }
+      ],
       "stats": {
-        "min": "33'",
-        "pos_h": 50.8,
-        "pos_a": 49.2,
-        "tiros_h": 1,
-        "tiros_a": 1,
+        "min": "77'",
+        "pos_h": 53,
+        "pos_a": 47,
+        "tiros_h": 4,
+        "tiros_a": 6,
         "tda_h": 1,
-        "tda_a": 0,
+        "tda_a": 2,
         "corn_h": 0,
-        "corn_a": 0
+        "corn_a": 5
       },
       "cambios": {
-        "local": [],
-        "visita": []
+        "local": [
+          60,
+          60,
+          75,
+          75
+        ],
+        "visita": [
+          71
+        ]
       }
     },
     {
