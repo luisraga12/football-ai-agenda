@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado_en": "2026-12-06T22:36:36Z",
+  "generado_en": "2026-12-06T22:48:58Z",
   "semana": "3-entresemana",
   "fuente": "config + ev.json + verified_events.json + teams_last5.json + schedule_*.json + DETAIL embebido en partido.html (preservado) + summary ESPN por evento (estadio + alineacion oficial + standings + h2h; tabla regular MX para Liguilla; tabla UEL (apis/v2) para partidos UEL terminados)",
   "partidos_vivo": {
@@ -38833,12 +38833,124 @@
       },
       "standings": null,
       "lineup": {
-        "alineacion_publicada": false,
+        "alineacion_publicada": true,
         "jugadores": {
-          "local": [],
-          "visita": []
+          "local": [
+            {
+              "jugador": "Yohei Takaoka",
+              "pos": "G",
+              "dorsal": "1"
+            },
+            {
+              "jugador": "Ralph Priso-Mbongue",
+              "pos": "CD-L",
+              "dorsal": "6"
+            },
+            {
+              "jugador": "Tristan Blackmon",
+              "pos": "CD-R",
+              "dorsal": "33"
+            },
+            {
+              "jugador": "Tate Johnson",
+              "pos": "LB",
+              "dorsal": "28"
+            },
+            {
+              "jugador": "Édier Ocampo",
+              "pos": "RB",
+              "dorsal": "18"
+            },
+            {
+              "jugador": "Thomas Müller",
+              "pos": "AM",
+              "dorsal": "13"
+            },
+            {
+              "jugador": "Andrés Cubas",
+              "pos": "LM",
+              "dorsal": "20"
+            },
+            {
+              "jugador": "Jeevan Badwal",
+              "pos": "RM",
+              "dorsal": "59"
+            },
+            {
+              "jugador": "Emmanuel Sabbi",
+              "pos": "F",
+              "dorsal": "11"
+            },
+            {
+              "jugador": "Bruno Caicedo",
+              "pos": "AM-L",
+              "dorsal": "14"
+            },
+            {
+              "jugador": "Ryan Gauld",
+              "pos": "AM-R",
+              "dorsal": "25"
+            }
+          ],
+          "visita": [
+            {
+              "jugador": "Earl Edwards",
+              "pos": "G",
+              "dorsal": "36"
+            },
+            {
+              "jugador": "Reid Roberts",
+              "pos": "D",
+              "dorsal": "18"
+            },
+            {
+              "jugador": "Jamar Ricketts",
+              "pos": "D",
+              "dorsal": "2"
+            },
+            {
+              "jugador": "Daniel Munie",
+              "pos": "D",
+              "dorsal": "5"
+            },
+            {
+              "jugador": "Benjamin Kikanovic",
+              "pos": "D",
+              "dorsal": "28"
+            },
+            {
+              "jugador": "Niko Tsakiris",
+              "pos": "M",
+              "dorsal": "10"
+            },
+            {
+              "jugador": "Beau Leroux",
+              "pos": "M",
+              "dorsal": "34"
+            },
+            {
+              "jugador": "Ronaldo Vieira",
+              "pos": "M",
+              "dorsal": "14"
+            },
+            {
+              "jugador": "Preston Judd",
+              "pos": "F",
+              "dorsal": "19"
+            },
+            {
+              "jugador": "Timo Werner",
+              "pos": "F",
+              "dorsal": "11"
+            },
+            {
+              "jugador": "Ousseni Bouda",
+              "pos": "F",
+              "dorsal": "7"
+            }
+          ]
         },
-        "jugadores_en_roster": 0
+        "jugadores_en_roster": 40
       },
       "estadio": {
         "nombre": "BC Place",
@@ -39858,7 +39970,7 @@
     "detalle_generado": 131,
     "detalle_preservado_embebido": 0,
     "detalle_con_estadio": 131,
-    "detalle_con_alineacion_oficial": 125,
+    "detalle_con_alineacion_oficial": 126,
     "detalle_con_standings": 118,
     "detalle_con_h2h": 125,
     "avisos": [
