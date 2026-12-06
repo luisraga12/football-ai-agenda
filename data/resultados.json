@@ -1,6 +1,6 @@
 {
  "fecha_calculo": "2026-12-06",
- "generado_en_mx": "2026-12-06T15:38:27-06:00",
+ "generado_en_mx": "2026-12-06T16:36:46-06:00",
  "nota": "Recomendación: el pick con más probabilidad entre los de EV ≥ +5% en todos los mercados; color por la base de Luis (regla v5): verde (prob ≥ 60% y momio ≥ 2.0), amarillo (EV ≥ 0 y prob ≥ 25% y momio < 8.0) o rojo (todo lo demás: EV < 0, prob < 25% o momio ≥ 8.0). Alternativa amarilla: mayor EV entre los picks amarillos, distinto de la recomendación y con EV ≥ +50%. La columna en vivo usa el último snapshot del log (data/live-log); sin snapshots es 'sin datos', nunca inventada. La predicción en vivo invierte el xG de las probabilidades publicadas (no las ajustadas por XI).",
  "partidos": [
   {
@@ -191,11 +191,11 @@
     "visita": 2
    },
    "recomendacion": {
-    "pick": "Spread visitante +1.5",
-    "mercado": "Spread",
-    "momio": 1.7407407407407407,
-    "prob": 62.5,
-    "ev": 0.08861555944794097,
+    "pick": "AH visitante +1.5",
+    "mercado": "AH",
+    "momio": 1.738,
+    "prob": 64.0,
+    "ev": 0.11175496899264004,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
@@ -372,13 +372,13 @@
     "visita": 1
    },
    "recomendacion": {
-    "pick": "Más 3.5",
-    "mercado": "Total",
-    "momio": 2.3,
-    "prob": 68.9,
-    "ev": 0.5855316997959912,
-    "color": "verde",
-    "semaforo": "verde",
+    "pick": "AH visitante +1.5",
+    "mercado": "AH",
+    "momio": 1.549,
+    "prob": 74.6,
+    "ev": 0.15581111978493145,
+    "color": "amarillo",
+    "semaforo": "amarillo",
     "cumple_regla": true,
     "alternativa_amarilla": {
      "pick": "Visita",
@@ -404,8 +404,8 @@
      "color": "verde"
     }
    },
-   "acierto": true,
-   "acierto_texto": "Acertó",
+   "acierto": false,
+   "acierto_texto": "Falló",
    "vivo": {
     "tiene_datos": true,
     "motivo": null,
@@ -606,11 +606,11 @@
     "visita": 1
    },
    "recomendacion": {
-    "pick": "Empate",
-    "mercado": "1X2",
-    "momio": 3.7,
-    "prob": 30.4,
-    "ev": 0.12417373205499671,
+    "pick": "AH visitante +0.5",
+    "mercado": "AH",
+    "momio": 2.126,
+    "prob": 50.8,
+    "ev": 0.0807378587270211,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
@@ -625,8 +625,8 @@
     },
     "mejor_verde": null
    },
-   "acierto": false,
-   "acierto_texto": "Falló",
+   "acierto": true,
+   "acierto_texto": "Acertó",
    "vivo": {
     "tiene_datos": false,
     "motivo": "sin snapshots en data/live-log",
@@ -1166,10 +1166,10 @@
    "liga": "LaLiga",
    "home": "Atlético Madrid",
    "away": "Real Betis",
-   "estado": "pre",
+   "estado": "in",
    "marcador": {
-    "local": 0,
-    "visita": 0
+    "local": 2,
+    "visita": 1
    },
    "recomendacion": {
     "pick": "Total 3.5 menos",
@@ -1207,10 +1207,27 @@
    "acierto": null,
    "acierto_texto": "Pendiente",
    "vivo": {
-    "tiene_datos": false,
-    "motivo": "sin snapshots en data/live-log",
-    "ultimo_snapshot": null,
-    "prediccion": null,
+    "tiene_datos": true,
+    "motivo": null,
+    "ultimo_snapshot": {
+     "cuando": "2026-12-06T20:58:53Z",
+     "minuto": "45'+4'",
+     "marcador": [
+      2,
+      1
+     ],
+     "tda": [
+      3,
+      4
+     ],
+     "rojas": []
+    },
+    "prediccion": {
+     "favorito": "Local",
+     "p1": 73.3,
+     "px": 21.1,
+     "p2": 5.6
+    },
     "acierto": null
    }
   },
@@ -2152,7 +2169,7 @@
    "liga": "Serie A",
    "home": "AC Milan",
    "away": "Parma",
-   "estado": "pre",
+   "estado": "in",
    "marcador": {
     "local": 0,
     "visita": 0
@@ -2193,10 +2210,27 @@
    "acierto": null,
    "acierto_texto": "Pendiente",
    "vivo": {
-    "tiene_datos": false,
-    "motivo": "sin snapshots en data/live-log",
-    "ultimo_snapshot": null,
-    "prediccion": null,
+    "tiene_datos": true,
+    "motivo": null,
+    "ultimo_snapshot": {
+     "cuando": "2026-12-06T20:58:53Z",
+     "minuto": "56'",
+     "marcador": [
+      0,
+      0
+     ],
+     "tda": [
+      1,
+      0
+     ],
+     "rojas": []
+    },
+    "prediccion": {
+     "favorito": "Local",
+     "p1": 43.3,
+     "px": 42.2,
+     "p2": 14.6
+    },
     "acierto": null
    }
   },
@@ -2499,9 +2533,9 @@
     "mejor_valor": {
      "pick": "AH visitante +1.5",
      "mercado": "AH",
-     "momio": 2.207,
+     "momio": 2.303,
      "prob": 57.3,
-     "ev": 0.26378766260402875,
+     "ev": 0.3187598491060617,
      "color": "amarillo"
     },
     "mejor_verde": null
@@ -3580,7 +3614,7 @@
    "liga": "Ligue 1",
    "home": "Marseille",
    "away": "Nice",
-   "estado": "pre",
+   "estado": "in",
    "marcador": {
     "local": 0,
     "visita": 0
@@ -3615,10 +3649,27 @@
    "acierto": null,
    "acierto_texto": "Pendiente",
    "vivo": {
-    "tiene_datos": false,
-    "motivo": "sin snapshots en data/live-log",
-    "ultimo_snapshot": null,
-    "prediccion": null,
+    "tiene_datos": true,
+    "motivo": null,
+    "ultimo_snapshot": {
+     "cuando": "2026-12-06T20:58:53Z",
+     "minuto": "56'",
+     "marcador": [
+      0,
+      0
+     ],
+     "tda": [
+      3,
+      3
+     ],
+     "rojas": []
+    },
+    "prediccion": {
+     "favorito": "Empate",
+     "p1": 27.4,
+     "px": 46.9,
+     "p2": 25.7
+    },
     "acierto": null
    }
   },
@@ -3977,7 +4028,7 @@
    "liga": "Portuguese Primeira Liga",
    "home": "Estoril",
    "away": "Vitória de Guimaraes",
-   "estado": "in",
+   "estado": "post",
    "marcador": {
     "local": 0,
     "visita": 0
@@ -4002,8 +4053,8 @@
     },
     "mejor_verde": null
    },
-   "acierto": null,
-   "acierto_texto": "Pendiente",
+   "acierto": false,
+   "acierto_texto": "Falló",
    "vivo": {
     "tiene_datos": true,
     "motivo": null,
@@ -4032,7 +4083,7 @@
      "px": 54.9,
      "p2": 23.2
     },
-    "acierto": null
+    "acierto": true
    }
   },
   {
@@ -4041,7 +4092,7 @@
    "liga": "Portuguese Primeira Liga",
    "home": "FC Famalicao",
    "away": "Académico de Viseu",
-   "estado": "pre",
+   "estado": "in",
    "marcador": {
     "local": 0,
     "visita": 0
@@ -4082,10 +4133,27 @@
    "acierto": null,
    "acierto_texto": "Pendiente",
    "vivo": {
-    "tiene_datos": false,
-    "motivo": "sin snapshots en data/live-log",
-    "ultimo_snapshot": null,
-    "prediccion": null,
+    "tiene_datos": true,
+    "motivo": null,
+    "ultimo_snapshot": {
+     "cuando": "2026-12-06T20:58:53Z",
+     "minuto": "28'",
+     "marcador": [
+      0,
+      0
+     ],
+     "tda": [
+      1,
+      0
+     ],
+     "rojas": []
+    },
+    "prediccion": {
+     "favorito": "Local",
+     "p1": 35.8,
+     "px": 33.7,
+     "p2": 30.5
+    },
     "acierto": null
    }
   },
@@ -4641,25 +4709,25 @@
    "recomendacion": {
     "pick": "Total 3.5 menos",
     "mercado": "Total 3.5",
-    "momio": 1.33,
+    "momio": 1.27,
     "prob": 90.5,
-    "ev": 0.20337342747426557,
+    "ev": 0.14908590443031366,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
     "alternativa_amarilla": {
      "pick": "Total 1.5 menos",
      "mercado": "Total 1.5",
-     "momio": 3.435,
+     "momio": 3.22,
      "prob": 48.9,
-     "ev": 0.6800163050570167
+     "ev": 0.574862446079649
     },
     "mejor_valor": {
      "pick": "Total 1.5 menos",
      "mercado": "Total 1.5",
-     "momio": 3.435,
+     "momio": 3.22,
      "prob": 48.9,
-     "ev": 0.6800163050570167,
+     "ev": 0.574862446079649,
      "color": "amarillo"
     },
     "mejor_verde": null
@@ -4850,7 +4918,7 @@
    "liga": "MLS",
    "home": "FC Dallas",
    "away": "St. Louis CITY SC",
-   "estado": "pre",
+   "estado": "in",
    "marcador": {
     "local": 0,
     "visita": 0
@@ -4858,9 +4926,9 @@
    "recomendacion": {
     "pick": "Córners más 9.5",
     "mercado": "Córners",
-    "momio": 1.631,
+    "momio": 1.64,
     "prob": 72.5,
-    "ev": 0.18238125704439367,
+    "ev": 0.18890573976260305,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
@@ -4868,21 +4936,44 @@
     "mejor_valor": {
      "pick": "Córners más 9.5",
      "mercado": "Córners",
-     "momio": 1.631,
+     "momio": 1.64,
      "prob": 72.5,
-     "ev": 0.18238125704439367,
+     "ev": 0.18890573976260305,
      "color": "amarillo"
     },
     "mejor_verde": null
    },
-   "acierto": null,
-   "acierto_texto": "Pendiente",
+   "acierto": false,
+   "acierto_texto": "Falló",
    "vivo": {
-    "tiene_datos": false,
-    "motivo": "sin snapshots en data/live-log",
-    "ultimo_snapshot": null,
-    "prediccion": null,
-    "acierto": null
+    "tiene_datos": true,
+    "motivo": null,
+    "ultimo_snapshot": {
+     "cuando": "2026-12-06T20:58:53Z",
+     "minuto": "3'",
+     "marcador": [
+      2,
+      0
+     ],
+     "tda": [
+      0,
+      0
+     ],
+     "rojas": [
+      {
+       "equipo": "A",
+       "minuto": "72'",
+       "jugador": "Julian Malatini"
+      }
+     ]
+    },
+    "prediccion": {
+     "favorito": "Local",
+     "p1": 54.0,
+     "px": 26.4,
+     "p2": 19.6
+    },
+    "acierto": true
    }
   },
   {
@@ -5078,16 +5169,16 @@
     "alternativa_amarilla": {
      "pick": "Total 1.5 menos",
      "mercado": "Total 1.5",
-     "momio": 3.287,
+     "momio": 3.295,
      "prob": 51.2,
-     "ev": 0.6838131704651211
+     "ev": 0.687911285878483
     },
     "mejor_valor": {
      "pick": "Total 1.5 menos",
      "mercado": "Total 1.5",
-     "momio": 3.287,
+     "momio": 3.295,
      "prob": 51.2,
-     "ev": 0.6838131704651211,
+     "ev": 0.687911285878483,
      "color": "amarillo"
     },
     "mejor_verde": {
@@ -5133,17 +5224,17 @@
     "mejor_valor": {
      "pick": "Total 1.5 menos",
      "mercado": "Total 1.5",
-     "momio": 3.311,
+     "momio": 3.312,
      "prob": 60.7,
-     "ev": 1.008962779924294,
+     "ev": 1.0095695340106499,
      "color": "verde"
     },
     "mejor_verde": {
      "pick": "Total 1.5 menos",
      "mercado": "Total 1.5",
-     "momio": 3.311,
+     "momio": 3.312,
      "prob": 60.7,
-     "ev": 1.008962779924294,
+     "ev": 1.0095695340106499,
      "color": "verde"
     }
    },
@@ -7044,17 +7135,17 @@
  ],
  "resumen": {
   "pre_partido": {
-   "con_resultado": 119,
+   "con_resultado": 120,
    "aciertos": 68,
-   "fallos": 51,
-   "pct_acierto": 57.1,
+   "fallos": 52,
+   "pct_acierto": 56.7,
    "sin_datos": 0
   },
   "en_vivo": {
-   "con_resultado": 70,
-   "aciertos": 46,
+   "con_resultado": 71,
+   "aciertos": 47,
    "fallos": 24,
-   "pct_acierto": 65.7,
+   "pct_acierto": 66.2,
    "sin_datos": 49
   }
  }
