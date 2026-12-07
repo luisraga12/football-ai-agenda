@@ -97,7 +97,7 @@
 | Dom 6 dic | 16:00 | Argentine Liga Profesional de Fútbol | River Plate | Independiente | 1.37 | 0.35 | 63.2% | 27.6% | 9.2% | 24.6% | 21.8% |
 | Dom 6 dic | 17:30 | MLS | Vancouver Whitecaps | San Jose Earthquakes | 4.16 | 0.47 | 94.6% | 4.0% | 1.3% | 84.1% | 37.1% |
 | Dom 6 dic | 17:30 | Colombian Primera A | Independiente Medellín | Atlético Nacional | 0.99 | 0.65 | 42.4% | 34.1% | 23.5% | 22.7% | 30.1% |
-| Dom 6 dic | 17:30 | Colombian Primera A | Once Caldas | Independiente Santa Fe | 0.44 | 0.91 | 17.3% | 37.3% | 45.4% | 15.6% | 21.5% |
+| Dom 6 dic | 18:00 | Colombian Primera A | Once Caldas | Independiente Santa Fe | 0.44 | 0.91 | 17.3% | 37.3% | 45.4% | 15.6% | 21.5% |
 | Dom 6 dic | 19:00 | Argentine Liga Profesional de Fútbol | Rosario Central | Boca Juniors | 0.47 | 0.81 | 19.8% | 39.5% | 40.6% | 13.7% | 20.7% |
 | Dom 6 dic | 20:07 | Liga MX | Guadalajara | Monterrey | 1.39 | 0.88 | 49.0% | 27.4% | 23.6% | 39.5% | 43.8% |
 
