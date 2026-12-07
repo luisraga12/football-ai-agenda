@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado_en": "2026-12-07T01:01:14Z",
+  "generado_en": "2026-12-07T01:53:25Z",
   "semana": "3",
   "fuente": "config + ev.json + verified_events.json + teams_last5.json + schedule_*.json + DETAIL embebido en partido.html (preservado) + summary ESPN por evento (estadio + alineacion oficial + standings + h2h; tabla regular MX para Liguilla; tabla UEL (apis/v2) para partidos UEL terminados)",
   "partidos_vivo": {
@@ -1537,12 +1537,124 @@
         }
       },
       "lineup": {
-        "alineacion_publicada": false,
+        "alineacion_publicada": true,
         "jugadores": {
-          "local": [],
-          "visita": []
+          "local": [
+            {
+              "jugador": "Raúl Rangel",
+              "pos": "G",
+              "dorsal": "1"
+            },
+            {
+              "jugador": "Diego Campillo",
+              "pos": "CD",
+              "dorsal": "3"
+            },
+            {
+              "jugador": "Luis Romo",
+              "pos": "CD-L",
+              "dorsal": "7"
+            },
+            {
+              "jugador": "Daniel Aguirre",
+              "pos": "CD-R",
+              "dorsal": "23"
+            },
+            {
+              "jugador": "Omar Govea",
+              "pos": "CM-L",
+              "dorsal": "6"
+            },
+            {
+              "jugador": "Fernando Gonzalez",
+              "pos": "CM-R",
+              "dorsal": "28"
+            },
+            {
+              "jugador": "José Castillo",
+              "pos": "LM",
+              "dorsal": "2"
+            },
+            {
+              "jugador": "Richard Ledezma",
+              "pos": "RM",
+              "dorsal": "37"
+            },
+            {
+              "jugador": "Ángel Sepúlveda",
+              "pos": "F",
+              "dorsal": "9"
+            },
+            {
+              "jugador": "Brian Gutiérrez",
+              "pos": "CF-L",
+              "dorsal": "11"
+            },
+            {
+              "jugador": "Roberto Alvarado",
+              "pos": "CF-R",
+              "dorsal": "25"
+            }
+          ],
+          "visita": [
+            {
+              "jugador": "Luis Cárdenas",
+              "pos": "G",
+              "dorsal": "22"
+            },
+            {
+              "jugador": "Jorge Rodríguez",
+              "pos": "CD-L",
+              "dorsal": "30"
+            },
+            {
+              "jugador": "Stefan Medina",
+              "pos": "CD-R",
+              "dorsal": "33"
+            },
+            {
+              "jugador": "Gerardo Arteaga",
+              "pos": "LB",
+              "dorsal": "3"
+            },
+            {
+              "jugador": "Cesar Garza",
+              "pos": "RB",
+              "dorsal": "18"
+            },
+            {
+              "jugador": "Lucas Ocampos",
+              "pos": "AM",
+              "dorsal": "7"
+            },
+            {
+              "jugador": "Fidel Ambríz",
+              "pos": "LM",
+              "dorsal": "5"
+            },
+            {
+              "jugador": "Óliver Torres",
+              "pos": "RM",
+              "dorsal": "8"
+            },
+            {
+              "jugador": "Roberto de la Rosa",
+              "pos": "F",
+              "dorsal": "27"
+            },
+            {
+              "jugador": "Jesús Corona",
+              "pos": "AM-L",
+              "dorsal": "17"
+            },
+            {
+              "jugador": "Luca Orellano",
+              "pos": "AM-R",
+              "dorsal": "10"
+            }
+          ]
         },
-        "jugadores_en_roster": 0
+        "jugadores_en_roster": 42
       },
       "estadio": {
         "nombre": "Estadio Akron",
@@ -26039,14 +26151,14 @@
               "dorsal": "5"
             },
             {
-              "jugador": "Milton Delgado",
+              "jugador": "Santiago Ascacibar",
               "pos": "LM",
-              "dorsal": "18"
+              "dorsal": "25"
             },
             {
-              "jugador": "Santiago Ascacibar",
+              "jugador": "Milton Delgado",
               "pos": "RM",
-              "dorsal": "25"
+              "dorsal": "18"
             },
             {
               "jugador": "Miguel Merentiel",
@@ -27985,24 +28097,24 @@
       },
       "standings": {
         "home": {
-          "pos": "2",
-          "pts": "6",
-          "pj": "4",
-          "g": "2",
+          "pos": "1",
+          "pts": "9",
+          "pj": "5",
+          "g": "3",
           "e": "0",
           "p": "2",
-          "dg": "-1",
-          "récord": "2-0-2"
+          "dg": "+1",
+          "récord": "3-0-2"
         },
         "away": {
-          "pos": "1",
+          "pos": "2",
           "pts": "6",
-          "pj": "4",
+          "pj": "5",
           "g": "1",
           "e": "3",
-          "p": "0",
-          "dg": "+2",
-          "récord": "1-3-0"
+          "p": "1",
+          "dg": "0",
+          "récord": "1-3-1"
         }
       },
       "lineup": {
@@ -33795,14 +33907,14 @@
           "récord": "1-1-2"
         },
         "away": {
-          "pos": "2",
-          "pts": "6",
-          "pj": "4",
-          "g": "2",
+          "pos": "1",
+          "pts": "9",
+          "pj": "5",
+          "g": "3",
           "e": "0",
           "p": "2",
-          "dg": "-1",
-          "récord": "2-0-2"
+          "dg": "+1",
+          "récord": "3-0-2"
         }
       },
       "lineup": {
@@ -34091,14 +34203,14 @@
       },
       "standings": {
         "home": {
-          "pos": "1",
+          "pos": "2",
           "pts": "6",
-          "pj": "4",
+          "pj": "5",
           "g": "1",
           "e": "3",
-          "p": "0",
-          "dg": "+2",
-          "récord": "1-3-0"
+          "p": "1",
+          "dg": "0",
+          "récord": "1-3-1"
         },
         "away": {
           "pos": "3",
@@ -40306,7 +40418,7 @@
     "detalle_generado": 131,
     "detalle_preservado_embebido": 0,
     "detalle_con_estadio": 131,
-    "detalle_con_alineacion_oficial": 129,
+    "detalle_con_alineacion_oficial": 130,
     "detalle_con_standings": 118,
     "detalle_con_h2h": 125,
     "avisos": [
