@@ -1,6 +1,6 @@
 {
  "fecha_calculo": "2026-12-07",
- "generado_en_mx": "2026-12-07T03:14:31-06:00",
+ "generado_en_mx": "2026-12-07T17:03:08-06:00",
  "nota": "Recomendación: el pick con más probabilidad entre los de EV ≥ +5% en todos los mercados; color por la base de Luis (regla v5): verde (prob ≥ 60% y momio ≥ 2.0), amarillo (EV ≥ 0 y prob ≥ 25% y momio < 8.0) o rojo (todo lo demás: EV < 0, prob < 25% o momio ≥ 8.0). Alternativa amarilla: mayor EV entre los picks amarillos, distinto de la recomendación y con EV ≥ +50%. La columna en vivo usa el último snapshot del log (data/live-log); sin snapshots es 'sin datos', nunca inventada. La predicción en vivo invierte el xG de las probabilidades publicadas (no las ajustadas por XI).",
  "partidos": [
   {
@@ -880,14 +880,7 @@
      "ev": 0.35957304034157245,
      "color": "amarillo"
     },
-    "mejor_verde": {
-     "pick": "AH visitante +0.5",
-     "mercado": "AH",
-     "momio": 2.008,
-     "prob": 60.5,
-     "ev": 0.2156247180845745,
-     "color": "verde"
-    }
+    "mejor_verde": null
    },
    "acierto": false,
    "acierto_texto": "Falló",
@@ -1202,13 +1195,13 @@
     "visita": 6
    },
    "recomendacion": {
-    "pick": "AH visitante +1.5",
-    "mercado": "AH",
-    "momio": 1.561,
-    "prob": 74.4,
-    "ev": 0.16094001542583203,
-    "color": "amarillo",
-    "semaforo": "amarillo",
+    "pick": "Spread visitante +0.5",
+    "mercado": "Spread",
+    "momio": 2.2,
+    "prob": 64.3,
+    "ev": 0.4154999937000192,
+    "color": "verde",
+    "semaforo": "verde",
     "cumple_regla": true,
     "alternativa_amarilla": {
      "pick": "Visita",
@@ -3231,9 +3224,9 @@
    "recomendacion": {
     "pick": "AH visitante +1.5",
     "mercado": "AH",
-    "momio": 1.72,
+    "momio": 1.672,
     "prob": 65.7,
-    "ev": 0.13056776232394318,
+    "ev": 0.0990170340730423,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
@@ -3410,11 +3403,11 @@
     "visita": 0
    },
    "recomendacion": {
-    "pick": "Empate",
-    "mercado": "1X2",
-    "momio": 4.8,
-    "prob": 28.5,
-    "ev": 0.3698760202827982,
+    "pick": "AH visitante +1.5",
+    "mercado": "AH",
+    "momio": 1.647,
+    "prob": 64.6,
+    "ev": 0.06461452050543226,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
@@ -5432,11 +5425,11 @@
     "visita": 0
    },
    "recomendacion": {
-    "pick": "AH visitante +2.5",
-    "mercado": "AH",
-    "momio": 1.598,
-    "prob": 71.0,
-    "ev": 0.1353387445971428,
+    "pick": "Spread visitante +2.5",
+    "mercado": "Spread",
+    "momio": 1.5882352941176472,
+    "prob": 69.6,
+    "ev": 0.10568940234568425,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
@@ -6859,11 +6852,11 @@
     "visita": 1
    },
    "recomendacion": {
-    "pick": "AH visitante +1.5",
-    "mercado": "AH",
-    "momio": 1.771,
-    "prob": 71.4,
-    "ev": 0.2649165979655821,
+    "pick": "Spread visitante +1.5",
+    "mercado": "Spread",
+    "momio": 1.8,
+    "prob": 70.0,
+    "ev": 0.25988951797744075,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
@@ -7135,13 +7128,13 @@
     "visita": 1
    },
    "recomendacion": {
-    "pick": "BTTS No",
-    "mercado": "BTTS",
-    "momio": 2.374,
-    "prob": 53.5,
-    "ev": 0.26982973884394124,
-    "color": "amarillo",
-    "semaforo": "amarillo",
+    "pick": "Local",
+    "mercado": "1X2",
+    "momio": 11.0,
+    "prob": 34.9,
+    "ev": 2.833527457424614,
+    "color": "rojo",
+    "semaforo": "rojo",
     "cumple_regla": true,
     "alternativa_amarilla": null,
     "mejor_valor": {
@@ -7154,8 +7147,8 @@
     },
     "mejor_verde": null
    },
-   "acierto": true,
-   "acierto_texto": "Acertó",
+   "acierto": false,
+   "acierto_texto": "Falló",
    "vivo": {
     "tiene_datos": false,
     "motivo": "sin snapshots en data/live-log",
@@ -7209,9 +7202,9 @@
  "resumen": {
   "pre_partido": {
    "con_resultado": 131,
-   "aciertos": 76,
-   "fallos": 55,
-   "pct_acierto": 58.0,
+   "aciertos": 75,
+   "fallos": 56,
+   "pct_acierto": 57.3,
    "sin_datos": 0
   },
   "en_vivo": {
