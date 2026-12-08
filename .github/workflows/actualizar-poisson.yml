@@ -71,6 +71,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Cambiar semana si toca
+        run: python3 scripts/cambiar_semana.py
       - name: Actualizar datos y Poisson (semana)
         run: python3 scripts/run_semana.py --config scripts/config/semana-actual.json
       - name: Actualizar datos y Poisson (entresemana)
