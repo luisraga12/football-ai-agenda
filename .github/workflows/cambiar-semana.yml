@@ -1,0 +1,68 @@
+# Cambiar semana (lunes) (Football AI Agenda)
+#
+# Crea la configuración de la semana nueva (fin de semana + entre
+# semana) descubriendo los partidos en ESPN, y la commitea en main.
+# - Lunes 12:00 UTC (06:00 CST): la semana (lunes-domingo) cerró el
+#   domingo; scripts/cambiar_semana.py detecta sola si ya pasó la
+#   última fecha del config vigente y genera la semana N+1 completa
+#   (partidos incluidos, no vacía). Si hoy sigue dentro de la semana
+#   vigente, no hace nada.
+# - Manual (`workflow_dispatch`): para probar o forzar el cambio.
+#
+# Orden del lunes (todo en CST): 06:00 cambiar-semana (este workflow)
+# -> 07:00 historial de la semana cerrada -> 07:17 Poisson diario
+# (que ya calcula la semana nueva desde semana-actual.json). El cambio
+# corre ANTES del historial para que este detecte la semana cerrada
+# como N-1, y antes del Poisson para que la página amanezca en la
+# semana nueva.
+#
+# Por qué existe (7 dic 2026): la página se quedó en Semana 3 porque
+# no había config de Semana 4. El script cambiar_semana.py ya existía
+# en el repo desde el 29 nov 2026, pero NINGÚN workflow lo llamaba
+# (ni actualizar-poisson.yml ni run_semana.py lo invocan): el cambio
+# automático nunca se ejecutó. Este workflow lo ejecuta cada lunes.
+# Red de seguridad: cambiar_semana.py también va como primer paso de
+# actualizar-poisson.yml, así si el lunes se salta su horario
+# (el programador de GitHub es best-effort y se salta huecos), la
+# primera corrida de Poisson después del domingo cambia la semana
+# sola. El script es idempotente: correrlo dos veces el mismo lunes
+# no reescribe nada.
+#
+# Lo que publica: scripts/config/semana-(N+1).json,
+# scripts/config/semana-(N+1)-entresemana.json y
+# scripts/config/semana-actual.json (copia del fin de semana nuevo).
+# SOLO toca scripts/config/: nunca data/ ni index.html.
+# NOTA: los workflows programados (`schedule`) solo corren en la rama
+# por defecto (`main`).
+name: Cambiar semana (lunes)
+on:
+  schedule:
+    - cron: '0 12 * * 1' # lunes, 12:00 UTC (06:00 CST)
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  cambiar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Cambiar semana
+        run: python3 -u scripts/cambiar_semana.py
+      - name: Publicar cambios
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add scripts/config/
+          git diff --cached --quiet || {
+            N=$(python3 -c "import json; print(json.load(open('scripts/config/semana-actual.json'))['semana'])")
+            git commit -m "Cambiar semana a $N (auto, lunes)"
+          }
+          # Si main avanzó durante la corrida (p. ej. un commit auto de
+          # vivo o de Poisson), rebasear: los configs los genera el
+          # script, así que en conflicto gana la versión recién
+          # calculada (-X theirs). Igual que actualizar-poisson.yml.
+          git pull --rebase --autostash -X theirs || true
+          git push || (git pull --rebase --autostash -X theirs && git push)
