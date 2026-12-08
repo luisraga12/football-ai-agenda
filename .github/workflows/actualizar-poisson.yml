@@ -73,6 +73,23 @@ jobs:
           python-version: '3.12'
       - name: Cambiar semana si toca
         run: python3 scripts/cambiar_semana.py
+      - name: Bootstrap entresemana (solo primera corrida de la semana)
+        # 8 dic 2026 (E1): desbloqueo del callejon sin salida de la
+        # primera corrida de cada semana nueva. generar_mapas.py (paso
+        # 10 del pipeline de fin de semana) mezcla los dos configs y
+        # exige `time` de cada partido, que sale de la `hora` del
+        # ev.json de cada semana; en la primera corrida el ev.json de
+        # entre semana aun no existe (lo crea el pipeline de entre
+        # semana, que corre despues) y el pipeline muere en su paso
+        # 10 sin que el ev.json llegue a crearse nunca. Este paso
+        # genera ese ev.json (pasos 0-5) ANTES del pipeline de fin de
+        # semana, solo si no existe todavia; en las corridas normales
+        # del resto de la semana es un no-op (cero llamadas a ESPN).
+        # Si el bootstrap falla, la corrida muere aqui a proposito:
+        # seguir solo llevaria al mismo fallo en generar_mapas con un
+        # mensaje mas confuso, y la siguiente corrida (cada hora)
+        # reintenta sola.
+        run: python3 scripts/bootstrap_entresemana.py
       - name: Actualizar datos y Poisson (semana)
         run: python3 scripts/run_semana.py --config scripts/config/semana-actual.json
       - name: Actualizar datos y Poisson (entresemana)
