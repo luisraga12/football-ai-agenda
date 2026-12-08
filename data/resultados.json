@@ -1,6 +1,6 @@
 {
  "fecha_calculo": "2026-12-07",
- "generado_en_mx": "2026-12-07T17:03:08-06:00",
+ "generado_en_mx": "2026-12-07T22:33:24-06:00",
  "nota": "Recomendación: el pick con más probabilidad entre los de EV ≥ +5% en todos los mercados; color por la base de Luis (regla v5): verde (prob ≥ 60% y momio ≥ 2.0), amarillo (EV ≥ 0 y prob ≥ 25% y momio < 8.0) o rojo (todo lo demás: EV < 0, prob < 25% o momio ≥ 8.0). Alternativa amarilla: mayor EV entre los picks amarillos, distinto de la recomendación y con EV ≥ +50%. La columna en vivo usa el último snapshot del log (data/live-log); sin snapshots es 'sin datos', nunca inventada. La predicción en vivo invierte el xG de las probabilidades publicadas (no las ajustadas por XI).",
  "partidos": [
   {
@@ -880,7 +880,14 @@
      "ev": 0.35957304034157245,
      "color": "amarillo"
     },
-    "mejor_verde": null
+    "mejor_verde": {
+     "pick": "AH visitante +0.5",
+     "mercado": "AH",
+     "momio": 2.008,
+     "prob": 60.5,
+     "ev": 0.2156247180845745,
+     "color": "verde"
+    }
    },
    "acierto": false,
    "acierto_texto": "Falló",
@@ -1195,13 +1202,13 @@
     "visita": 6
    },
    "recomendacion": {
-    "pick": "Spread visitante +0.5",
-    "mercado": "Spread",
-    "momio": 2.2,
-    "prob": 64.3,
-    "ev": 0.4154999937000192,
-    "color": "verde",
-    "semaforo": "verde",
+    "pick": "AH visitante +1.5",
+    "mercado": "AH",
+    "momio": 1.561,
+    "prob": 74.4,
+    "ev": 0.16094001542583203,
+    "color": "amarillo",
+    "semaforo": "amarillo",
     "cumple_regla": true,
     "alternativa_amarilla": {
      "pick": "Visita",
@@ -6852,11 +6859,11 @@
     "visita": 1
    },
    "recomendacion": {
-    "pick": "Spread visitante +1.5",
-    "mercado": "Spread",
-    "momio": 1.8,
-    "prob": 70.0,
-    "ev": 0.25988951797744075,
+    "pick": "AH visitante +1.5",
+    "mercado": "AH",
+    "momio": 1.771,
+    "prob": 71.4,
+    "ev": 0.2649165979655821,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
