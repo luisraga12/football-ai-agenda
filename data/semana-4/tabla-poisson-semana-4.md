@@ -26,7 +26,7 @@
 | 2026-12-12 | 09:00 | Premier League | Ipswich Town | Newcastle United | 0.64 | 1.53 | 15.6% | 25.7% | 58.8% | 37.0% | 37.2% |
 | 2026-12-12 | 09:00 | Premier League | Liverpool | Leeds United | 1.29 | 1.53 | 32.1% | 25.0% | 43.0% | 53.5% | 56.7% |
 | 2026-12-12 | 09:00 | Greek Super League | Kalamata | Panetolikos | 2.00 | 0.42 | 75.1% | 18.1% | 6.8% | 43.6% | 29.8% |
-| 2026-12-12 | 09:15 | LaLiga | Villarreal | Rayo Vallecano | 0.47 | 0.80 | 19.9% | 39.7% | 40.4% | 13.6% | 20.6% |
+| 2026-12-12 | 09:15 | LaLiga | Villarreal | Rayo Vallecano | 1.25 | 0.40 | 58.0% | 30.1% | 11.9% | 22.9% | 23.5% |
 | 2026-12-12 | 09:30 | Eredivisie | FC Utrecht | Fortuna Sittard | 1.03 | 1.95 | 19.6% | 21.7% | 58.7% | 57.2% | 55.1% |
 | 2026-12-12 | 09:30 | Portuguese Primeira Liga | Estoril | Santa Clara | 0.51 | 2.57 | 5.4% | 12.9% | 81.7% | 59.6% | 37.2% |
 | 2026-12-12 | 09:30 | Greek Super League | Iraklis | Aris | 1.75 | 1.03 | 54.1% | 23.6% | 22.3% | 52.6% | 53.2% |
@@ -65,7 +65,7 @@
 | 2026-12-13 | 08:00 | Ligue 1 | Lorient | Lille | 0.66 | 0.69 | 29.4% | 39.1% | 31.5% | 15.5% | 24.1% |
 | 2026-12-13 | 08:30 | Bundesliga | Mainz | SC Freiburg | 0.95 | 1.72 | 20.6% | 23.8% | 55.6% | 49.8% | 50.2% |
 | 2026-12-13 | 09:00 | Greek Super League | Atromitos | Olympiacos | 0.89 | 2.80 | 9.2% | 13.9% | 76.9% | 71.3% | 55.4% |
-| 2026-12-13 | 09:15 | LaLiga | Deportivo | Athletic Club | 0.73 | 1.78 | 14.8% | 22.7% | 62.5% | 45.8% | 43.0% |
+| 2026-12-13 | 09:15 | LaLiga | Deportivo | Athletic Club | 0.62 | 2.44 | 7.5% | 15.0% | 77.5% | 59.2% | 42.4% |
 | 2026-12-13 | 09:30 | Portuguese Primeira Liga | Casa Pia | C.D. Nacional | 1.03 | 0.59 | 45.4% | 33.8% | 20.8% | 22.3% | 28.8% |
 | 2026-12-13 | 09:30 | Portuguese Primeira Liga | Moreirense | FC Famalicao | 1.60 | 1.78 | 35.0% | 22.6% | 42.4% | 65.7% | 66.4% |
 | 2026-12-13 | 09:45 | Eredivisie | AZ Alkmaar | NEC Nijmegen | 1.81 | 1.28 | 49.9% | 23.0% | 27.1% | 59.8% | 60.5% |
@@ -87,7 +87,7 @@
 | 2026-12-13 | 14:30 | Portuguese Primeira Liga | FC Porto | Estrela | 2.52 | 0.37 | 84.1% | 12.1% | 3.8% | 55.1% | 28.5% |
 | 2026-12-13 | 20:07 | Liga MX | Guadalajara | Cruz Azul | 1.21 | 1.00 | 40.9% | 28.9% | 30.2% | 37.9% | 44.2% |
 
-Promedios de la tabla: xG local 1.45, xG visitante 1.40; P(1) media 39.2%, P(X) media 23.0%, P(2) media 37.8%.
+Promedios de la tabla: xG local 1.46, xG visitante 1.40; P(1) media 39.6%, P(X) media 22.8%, P(2) media 37.6%.
 
 ## (b) Tabla de cálculo por equipo (últimos 5 partidos de liga)
 
@@ -116,7 +116,7 @@ GF = goles a favor, GA = goles en contra en los últimos 5. Ataque = (GF/5) / pr
 | Premier League | Nottingham Forest | 7 | 6 | 1.40 | 1.20 | 1.009 | 0.865 | 12-05 H vs Brighton & Hove Albion 0-0; 12-02 A vs Hull City 1-1; 11-27 H vs Chelsea 3-2; 11-21 A vs AFC Bournemouth 0-2; 11-07 H vs Manchester City 3-1 |
 | Premier League | Sunderland | 3 | 4 | 0.60 | 0.80 | 0.433 | 0.577 | 12-06 A vs Newcastle United 1-0; 12-02 A vs Liverpool 1-2; 11-29 H vs Tottenham Hotspur 0-2; 11-21 A vs Aston Villa 0-0; 11-08 H vs Chelsea 1-0 |
 | LaLiga | Alavés | 8 | 10 | 1.60 | 2.00 | 0.791 | 0.989 | 12-04 H vs Espanyol 2-2; 11-28 A vs Real Madrid 2-1; 11-21 H vs Deportivo 3-1; 11-06 A vs Sevilla 0-0; 10-31 A vs Barcelona 1-6 |
-| LaLiga | Athletic Club | 8 | 7 | 1.60 | 1.40 | 0.791 | 0.692 | 12-06 H vs Real Madrid 1-1; 11-28 A vs Málaga 4-3; 11-20 H vs Espanyol 0-1; 11-07 A vs Osasuna 1-1; 11-01 H vs Real Sociedad 2-1 |
+| LaLiga | Athletic Club | 11 | 6 | 2.20 | 1.20 | 1.088 | 0.593 | 12-09 A vs Rayo Vallecano 5-0; 12-06 H vs Real Madrid 1-1; 11-28 A vs Málaga 4-3; 11-20 H vs Espanyol 0-1; 11-07 A vs Osasuna 1-1 |
 | LaLiga | Atlético Madrid | 13 | 12 | 2.60 | 2.40 | 1.285 | 1.187 | 12-06 H vs Real Betis 5-6; 12-02 A vs Barcelona 1-2; 11-28 A vs Elche 3-2; 11-22 A vs Getafe 3-0; 11-08 H vs Barcelona 1-2 |
 | LaLiga | Barcelona | 16 | 6 | 3.20 | 1.20 | 1.582 | 0.593 | 12-05 H vs Celta Vigo 4-1; 12-02 H vs Atlético Madrid 2-1; 11-29 A vs Deportivo 5-1; 11-22 H vs Villarreal 3-2; 11-08 A vs Atlético Madrid 2-1 |
 | LaLiga | Deportivo | 6 | 10 | 1.20 | 2.00 | 0.593 | 0.989 | 12-05 A vs Racing Santander 2-1; 11-29 H vs Barcelona 1-5; 11-21 A vs Alavés 1-3; 11-07 A vs Espanyol 0-0; 11-02 H vs Osasuna 2-1 |
@@ -126,7 +126,7 @@ GF = goles a favor, GA = goles en contra en los últimos 5. Ataque = (GF/5) / pr
 | LaLiga | Málaga | 6 | 15 | 1.20 | 3.00 | 0.593 | 1.483 | 12-07 A vs Sevilla 1-6; 11-28 H vs Athletic Club 3-4; 11-22 A vs Osasuna 0-1; 11-07 H vs Racing Santander 1-2; 10-31 A vs Real Betis 1-2 |
 | LaLiga | Osasuna | 6 | 4 | 1.20 | 0.80 | 0.593 | 0.396 | 12-06 H vs Elche 2-0; 11-29 A vs Valencia 1-1; 11-22 H vs Málaga 1-0; 11-07 H vs Athletic Club 1-1; 11-02 A vs Deportivo 1-2 |
 | LaLiga | Racing Santander | 9 | 9 | 1.80 | 1.80 | 0.890 | 0.890 | 12-05 H vs Deportivo 1-2; 11-27 A vs Levante 3-1; 11-22 H vs Real Sociedad 3-2; 11-07 A vs Málaga 2-1; 11-01 H vs Real Madrid 0-3 |
-| LaLiga | Rayo Vallecano | 6 | 3 | 1.20 | 0.60 | 0.593 | 0.297 | 12-05 H vs Levante 2-1; 11-28 A vs Real Betis 1-0; 11-21 H vs Valencia 0-1; 11-08 A vs Real Sociedad 0-1; 10-31 H vs Celta Vigo 3-0 |
+| LaLiga | Rayo Vallecano | 3 | 8 | 0.60 | 1.60 | 0.297 | 0.791 | 12-09 H vs Athletic Club 0-5; 12-05 H vs Levante 2-1; 11-28 A vs Real Betis 1-0; 11-21 H vs Valencia 0-1; 11-08 A vs Real Sociedad 0-1 |
 | LaLiga | Real Betis | 11 | 8 | 2.20 | 1.60 | 1.088 | 0.791 | 12-06 A vs Atlético Madrid 6-5; 11-28 H vs Rayo Vallecano 0-1; 11-21 A vs Sevilla 1-1; 11-08 A vs Elche 2-0; 10-31 H vs Málaga 2-1 |
 | LaLiga | Real Madrid | 11 | 4 | 2.20 | 0.80 | 1.088 | 0.396 | 12-06 A vs Athletic Club 1-1; 12-02 A vs Real Sociedad 4-0; 11-28 H vs Alavés 1-2; 11-21 H vs Celta Vigo 2-1; 11-07 A vs Valencia 3-0 |
 | LaLiga | Real Sociedad | 6 | 14 | 1.20 | 2.80 | 0.593 | 1.384 | 12-05 A vs Villarreal 1-3; 12-02 H vs Real Madrid 0-4; 11-29 H vs Sevilla 2-4; 11-22 A vs Racing Santander 2-3; 11-08 H vs Rayo Vallecano 1-0 |
