@@ -28,9 +28,9 @@
 | 2026-12-09 | VfB Stuttgart vs Lille | 2.00 / 3.80 / 3.55 | +0.8% / +5.3% / -22.2% | 3.5 (2.25 / 1.62) | -38.7% / +18.2% | -0.5 (1.87 / 1.83) | -5.8% / -9.0% | 51.8% | Total 1.5 menos | +56.0% | 🟡 Amarillo |
 | 2026-12-10 | AC Milan vs Sunderland | 1.77 / 3.90 / 4.50 | -31.2% / +18.8% / +37.9% | 2.5 (1.87 / 1.91) | -4.9% / -6.2% | -0.5 (1.69 / 2.05) | -34.3% / +25.3% | 51.6% | DNB visitante | +43.7% | 🟡 Amarillo |
 | 2026-12-10 | AFC Bournemouth vs Viktoria Plzen | 1.25 / 6.50 / 10.50 | -31.4% / +66.7% / +104.5% | 3.5 (1.95 / 1.87) | -37.2% / +26.8% | -1.5 (1.65 / 2.10) | -27.6% / +17.6% | 49.4% | DNB visitante | +106.2% | 🟡 Amarillo |
-| 2026-12-10 | AZ Alkmaar vs SK Sturm Graz | 1.40 / 5.25 / 7.00 | -22.5% / +32.2% / +36.4% | 3.5 (2.20 / 1.67) | -15.4% / +2.5% | -1.5 (1.95 / 1.74) | -12.1% / -4.3% | 51.0% | DNB visitante | +40.1% | 🟡 Amarillo |
+| 2026-12-10 | AZ Alkmaar vs SK Sturm Graz | 1.40 / 5.25 / 7.00 | -22.5% / +32.2% / +36.4% | 3.5 (2.20 / 1.67) | -15.4% / +2.5% | -1.5 (1.95 / 1.74) | -12.1% / -4.3% | 51.0% | DNB visitante | +40.2% | 🟡 Amarillo |
 | 2026-12-10 | Anderlecht vs TSG Hoffenheim | 2.60 / 3.80 / 2.50 | +20.6% / +10.1% / -38.4% | 3.5 (2.25 / 1.65) | -43.9% / +23.5% | +0.5 (1.53 / 2.35) | +15.0% / -42.1% | 53.1% | Total 1.5 menos | +51.5% | 🟡 Amarillo |
-| 2026-12-10 | Ararat-Armenia vs NEC Nijmegen | 6.50 / 5.25 / 1.42 | +87.8% / +16.7% / -30.8% | 3.5 (2.00 / 1.80) | +60.7% / -64.6% | +1.5 (1.71 / 2.00) | -12.4% / -2.2% | 58.3% | DNB local | +88.1% | 🟡 Amarillo |
+| 2026-12-10 | Ararat-Armenia vs NEC Nijmegen | 6.50 / 5.25 / 1.42 | +87.8% / +16.7% / -30.8% | 3.5 (2.00 / 1.80) | +60.7% / -64.6% | +1.5 (1.71 / 2.00) | -12.4% / -2.2% | 58.3% | Local | +87.8% | 🟡 Amarillo |
 | 2026-12-10 | Bayer Leverkusen vs Besiktas | 1.47 / 5.00 / 6.00 | -17.3% / +25.5% / +10.7% | 3.5 (2.00 / 1.80) | -45.9% / +31.3% | -1.5 (2.10 / 1.67) | -4.4% / -9.2% | 45.1% | Total 1.5 menos | +67.4% | 🟡 Amarillo |
 | 2026-12-10 | Benfica vs OFI Crete | 1.14 / 9.50 / 15.00 | -42.3% / +154.2% / +241.0% | 3.5 (1.67 / 2.20) | -26.3% / +22.8% | -2.5 (1.87 / 1.83) | -37.8% / +22.3% | 57.1% | DNB visitante | +299.5% | 🔴 Rojo |
 | 2026-12-10 | Hapoel Be'er vs Juventus | 9.50 / 6.50 / 1.27 | +165.7% / +39.9% / -35.8% | 3.5 (2.10 / 1.71) | +23.5% / -29.4% | +1.5 (2.00 / 1.71) | -1.0% / -13.4% | 43.9% | Local | +165.7% | 🔴 Rojo |
@@ -47,7 +47,7 @@
 | 2026-12-08 | América de Cali vs Atlético Bucaramanga | 2.15 / 3.30 / 3.25 | +6.4% / -10.3% / -24.1% | 2.5 (1.83 / 1.91) | +10.2% / -23.9% | -0.5 (2.05 / 1.69) | +1.4% / -14.6% | 56.8% | Más 2.5 | +10.2% | 🟡 Amarillo |
 | 2026-12-08 | Millonarios vs Deportivo Cali | 1.59 / 3.70 / 5.75 | -10.5% / -5.2% / +3.8% | 2.5 (2.25 / 1.61) | +16.0% / -22.2% | -0.5 (1.56 / 2.30) | -12.4% / +0.4% | 41.8% | Más 2.5 | +16.0% | 🟡 Amarillo |
 | 2026-12-09 | Atlético Nacional vs Once Caldas | 1.71 / 3.65 / 4.40 | -11.9% / +8.4% / -16.8% | 2.5 (1.83 / 1.91) | -17.2% / +4.7% | -0.5 (1.69 / 2.05) | -13.2% / -0.3% | 41.0% | Total 1.5 menos | +88.6% | 🟡 Amarillo |
-| 2026-12-09 | Independiente Santa Fe vs Independiente Medellín | 1.95 / 3.50 / 3.50 | -3.2% / +4.8% / -28.4% | 2.5 (1.69 / 2.10) | -21.2% / +12.1% | -0.5 (1.91 / 1.80) | -5.3% / -9.3% | 44.1% | Total 1.5 menos | +75.6% | 🟡 Amarillo |
+| 2026-12-09 | Independiente Santa Fe vs Independiente Medellín | 1.87 / 3.60 / 3.80 | -7.3% / +7.8% / -22.2% | 2.5 (1.69 / 2.10) | -21.2% / +12.1% | -0.5 (1.83 / 1.87) | -9.1% / -5.8% | 44.1% | Total 1.5 menos | +76.1% | 🟡 Amarillo |
 
 **Resumen:** 4 verdes, 33 amarillos, 5 rojos, 0 pendientes, 0 terminados sin momio.
 Único(s) sin valor: Bayern Munich–Slavia Prague (mejor EV +201.5%, Visita), Villarreal–Sabah FK (mejor EV +144.4%, Visita), Benfica–OFI Crete (mejor EV +299.5%, DNB visitante), Hapoel Be'er–Juventus (mejor EV +165.7%, Local), Real Sociedad–Torreense (mejor EV +274.8%, DNB visitante).
