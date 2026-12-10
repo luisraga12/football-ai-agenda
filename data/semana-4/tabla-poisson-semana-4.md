@@ -4,7 +4,7 @@
 **Método:** modelo Poisson con goles esperados (xG) por equipo, distribución completa (0–20 goles), P(1)/P(X)/P(2) suman 100%.
 **Fecha de cálculo:** 2026-12-10. Últimos 5 partidos por equipo: partidos de liga completados hasta el 2026-12-10.
 
-## (a) Tabla de los 78 partidos
+## (a) Tabla de los 79 partidos
 
 | Fecha | Hora (CST) | Liga | Local | Visitante | xG local | xG visit. | P(1) | P(X) | P(2) | P(+2.5) | P(ambos anotan) |
 |---|---|---|---|---|---|---|---|---|---|---|---|
@@ -85,9 +85,10 @@
 | 2026-12-13 | 13:45 | Ligue 1 | Lyon | Marseille | 0.63 | 1.49 | 15.7% | 26.1% | 58.2% | 35.7% | 36.3% |
 | 2026-12-13 | 14:00 | LaLiga | Real Madrid | Osasuna | 0.76 | 0.53 | 37.2% | 39.7% | 23.1% | 14.2% | 22.1% |
 | 2026-12-13 | 14:30 | Portuguese Primeira Liga | FC Porto | Estrela | 2.52 | 0.37 | 84.1% | 12.1% | 3.8% | 55.1% | 28.5% |
+| 2026-12-13 | 17:30 | Colombian Primera A | Independiente Santa Fe | Atlético Bucaramanga | 2.30 | 0.50 | 78.1% | 15.4% | 6.5% | 53.3% | 35.7% |
 | 2026-12-13 | 20:07 | Liga MX | Guadalajara | Cruz Azul | 1.21 | 1.00 | 40.9% | 28.9% | 30.2% | 37.9% | 44.2% |
 
-Promedios de la tabla: xG local 1.46, xG visitante 1.40; P(1) media 39.6%, P(X) media 22.8%, P(2) media 37.6%.
+Promedios de la tabla: xG local 1.47, xG visitante 1.39; P(1) media 40.1%, P(X) media 22.7%, P(2) media 37.2%.
 
 ## (b) Tabla de cálculo por equipo (últimos 5 partidos de liga)
 
@@ -97,6 +98,8 @@ GF = goles a favor, GA = goles en contra en los últimos 5. Ataque = (GF/5) / pr
 |---|---|---|---|---|---|---|---|---|
 | Argentine Liga Profesional de Fútbol | River Plate | 12 | 3 | 2.40 | 0.60 | 1.655 | 0.414 | 12-06 H vs Independiente 6-1; 11-29 A vs Instituto (Córdoba) 1-0; 11-22 H vs Lanús 3-1; 11-05 A vs Aldosivi 2-0; 11-01 A vs Boca Juniors 0-1 |
 | Argentine Liga Profesional de Fútbol | Rosario Central | 11 | 2 | 2.20 | 0.40 | 1.517 | 0.276 | 12-07 H vs Boca Juniors 2-0; 11-22 H vs Gimnasia (Mendoza) 3-1; 11-07 H vs Estudiantes de Río Cuarto 2-0; 10-31 A vs Sarmiento (Junín) 2-1; 10-25 H vs Huracán 2-0 |
+| Colombian Primera A | Atlético Bucaramanga | 9 | 7 | 1.80 | 1.40 | 1.557 | 1.211 | 12-09 A vs América de Cali 2-1; 12-06 H vs Millonarios 1-0; 12-01 H vs Deportivo Cali 4-1; 11-27 A vs Deportivo Cali 1-1; 11-24 A vs Millonarios 1-4 |
+| Colombian Primera A | Independiente Santa Fe | 8 | 2 | 1.60 | 0.40 | 1.384 | 0.346 | 12-10 H vs Independiente Medellín 2-0; 12-07 A vs Once Caldas 1-0; 12-03 A vs Atlético Nacional 1-1; 11-29 H vs Atlético Nacional 1-1; 11-25 H vs Once Caldas 3-0 |
 | Premier League | AFC Bournemouth | 6 | 4 | 1.20 | 0.80 | 0.865 | 0.577 | 12-05 H vs Hull City 0-2; 12-02 H vs Brighton & Hove Albion 0-0; 11-29 A vs Fulham 2-1; 11-21 H vs Nottingham Forest 2-0; 11-08 A vs Ipswich Town 2-1 |
 | Premier League | Arsenal | 7 | 6 | 1.40 | 1.20 | 1.009 | 0.865 | 12-06 A vs Tottenham Hotspur 1-1; 12-02 A vs Brentford 1-1; 11-29 H vs Manchester City 2-2; 11-21 A vs Newcastle United 2-2; 11-07 H vs Hull City 1-0 |
 | Premier League | Aston Villa | 11 | 10 | 2.20 | 2.00 | 1.586 | 1.442 | 12-05 H vs Crystal Palace 3-3; 12-02 H vs Everton 2-1; 11-28 A vs Ipswich Town 2-2; 11-21 H vs Sunderland 0-0; 11-08 A vs Manchester United 4-4 |
@@ -284,13 +287,13 @@ Los promedios se calcularon desde los scoreboards de las últimas ~3 jornadas co
 ## (d) Fuentes ESPN consultadas (API pública, sin clave)
 
 - Scoreboard por liga y día, 2026-12-11 al 2026-12-13: `site.api.espn.com/apis/site/v2/sports/soccer/{{liga}}/scoreboard?dates={{AAAAMMDD}}` — los {n_partidos} partidos aparecen como STATUS_SCHEDULED con la fecha y hora exactas de la configuración (horas convertidas de UTC a CST, UTC-6).
-- Schedule por equipo (últimos partidos completados): `site.api.espn.com/apis/site/v2/sports/soccer/{liga}/teams/{id}/schedule` — 156 equipos, 5 partidos completados cada uno, todos de liga, hasta el cutoff.
+- Schedule por equipo (últimos partidos completados): `site.api.espn.com/apis/site/v2/sports/soccer/{liga}/teams/{id}/schedule` — 158 equipos, 5 partidos completados cada uno, todos de liga, hasta el cutoff.
 - Scoreboards de jornadas pasadas para promedios de liga: 9 fechas por liga (ver tabla c).
 - Los archivos JSON crudos de todas estas consultas están en `raw/` dentro de esta misma carpeta.
 
 ## (e) Datos no verificados y partidos excluidos
 
-- **Ningún partido quedó fuera:** los 78 partidos de la lista se verificaron en el scoreboard de ESPN con fecha, hora y equipos exactos antes de calcular.
+- **Ningún partido quedó fuera:** los 79 partidos de la lista se verificaron en el scoreboard de ESPN con fecha, hora y equipos exactos antes de calcular.
 - **Valores extremos por muestra corta (5 partidos, sin tope aplicado):** son correctos según los datos, pero una muestra de 5 partidos exagera rachas; conviene leer los favoritos más extremos con cautela.
 - **Últimos 5 = solo liga:** el schedule de ESPN por liga devuelve partidos de esa liga; no se mezclaron otras competiciones.
 - **Sin momios ni cuotas en esta tabla:** solo probabilidades propias (Poisson). Los momios y el EV están en la tabla de momios de la misma semana.
