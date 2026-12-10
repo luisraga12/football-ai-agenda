@@ -1,6 +1,6 @@
 {
  "fecha_calculo": "2026-12-10",
- "generado_en_mx": "2026-12-10T13:37:04-06:00",
+ "generado_en_mx": "2026-12-10T14:39:44-06:00",
  "nota": "Recomendación: el pick con más probabilidad entre los de EV ≥ +5% en todos los mercados; color por la base de Luis (regla v5): verde (prob ≥ 60% y momio ≥ 2.0), amarillo (EV ≥ 0 y prob ≥ 25% y momio < 8.0) o rojo (todo lo demás: EV < 0, prob < 25% o momio ≥ 8.0). Alternativa amarilla: mayor EV entre los picks amarillos, distinto de la recomendación y con EV ≥ +50%. La columna en vivo usa el último snapshot del log (data/live-log); sin snapshots es 'sin datos', nunca inventada. La predicción en vivo invierte el xG de las probabilidades publicadas (no las ajustadas por XI).",
  "partidos": [
   {
@@ -103,13 +103,19 @@
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
-    "alternativa_amarilla": null,
+    "alternativa_amarilla": {
+     "pick": "Total 1.5 menos",
+     "mercado": "Total 1.5",
+     "momio": 4.5,
+     "prob": 36.1,
+     "ev": 0.6255683439473765
+    },
     "mejor_valor": {
      "pick": "Total 1.5 menos",
      "mercado": "Total 1.5",
-     "momio": 4.15,
+     "momio": 4.5,
      "prob": 36.1,
-     "ev": 0.49913525052924723,
+     "ev": 0.6255683439473765,
      "color": "amarillo"
     },
     "mejor_verde": null
@@ -352,18 +358,18 @@
    "recomendacion": {
     "pick": "Total 1.5 más",
     "mercado": "Total 1.5",
-    "momio": 1.153,
+    "momio": 1.152,
     "prob": 99.4,
-    "ev": 0.14594078435177638,
+    "ev": 0.14494690682848765,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
     "alternativa_amarilla": {
      "pick": "Local",
      "mercado": "1X2",
-     "momio": 3.25,
+     "momio": 3.3,
      "prob": 50.2,
-     "ev": 0.632244588877954
+     "ev": 0.6573560440914608
     },
     "mejor_valor": {
      "pick": "Total 3.5 más",
@@ -540,9 +546,9 @@
     "alternativa_amarilla": {
      "pick": "Doble 1X",
      "mercado": "Doble",
-     "momio": 6.25,
+     "momio": 6.252,
      "prob": 49.0,
-     "ev": 2.060680895848095
+     "ev": 2.0616603137347664
     },
     "mejor_valor": {
      "pick": "Local",
@@ -861,9 +867,9 @@
    "recomendacion": {
     "pick": "Doble 1X",
     "mercado": "Doble",
-    "momio": 1.374,
+    "momio": 1.39,
     "prob": 81.5,
-    "ev": 0.1194656661226865,
+    "ev": 0.1325016564123247,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
@@ -1140,9 +1146,9 @@
    "recomendacion": {
     "pick": "Menos 3.5",
     "mercado": "Total",
-    "momio": 2.1,
+    "momio": 2.05,
     "prob": 94.5,
-    "ev": 0.9850028925685819,
+    "ev": 0.9377409189359964,
     "color": "verde",
     "semaforo": "verde",
     "cumple_regla": true,
@@ -1200,16 +1206,16 @@
     "alternativa_amarilla": {
      "pick": "Local",
      "mercado": "1X2",
-     "momio": 3.55,
+     "momio": 3.6,
      "prob": 45.3,
-     "ev": 0.6098568801757489
+     "ev": 0.6325309207416046
     },
     "mejor_valor": {
      "pick": "Local",
      "mercado": "1X2",
-     "momio": 3.55,
+     "momio": 3.6,
      "prob": 45.3,
-     "ev": 0.6098568801757489,
+     "ev": 0.6325309207416046,
      "color": "amarillo"
     },
     "mejor_verde": null
@@ -1370,11 +1376,11 @@
     "cumple_regla": true,
     "alternativa_amarilla": null,
     "mejor_valor": {
-     "pick": "Local",
-     "mercado": "1X2",
-     "momio": 2.5,
-     "prob": 53.4,
-     "ev": 0.3343284036973111,
+     "pick": "Total 1.5 menos",
+     "mercado": "Total 1.5",
+     "momio": 4.113,
+     "prob": 34.0,
+     "ev": 0.3965039943870916,
      "color": "amarillo"
     },
     "mejor_verde": null
@@ -1616,9 +1622,9 @@
    "recomendacion": {
     "pick": "BTTS No",
     "mercado": "BTTS",
-    "momio": 2.113,
+    "momio": 2.116,
     "prob": 51.0,
-    "ev": 0.07753486586967995,
+    "ev": 0.07906473079992571,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
@@ -2340,9 +2346,9 @@
    "recomendacion": {
     "pick": "Spread local +0.5",
     "mercado": "Spread",
-    "momio": 1.9090909090909092,
+    "momio": 1.9523809523809523,
     "prob": 59.0,
-    "ev": 0.1261816533726916,
+    "ev": 0.15171865231538284,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
@@ -2350,9 +2356,9 @@
     "mejor_valor": {
      "pick": "Local",
      "mercado": "1X2",
-     "momio": 4.0,
+     "momio": 4.1,
      "prob": 31.6,
-     "ev": 0.265715895922062,
+     "ev": 0.2973587933201134,
      "color": "amarillo"
     },
     "mejor_verde": null
@@ -2999,9 +3005,9 @@
     "mejor_verde": {
      "pick": "Más 2.5",
      "mercado": "Total",
-     "momio": 2.15,
+     "momio": 2.2,
      "prob": 60.9,
-     "ev": 0.3090265032824282,
+     "ev": 0.3394689801029498,
      "color": "verde"
     }
    },
@@ -3035,16 +3041,16 @@
     "alternativa_amarilla": {
      "pick": "Total 1.5 menos",
      "mercado": "Total 1.5",
-     "momio": 3.328,
+     "momio": 3.329,
      "prob": 48.7,
-     "ev": 0.6203412887808561
+     "ev": 0.6208281701777256
     },
     "mejor_valor": {
      "pick": "Total 1.5 menos",
      "mercado": "Total 1.5",
-     "momio": 3.328,
+     "momio": 3.329,
      "prob": 48.7,
-     "ev": 0.6203412887808561,
+     "ev": 0.6208281701777256,
      "color": "amarillo"
     },
     "mejor_verde": null
@@ -3331,16 +3337,16 @@
     "alternativa_amarilla": {
      "pick": "Local",
      "mercado": "1X2",
-     "momio": 4.1,
+     "momio": 4.2,
      "prob": 48.0,
-     "ev": 0.967793893679598
+     "ev": 1.0157888666961736
     },
     "mejor_valor": {
      "pick": "Local",
      "mercado": "1X2",
-     "momio": 4.1,
+     "momio": 4.2,
      "prob": 48.0,
-     "ev": 0.967793893679598,
+     "ev": 1.0157888666961736,
      "color": "amarillo"
     },
     "mejor_verde": null
@@ -4477,21 +4483,21 @@
     "visita": 0
    },
    "recomendacion": {
-    "pick": "Spread visitante +0.5",
-    "mercado": "Spread",
-    "momio": 1.8,
-    "prob": 61.1,
-    "ev": 0.09991396988793477,
+    "pick": "Total 3.5 menos",
+    "mercado": "Total 3.5",
+    "momio": 1.28,
+    "prob": 82.4,
+    "ev": 0.05439060531717521,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
     "alternativa_amarilla": null,
     "mejor_valor": {
-     "pick": "DNB visitante",
-     "mercado": "DNB",
-     "momio": 2.897,
-     "prob": 44.1,
-     "ev": 0.2766690389171489,
+     "pick": "Visita",
+     "mercado": "1X2",
+     "momio": 4.3,
+     "prob": 30.6,
+     "ev": 0.3177164202745879,
      "color": "amarillo"
     },
     "mejor_verde": null
@@ -4518,27 +4524,27 @@
     "visita": 0
    },
    "recomendacion": {
-    "pick": "Menos 3.5",
-    "mercado": "Total",
-    "momio": 1.6666666666666665,
+    "pick": "Total 3.5 menos",
+    "mercado": "Total 3.5",
+    "momio": 1.58,
     "prob": 67.8,
-    "ev": 0.13036856449682643,
+    "ev": 0.07158939914299167,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
     "alternativa_amarilla": {
-     "pick": "DNB visitante",
-     "mercado": "DNB",
-     "momio": 6.76,
-     "prob": 26.2,
-     "ev": 0.7705099785163638
+     "pick": "Doble X2",
+     "mercado": "Doble",
+     "momio": 3.487,
+     "prob": 45.1,
+     "ev": 0.5733554372052359
     },
     "mejor_valor": {
-     "pick": "DNB visitante",
-     "mercado": "DNB",
-     "momio": 6.76,
-     "prob": 26.2,
-     "ev": 0.7705099785163638,
+     "pick": "Doble X2",
+     "mercado": "Doble",
+     "momio": 3.487,
+     "prob": 45.1,
+     "ev": 0.5733554372052359,
      "color": "amarillo"
     },
     "mejor_verde": null
@@ -4559,7 +4565,7 @@
    "liga": "Europa League",
    "home": "AZ Alkmaar",
    "away": "SK Sturm Graz",
-   "estado": "pre",
+   "estado": "in",
    "marcador": {
     "local": 0,
     "visita": 0
@@ -4575,11 +4581,11 @@
     "cumple_regla": true,
     "alternativa_amarilla": null,
     "mejor_valor": {
-     "pick": "DNB visitante",
-     "mercado": "DNB",
-     "momio": 4.81,
-     "prob": 26.0,
-     "ev": 0.2529017416896111,
+     "pick": "Empate",
+     "mercado": "1X2",
+     "momio": 4.8,
+     "prob": 25.2,
+     "ev": 0.20910518816797175,
      "color": "amarillo"
     },
     "mejor_verde": null
@@ -4587,10 +4593,33 @@
    "acierto": null,
    "acierto_texto": "Pendiente",
    "vivo": {
-    "tiene_datos": false,
-    "motivo": "sin snapshots en data/live-log",
-    "ultimo_snapshot": null,
-    "prediccion": null,
+    "tiene_datos": true,
+    "motivo": null,
+    "ultimo_snapshot": {
+     "cuando": "2026-12-10T18:58:56Z",
+     "minuto": "56'",
+     "marcador": [
+      0,
+      0
+     ],
+     "tda": [
+      3,
+      2
+     ],
+     "rojas": [
+      {
+       "equipo": "H",
+       "minuto": "51'",
+       "jugador": "Ro-Zangelo Daal"
+      }
+     ]
+    },
+    "prediccion": {
+     "favorito": "Empate",
+     "p1": 38.0,
+     "px": 47.7,
+     "p2": 14.3
+    },
     "acierto": null
    }
   },
@@ -4600,45 +4629,55 @@
    "liga": "Europa League",
    "home": "Anderlecht",
    "away": "TSG Hoffenheim",
-   "estado": "pre",
+   "estado": "in",
    "marcador": {
     "local": 0,
-    "visita": 0
+    "visita": 4
    },
    "recomendacion": {
-    "pick": "Córners más 9.5",
-    "mercado": "Córners",
-    "momio": 1.71,
-    "prob": 79.0,
-    "ev": 0.35121606822785045,
+    "pick": "Spread local +0.5",
+    "mercado": "Spread",
+    "momio": 1.6451612903225805,
+    "prob": 75.4,
+    "ev": 0.23981379288331062,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
     "alternativa_amarilla": null,
     "mejor_valor": {
-     "pick": "Total 1.5 menos",
-     "mercado": "Total 1.5",
-     "momio": 5.2,
-     "prob": 28.1,
-     "ev": 0.45916478134407335,
+     "pick": "Local",
+     "mercado": "1X2",
+     "momio": 2.9,
+     "prob": 46.4,
+     "ev": 0.345415699978151,
      "color": "amarillo"
     },
-    "mejor_verde": {
-     "pick": "DNB local",
-     "mercado": "DNB",
-     "momio": 2.128,
-     "prob": 65.3,
-     "ev": 0.38986795244906136,
-     "color": "verde"
-    }
+    "mejor_verde": null
    },
    "acierto": null,
    "acierto_texto": "Pendiente",
    "vivo": {
-    "tiene_datos": false,
-    "motivo": "sin snapshots en data/live-log",
-    "ultimo_snapshot": null,
-    "prediccion": null,
+    "tiene_datos": true,
+    "motivo": null,
+    "ultimo_snapshot": {
+     "cuando": "2026-12-10T18:58:56Z",
+     "minuto": "57'",
+     "marcador": [
+      0,
+      4
+     ],
+     "tda": [
+      0,
+      9
+     ],
+     "rojas": []
+    },
+    "prediccion": {
+     "favorito": "Visita",
+     "p1": 0.0,
+     "px": 0.0,
+     "p2": 100.0
+    },
     "acierto": null
    }
   },
@@ -4648,19 +4687,19 @@
    "liga": "Europa League",
    "home": "Ararat-Armenia",
    "away": "NEC Nijmegen",
-   "estado": "pre",
+   "estado": "in",
    "marcador": {
-    "local": 0,
-    "visita": 0
+    "local": 2,
+    "visita": 1
    },
    "recomendacion": {
-    "pick": "Total 1.5 más",
-    "mercado": "Total 1.5",
-    "momio": 1.12,
-    "prob": 97.4,
-    "ev": 0.09138720596909233,
-    "color": "amarillo",
-    "semaforo": "amarillo",
+    "pick": "Más 3.5",
+    "mercado": "Total",
+    "momio": 2.3,
+    "prob": 80.3,
+    "ev": 0.8479820103891875,
+    "color": "verde",
+    "semaforo": "verde",
     "cumple_regla": true,
     "alternativa_amarilla": {
      "pick": "Local",
@@ -4689,10 +4728,27 @@
    "acierto": null,
    "acierto_texto": "Pendiente",
    "vivo": {
-    "tiene_datos": false,
-    "motivo": "sin snapshots en data/live-log",
-    "ultimo_snapshot": null,
-    "prediccion": null,
+    "tiene_datos": true,
+    "motivo": null,
+    "ultimo_snapshot": {
+     "cuando": "2026-12-10T18:58:56Z",
+     "minuto": "55'",
+     "marcador": [
+      2,
+      1
+     ],
+     "tda": [
+      4,
+      3
+     ],
+     "rojas": []
+    },
+    "prediccion": {
+     "favorito": "Local",
+     "p1": 66.0,
+     "px": 23.9,
+     "p2": 10.2
+    },
     "acierto": null
    }
   },
@@ -4710,9 +4766,9 @@
    "recomendacion": {
     "pick": "Córners más 9.5",
     "mercado": "Córners",
-    "momio": 1.79,
+    "momio": 1.74,
     "prob": 89.5,
-    "ev": 0.6019609837451758,
+    "ev": 0.5572134702327407,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
@@ -4762,11 +4818,11 @@
     "visita": 0
    },
    "recomendacion": {
-    "pick": "AH visitante +2.5",
-    "mercado": "AH",
-    "momio": 1.996,
-    "prob": 68.2,
-    "ev": 0.3603877973610716,
+    "pick": "Menos 4.5",
+    "mercado": "Total",
+    "momio": 1.6896551724137931,
+    "prob": 74.4,
+    "ev": 0.2569325351585299,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
@@ -4780,19 +4836,12 @@
     "mejor_valor": {
      "pick": "Visita",
      "mercado": "1X2",
-     "momio": 26.0,
+     "momio": 29.0,
      "prob": 22.7,
-     "ev": 4.911150349190283,
+     "ev": 5.593206158712239,
      "color": "rojo"
     },
-    "mejor_verde": {
-     "pick": "Spread visitante +2.5",
-     "mercado": "Spread",
-     "momio": 2.15,
-     "prob": 66.7,
-     "ev": 0.4346025773177875,
-     "color": "verde"
-    }
+    "mejor_verde": null
    },
    "acierto": null,
    "acierto_texto": "Pendiente",
@@ -4810,27 +4859,21 @@
    "liga": "Europa League",
    "home": "Hapoel Be'er",
    "away": "Juventus",
-   "estado": "pre",
+   "estado": "in",
    "marcador": {
     "local": 0,
-    "visita": 0
+    "visita": 4
    },
    "recomendacion": {
-    "pick": "Córners más 9.5",
-    "mercado": "Córners",
-    "momio": 1.945,
-    "prob": 59.0,
-    "ev": 0.14769645560413824,
+    "pick": "Más 3.5",
+    "mercado": "Total",
+    "momio": 2.4,
+    "prob": 58.8,
+    "ev": 0.41152763054167063,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
-    "alternativa_amarilla": {
-     "pick": "DNB local",
-     "mercado": "DNB",
-     "momio": 7.887,
-     "prob": 35.6,
-     "ev": 1.8106030344556565
-    },
+    "alternativa_amarilla": null,
     "mejor_valor": {
      "pick": "Local",
      "mercado": "1X2",
@@ -4844,10 +4887,27 @@
    "acierto": null,
    "acierto_texto": "Pendiente",
    "vivo": {
-    "tiene_datos": false,
-    "motivo": "sin snapshots en data/live-log",
-    "ultimo_snapshot": null,
-    "prediccion": null,
+    "tiene_datos": true,
+    "motivo": null,
+    "ultimo_snapshot": {
+     "cuando": "2026-12-10T18:58:56Z",
+     "minuto": "55'",
+     "marcador": [
+      0,
+      4
+     ],
+     "tda": [
+      0,
+      6
+     ],
+     "rojas": []
+    },
+    "prediccion": {
+     "favorito": "Visita",
+     "p1": 0.0,
+     "px": 0.0,
+     "p2": 100.0
+    },
     "acierto": null
    }
   },
@@ -4857,27 +4917,27 @@
    "liga": "Europa League",
    "home": "Jagiellonia Bialystok",
    "away": "Crystal Palace",
-   "estado": "pre",
+   "estado": "in",
    "marcador": {
-    "local": 0,
-    "visita": 0
+    "local": 2,
+    "visita": 1
    },
    "recomendacion": {
-    "pick": "Córners menos 9.5",
-    "mercado": "Córners",
-    "momio": 1.673,
-    "prob": 78.2,
-    "ev": 0.3082687411175191,
+    "pick": "Spread local +0.5",
+    "mercado": "Spread",
+    "momio": 1.8695652173913042,
+    "prob": 59.0,
+    "ev": 0.10378311869120704,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
     "alternativa_amarilla": null,
     "mejor_valor": {
-     "pick": "DNB local",
-     "mercado": "DNB",
-     "momio": 2.964,
-     "prob": 44.2,
-     "ev": 0.3088947326267968,
+     "pick": "Local",
+     "mercado": "1X2",
+     "momio": 3.9,
+     "prob": 32.4,
+     "ev": 0.26330523692175567,
      "color": "amarillo"
     },
     "mejor_verde": null
@@ -4885,10 +4945,27 @@
    "acierto": null,
    "acierto_texto": "Pendiente",
    "vivo": {
-    "tiene_datos": false,
-    "motivo": "sin snapshots en data/live-log",
-    "ultimo_snapshot": null,
-    "prediccion": null,
+    "tiene_datos": true,
+    "motivo": null,
+    "ultimo_snapshot": {
+     "cuando": "2026-12-10T18:58:56Z",
+     "minuto": "51'",
+     "marcador": [
+      2,
+      1
+     ],
+     "tda": [
+      2,
+      1
+     ],
+     "rojas": []
+    },
+    "prediccion": {
+     "favorito": "Local",
+     "p1": 71.7,
+     "px": 21.4,
+     "p2": 6.9
+    },
     "acierto": null
    }
   },
@@ -4954,9 +5031,9 @@
    "recomendacion": {
     "pick": "Total 3.5 menos",
     "mercado": "Total 3.5",
-    "momio": 1.28,
+    "momio": 1.25,
     "prob": 96.4,
-    "ev": 0.23381320583159004,
+    "ev": 0.20489570881991215,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
@@ -4964,17 +5041,17 @@
     "mejor_valor": {
      "pick": "Total 1.5 menos",
      "mercado": "Total 1.5",
-     "momio": 3.25,
+     "momio": 3.15,
      "prob": 65.3,
-     "ev": 1.12287001707324,
+     "ev": 1.0575509396248326,
      "color": "verde"
     },
     "mejor_verde": {
      "pick": "Total 1.5 menos",
      "mercado": "Total 1.5",
-     "momio": 3.25,
+     "momio": 3.15,
      "prob": 65.3,
-     "ev": 1.12287001707324,
+     "ev": 1.0575509396248326,
      "color": "verde"
     }
    },
@@ -5002,9 +5079,9 @@
    "recomendacion": {
     "pick": "Spread visitante +0.5",
     "mercado": "Spread",
-    "momio": 1.5405405405405406,
+    "momio": 1.606060606060606,
     "prob": 69.1,
-    "ev": 0.064330324420808,
+    "ev": 0.10959689855885402,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
@@ -5012,9 +5089,9 @@
     "mejor_valor": {
      "pick": "Visita",
      "mercado": "1X2",
-     "momio": 2.85,
+     "momio": 2.95,
      "prob": 42.7,
-     "ev": 0.21592539762281548,
+     "ev": 0.2585894466622125,
      "color": "amarillo"
     },
     "mejor_verde": null
@@ -5035,33 +5112,27 @@
    "liga": "Europa League",
    "home": "Marseille",
    "away": "Celta Vigo",
-   "estado": "pre",
+   "estado": "in",
    "marcador": {
     "local": 0,
     "visita": 0
    },
    "recomendacion": {
-    "pick": "Total 3.5 menos",
-    "mercado": "Total 3.5",
-    "momio": 1.27,
-    "prob": 94.8,
-    "ev": 0.20408310801228557,
+    "pick": "BTTS No",
+    "mercado": "BTTS",
+    "momio": 2.05,
+    "prob": 55.2,
+    "ev": 0.131165200688246,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
-    "alternativa_amarilla": {
-     "pick": "Total 1.5 menos",
-     "mercado": "Total 1.5",
-     "momio": 3.45,
-     "prob": 59.7,
-     "ev": 1.0612934936386162
-    },
+    "alternativa_amarilla": null,
     "mejor_valor": {
-     "pick": "Total 1.5 menos",
-     "mercado": "Total 1.5",
-     "momio": 3.45,
-     "prob": 59.7,
-     "ev": 1.0612934936386162,
+     "pick": "Empate",
+     "mercado": "1X2",
+     "momio": 3.4,
+     "prob": 33.7,
+     "ev": 0.1447452441586603,
      "color": "amarillo"
     },
     "mejor_verde": null
@@ -5069,10 +5140,27 @@
    "acierto": null,
    "acierto_texto": "Pendiente",
    "vivo": {
-    "tiene_datos": false,
-    "motivo": "sin snapshots en data/live-log",
-    "ultimo_snapshot": null,
-    "prediccion": null,
+    "tiene_datos": true,
+    "motivo": null,
+    "ultimo_snapshot": {
+     "cuando": "2026-12-10T18:58:56Z",
+     "minuto": "55'",
+     "marcador": [
+      0,
+      0
+     ],
+     "tda": [
+      1,
+      3
+     ],
+     "rojas": []
+    },
+    "prediccion": {
+     "favorito": "Empate",
+     "p1": 19.0,
+     "px": 57.0,
+     "p2": 24.0
+    },
     "acierto": null
    }
   },
@@ -5082,51 +5170,61 @@
    "liga": "Europa League",
    "home": "NK Celje",
    "away": "Olympiacos",
-   "estado": "pre",
+   "estado": "in",
    "marcador": {
-    "local": 0,
-    "visita": 0
+    "local": 1,
+    "visita": 1
    },
    "recomendacion": {
-    "pick": "Total 3.5 menos",
-    "mercado": "Total 3.5",
-    "momio": 1.45,
-    "prob": 85.2,
-    "ev": 0.23589353378885858,
+    "pick": "Spread local +1.5",
+    "mercado": "Spread",
+    "momio": 1.6666666666666665,
+    "prob": 63.6,
+    "ev": 0.06059733868814643,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
     "alternativa_amarilla": {
-     "pick": "DNB local",
-     "mercado": "DNB",
-     "momio": 5.071,
-     "prob": 48.1,
-     "ev": 1.439210560943228
+     "pick": "Local",
+     "mercado": "1X2",
+     "momio": 7.0,
+     "prob": 33.7,
+     "ev": 1.3592270988042912
     },
     "mejor_valor": {
-     "pick": "DNB local",
-     "mercado": "DNB",
-     "momio": 5.071,
-     "prob": 48.1,
-     "ev": 1.439210560943228,
+     "pick": "Local",
+     "mercado": "1X2",
+     "momio": 7.0,
+     "prob": 33.7,
+     "ev": 1.3592270988042912,
      "color": "amarillo"
     },
-    "mejor_verde": {
-     "pick": "Doble 1X",
-     "mercado": "Doble",
-     "momio": 2.725,
-     "prob": 63.6,
-     "ev": 0.7340766487551198,
-     "color": "verde"
-    }
+    "mejor_verde": null
    },
    "acierto": null,
    "acierto_texto": "Pendiente",
    "vivo": {
-    "tiene_datos": false,
-    "motivo": "sin snapshots en data/live-log",
-    "ultimo_snapshot": null,
-    "prediccion": null,
+    "tiene_datos": true,
+    "motivo": null,
+    "ultimo_snapshot": {
+     "cuando": "2026-12-10T18:58:56Z",
+     "minuto": "57'",
+     "marcador": [
+      1,
+      1
+     ],
+     "tda": [
+      2,
+      6
+     ],
+     "rojas": []
+    },
+    "prediccion": {
+     "favorito": "Empate",
+     "p1": 15.0,
+     "px": 52.7,
+     "p2": 32.3
+    },
     "acierto": null
    }
   },
@@ -5136,17 +5234,17 @@
    "liga": "Europa League",
    "home": "Omonia Nicosia",
    "away": "Celtic",
-   "estado": "pre",
+   "estado": "in",
    "marcador": {
-    "local": 0,
-    "visita": 0
+    "local": 2,
+    "visita": 2
    },
    "recomendacion": {
-    "pick": "Total 1.5 más",
-    "mercado": "Total 1.5",
-    "momio": 1.13,
-    "prob": 93.4,
-    "ev": 0.05543573977565597,
+    "pick": "Spread local +0.5",
+    "mercado": "Spread",
+    "momio": 1.6451612903225805,
+    "prob": 68.1,
+    "ev": 0.12049586507629173,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
@@ -5171,10 +5269,27 @@
    "acierto": null,
    "acierto_texto": "Pendiente",
    "vivo": {
-    "tiene_datos": false,
-    "motivo": "sin snapshots en data/live-log",
-    "ultimo_snapshot": null,
-    "prediccion": null,
+    "tiene_datos": true,
+    "motivo": null,
+    "ultimo_snapshot": {
+     "cuando": "2026-12-10T18:58:56Z",
+     "minuto": "56'",
+     "marcador": [
+      2,
+      2
+     ],
+     "tda": [
+      8,
+      6
+     ],
+     "rojas": []
+    },
+    "prediccion": {
+     "favorito": "Empate",
+     "p1": 32.4,
+     "px": 48.1,
+     "p2": 19.6
+    },
     "acierto": null
    }
   },
@@ -5192,9 +5307,9 @@
    "recomendacion": {
     "pick": "Menos 3.5",
     "mercado": "Total",
-    "momio": 1.7692307692307692,
+    "momio": 1.8333333333333335,
     "prob": 66.5,
-    "ev": 0.17630309156134727,
+    "ev": 0.21892276879183092,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
@@ -5202,9 +5317,9 @@
     "mejor_valor": {
      "pick": "Total 1.5 menos",
      "mercado": "Total 1.5",
-     "momio": 6.4,
+     "momio": 6.2,
      "prob": 21.1,
-     "ev": 0.3518197106553518,
+     "ev": 0.3095753446973719,
      "color": "rojo"
     },
     "mejor_verde": null
@@ -5247,14 +5362,21 @@
      "ev": 1.4332810152515125
     },
     "mejor_valor": {
-     "pick": "DNB visitante",
-     "mercado": "DNB",
-     "momio": 11.419,
-     "prob": 29.6,
-     "ev": 2.3857159949688866,
+     "pick": "Visita",
+     "mercado": "1X2",
+     "momio": 23.0,
+     "prob": 22.0,
+     "ev": 4.065927994778917,
      "color": "rojo"
     },
-    "mejor_verde": null
+    "mejor_verde": {
+     "pick": "Spread visitante +2.5",
+     "mercado": "Spread",
+     "momio": 2.0,
+     "prob": 64.2,
+     "ev": 0.2834799120419378,
+     "color": "verde"
+    }
    },
    "acierto": null,
    "acierto_texto": "Pendiente",
@@ -5272,10 +5394,10 @@
    "liga": "Europa League",
    "home": "Stade Rennais",
    "away": "Dinamo Zagreb",
-   "estado": "pre",
+   "estado": "in",
    "marcador": {
     "local": 0,
-    "visita": 0
+    "visita": 1
    },
    "recomendacion": {
     "pick": "Menos 3.5",
@@ -5286,19 +5408,13 @@
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
-    "alternativa_amarilla": {
-     "pick": "Total 1.5 menos",
-     "mercado": "Total 1.5",
-     "momio": 5.4,
-     "prob": 54.6,
-     "ev": 1.9462326907426135
-    },
+    "alternativa_amarilla": null,
     "mejor_valor": {
-     "pick": "Total 1.5 menos",
-     "mercado": "Total 1.5",
-     "momio": 5.4,
-     "prob": 54.6,
-     "ev": 1.9462326907426135,
+     "pick": "Menos 3.5",
+     "mercado": "Total",
+     "momio": 1.7407407407407407,
+     "prob": 93.0,
+     "ev": 0.6182961187161526,
      "color": "amarillo"
     },
     "mejor_verde": {
@@ -5313,10 +5429,27 @@
    "acierto": null,
    "acierto_texto": "Pendiente",
    "vivo": {
-    "tiene_datos": false,
-    "motivo": "sin snapshots en data/live-log",
-    "ultimo_snapshot": null,
-    "prediccion": null,
+    "tiene_datos": true,
+    "motivo": null,
+    "ultimo_snapshot": {
+     "cuando": "2026-12-10T18:58:56Z",
+     "minuto": "56'",
+     "marcador": [
+      0,
+      1
+     ],
+     "tda": [
+      6,
+      4
+     ],
+     "rojas": []
+    },
+    "prediccion": {
+     "favorito": "Visita",
+     "p1": 5.6,
+     "px": 23.1,
+     "p2": 71.2
+    },
     "acierto": null
    }
   },
