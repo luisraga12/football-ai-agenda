@@ -1,6 +1,6 @@
 {
  "fecha_calculo": "2026-12-11",
- "generado_en_mx": "2026-12-11T15:30:57-06:00",
+ "generado_en_mx": "2026-12-11T16:01:17-06:00",
  "nota": "Recomendación: el pick con más probabilidad entre los de EV ≥ +5% en todos los mercados; color por la base de Luis (regla v5): verde (prob ≥ 60% y momio ≥ 2.0), amarillo (EV ≥ 0 y prob ≥ 25% y momio < 8.0) o rojo (todo lo demás: EV < 0, prob < 25% o momio ≥ 8.0). Alternativa amarilla: mayor EV entre los picks amarillos, distinto de la recomendación y con EV ≥ +50%. La columna en vivo usa el último snapshot del log (data/live-log); sin snapshots es 'sin datos', nunca inventada. La predicción en vivo invierte el xG de las probabilidades publicadas (no las ajustadas por XI).",
  "partidos": [
   {
@@ -379,19 +379,19 @@
      "ev": 0.58202167845094
     },
     "mejor_valor": {
-     "pick": "Más 3.5",
-     "mercado": "Total",
-     "momio": 2.3,
+     "pick": "Total 3.5 más",
+     "mercado": "Total 3.5",
+     "momio": 2.31,
      "prob": 92.8,
-     "ev": 1.1345813672343787,
+     "ev": 1.143862155787572,
      "color": "verde"
     },
     "mejor_verde": {
-     "pick": "Más 3.5",
-     "mercado": "Total",
-     "momio": 2.3,
+     "pick": "Total 3.5 más",
+     "mercado": "Total 3.5",
+     "momio": 2.31,
      "prob": 92.8,
-     "ev": 1.1345813672343787,
+     "ev": 1.143862155787572,
      "color": "verde"
     }
    },
@@ -456,7 +456,7 @@
    "liga": "LaLiga",
    "home": "Elche",
    "away": "Sevilla",
-   "estado": "pre",
+   "estado": "in",
    "marcador": {
     "local": 0,
     "visita": 0
@@ -491,10 +491,27 @@
    "acierto": null,
    "acierto_texto": "Pendiente",
    "vivo": {
-    "tiene_datos": false,
-    "motivo": "sin snapshots en data/live-log",
-    "ultimo_snapshot": null,
-    "prediccion": null,
+    "tiene_datos": true,
+    "motivo": null,
+    "ultimo_snapshot": {
+     "cuando": "2026-12-11T20:16:50Z",
+     "minuto": "13'",
+     "marcador": [
+      0,
+      0
+     ],
+     "tda": [
+      0,
+      0
+     ],
+     "rojas": []
+    },
+    "prediccion": {
+     "favorito": "Visita",
+     "p1": 28.6,
+     "px": 27.3,
+     "p2": 44.1
+    },
     "acierto": null
    }
   },
@@ -605,18 +622,18 @@
     "semaforo": "amarillo",
     "cumple_regla": true,
     "alternativa_amarilla": {
-     "pick": "Visita",
-     "mercado": "1X2",
-     "momio": 5.75,
-     "prob": 29.7,
-     "ev": 0.706852715226431
+     "pick": "DNB visitante",
+     "mercado": "DNB",
+     "momio": 4.516,
+     "prob": 41.4,
+     "ev": 0.8685471029489689
     },
     "mejor_valor": {
-     "pick": "Visita",
-     "mercado": "1X2",
-     "momio": 5.75,
-     "prob": 29.7,
-     "ev": 0.706852715226431,
+     "pick": "DNB visitante",
+     "mercado": "DNB",
+     "momio": 4.516,
+     "prob": 41.4,
+     "ev": 0.8685471029489689,
      "color": "amarillo"
     },
     "mejor_verde": null
@@ -791,17 +808,17 @@
     "mejor_valor": {
      "pick": "Total 1.5 menos",
      "mercado": "Total 1.5",
-     "momio": 7.535,
+     "momio": 7.857,
      "prob": 62.8,
-     "ev": 3.734232688513636,
+     "ev": 3.9365449546982934,
      "color": "verde"
     },
     "mejor_verde": {
      "pick": "Total 1.5 menos",
      "mercado": "Total 1.5",
-     "momio": 7.535,
+     "momio": 7.857,
      "prob": 62.8,
-     "ev": 3.734232688513636,
+     "ev": 3.9365449546982934,
      "color": "verde"
     }
    },
@@ -872,10 +889,10 @@
    "liga": "Bundesliga",
    "home": "Hamburg SV",
    "away": "Schalke 04",
-   "estado": "pre",
+   "estado": "in",
    "marcador": {
     "local": 0,
-    "visita": 0
+    "visita": 2
    },
    "recomendacion": {
     "pick": "Doble 1X",
@@ -900,10 +917,27 @@
    "acierto": null,
    "acierto_texto": "Pendiente",
    "vivo": {
-    "tiene_datos": false,
-    "motivo": "sin snapshots en data/live-log",
-    "ultimo_snapshot": null,
-    "prediccion": null,
+    "tiene_datos": true,
+    "motivo": null,
+    "ultimo_snapshot": {
+     "cuando": "2026-12-11T20:16:50Z",
+     "minuto": "45'+2'",
+     "marcador": [
+      0,
+      2
+     ],
+     "tda": [
+      2,
+      2
+     ],
+     "rojas": []
+    },
+    "prediccion": {
+     "favorito": "Visita",
+     "p1": 3.4,
+     "px": 10.6,
+     "p2": 86.0
+    },
     "acierto": null
    }
   },
@@ -1249,10 +1283,10 @@
    "liga": "Serie A",
    "home": "Udinese",
    "away": "Frosinone",
-   "estado": "pre",
+   "estado": "in",
    "marcador": {
     "local": 0,
-    "visita": 0
+    "visita": 2
    },
    "recomendacion": {
     "pick": "Spread local +0.5",
@@ -1277,10 +1311,27 @@
    "acierto": null,
    "acierto_texto": "Pendiente",
    "vivo": {
-    "tiene_datos": false,
-    "motivo": "sin snapshots en data/live-log",
-    "ultimo_snapshot": null,
-    "prediccion": null,
+    "tiene_datos": true,
+    "motivo": null,
+    "ultimo_snapshot": {
+     "cuando": "2026-12-11T20:16:50Z",
+     "minuto": "30'",
+     "marcador": [
+      0,
+      2
+     ],
+     "tda": [
+      1,
+      6
+     ],
+     "rojas": []
+    },
+    "prediccion": {
+     "favorito": "Visita",
+     "p1": 1.2,
+     "px": 5.0,
+     "p2": 93.8
+    },
     "acierto": null
    }
   },
@@ -1870,9 +1921,9 @@
     "mejor_valor": {
      "pick": "Total 3.5 más",
      "mercado": "Total 3.5",
-     "momio": 2.115,
+     "momio": 2.11,
      "prob": 59.4,
-     "ev": 0.2555842325026134,
+     "ev": 0.2526159482650183,
      "color": "amarillo"
     },
     "mejor_verde": null
@@ -1987,9 +2038,9 @@
    "recomendacion": {
     "pick": "Total 3.5 menos",
     "mercado": "Total 3.5",
-    "momio": 1.333,
+    "momio": 1.325,
     "prob": 90.5,
-    "ev": 0.20588065178258574,
+    "ev": 0.19864355859859417,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
@@ -2376,7 +2427,7 @@
    "liga": "Ligue 1",
    "home": "AJ Auxerre",
    "away": "Toulouse",
-   "estado": "pre",
+   "estado": "in",
    "marcador": {
     "local": 0,
     "visita": 0
@@ -2404,10 +2455,27 @@
    "acierto": null,
    "acierto_texto": "Pendiente",
    "vivo": {
-    "tiene_datos": false,
-    "motivo": "sin snapshots en data/live-log",
-    "ultimo_snapshot": null,
-    "prediccion": null,
+    "tiene_datos": true,
+    "motivo": null,
+    "ultimo_snapshot": {
+     "cuando": "2026-12-11T20:16:50Z",
+     "minuto": "31'",
+     "marcador": [
+      0,
+      0
+     ],
+     "tda": [
+      1,
+      2
+     ],
+     "rojas": []
+    },
+    "prediccion": {
+     "favorito": "Visita",
+     "p1": 26.0,
+     "px": 35.1,
+     "p2": 38.9
+    },
     "acierto": null
    }
   },
@@ -2860,24 +2928,24 @@
     "alternativa_amarilla": {
      "pick": "Local",
      "mercado": "1X2",
-     "momio": 4.5,
+     "momio": 4.6,
      "prob": 42.7,
-     "ev": 0.9211234711273433
+     "ev": 0.9638151038190619
     },
     "mejor_valor": {
      "pick": "Local",
      "mercado": "1X2",
-     "momio": 4.5,
+     "momio": 4.6,
      "prob": 42.7,
-     "ev": 0.9211234711273433,
+     "ev": 0.9638151038190619,
      "color": "amarillo"
     },
     "mejor_verde": {
-     "pick": "AH local +0.5",
-     "mercado": "AH",
-     "momio": 2.107,
+     "pick": "Doble 1X",
+     "mercado": "Doble",
+     "momio": 2.11,
      "prob": 74.5,
-     "ev": 0.5697451808595333,
+     "ev": 0.5719802238318059,
      "color": "verde"
     }
    },
