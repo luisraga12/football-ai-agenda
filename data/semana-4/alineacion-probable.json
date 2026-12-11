@@ -1,7 +1,7 @@
 {
  "semana": "Semana 4",
  "config": "semana-actual.json",
- "fecha_calculo": "2026-12-10",
+ "fecha_calculo": "2026-12-11",
  "metodo": "XI más frecuente por posición de los últimos partidos + formación más usada; siempre PROBABLE (ESPN no publica XI probable). Ventana: últimos 5 de liga doméstica (fin de semana) o últimos 4 de la competición UEFA (entre semana), antes de la fecha del partido. Fuerza por XI: 0.40·goles+asistencias + 0.30·minutos + 0.30·puntos, cada componente en % vs el mejor XI posible en ese componente con la misma formación del XI probable (corrección 25 nov 2026: antes era un solo mejor XI 1-4-4-2 por minutos y el XI podía superarlo, p. ej. Atlas 65/63), con fracciones; calculada con nombres ESPN antes del MAPEO.",
  "verificacion_nombres": "Los ~50 nombres señalados por el jefe el 24 nov 2026 fueron verificados uno por uno: los 60 son jugadores reales del equipo asignado (fichajes del verano 2026, con fuentes en EMPLEADO-1.md). No se añadió ningún reemplazo al MAPEO.",
  "partidos": [
@@ -15,6 +15,15 @@
     "liga": "mex.1",
     "ventana_partidos": 5,
     "ventana": [
+     {
+      "fecha": "2026-12-11",
+      "event_id": "401938871",
+      "rivales": [
+       "Cruz Azul",
+       "Guadalajara"
+      ],
+      "formacion": "3-4-3"
+     },
      {
       "fecha": "2026-12-07",
       "event_id": "401931987",
@@ -50,15 +59,6 @@
        "Guadalajara"
       ],
       "formacion": "3-4-3"
-     },
-     {
-      "fecha": "2026-11-22",
-      "event_id": "401877047",
-      "rivales": [
-       "Guadalajara",
-       "Cruz Azul"
-      ],
-      "formacion": "4-5-1"
      }
     ],
     "formacion": "3-4-3",
@@ -79,13 +79,13 @@
       "jugador": "Daniel Aguirre",
       "pos": "D",
       "titularidades": 5,
-      "minutos": 405
+      "minutos": 387
      },
      {
       "jugador": "Luis Romo",
       "pos": "D",
-      "titularidades": 3,
-      "minutos": 250
+      "titularidades": 4,
+      "minutos": 340
      },
      {
       "jugador": "Fernando Gonzalez",
@@ -100,48 +100,48 @@
       "minutos": 424
      },
      {
-      "jugador": "Roberto Alvarado",
-      "pos": "M",
-      "titularidades": 5,
-      "minutos": 375
-     },
-     {
       "jugador": "José Castillo",
       "pos": "M",
       "titularidades": 4,
       "minutos": 360
      },
      {
-      "jugador": "Santiago Sandoval",
+      "jugador": "Richard Ledezma",
+      "pos": "M",
+      "titularidades": 2,
+      "minutos": 152
+     },
+     {
+      "jugador": "Roberto Alvarado",
       "pos": "F",
-      "titularidades": 4,
-      "minutos": 290
+      "titularidades": 5,
+      "minutos": 377
      },
      {
       "jugador": "Ángel Sepúlveda",
       "pos": "F",
-      "titularidades": 3,
-      "minutos": 236
+      "titularidades": 4,
+      "minutos": 313
      },
      {
-      "jugador": "Efrain Álvarez",
+      "jugador": "Santiago Sandoval",
       "pos": "F",
-      "titularidades": 2,
-      "minutos": 180
+      "titularidades": 4,
+      "minutos": 287
      }
     ],
     "fuerza": {
-     "valor": 92.8,
-     "A_goles": 88.9,
-     "B_minutos": 99.1,
-     "C_puntos": 91.7,
+     "valor": 99.4,
+     "A_goles": 100,
+     "B_minutos": 100,
+     "C_puntos": 98.1,
      "goles_asist": 8.0,
-     "minutos": 3977,
-     "puntos": 77,
+     "minutos": 4136,
+     "puntos": 52,
      "mejor": {
-      "goles_asist": 9.0,
-      "minutos": 4015,
-      "puntos": 84
+      "goles_asist": 8.0,
+      "minutos": 4136,
+      "puntos": 53
      }
     },
     "revisiones": [],
@@ -153,6 +153,15 @@
     "liga": "mex.1",
     "ventana_partidos": 5,
     "ventana": [
+     {
+      "fecha": "2026-12-11",
+      "event_id": "401938871",
+      "rivales": [
+       "Cruz Azul",
+       "Guadalajara"
+      ],
+      "formacion": "5-3-2"
+     },
      {
       "fecha": "2026-12-06",
       "event_id": "401931985",
@@ -188,15 +197,6 @@
        "Cruz Azul"
       ],
       "formacion": "4-5-1"
-     },
-     {
-      "fecha": "2026-11-22",
-      "event_id": "401877047",
-      "rivales": [
-       "Guadalajara",
-       "Cruz Azul"
-      ],
-      "formacion": "4-5-1"
      }
     ],
     "formacion": "5-3-2",
@@ -217,13 +217,7 @@
       "jugador": "Gonzalo Piovi",
       "pos": "D",
       "titularidades": 5,
-      "minutos": 400
-     },
-     {
-      "jugador": "Omar Campos",
-      "pos": "D",
-      "titularidades": 4,
-      "minutos": 299
+      "minutos": 367
      },
      {
       "jugador": "Jesús Orozco",
@@ -238,6 +232,12 @@
       "minutos": 270
      },
      {
+      "jugador": "Omar Campos",
+      "pos": "D",
+      "titularidades": 3,
+      "minutos": 209
+     },
+     {
       "jugador": "Érik Lira",
       "pos": "M",
       "titularidades": 5,
@@ -247,39 +247,39 @@
       "jugador": "Carlos Rodríguez",
       "pos": "M",
       "titularidades": 5,
-      "minutos": 383
+      "minutos": 359
+     },
+     {
+      "jugador": "Andres Montaño",
+      "pos": "M",
+      "titularidades": 3,
+      "minutos": 270
      },
      {
       "jugador": "José Paradela",
-      "pos": "M",
+      "pos": "F",
       "titularidades": 4,
-      "minutos": 298
+      "minutos": 329
      },
      {
       "jugador": "Gabriel Fernandez",
       "pos": "F",
       "titularidades": 3,
       "minutos": 270
-     },
-     {
-      "jugador": "Nicolás Ibáñez",
-      "pos": "F",
-      "titularidades": 3,
-      "minutos": 185
      }
     ],
     "fuerza": {
-     "valor": 92.7,
-     "A_goles": 81.8,
-     "B_minutos": 100,
-     "C_puntos": 100,
+     "valor": 84.3,
+     "A_goles": 69.2,
+     "B_minutos": 99.6,
+     "C_puntos": 89.0,
      "goles_asist": 9.0,
-     "minutos": 3812,
-     "puntos": 70,
+     "minutos": 3775,
+     "puntos": 97,
      "mejor": {
-      "goles_asist": 11.0,
-      "minutos": 3812,
-      "puntos": 70
+      "goles_asist": 13.0,
+      "minutos": 3790,
+      "puntos": 109
      }
     },
     "revisiones": [],
@@ -11660,10 +11660,10 @@
       "minutos": 360
      },
      {
-      "jugador": "Yiğit Demir",
+      "jugador": "Yigit Demir",
       "pos": "D",
-      "titularidades": 2,
-      "minutos": 180
+      "titularidades": 3,
+      "minutos": 270
      },
      {
       "jugador": "Jawad El Yamiq",
@@ -11703,22 +11703,20 @@
      }
     ],
     "fuerza": {
-     "valor": 97.0,
+     "valor": 100.0,
      "A_goles": 100,
      "B_minutos": 100,
-     "C_puntos": 90.0,
+     "C_puntos": 100,
      "goles_asist": 2.0,
-     "minutos": 3510,
-     "puntos": 9,
+     "minutos": 3600,
+     "puntos": 10,
      "mejor": {
       "goles_asist": 2.0,
-      "minutos": 3510,
+      "minutos": 3600,
       "puntos": 10
      }
     },
-    "revisiones": [
-     "Yiğit Demir (D): ESPN lo pone en el XI pero no está en la plantilla de temporada del equipo; nombre por confirmar, no se inventa reemplazo."
-    ],
+    "revisiones": [],
     "fallos_summary": [],
     "probable": true
    },
@@ -20272,6 +20270,12 @@
       "minutos": 450
      },
      {
+      "jugador": "Fredrik Oldrup Jensen",
+      "pos": "M",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
       "jugador": "Benjamin Garre",
       "pos": "M",
       "titularidades": 4,
@@ -20284,16 +20288,10 @@
       "minutos": 270
      },
      {
-      "jugador": "Fredrik Jensen",
+      "jugador": "Diallo Sanoussi",
       "pos": "M",
-      "titularidades": 3,
-      "minutos": 270
-     },
-     {
-      "jugador": "Fredrik Oldrup Jensen",
-      "pos": "M",
-      "titularidades": 2,
-      "minutos": 180
+      "titularidades": 1,
+      "minutos": 90
      },
      {
       "jugador": "Christian Kouamé",
@@ -20308,17 +20306,15 @@
      "B_minutos": 100,
      "C_puntos": 94.7,
      "goles_asist": 2.0,
-     "minutos": 4050,
+     "minutos": 4140,
      "puntos": 54,
      "mejor": {
       "goles_asist": 5.0,
-      "minutos": 4050,
+      "minutos": 4140,
       "puntos": 57
      }
     },
-    "revisiones": [
-     "Fredrik Jensen (M): ESPN lo pone en el XI pero no está en la plantilla de temporada del equipo; nombre por confirmar, no se inventa reemplazo."
-    ],
+    "revisiones": [],
     "fallos_summary": [],
     "probable": true
    }
@@ -22080,6 +22076,12 @@
       "minutos": 360
      },
      {
+      "jugador": "Victor Moreno",
+      "pos": "D",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
       "jugador": "Emanuel Olivera",
       "pos": "D",
       "titularidades": 5,
@@ -22096,12 +22098,6 @@
       "pos": "D",
       "titularidades": 5,
       "minutos": 441
-     },
-     {
-      "jugador": "Víctor Moreno",
-      "pos": "D",
-      "titularidades": 3,
-      "minutos": 270
      },
      {
       "jugador": "Johan Torres",
@@ -22128,16 +22124,16 @@
       "minutos": 208
      },
      {
+      "jugador": "Franco Fagúndez",
+      "pos": "F",
+      "titularidades": 5,
+      "minutos": 413
+     },
+     {
       "jugador": "Nahuel Bustos",
       "pos": "F",
       "titularidades": 5,
       "minutos": 382
-     },
-     {
-      "jugador": "Franco Fagundez",
-      "pos": "F",
-      "titularidades": 3,
-      "minutos": 270
      }
     ],
     "fuerza": {
@@ -22145,13 +22141,13 @@
      "A_goles": 100,
      "B_minutos": 100,
      "C_puntos": 100,
-     "goles_asist": 11.0,
-     "minutos": 4128,
-     "puntos": 104,
+     "goles_asist": 12.0,
+     "minutos": 4451,
+     "puntos": 112,
      "mejor": {
-      "goles_asist": 11.0,
-      "minutos": 4128,
-      "puntos": 104
+      "goles_asist": 12.0,
+      "minutos": 4451,
+      "puntos": 112
      }
     },
     "revisiones": [],
@@ -22254,16 +22250,16 @@
       "minutos": 344
      },
      {
-      "jugador": "Edwin Castro",
-      "pos": "M",
-      "titularidades": 3,
-      "minutos": 270
-     },
-     {
       "jugador": "Edwin Fabri Castro",
       "pos": "M",
+      "titularidades": 4,
+      "minutos": 360
+     },
+     {
+      "jugador": "Aldair Zárate",
+      "pos": "M",
       "titularidades": 1,
-      "minutos": 90
+      "minutos": 61
      },
      {
       "jugador": "Enmerson Batalla",
@@ -22279,22 +22275,20 @@
      }
     ],
     "fuerza": {
-     "valor": 100.0,
-     "A_goles": 100,
-     "B_minutos": 100,
+     "valor": 96.4,
+     "A_goles": 93.3,
+     "B_minutos": 97.0,
      "C_puntos": 100,
-     "goles_asist": 13.0,
-     "minutos": 4062,
-     "puntos": 100,
+     "goles_asist": 14.0,
+     "minutos": 4202,
+     "puntos": 110,
      "mejor": {
-      "goles_asist": 13.0,
-      "minutos": 4062,
-      "puntos": 100
+      "goles_asist": 15.0,
+      "minutos": 4332,
+      "puntos": 110
      }
     },
-    "revisiones": [
-     "Edwin Castro (M): ESPN lo pone en el XI pero no está en la plantilla de temporada del equipo; nombre por confirmar, no se inventa reemplazo."
-    ],
+    "revisiones": [],
     "fallos_summary": [],
     "probable": true
    }
