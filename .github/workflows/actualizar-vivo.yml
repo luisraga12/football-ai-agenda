@@ -167,9 +167,17 @@ jobs:
           # rebase antes de pushear y reintentar hasta 3 veces. La rama
           # es la que dispara el workflow (main en schedule, la rama
           # elegida en dispatch manual).
+          # 12 dic 2026: el rebase de recuperación tronaba con
+          # "cannot pull with rebase: You have unstaged changes"
+          # (quedan summary crudos y demás caché sin stagear tras el
+          # commit). Se descartan esos restos regenerables antes de
+          # reintentar, y el rebase usa -X theirs (gana el commit del
+          # vivo) por si el otro workflow tocó los mismos JSON.
+          git checkout -- .
           for i in 1 2 3; do
             if git push; then break; fi
-            git pull --rebase origin "${GITHUB_REF_NAME}" || git rebase --abort || true
+            git pull --rebase -X theirs origin "${GITHUB_REF_NAME}" || git rebase --abort || true
+            git checkout -- .
             sleep 5
           done
           git push
