@@ -1,6 +1,6 @@
 {
  "fecha_calculo": "2026-12-13",
- "generado_en_mx": "2026-12-13T10:19:11-06:00",
+ "generado_en_mx": "2026-12-13T11:58:38-06:00",
  "nota": "Recomendación: el pick con más probabilidad entre los de EV ≥ +5% en todos los mercados; color por la base de Luis (regla v5): verde (prob ≥ 60% y momio ≥ 2.0), amarillo (EV ≥ 0 y prob ≥ 25% y momio < 8.0) o rojo (todo lo demás: EV < 0, prob < 25% o momio ≥ 8.0). Alternativa amarilla: mayor EV entre los picks amarillos, distinto de la recomendación y con EV ≥ +50%. La columna en vivo usa el último snapshot del log (data/live-log); sin snapshots es 'sin datos', nunca inventada. La predicción en vivo invierte el xG de las probabilidades publicadas (no las ajustadas por XI).",
  "partidos": [
   {
@@ -17,9 +17,9 @@
    "recomendacion": {
     "pick": "Total 3.5 menos",
     "mercado": "Total 3.5",
-    "momio": 1.305,
+    "momio": 1.288,
     "prob": 81.8,
-    "ev": 0.06785958723072505,
+    "ev": 0.05394877268442455,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
@@ -289,33 +289,33 @@
    "liga": "Premier League",
    "home": "Arsenal",
    "away": "AFC Bournemouth",
-   "estado": "in",
+   "estado": "post",
    "marcador": {
-    "local": 1,
+    "local": 4,
     "visita": 1
    },
    "recomendacion": {
-    "pick": "Total 3.5 menos",
-    "mercado": "Total 3.5",
-    "momio": 1.38,
-    "prob": 88.8,
-    "ev": 0.22579783424982391,
-    "color": "amarillo",
-    "semaforo": "amarillo",
+    "pick": "Spread visitante +0.5",
+    "mercado": "Spread",
+    "momio": 2.35,
+    "prob": 60.7,
+    "ev": 0.42542923576850256,
+    "color": "verde",
+    "semaforo": "verde",
     "cumple_regla": true,
     "alternativa_amarilla": {
-     "pick": "Total 1.5 menos",
-     "mercado": "Total 1.5",
-     "momio": 3.85,
-     "prob": 45.7,
-     "ev": 0.7605262089665075
+     "pick": "Visita",
+     "mercado": "1X2",
+     "momio": 5.5,
+     "prob": 29.0,
+     "ev": 0.5940839073536544
     },
     "mejor_valor": {
-     "pick": "Total 1.5 menos",
-     "mercado": "Total 1.5",
-     "momio": 3.85,
-     "prob": 45.7,
-     "ev": 0.7605262089665075,
+     "pick": "Visita",
+     "mercado": "1X2",
+     "momio": 5.5,
+     "prob": 29.0,
+     "ev": 0.5940839073536544,
      "color": "amarillo"
     },
     "mejor_verde": {
@@ -327,31 +327,31 @@
      "color": "verde"
     }
    },
-   "acierto": null,
-   "acierto_texto": "Pendiente",
+   "acierto": false,
+   "acierto_texto": "Falló",
    "vivo": {
     "tiene_datos": true,
     "motivo": null,
     "ultimo_snapshot": {
-     "cuando": "2026-12-13T14:39:29Z",
-     "minuto": "39'",
+     "cuando": "2026-12-13T15:38:43Z",
+     "minuto": "81'",
      "marcador": [
-      1,
+      4,
       1
      ],
      "tda": [
-      2,
+      6,
       2
      ],
      "rojas": []
     },
     "prediccion": {
-     "favorito": "Empate",
-     "p1": 31.3,
-     "px": 44.7,
-     "p2": 24.1
+     "favorito": "Local",
+     "p1": 100.0,
+     "px": 0.0,
+     "p2": 0.0
     },
-    "acierto": null
+    "acierto": true
    }
   },
   {
@@ -360,63 +360,63 @@
    "liga": "Premier League",
    "home": "Brighton & Hove Albion",
    "away": "Everton",
-   "estado": "in",
+   "estado": "post",
    "marcador": {
-    "local": 1,
-    "visita": 0
+    "local": 2,
+    "visita": 1
    },
    "recomendacion": {
-    "pick": "Total 3.5 menos",
-    "mercado": "Total 3.5",
-    "momio": 1.35,
-    "prob": 96.8,
-    "ev": 0.30683551207833304,
-    "color": "amarillo",
-    "semaforo": "amarillo",
+    "pick": "Spread visitante +0.5",
+    "mercado": "Spread",
+    "momio": 2.05,
+    "prob": 61.0,
+    "ev": 0.24997653668519715,
+    "color": "verde",
+    "semaforo": "verde",
     "cumple_regla": true,
     "alternativa_amarilla": null,
     "mejor_valor": {
-     "pick": "Total 1.5 menos",
-     "mercado": "Total 1.5",
-     "momio": 3.65,
-     "prob": 67.0,
-     "ev": 1.446376983012378,
-     "color": "verde"
+     "pick": "Empate",
+     "mercado": "1X2",
+     "momio": 3.85,
+     "prob": 35.0,
+     "ev": 0.3492279001449736,
+     "color": "amarillo"
     },
     "mejor_verde": {
-     "pick": "Total 1.5 menos",
-     "mercado": "Total 1.5",
-     "momio": 3.65,
-     "prob": 67.0,
-     "ev": 1.446376983012378,
+     "pick": "AH visitante +0.5",
+     "mercado": "AH",
+     "momio": 2.094,
+     "prob": 61.0,
+     "ev": 0.2768053013750258,
      "color": "verde"
     }
    },
-   "acierto": null,
-   "acierto_texto": "Pendiente",
+   "acierto": false,
+   "acierto_texto": "Falló",
    "vivo": {
     "tiene_datos": true,
     "motivo": null,
     "ultimo_snapshot": {
-     "cuando": "2026-12-13T14:39:29Z",
-     "minuto": "39'",
+     "cuando": "2026-12-13T15:38:43Z",
+     "minuto": "79'",
      "marcador": [
-      1,
-      0
+      2,
+      1
      ],
      "tda": [
-      3,
-      0
+      6,
+      1
      ],
      "rojas": []
     },
     "prediccion": {
      "favorito": "Local",
-     "p1": 87.1,
-     "px": 11.4,
-     "p2": 1.6
+     "p1": 96.9,
+     "px": 3.1,
+     "p2": 0.1
     },
-    "acierto": null
+    "acierto": true
    }
   },
   {
@@ -433,9 +433,9 @@
    "recomendacion": {
     "pick": "Total 1.5 más",
     "mercado": "Total 1.5",
-    "momio": 1.165,
+    "momio": 1.18,
     "prob": 97.0,
-    "ev": 0.1294844813526974,
+    "ev": 0.14402719999672353,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
@@ -443,17 +443,17 @@
     "mejor_valor": {
      "pick": "Total 3.5 más",
      "mercado": "Total 3.5",
-     "momio": 2.402,
+     "momio": 2.5,
      "prob": 77.9,
-     "ev": 0.8714550424976151,
+     "ev": 0.9478091616336544,
      "color": "verde"
     },
     "mejor_verde": {
      "pick": "Total 3.5 más",
      "mercado": "Total 3.5",
-     "momio": 2.402,
+     "momio": 2.5,
      "prob": 77.9,
-     "ev": 0.8714550424976151,
+     "ev": 0.9478091616336544,
      "color": "verde"
     }
    },
@@ -497,17 +497,17 @@
     "mejor_valor": {
      "pick": "Más 3.5",
      "mercado": "Total",
-     "momio": 2.25,
+     "momio": 2.2,
      "prob": 92.8,
-     "ev": 1.0881774244684141,
+     "ev": 1.0417734817024495,
      "color": "verde"
     },
     "mejor_verde": {
      "pick": "Más 3.5",
      "mercado": "Total",
-     "momio": 2.25,
+     "momio": 2.2,
      "prob": 92.8,
-     "ev": 1.0881774244684141,
+     "ev": 1.0417734817024495,
      "color": "verde"
     }
    },
@@ -527,63 +527,56 @@
    "liga": "Premier League",
    "home": "Sunderland",
    "away": "Nottingham Forest",
-   "estado": "in",
+   "estado": "post",
    "marcador": {
-    "local": 1,
-    "visita": 0
+    "local": 2,
+    "visita": 2
    },
    "recomendacion": {
-    "pick": "Total 3.5 menos",
-    "mercado": "Total 3.5",
-    "momio": 1.15,
-    "prob": 95.8,
-    "ev": 0.10124215371085699,
+    "pick": "Spread local +0.5",
+    "mercado": "Spread",
+    "momio": 1.7142857142857144,
+    "prob": 71.0,
+    "ev": 0.21720473885358427,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
     "alternativa_amarilla": null,
     "mejor_valor": {
-     "pick": "Total 1.5 menos",
-     "mercado": "Total 1.5",
-     "momio": 2.6,
-     "prob": 62.9,
-     "ev": 0.6362118668601744,
-     "color": "verde"
+     "pick": "Local",
+     "mercado": "1X2",
+     "momio": 3.95,
+     "prob": 36.8,
+     "ev": 0.4519859445285086,
+     "color": "amarillo"
     },
-    "mejor_verde": {
-     "pick": "Total 1.5 menos",
-     "mercado": "Total 1.5",
-     "momio": 2.6,
-     "prob": 62.9,
-     "ev": 0.6362118668601744,
-     "color": "verde"
-    }
+    "mejor_verde": null
    },
-   "acierto": null,
-   "acierto_texto": "Pendiente",
+   "acierto": true,
+   "acierto_texto": "Acertó",
    "vivo": {
     "tiene_datos": true,
     "motivo": null,
     "ultimo_snapshot": {
-     "cuando": "2026-12-13T14:39:29Z",
-     "minuto": "39'",
+     "cuando": "2026-12-13T15:38:43Z",
+     "minuto": "79'",
      "marcador": [
-      1,
-      0
-     ],
-     "tda": [
       2,
       2
+     ],
+     "tda": [
+      3,
+      5
      ],
      "rojas": []
     },
     "prediccion": {
-     "favorito": "Local",
-     "p1": 76.6,
-     "px": 18.8,
-     "p2": 4.6
+     "favorito": "Empate",
+     "p1": 7.9,
+     "px": 82.3,
+     "p2": 9.7
     },
-    "acierto": null
+    "acierto": true
    }
   },
   {
@@ -895,7 +888,7 @@
    "liga": "LaLiga",
    "home": "Atlético Madrid",
    "away": "Valencia",
-   "estado": "in",
+   "estado": "post",
    "marcador": {
     "local": 2,
     "visita": 2
@@ -920,8 +913,8 @@
     },
     "mejor_verde": null
    },
-   "acierto": null,
-   "acierto_texto": "Pendiente",
+   "acierto": true,
+   "acierto_texto": "Acertó",
    "vivo": {
     "tiene_datos": true,
     "motivo": null,
@@ -944,7 +937,7 @@
      "px": 74.4,
      "p2": 14.8
     },
-    "acierto": null
+    "acierto": true
    }
   },
   {
@@ -953,9 +946,9 @@
    "liga": "LaLiga",
    "home": "Deportivo",
    "away": "Athletic Club",
-   "estado": "pre",
+   "estado": "in",
    "marcador": {
-    "local": 0,
+    "local": 1,
     "visita": 0
    },
    "recomendacion": {
@@ -981,10 +974,27 @@
    "acierto": null,
    "acierto_texto": "Pendiente",
    "vivo": {
-    "tiene_datos": false,
-    "motivo": "sin snapshots en data/live-log",
-    "ultimo_snapshot": null,
-    "prediccion": null,
+    "tiene_datos": true,
+    "motivo": null,
+    "ultimo_snapshot": {
+     "cuando": "2026-12-13T16:08:39Z",
+     "minuto": "45'+2'",
+     "marcador": [
+      1,
+      0
+     ],
+     "tda": [
+      1,
+      3
+     ],
+     "rojas": []
+    },
+    "prediccion": {
+     "favorito": "Local",
+     "p1": 60.1,
+     "px": 26.4,
+     "p2": 13.5
+    },
     "acierto": null
    }
   },
@@ -1011,16 +1021,16 @@
     "alternativa_amarilla": {
      "pick": "Doble X2",
      "mercado": "Doble",
-     "momio": 6.43,
+     "momio": 6.412,
      "prob": 59.3,
-     "ev": 2.809999764939118
+     "ev": 2.7993341357371113
     },
     "mejor_valor": {
      "pick": "DNB visitante",
      "mercado": "DNB",
-     "momio": 14.307,
+     "momio": 14.05,
      "prob": 38.1,
-     "ev": 4.457505810448788,
+     "ev": 4.359471352261513,
      "color": "rojo"
     },
     "mejor_verde": {
@@ -1056,33 +1066,33 @@
    "recomendacion": {
     "pick": "Total 3.5 menos",
     "mercado": "Total 3.5",
-    "momio": 1.345,
+    "momio": 1.337,
     "prob": 88.0,
-    "ev": 0.18351705049260625,
+    "ev": 0.17647754387257586,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
     "alternativa_amarilla": {
      "pick": "DNB visitante",
      "mercado": "DNB",
-     "momio": 4.606,
+     "momio": 4.582,
      "prob": 42.2,
-     "ev": 0.9427594566106539
+     "ev": 0.9326365241402552
     },
     "mejor_valor": {
      "pick": "DNB visitante",
      "mercado": "DNB",
-     "momio": 4.606,
+     "momio": 4.582,
      "prob": 42.2,
-     "ev": 0.9427594566106539,
+     "ev": 0.9326365241402552,
      "color": "amarillo"
     },
     "mejor_verde": {
      "pick": "Doble X2",
      "mercado": "Doble",
-     "momio": 2.491,
+     "momio": 2.484,
      "prob": 60.4,
-     "ev": 0.5041677460719656,
+     "ev": 0.4999408595916348,
      "color": "verde"
     }
    },
@@ -1478,7 +1488,7 @@
    "estado": "in",
    "marcador": {
     "local": 1,
-    "visita": 1
+    "visita": 3
    },
    "recomendacion": {
     "pick": "Más 2.5",
@@ -1506,23 +1516,23 @@
     "tiene_datos": true,
     "motivo": null,
     "ultimo_snapshot": {
-     "cuando": "2026-12-13T14:39:29Z",
-     "minuto": "9'",
+     "cuando": "2026-12-13T16:08:39Z",
+     "minuto": "80'",
      "marcador": [
       1,
-      1
+      3
      ],
      "tda": [
-      1,
-      2
+      2,
+      7
      ],
      "rojas": []
     },
     "prediccion": {
      "favorito": "Visita",
-     "p1": 30.6,
-     "px": 30.3,
-     "p2": 39.1
+     "p1": 0.0,
+     "px": 0.3,
+     "p2": 99.7
     },
     "acierto": null
    }
@@ -1541,9 +1551,9 @@
    "recomendacion": {
     "pick": "Menos 3.5",
     "mercado": "Total",
-    "momio": 2.1,
+    "momio": 2.0,
     "prob": 94.5,
-    "ev": 0.9850028925685819,
+    "ev": 0.8904789453034112,
     "color": "verde",
     "semaforo": "verde",
     "cumple_regla": true,
@@ -1563,11 +1573,11 @@
      "color": "amarillo"
     },
     "mejor_verde": {
-     "pick": "Menos 3.5",
-     "mercado": "Total",
-     "momio": 2.1,
+     "pick": "Total 3.5 menos",
+     "mercado": "Total 3.5",
+     "momio": 2.05,
      "prob": 94.5,
-     "ev": 0.9850028925685819,
+     "ev": 0.9377409189359964,
      "color": "verde"
     }
    },
@@ -1595,9 +1605,9 @@
    "recomendacion": {
     "pick": "Córners más 9.5",
     "mercado": "Córners",
-    "momio": 1.62,
+    "momio": 1.58,
     "prob": 79.1,
-    "ev": 0.2811780683405314,
+    "ev": 0.24954404196175273,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
@@ -1611,17 +1621,17 @@
     "mejor_valor": {
      "pick": "DNB local",
      "mercado": "DNB",
-     "momio": 2.721,
+     "momio": 2.717,
      "prob": 62.7,
-     "ev": 0.7055356859381248,
+     "ev": 0.7030284669951801,
      "color": "verde"
     },
     "mejor_verde": {
      "pick": "DNB local",
      "mercado": "DNB",
-     "momio": 2.721,
+     "momio": 2.717,
      "prob": 62.7,
-     "ev": 0.7055356859381248,
+     "ev": 0.7030284669951801,
      "color": "verde"
     }
    },
@@ -1873,27 +1883,21 @@
    "liga": "Serie A",
    "home": "Internazionale",
    "away": "Torino",
-   "estado": "in",
+   "estado": "post",
    "marcador": {
-    "local": 1,
-    "visita": 2
+    "local": 3,
+    "visita": 3
    },
    "recomendacion": {
-    "pick": "Total 1.5 más",
-    "mercado": "Total 1.5",
-    "momio": 1.08,
-    "prob": 98.0,
-    "ev": 0.05806958132896223,
-    "color": "amarillo",
-    "semaforo": "amarillo",
+    "pick": "Más 3.5",
+    "mercado": "Total",
+    "momio": 2.2,
+    "prob": 83.2,
+    "ev": 0.8295637255550654,
+    "color": "verde",
+    "semaforo": "verde",
     "cumple_regla": true,
-    "alternativa_amarilla": {
-     "pick": "Total 3.5 más",
-     "mercado": "Total 3.5",
-     "momio": 1.9,
-     "prob": 83.2,
-     "ev": 0.5800777629793745
-    },
+    "alternativa_amarilla": null,
     "mejor_valor": {
      "pick": "Más 3.5",
      "mercado": "Total",
@@ -1911,31 +1915,31 @@
      "color": "verde"
     }
    },
-   "acierto": null,
-   "acierto_texto": "Pendiente",
+   "acierto": true,
+   "acierto_texto": "Acertó",
    "vivo": {
     "tiene_datos": true,
     "motivo": null,
     "ultimo_snapshot": {
-     "cuando": "2026-12-13T14:39:29Z",
-     "minuto": "39'",
+     "cuando": "2026-12-13T15:38:43Z",
+     "minuto": "81'",
      "marcador": [
-      1,
-      2
+      2,
+      3
      ],
      "tda": [
-      3,
-      3
+      6,
+      5
      ],
      "rojas": []
     },
     "prediccion": {
      "favorito": "Visita",
-     "p1": 21.5,
-     "px": 28.4,
-     "p2": 50.1
+     "p1": 1.7,
+     "px": 15.4,
+     "p2": 82.9
     },
-    "acierto": null
+    "acierto": false
    }
   },
   {
@@ -2067,24 +2071,24 @@
     "alternativa_amarilla": {
      "pick": "Local",
      "mercado": "1X2",
-     "momio": 4.7,
+     "momio": 5.0,
      "prob": 43.3,
-     "ev": 1.0351923411127704
+     "ev": 1.1650982352263517
     },
     "mejor_valor": {
      "pick": "DNB local",
      "mercado": "DNB",
-     "momio": 3.713,
+     "momio": 3.629,
      "prob": 60.1,
-     "ev": 1.2302028052512828,
+     "ev": 1.1797484460697292,
      "color": "verde"
     },
     "mejor_verde": {
      "pick": "DNB local",
      "mercado": "DNB",
-     "momio": 3.713,
+     "momio": 3.629,
      "prob": 60.1,
-     "ev": 1.2302028052512828,
+     "ev": 1.1797484460697292,
      "color": "verde"
     }
    },
@@ -2458,7 +2462,7 @@
    "liga": "Turkish Super Lig",
    "home": "Caykur Rizespor",
    "away": "Istanbul Basaksehir",
-   "estado": "in",
+   "estado": "post",
    "marcador": {
     "local": 2,
     "visita": 0
@@ -2483,8 +2487,8 @@
     },
     "mejor_verde": null
    },
-   "acierto": null,
-   "acierto_texto": "Pendiente",
+   "acierto": false,
+   "acierto_texto": "Falló",
    "vivo": {
     "tiene_datos": true,
     "motivo": null,
@@ -2507,7 +2511,7 @@
      "px": 0.2,
      "p2": 0.0
     },
-    "acierto": null
+    "acierto": true
    }
   },
   {
@@ -2516,7 +2520,7 @@
    "liga": "Turkish Super Lig",
    "home": "Fenerbahce",
    "away": "Trabzonspor",
-   "estado": "pre",
+   "estado": "in",
    "marcador": {
     "local": 0,
     "visita": 0
@@ -2524,18 +2528,18 @@
    "recomendacion": {
     "pick": "Menos 3.5",
     "mercado": "Total",
-    "momio": 1.625,
+    "momio": 1.6451612903225805,
     "prob": 97.6,
-    "ev": 0.5852831894554731,
+    "ev": 0.6049517153792381,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
     "alternativa_amarilla": {
      "pick": "DNB visitante",
      "mercado": "DNB",
-     "momio": 3.0,
+     "momio": 2.9,
      "prob": 59.2,
-     "ev": 0.7758476713596036
+     "ev": 0.7166527489809502
     },
     "mejor_valor": {
      "pick": "Total 1.5 menos",
@@ -2557,10 +2561,27 @@
    "acierto": null,
    "acierto_texto": "Pendiente",
    "vivo": {
-    "tiene_datos": false,
-    "motivo": "sin snapshots en data/live-log",
-    "ultimo_snapshot": null,
-    "prediccion": null,
+    "tiene_datos": true,
+    "motivo": null,
+    "ultimo_snapshot": {
+     "cuando": "2026-12-13T16:08:39Z",
+     "minuto": "6'",
+     "marcador": [
+      0,
+      0
+     ],
+     "tda": [
+      0,
+      0
+     ],
+     "rojas": []
+    },
+    "prediccion": {
+     "favorito": "Visita",
+     "p1": 27.3,
+     "px": 33.5,
+     "p2": 39.2
+    },
     "acierto": null
    }
   },
@@ -2570,33 +2591,33 @@
    "liga": "Turkish Super Lig",
    "home": "Goztepe",
    "away": "Konyaspor",
-   "estado": "in",
+   "estado": "post",
    "marcador": {
-    "local": 2,
+    "local": 3,
     "visita": 1
    },
    "recomendacion": {
     "pick": "Empate",
     "mercado": "1X2",
-    "momio": 3.4,
+    "momio": 5.0,
     "prob": 30.0,
-    "ev": 0.020504338833174707,
+    "ev": 0.5007416747546687,
     "color": "amarillo",
     "semaforo": "amarillo",
-    "cumple_regla": false,
+    "cumple_regla": true,
     "alternativa_amarilla": null,
     "mejor_valor": {
-     "pick": "Empate",
+     "pick": "Visita",
      "mercado": "1X2",
-     "momio": 3.4,
-     "prob": 30.0,
-     "ev": 0.020504338833174707,
-     "color": "amarillo"
+     "momio": 15.0,
+     "prob": 22.7,
+     "ev": 2.412116251308533,
+     "color": "rojo"
     },
     "mejor_verde": null
    },
-   "acierto": null,
-   "acierto_texto": "Pendiente",
+   "acierto": false,
+   "acierto_texto": "Falló",
    "vivo": {
     "tiene_datos": true,
     "motivo": null,
@@ -2625,7 +2646,7 @@
      "px": 7.7,
      "p2": 0.4
     },
-    "acierto": null
+    "acierto": true
    }
   },
   {
@@ -2879,7 +2900,7 @@
    "liga": "Eredivisie",
    "home": "AZ Alkmaar",
    "away": "NEC Nijmegen",
-   "estado": "pre",
+   "estado": "in",
    "marcador": {
     "local": 0,
     "visita": 0
@@ -2907,10 +2928,27 @@
    "acierto": null,
    "acierto_texto": "Pendiente",
    "vivo": {
-    "tiene_datos": false,
-    "motivo": "sin snapshots en data/live-log",
-    "ultimo_snapshot": null,
-    "prediccion": null,
+    "tiene_datos": true,
+    "motivo": null,
+    "ultimo_snapshot": {
+     "cuando": "2026-12-13T16:08:39Z",
+     "minuto": "23'",
+     "marcador": [
+      0,
+      0
+     ],
+     "tda": [
+      1,
+      0
+     ],
+     "rojas": []
+    },
+    "prediccion": {
+     "favorito": "Local",
+     "p1": 44.1,
+     "px": 33.6,
+     "p2": 22.2
+    },
     "acierto": null
    }
   },
@@ -2928,25 +2966,25 @@
    "recomendacion": {
     "pick": "Córners más 9.5",
     "mercado": "Córners",
-    "momio": 1.543,
+    "momio": 1.55,
     "prob": 77.3,
-    "ev": 0.19253419345036593,
+    "ev": 0.19794426432149526,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
     "alternativa_amarilla": {
-     "pick": "DNB visitante",
-     "mercado": "DNB",
-     "momio": 5.7,
-     "prob": 27.8,
-     "ev": 0.5861900899411285
+     "pick": "Empate",
+     "mercado": "1X2",
+     "momio": 6.5,
+     "prob": 25.8,
+     "ev": 0.6765978185006376
     },
     "mejor_valor": {
-     "pick": "DNB visitante",
-     "mercado": "DNB",
-     "momio": 5.7,
-     "prob": 27.8,
-     "ev": 0.5861900899411285,
+     "pick": "Empate",
+     "mercado": "1X2",
+     "momio": 6.5,
+     "prob": 25.8,
+     "ev": 0.6765978185006376,
      "color": "amarillo"
     },
     "mejor_verde": null
@@ -2967,10 +3005,10 @@
    "liga": "Eredivisie",
    "home": "FC Groningen",
    "away": "Feyenoord Rotterdam",
-   "estado": "in",
+   "estado": "post",
    "marcador": {
-    "local": 3,
-    "visita": 3
+    "local": 6,
+    "visita": 5
    },
    "recomendacion": {
     "pick": "Spread local +0.5",
@@ -2983,40 +3021,40 @@
     "cumple_regla": true,
     "alternativa_amarilla": null,
     "mejor_valor": {
-     "pick": "DNB local",
-     "mercado": "DNB",
-     "momio": 2.567,
-     "prob": 56.3,
-     "ev": 0.4457683330404656,
+     "pick": "Local",
+     "mercado": "1X2",
+     "momio": 3.55,
+     "prob": 40.7,
+     "ev": 0.444714523352006,
      "color": "amarillo"
     },
     "mejor_verde": null
    },
-   "acierto": null,
-   "acierto_texto": "Pendiente",
+   "acierto": true,
+   "acierto_texto": "Acertó",
    "vivo": {
     "tiene_datos": true,
     "motivo": null,
     "ultimo_snapshot": {
-     "cuando": "2026-12-13T14:39:29Z",
-     "minuto": "48'",
+     "cuando": "2026-12-13T15:08:49Z",
+     "minuto": "78'",
      "marcador": [
-      3,
+      4,
       3
      ],
      "tda": [
-      4,
-      8
+      6,
+      10
      ],
      "rojas": []
     },
     "prediccion": {
-     "favorito": "Empate",
-     "p1": 21.8,
-     "px": 43.7,
-     "p2": 34.5
+     "favorito": "Local",
+     "p1": 85.0,
+     "px": 13.7,
+     "p2": 1.3
     },
-    "acierto": null
+    "acierto": true
    }
   },
   {
@@ -3083,63 +3121,56 @@
    "liga": "Eredivisie",
    "home": "Willem II",
    "away": "ADO Den Haag",
-   "estado": "in",
+   "estado": "post",
    "marcador": {
     "local": 0,
     "visita": 0
    },
    "recomendacion": {
-    "pick": "Córners menos 9.5",
-    "mercado": "Córners",
-    "momio": 2.097,
-    "prob": 76.5,
-    "ev": 0.6050246888838913,
-    "color": "verde",
-    "semaforo": "verde",
+    "pick": "BTTS No",
+    "mercado": "BTTS",
+    "momio": 2.4,
+    "prob": 44.7,
+    "ev": 0.07377333603627867,
+    "color": "amarillo",
+    "semaforo": "amarillo",
     "cumple_regla": true,
     "alternativa_amarilla": null,
     "mejor_valor": {
-     "pick": "Córners menos 9.5",
-     "mercado": "Córners",
-     "momio": 2.097,
-     "prob": 76.5,
-     "ev": 0.6050246888838913,
-     "color": "verde"
+     "pick": "Local",
+     "mercado": "1X2",
+     "momio": 3.2,
+     "prob": 34.0,
+     "ev": 0.08673859316011856,
+     "color": "amarillo"
     },
-    "mejor_verde": {
-     "pick": "Córners menos 9.5",
-     "mercado": "Córners",
-     "momio": 2.097,
-     "prob": 76.5,
-     "ev": 0.6050246888838913,
-     "color": "verde"
-    }
+    "mejor_verde": null
    },
-   "acierto": null,
-   "acierto_texto": "Pendiente",
+   "acierto": true,
+   "acierto_texto": "Acertó",
    "vivo": {
     "tiene_datos": true,
     "motivo": null,
     "ultimo_snapshot": {
-     "cuando": "2026-12-13T14:39:29Z",
-     "minuto": "48'",
+     "cuando": "2026-12-13T15:08:49Z",
+     "minuto": "77'",
      "marcador": [
       0,
       0
      ],
      "tda": [
       0,
-      0
+      2
      ],
      "rojas": []
     },
     "prediccion": {
      "favorito": "Empate",
-     "p1": 26.8,
-     "px": 43.6,
-     "p2": 29.6
+     "p1": 11.2,
+     "px": 72.7,
+     "p2": 16.1
     },
-    "acierto": null
+    "acierto": true
    }
   },
   {
@@ -3503,53 +3534,46 @@
    "liga": "Ligue 1",
    "home": "Lorient",
    "away": "Lille",
-   "estado": "in",
+   "estado": "post",
    "marcador": {
-    "local": 0,
+    "local": 2,
     "visita": 0
    },
    "recomendacion": {
-    "pick": "Total 3.5 menos",
-    "mercado": "Total 3.5",
-    "momio": 1.15,
-    "prob": 95.2,
-    "ev": 0.09451481082439739,
+    "pick": "Spread local +0.5",
+    "mercado": "Spread",
+    "momio": 1.606060606060606,
+    "prob": 71.9,
+    "ev": 0.1554263411127872,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
     "alternativa_amarilla": null,
     "mejor_valor": {
-     "pick": "Total 1.5 menos",
-     "mercado": "Total 1.5",
-     "momio": 2.6,
-     "prob": 60.9,
-     "ev": 0.5839579925463971,
-     "color": "verde"
+     "pick": "Local",
+     "mercado": "1X2",
+     "momio": 3.3,
+     "prob": 38.0,
+     "ev": 0.254161420541148,
+     "color": "amarillo"
     },
-    "mejor_verde": {
-     "pick": "Total 1.5 menos",
-     "mercado": "Total 1.5",
-     "momio": 2.6,
-     "prob": 60.9,
-     "ev": 0.5839579925463971,
-     "color": "verde"
-    }
+    "mejor_verde": null
    },
-   "acierto": null,
-   "acierto_texto": "Pendiente",
+   "acierto": true,
+   "acierto_texto": "Acertó",
    "vivo": {
     "tiene_datos": true,
     "motivo": null,
     "ultimo_snapshot": {
-     "cuando": "2026-12-13T14:39:29Z",
-     "minuto": "39'",
+     "cuando": "2026-12-13T15:38:43Z",
+     "minuto": "80'",
      "marcador": [
       0,
       0
      ],
      "tda": [
-      2,
-      1
+      8,
+      2
      ],
      "rojas": [
       {
@@ -3561,11 +3585,11 @@
     },
     "prediccion": {
      "favorito": "Empate",
-     "p1": 32.7,
-     "px": 47.3,
-     "p2": 20.0
+     "p1": 13.8,
+     "px": 83.3,
+     "p2": 2.9
     },
-    "acierto": null
+    "acierto": false
    }
   },
   {
@@ -3631,19 +3655,19 @@
     "cumple_regla": true,
     "alternativa_amarilla": null,
     "mejor_valor": {
-     "pick": "Total 3.5 más",
-     "mercado": "Total 3.5",
-     "momio": 2.25,
+     "pick": "Más 3.5",
+     "mercado": "Total",
+     "momio": 2.3,
      "prob": 72.7,
-     "ev": 0.635273115887393,
+     "ev": 0.6716125184626682,
      "color": "verde"
     },
     "mejor_verde": {
-     "pick": "Total 3.5 más",
-     "mercado": "Total 3.5",
-     "momio": 2.25,
+     "pick": "Más 3.5",
+     "mercado": "Total",
+     "momio": 2.3,
      "prob": 72.7,
-     "ev": 0.635273115887393,
+     "ev": 0.6716125184626682,
      "color": "verde"
     }
    },
@@ -3891,7 +3915,7 @@
    "liga": "Portuguese Primeira Liga",
    "home": "Casa Pia",
    "away": "C.D. Nacional",
-   "estado": "pre",
+   "estado": "in",
    "marcador": {
     "local": 0,
     "visita": 0
@@ -3925,10 +3949,27 @@
    "acierto": null,
    "acierto_texto": "Pendiente",
    "vivo": {
-    "tiene_datos": false,
-    "motivo": "sin snapshots en data/live-log",
-    "ultimo_snapshot": null,
-    "prediccion": null,
+    "tiene_datos": true,
+    "motivo": null,
+    "ultimo_snapshot": {
+     "cuando": "2026-12-13T16:08:39Z",
+     "minuto": "38'",
+     "marcador": [
+      0,
+      0
+     ],
+     "tda": [
+      0,
+      0
+     ],
+     "rojas": []
+    },
+    "prediccion": {
+     "favorito": "Empate",
+     "p1": 34.3,
+     "px": 45.0,
+     "p2": 20.7
+    },
     "acierto": null
    }
   },
@@ -3962,9 +4003,9 @@
     "mejor_valor": {
      "pick": "Visita",
      "mercado": "1X2",
-     "momio": 16.0,
+     "momio": 17.0,
      "prob": 18.4,
-     "ev": 1.9382043883588889,
+     "ev": 2.1218421626313195,
      "color": "rojo"
     },
     "mejor_verde": null
@@ -3985,10 +4026,10 @@
    "liga": "Portuguese Primeira Liga",
    "home": "Moreirense",
    "away": "FC Famalicao",
-   "estado": "pre",
+   "estado": "in",
    "marcador": {
-    "local": 0,
-    "visita": 0
+    "local": 1,
+    "visita": 1
    },
    "recomendacion": {
     "pick": "Total 1.5 más",
@@ -4002,16 +4043,16 @@
     "alternativa_amarilla": {
      "pick": "Total 3.5 más",
      "mercado": "Total 3.5",
-     "momio": 4.0,
+     "momio": 4.1,
      "prob": 43.8,
-     "ev": 0.7511789383293581
+     "ev": 0.7949584117875919
     },
     "mejor_valor": {
      "pick": "Total 3.5 más",
      "mercado": "Total 3.5",
-     "momio": 4.0,
+     "momio": 4.1,
      "prob": 43.8,
-     "ev": 0.7511789383293581,
+     "ev": 0.7949584117875919,
      "color": "amarillo"
     },
     "mejor_verde": {
@@ -4026,10 +4067,27 @@
    "acierto": null,
    "acierto_texto": "Pendiente",
    "vivo": {
-    "tiene_datos": false,
-    "motivo": "sin snapshots en data/live-log",
-    "ultimo_snapshot": null,
-    "prediccion": null,
+    "tiene_datos": true,
+    "motivo": null,
+    "ultimo_snapshot": {
+     "cuando": "2026-12-13T16:08:39Z",
+     "minuto": "38'",
+     "marcador": [
+      1,
+      1
+     ],
+     "tda": [
+      1,
+      1
+     ],
+     "rojas": []
+    },
+    "prediccion": {
+     "favorito": "Empate",
+     "p1": 33.2,
+     "px": 39.3,
+     "p2": 27.5
+    },
     "acierto": null
    }
   },
@@ -4274,18 +4332,18 @@
    "recomendacion": {
     "pick": "Córners menos 9.5",
     "mercado": "Córners",
-    "momio": 2.0,
+    "momio": 1.985,
     "prob": 57.3,
-    "ev": 0.14610057151177513,
+    "ev": 0.13750481722543695,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
     "alternativa_amarilla": {
      "pick": "Doble X2",
      "mercado": "Doble",
-     "momio": 5.533,
+     "momio": 5.45,
      "prob": 38.7,
-     "ev": 1.1434007872382765
+     "ev": 1.1112478385050797
     },
     "mejor_valor": {
      "pick": "Visita",
@@ -4313,10 +4371,10 @@
    "liga": "Greek Super League",
    "home": "Atromitos",
    "away": "Olympiacos",
-   "estado": "pre",
+   "estado": "in",
    "marcador": {
-    "local": 0,
-    "visita": 0
+    "local": 1,
+    "visita": 1
    },
    "recomendacion": {
     "pick": "Total 1.5 más",
@@ -4354,10 +4412,27 @@
    "acierto": null,
    "acierto_texto": "Pendiente",
    "vivo": {
-    "tiene_datos": false,
-    "motivo": "sin snapshots en data/live-log",
-    "ultimo_snapshot": null,
-    "prediccion": null,
+    "tiene_datos": true,
+    "motivo": null,
+    "ultimo_snapshot": {
+     "cuando": "2026-12-13T16:08:39Z",
+     "minuto": "50'",
+     "marcador": [
+      1,
+      1
+     ],
+     "tda": [
+      1,
+      3
+     ],
+     "rojas": []
+    },
+    "prediccion": {
+     "favorito": "Empate",
+     "p1": 21.5,
+     "px": 40.7,
+     "p2": 37.8
+    },
     "acierto": null
    }
   },
@@ -4375,25 +4450,25 @@
    "recomendacion": {
     "pick": "Total 3.5 menos",
     "mercado": "Total 3.5",
-    "momio": 1.4,
+    "momio": 1.3,
     "prob": 89.1,
-    "ev": 0.2471541996007809,
+    "ev": 0.1580717567721539,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
     "alternativa_amarilla": {
      "pick": "Total 1.5 menos",
      "mercado": "Total 1.5",
-     "momio": 3.93,
+     "momio": 3.547,
      "prob": 46.2,
-     "ev": 0.8155544354659825
+     "ev": 0.6386187233073384
     },
     "mejor_valor": {
      "pick": "Total 1.5 menos",
      "mercado": "Total 1.5",
-     "momio": 3.93,
+     "momio": 3.547,
      "prob": 46.2,
-     "ev": 0.8155544354659825,
+     "ev": 0.6386187233073384,
      "color": "amarillo"
     },
     "mejor_verde": {
@@ -4493,9 +4568,9 @@
    "recomendacion": {
     "pick": "Total 1.5 más",
     "mercado": "Total 1.5",
-    "momio": 1.391,
+    "momio": 1.386,
     "prob": 77.0,
-    "ev": 0.07162661941816251,
+    "ev": 0.06777461862945588,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
@@ -6967,17 +7042,17 @@
  ],
  "resumen": {
   "pre_partido": {
-   "con_resultado": 87,
-   "aciertos": 48,
-   "fallos": 39,
-   "pct_acierto": 55.2,
+   "con_resultado": 97,
+   "aciertos": 54,
+   "fallos": 43,
+   "pct_acierto": 55.7,
    "sin_datos": 0
   },
   "en_vivo": {
-   "con_resultado": 79,
-   "aciertos": 60,
-   "fallos": 19,
-   "pct_acierto": 75.9,
+   "con_resultado": 89,
+   "aciertos": 68,
+   "fallos": 21,
+   "pct_acierto": 76.4,
    "sin_datos": 8
   }
  }
