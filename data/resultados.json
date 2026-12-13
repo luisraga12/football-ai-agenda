@@ -1,6 +1,6 @@
 {
  "fecha_calculo": "2026-12-13",
- "generado_en_mx": "2026-12-13T07:22:56-06:00",
+ "generado_en_mx": "2026-12-13T08:23:45-06:00",
  "nota": "Recomendación: el pick con más probabilidad entre los de EV ≥ +5% en todos los mercados; color por la base de Luis (regla v5): verde (prob ≥ 60% y momio ≥ 2.0), amarillo (EV ≥ 0 y prob ≥ 25% y momio < 8.0) o rojo (todo lo demás: EV < 0, prob < 25% o momio ≥ 8.0). Alternativa amarilla: mayor EV entre los picks amarillos, distinto de la recomendación y con EV ≥ +50%. La columna en vivo usa el último snapshot del log (data/live-log); sin snapshots es 'sin datos', nunca inventada. La predicción en vivo invierte el xG de las probabilidades publicadas (no las ajustadas por XI).",
  "partidos": [
   {
@@ -10,7 +10,10 @@
    "home": "Guadalajara",
    "away": "Cruz Azul",
    "estado": "pre",
-   "marcador": null,
+   "marcador": {
+    "local": 0,
+    "visita": 0
+   },
    "recomendacion": {
     "pick": "Total 3.5 menos",
     "mercado": "Total 3.5",
@@ -287,7 +290,10 @@
    "home": "Arsenal",
    "away": "AFC Bournemouth",
    "estado": "pre",
-   "marcador": null,
+   "marcador": {
+    "local": 0,
+    "visita": 0
+   },
    "recomendacion": {
     "pick": "Total 3.5 menos",
     "mercado": "Total 3.5",
@@ -315,9 +321,9 @@
     "mejor_verde": {
      "pick": "Doble X2",
      "mercado": "Doble",
-     "momio": 2.253,
+     "momio": 2.256,
      "prob": 60.7,
-     "ev": 0.3665923694410367,
+     "ev": 0.36841206633776236,
      "color": "verde"
     }
    },
@@ -338,7 +344,10 @@
    "home": "Brighton & Hove Albion",
    "away": "Everton",
    "estado": "pre",
-   "marcador": null,
+   "marcador": {
+    "local": 0,
+    "visita": 0
+   },
    "recomendacion": {
     "pick": "Total 3.5 menos",
     "mercado": "Total 3.5",
@@ -383,7 +392,10 @@
    "home": "Coventry City",
    "away": "Aston Villa",
    "estado": "pre",
-   "marcador": null,
+   "marcador": {
+    "local": 0,
+    "visita": 0
+   },
    "recomendacion": {
     "pick": "Total 1.5 más",
     "mercado": "Total 1.5",
@@ -434,7 +446,10 @@
    "home": "Crystal Palace",
    "away": "Manchester United",
    "estado": "pre",
-   "marcador": null,
+   "marcador": {
+    "local": 0,
+    "visita": 0
+   },
    "recomendacion": {
     "pick": "Total 1.5 más",
     "mercado": "Total 1.5",
@@ -485,7 +500,10 @@
    "home": "Sunderland",
    "away": "Nottingham Forest",
    "estado": "pre",
-   "marcador": null,
+   "marcador": {
+    "local": 0,
+    "visita": 0
+   },
    "recomendacion": {
     "pick": "Total 3.5 menos",
     "mercado": "Total 3.5",
@@ -833,7 +851,10 @@
    "home": "Atlético Madrid",
    "away": "Valencia",
    "estado": "pre",
-   "marcador": null,
+   "marcador": {
+    "local": 0,
+    "visita": 0
+   },
    "recomendacion": {
     "pick": "Spread visitante +1.5",
     "mercado": "Spread",
@@ -846,24 +867,24 @@
     "alternativa_amarilla": {
      "pick": "DNB visitante",
      "mercado": "DNB",
-     "momio": 5.826,
+     "momio": 6.181,
      "prob": 50.5,
-     "ev": 1.943683639213222
+     "ev": 2.1230533082692977
     },
     "mejor_valor": {
-     "pick": "Visita",
-     "mercado": "1X2",
-     "momio": 8.5,
-     "prob": 35.9,
-     "ev": 2.049494680710622,
-     "color": "rojo"
+     "pick": "DNB visitante",
+     "mercado": "DNB",
+     "momio": 6.181,
+     "prob": 50.5,
+     "ev": 2.1230533082692977,
+     "color": "amarillo"
     },
     "mejor_verde": {
      "pick": "Doble X2",
      "mercado": "Doble",
-     "momio": 2.932,
+     "momio": 3.011,
      "prob": 64.9,
-     "ev": 0.9020327082055748,
+     "ev": 0.9532812020487673,
      "color": "verde"
     }
    },
@@ -884,7 +905,10 @@
    "home": "Deportivo",
    "away": "Athletic Club",
    "estado": "pre",
-   "marcador": null,
+   "marcador": {
+    "local": 0,
+    "visita": 0
+   },
    "recomendacion": {
     "pick": "Córners más 9.5",
     "mercado": "Córners",
@@ -922,7 +946,10 @@
    "home": "Real Madrid",
    "away": "Osasuna",
    "estado": "pre",
-   "marcador": null,
+   "marcador": {
+    "local": 0,
+    "visita": 0
+   },
    "recomendacion": {
     "pick": "Menos 3.5",
     "mercado": "Total",
@@ -973,7 +1000,10 @@
    "home": "Real Sociedad",
    "away": "Getafe",
    "estado": "pre",
-   "marcador": null,
+   "marcador": {
+    "local": 0,
+    "visita": 0
+   },
    "recomendacion": {
     "pick": "Total 3.5 menos",
     "mercado": "Total 3.5",
@@ -1397,7 +1427,10 @@
    "home": "Mainz",
    "away": "SC Freiburg",
    "estado": "pre",
-   "marcador": null,
+   "marcador": {
+    "local": 0,
+    "visita": 0
+   },
    "recomendacion": {
     "pick": "Más 2.5",
     "mercado": "Total",
@@ -1435,7 +1468,10 @@
    "home": "TSG Hoffenheim",
    "away": "Bayern Munich",
    "estado": "pre",
-   "marcador": null,
+   "marcador": {
+    "local": 0,
+    "visita": 0
+   },
    "recomendacion": {
     "pick": "Menos 3.5",
     "mercado": "Total",
@@ -1486,7 +1522,10 @@
    "home": "Werder Bremen",
    "away": "Bayer Leverkusen",
    "estado": "pre",
-   "marcador": null,
+   "marcador": {
+    "local": 0,
+    "visita": 0
+   },
    "recomendacion": {
     "pick": "Córners más 9.5",
     "mercado": "Córners",
@@ -1769,7 +1808,10 @@
    "home": "Internazionale",
    "away": "Torino",
    "estado": "pre",
-   "marcador": null,
+   "marcador": {
+    "local": 0,
+    "visita": 0
+   },
    "recomendacion": {
     "pick": "Total 1.5 más",
     "mercado": "Total 1.5",
@@ -1789,17 +1831,17 @@
     "mejor_valor": {
      "pick": "Más 3.5",
      "mercado": "Total",
-     "momio": 2.15,
+     "momio": 2.2,
      "prob": 83.2,
-     "ev": 0.7879827317924502,
+     "ev": 0.8295637255550654,
      "color": "verde"
     },
     "mejor_verde": {
      "pick": "Más 3.5",
      "mercado": "Total",
-     "momio": 2.15,
+     "momio": 2.2,
      "prob": 83.2,
-     "ev": 0.7879827317924502,
+     "ev": 0.8295637255550654,
      "color": "verde"
     }
    },
@@ -1819,7 +1861,7 @@
    "liga": "Serie A",
    "home": "Lazio",
    "away": "AS Roma",
-   "estado": "pre",
+   "estado": "in",
    "marcador": {
     "local": 1,
     "visita": 1
@@ -1854,10 +1896,27 @@
    "acierto": null,
    "acierto_texto": "Pendiente",
    "vivo": {
-    "tiene_datos": false,
-    "motivo": "sin snapshots en data/live-log",
-    "ultimo_snapshot": null,
-    "prediccion": null,
+    "tiene_datos": true,
+    "motivo": null,
+    "ultimo_snapshot": {
+     "cuando": "2026-12-13T12:50:37Z",
+     "minuto": "56'",
+     "marcador": [
+      1,
+      1
+     ],
+     "tda": [
+      1,
+      1
+     ],
+     "rojas": []
+    },
+    "prediccion": {
+     "favorito": "Empate",
+     "p1": 28.6,
+     "px": 50.9,
+     "p2": 20.5
+    },
     "acierto": null
    }
   },
@@ -1868,7 +1927,10 @@
    "home": "Napoli",
    "away": "AC Milan",
    "estado": "pre",
-   "marcador": null,
+   "marcador": {
+    "local": 0,
+    "visita": 0
+   },
    "recomendacion": {
     "pick": "Total 3.5 menos",
     "mercado": "Total 3.5",
@@ -1913,7 +1975,10 @@
    "home": "Parma",
    "away": "Fiorentina",
    "estado": "pre",
-   "marcador": null,
+   "marcador": {
+    "local": 0,
+    "visita": 0
+   },
    "recomendacion": {
     "pick": "Total 1.5 más",
     "mercado": "Total 1.5",
@@ -1933,17 +1998,17 @@
     "mejor_valor": {
      "pick": "DNB local",
      "mercado": "DNB",
-     "momio": 3.828,
+     "momio": 3.8,
      "prob": 60.1,
-     "ev": 1.2992772255593614,
+     "ev": 1.282459105832177,
      "color": "verde"
     },
     "mejor_verde": {
      "pick": "DNB local",
      "mercado": "DNB",
-     "momio": 3.828,
+     "momio": 3.8,
      "prob": 60.1,
-     "ev": 1.2992772255593614,
+     "ev": 1.282459105832177,
      "color": "verde"
     }
    },
@@ -2318,7 +2383,10 @@
    "home": "Caykur Rizespor",
    "away": "Istanbul Basaksehir",
    "estado": "pre",
-   "marcador": null,
+   "marcador": {
+    "local": 0,
+    "visita": 0
+   },
    "recomendacion": {
     "pick": "Córners más 9.5",
     "mercado": "Córners",
@@ -2356,7 +2424,10 @@
    "home": "Fenerbahce",
    "away": "Trabzonspor",
    "estado": "pre",
-   "marcador": null,
+   "marcador": {
+    "local": 0,
+    "visita": 0
+   },
    "recomendacion": {
     "pick": "Menos 3.5",
     "mercado": "Total",
@@ -2407,7 +2478,10 @@
    "home": "Goztepe",
    "away": "Konyaspor",
    "estado": "pre",
-   "marcador": null,
+   "marcador": {
+    "local": 0,
+    "visita": 0
+   },
    "recomendacion": {
     "pick": "Total 3.5 menos",
     "mercado": "Total 3.5",
@@ -2444,45 +2518,56 @@
    "liga": "Turkish Super Lig",
    "home": "Kocaelispor",
    "away": "Genclerbirligi",
-   "estado": "pre",
+   "estado": "post",
    "marcador": {
     "local": 2,
     "visita": 1
    },
    "recomendacion": {
-    "pick": "Total 3.5 menos",
-    "mercado": "Total 3.5",
-    "momio": 1.25,
-    "prob": 90.5,
-    "ev": 0.1307958099986739,
+    "pick": "Spread visitante +0.5",
+    "mercado": "Spread",
+    "momio": 2.05,
+    "prob": 54.7,
+    "ev": 0.12044363094764843,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
-    "alternativa_amarilla": {
-     "pick": "Total 1.5 menos",
-     "mercado": "Total 1.5",
-     "momio": 3.1,
-     "prob": 48.9,
-     "ev": 0.5151879525141188
-    },
+    "alternativa_amarilla": null,
     "mejor_valor": {
-     "pick": "Total 1.5 menos",
-     "mercado": "Total 1.5",
-     "momio": 3.1,
-     "prob": 48.9,
-     "ev": 0.5151879525141188,
+     "pick": "Empate",
+     "mercado": "1X2",
+     "momio": 3.75,
+     "prob": 31.3,
+     "ev": 0.17469449992842012,
      "color": "amarillo"
     },
     "mejor_verde": null
    },
-   "acierto": null,
-   "acierto_texto": "Pendiente",
+   "acierto": false,
+   "acierto_texto": "Falló",
    "vivo": {
-    "tiene_datos": false,
-    "motivo": "sin snapshots en data/live-log",
-    "ultimo_snapshot": null,
-    "prediccion": null,
-    "acierto": null
+    "tiene_datos": true,
+    "motivo": null,
+    "ultimo_snapshot": {
+     "cuando": "2026-12-13T12:08:46Z",
+     "minuto": "77'",
+     "marcador": [
+      2,
+      1
+     ],
+     "tda": [
+      6,
+      1
+     ],
+     "rojas": []
+    },
+    "prediccion": {
+     "favorito": "Local",
+     "p1": 96.1,
+     "px": 3.8,
+     "p2": 0.1
+    },
+    "acierto": true
    }
   },
   {
@@ -2679,7 +2764,10 @@
    "home": "AZ Alkmaar",
    "away": "NEC Nijmegen",
    "estado": "pre",
-   "marcador": null,
+   "marcador": {
+    "local": 0,
+    "visita": 0
+   },
    "recomendacion": {
     "pick": "Spread visitante +0.5",
     "mercado": "Spread",
@@ -2693,9 +2781,9 @@
     "mejor_valor": {
      "pick": "DNB visitante",
      "mercado": "DNB",
-     "momio": 3.442,
+     "momio": 3.517,
      "prob": 37.0,
-     "ev": 0.2734855184271212,
+     "ev": 0.3012343312923258,
      "color": "amarillo"
     },
     "mejor_verde": null
@@ -2717,7 +2805,10 @@
    "home": "Ajax Amsterdam",
    "away": "SC Cambuur",
    "estado": "pre",
-   "marcador": null,
+   "marcador": {
+    "local": 0,
+    "visita": 0
+   },
    "recomendacion": {
     "pick": "Córners más 9.5",
     "mercado": "Córners",
@@ -2761,23 +2852,26 @@
    "home": "FC Groningen",
    "away": "Feyenoord Rotterdam",
    "estado": "pre",
-   "marcador": null,
+   "marcador": {
+    "local": 0,
+    "visita": 0
+   },
    "recomendacion": {
     "pick": "Spread local +0.5",
     "mercado": "Spread",
-    "momio": 1.7407407407407407,
+    "momio": 1.8333333333333335,
     "prob": 68.4,
-    "ev": 0.1913460902269879,
+    "ev": 0.2547155631114022,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
     "alternativa_amarilla": null,
     "mejor_valor": {
-     "pick": "DNB local",
-     "mercado": "DNB",
-     "momio": 2.398,
-     "prob": 56.3,
-     "ev": 0.350585299038191,
+     "pick": "Local",
+     "mercado": "1X2",
+     "momio": 3.55,
+     "prob": 40.7,
+     "ev": 0.444714523352006,
      "color": "amarillo"
     },
     "mejor_verde": null
@@ -2798,27 +2892,21 @@
    "liga": "Eredivisie",
    "home": "PSV Eindhoven",
    "away": "Telstar",
-   "estado": "pre",
+   "estado": "in",
    "marcador": {
     "local": 2,
     "visita": 0
    },
    "recomendacion": {
-    "pick": "Total 3.5 más",
-    "mercado": "Total 3.5",
-    "momio": 1.55,
-    "prob": 70.8,
-    "ev": 0.09709665134027246,
+    "pick": "Más 4.5",
+    "mercado": "Total",
+    "momio": 2.15,
+    "prob": 52.6,
+    "ev": 0.13129928033379512,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
-    "alternativa_amarilla": {
-     "pick": "Doble X2",
-     "mercado": "Doble",
-     "momio": 5.54,
-     "prob": 40.2,
-     "ev": 1.229718589264659
-    },
+    "alternativa_amarilla": null,
     "mejor_valor": {
      "pick": "Visita",
      "mercado": "1X2",
@@ -2827,22 +2915,32 @@
      "ev": 1.3391201513878102,
      "color": "rojo"
     },
-    "mejor_verde": {
-     "pick": "Córners menos 9.5",
-     "mercado": "Córners",
-     "momio": 2.81,
-     "prob": 68.9,
-     "ev": 0.9358428211224876,
-     "color": "verde"
-    }
+    "mejor_verde": null
    },
    "acierto": null,
    "acierto_texto": "Pendiente",
    "vivo": {
-    "tiene_datos": false,
-    "motivo": "sin snapshots en data/live-log",
-    "ultimo_snapshot": null,
-    "prediccion": null,
+    "tiene_datos": true,
+    "motivo": null,
+    "ultimo_snapshot": {
+     "cuando": "2026-12-13T12:50:37Z",
+     "minuto": "75'",
+     "marcador": [
+      2,
+      0
+     ],
+     "tda": [
+      8,
+      0
+     ],
+     "rojas": []
+    },
+    "prediccion": {
+     "favorito": "Local",
+     "p1": 99.9,
+     "px": 0.1,
+     "p2": 0.0
+    },
     "acierto": null
    }
   },
@@ -2853,7 +2951,10 @@
    "home": "Willem II",
    "away": "ADO Den Haag",
    "estado": "pre",
-   "marcador": null,
+   "marcador": {
+    "local": 0,
+    "visita": 0
+   },
    "recomendacion": {
     "pick": "Córners menos 9.5",
     "mercado": "Córners",
@@ -3253,7 +3354,10 @@
    "home": "Lorient",
    "away": "Lille",
    "estado": "pre",
-   "marcador": null,
+   "marcador": {
+    "local": 0,
+    "visita": 0
+   },
    "recomendacion": {
     "pick": "Total 3.5 menos",
     "mercado": "Total 3.5",
@@ -3298,7 +3402,10 @@
    "home": "Lyon",
    "away": "Marseille",
    "estado": "pre",
-   "marcador": null,
+   "marcador": {
+    "local": 0,
+    "visita": 0
+   },
    "recomendacion": {
     "pick": "Total 3.5 menos",
     "mercado": "Total 3.5",
@@ -3336,7 +3443,10 @@
    "home": "Stade Rennais",
    "away": "AS Monaco",
    "estado": "pre",
-   "marcador": null,
+   "marcador": {
+    "local": 0,
+    "visita": 0
+   },
    "recomendacion": {
     "pick": "Total 1.5 más",
     "mercado": "Total 1.5",
@@ -3609,7 +3719,10 @@
    "home": "Casa Pia",
    "away": "C.D. Nacional",
    "estado": "pre",
-   "marcador": null,
+   "marcador": {
+    "local": 0,
+    "visita": 0
+   },
    "recomendacion": {
     "pick": "Total 3.5 menos",
     "mercado": "Total 3.5",
@@ -3653,7 +3766,10 @@
    "home": "FC Porto",
    "away": "Estrela",
    "estado": "pre",
-   "marcador": null,
+   "marcador": {
+    "local": 0,
+    "visita": 0
+   },
    "recomendacion": {
     "pick": "Menos 3.5",
     "mercado": "Total",
@@ -3697,7 +3813,10 @@
    "home": "Moreirense",
    "away": "FC Famalicao",
    "estado": "pre",
-   "marcador": null,
+   "marcador": {
+    "local": 0,
+    "visita": 0
+   },
    "recomendacion": {
     "pick": "Total 1.5 más",
     "mercado": "Total 1.5",
@@ -3748,7 +3867,10 @@
    "home": "Vitória de Guimaraes",
    "away": "Alverca",
    "estado": "pre",
-   "marcador": null,
+   "marcador": {
+    "local": 0,
+    "visita": 0
+   },
    "recomendacion": {
     "pick": "Total 3.5 menos",
     "mercado": "Total 3.5",
@@ -3972,7 +4094,10 @@
    "home": "AEK Athens",
    "away": "Volos NFC",
    "estado": "pre",
-   "marcador": null,
+   "marcador": {
+    "local": 0,
+    "visita": 0
+   },
    "recomendacion": {
     "pick": "Córners menos 9.5",
     "mercado": "Córners",
@@ -4016,13 +4141,16 @@
    "home": "Atromitos",
    "away": "Olympiacos",
    "estado": "pre",
-   "marcador": null,
+   "marcador": {
+    "local": 0,
+    "visita": 0
+   },
    "recomendacion": {
     "pick": "Total 1.5 más",
     "mercado": "Total 1.5",
-    "momio": 1.27,
+    "momio": 1.25,
     "prob": 88.3,
-    "ev": 0.12117821036997989,
+    "ev": 0.10352186060037383,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
@@ -4067,7 +4195,10 @@
    "home": "PAOK",
    "away": "Panathinaikos",
    "estado": "pre",
-   "marcador": null,
+   "marcador": {
+    "local": 0,
+    "visita": 0
+   },
    "recomendacion": {
     "pick": "Total 3.5 menos",
     "mercado": "Total 3.5",
@@ -4182,7 +4313,10 @@
    "home": "Independiente Santa Fe",
    "away": "Atlético Bucaramanga",
    "estado": "pre",
-   "marcador": null,
+   "marcador": {
+    "local": 0,
+    "visita": 0
+   },
    "recomendacion": {
     "pick": "Total 1.5 más",
     "mercado": "Total 1.5",
@@ -6660,17 +6794,17 @@
  ],
  "resumen": {
   "pre_partido": {
-   "con_resultado": 84,
+   "con_resultado": 85,
    "aciertos": 46,
-   "fallos": 38,
-   "pct_acierto": 54.8,
+   "fallos": 39,
+   "pct_acierto": 54.1,
    "sin_datos": 0
   },
   "en_vivo": {
-   "con_resultado": 76,
-   "aciertos": 57,
+   "con_resultado": 77,
+   "aciertos": 58,
    "fallos": 19,
-   "pct_acierto": 75.0,
+   "pct_acierto": 75.3,
    "sin_datos": 8
   }
  }
