@@ -6,17 +6,17 @@
 
 | Fecha | Partido | 1X2 (decimal) | EV 1 / X / 2 | Total (línea) | EV Más / Menos | Spread (línea local) | EV Spread local / visitante | P(BTTS) | Mejor pick | EV | Semáforo |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-14 | Hull City vs Tottenham Hotspur | 4.80 / 3.65 / 1.77 | +85.7% / +22.7% / -51.0% | 2.5 (2.00 / 1.80) | -12.5% / +1.2% | +0.5 (2.00 / 1.71) | +44.6% / -52.5% | 45.1% | Total 1.5 menos | +97.8% | 🟡 Amarillo |
-| 2026-12-14 | Espanyol vs Celta Vigo | 2.90 / 3.20 / 2.55 | +34.9% / +10.4% / -51.6% | 2.5 (2.05 / 1.77) | -16.4% / +4.8% | +0.5 (1.51 / 2.40) | +22.6% / -54.5% | 38.8% | Total 1.5 menos | +145.1% | 🟢 Verde |
+| 2026-12-14 | Hull City vs Tottenham Hotspur | 4.80 / 3.65 / 1.77 | +85.7% / +22.7% / -51.0% | 2.5 (2.00 / 1.80) | -12.5% / +1.2% | +0.5 (2.00 / 1.71) | +44.6% / -52.5% | 45.1% | Local | +85.7% | 🟡 Amarillo |
+| 2026-12-14 | Espanyol vs Celta Vigo | 2.90 / 3.20 / 2.55 | +34.9% / +10.4% / -51.6% | 2.5 (2.05 / 1.77) | -16.4% / +4.8% | +0.5 (1.51 / 2.40) | +22.6% / -54.5% | 38.8% | Local | +34.9% | 🟡 Amarillo |
 | 2026-12-14 | Kifisia vs OFI Crete | 1.95 / 3.35 / 3.95 | -27.8% / +4.9% / +25.3% | 2.5 (2.00 / 1.74) | -4.0% / -9.5% | -0.5 (1.91 / 1.80) | -29.4% / +13.4% | 48.8% | Visita | +25.3% | 🟡 Amarillo |
 | 2026-12-14 | Atalanta vs Genoa | 1.74 / 3.75 / 4.20 | -7.4% / -5.7% / -9.0% | 2.5 (1.65 / 2.20) | +10.0% / -27.2% | -0.5 (1.71 / 2.00) | -8.8% / -6.4% | 61.1% | Más 2.5 | +10.0% | 🟡 Amarillo |
-| 2026-12-14 | Juventus vs Monza | 1.38 / 4.60 / 7.00 | -19.5% / +6.8% / +28.2% | 2.5 (1.65 / 2.20) | +4.9% / -20.3% | -1.5 (2.10 / 1.65) | +5.5% / -18.1% | 51.1% | DNB visitante | +40.5% | 🔴 Rojo |
-| 2026-12-14 | Benfica vs Braga | 1.35 / 5.25 / 8.00 | -32.9% / +51.0% / +72.5% | 3.5 (2.25 / 1.61) | -60.3% / +32.3% | -1.5 (1.95 / 1.77) | -27.2% / +11.0% | 48.4% | Total 1.5 menos | +94.3% | 🟡 Amarillo |
+| 2026-12-14 | Juventus vs Monza | 1.38 / 4.60 / 7.00 | -19.5% / +6.8% / +28.2% | 2.5 (1.65 / 2.20) | +4.9% / -20.3% | -1.5 (2.10 / 1.65) | +5.5% / -18.1% | 51.1% | Visita | +28.2% | 🔴 Rojo |
+| 2026-12-14 | Benfica vs Braga | 1.35 / 5.25 / 8.00 | -32.9% / +51.0% / +72.5% | 3.5 (2.25 / 1.61) | -60.3% / +32.3% | -1.5 (2.00 / 1.74) | -25.4% / +9.2% | 48.4% | Visita | +72.5% | 🔴 Rojo |
 | 2026-12-14 | Gaziantep FK vs Besiktas | 6.00 / 4.80 / 1.47 | +67.2% / +2.6% / -25.6% | 3.5 (2.25 / 1.61) | +27.9% / -30.7% | +1.5 (1.61 / 2.20) | -20.9% / +11.7% | 41.7% | Local | +67.2% | 🟡 Amarillo |
-| 2026-12-16 | Atlético Bucaramanga vs Independiente Santa Fe | 2.20 / 2.90 / 3.30 | +13.3% / -17.9% / -33.4% | 2.5 (2.00 / 1.69) | -0.3% / -15.2% | -0.5 (2.15 / 1.59) | +10.7% / -23.0% | 45.9% | Total 1.5 menos | +18.3% | 🟡 Amarillo |
+| 2026-12-16 | Atlético Bucaramanga vs Independiente Santa Fe | 2.20 / 2.90 / 3.30 | +13.3% / -17.9% / -33.4% | 2.5 (2.00 / 1.69) | -0.3% / -15.2% | -0.5 (2.15 / 1.59) | +10.7% / -23.0% | 45.9% | Total 1.5 menos | +18.1% | 🟡 Amarillo |
 | 2026-12-16 | Atromitos vs AEK Athens | 5.75 / 4.30 / 1.50 | +74.6% / +12.0% / -34.6% | 2.5 (1.74 / 1.95) | -2.5% / -14.2% | +0.5 (2.40 / 1.47) | +35.4% / -36.2% | 49.2% | Local | +74.6% | 🟡 Amarillo |
 
-**Resumen:** 1 verdes, 7 amarillos, 1 rojos, 0 pendientes, 0 terminados sin momio.
-Único(s) sin valor: Juventus–Monza (mejor EV +40.5%, DNB visitante).
+**Resumen:** 0 verdes, 7 amarillos, 2 rojos, 0 pendientes, 0 terminados sin momio.
+Único(s) sin valor: Juventus–Monza (mejor EV +28.2%, Visita), Benfica–Braga (mejor EV +72.5%, Visita).
 
 **Advertencia:** el modelo Poisson usa solo los últimos partidos por equipo y puede exagerar rachas; los EV extremos reflejan desacuerdo fuerte entre el modelo y el mercado, no una certeza.
