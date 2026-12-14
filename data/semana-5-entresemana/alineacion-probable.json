@@ -1,0 +1,2547 @@
+{
+ "semana": "Semana 5 entre semana",
+ "config": "semana-5-entresemana.json",
+ "fecha_calculo": "2026-12-14",
+ "metodo": "XI más frecuente por posición de los últimos partidos + formación más usada; siempre PROBABLE (ESPN no publica XI probable). Ventana: últimos 5 de liga doméstica (fin de semana) o últimos 4 de la competición UEFA (entre semana), antes de la fecha del partido. Fuerza por XI: 0.40·goles+asistencias + 0.30·minutos + 0.30·puntos, cada componente en % vs el mejor XI posible en ese componente con la misma formación del XI probable (corrección 25 nov 2026: antes era un solo mejor XI 1-4-4-2 por minutos y el XI podía superarlo, p. ej. Atlas 65/63), con fracciones; calculada con nombres ESPN antes del MAPEO.",
+ "verificacion_nombres": "Los ~50 nombres señalados por el jefe el 24 nov 2026 fueron verificados uno por uno: los 60 son jugadores reales del equipo asignado (fichajes del verano 2026, con fuentes en EMPLEADO-1.md). No se añadió ningún reemplazo al MAPEO.",
+ "partidos": [
+  {
+   "fecha": "2026-12-14",
+   "liga": "eng.1",
+   "local": "Hull City",
+   "visita": "Tottenham Hotspur",
+   "local_xi": {
+    "equipo": "Hull City",
+    "liga": "eng.1",
+    "ventana_partidos": 5,
+    "ventana": [
+     {
+      "fecha": "2026-12-05",
+      "event_id": "401879216",
+      "rivales": [
+       "AFC Bournemouth",
+       "Hull City"
+      ],
+      "formacion": "5-4-1"
+     },
+     {
+      "fecha": "2026-12-02",
+      "event_id": "401879220",
+      "rivales": [
+       "Hull City",
+       "Nottingham Forest"
+      ],
+      "formacion": "5-4-1"
+     },
+     {
+      "fecha": "2026-11-29",
+      "event_id": "401879230",
+      "rivales": [
+       "Crystal Palace",
+       "Hull City"
+      ],
+      "formacion": "5-4-1"
+     },
+     {
+      "fecha": "2026-11-22",
+      "event_id": "401879234",
+      "rivales": [
+       "Hull City",
+       "Brighton & Hove Albion"
+      ],
+      "formacion": "4-5-1"
+     },
+     {
+      "fecha": "2026-11-07",
+      "event_id": "401878760",
+      "rivales": [
+       "Arsenal",
+       "Hull City"
+      ],
+      "formacion": "5-3-2"
+     }
+    ],
+    "formacion": "5-4-1",
+    "jugadores": [
+     {
+      "jugador": "Konstantinos Tzolakis",
+      "pos": "G",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Nobel Mendy",
+      "pos": "D",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Semi Ajayi",
+      "pos": "D",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Elliot Stroud",
+      "pos": "D",
+      "titularidades": 4,
+      "minutos": 277
+     },
+     {
+      "jugador": "John Egan",
+      "pos": "D",
+      "titularidades": 3,
+      "minutos": 270
+     },
+     {
+      "jugador": "Lewie Coyle",
+      "pos": "D",
+      "titularidades": 3,
+      "minutos": 221
+     },
+     {
+      "jugador": "Regan Slater",
+      "pos": "M",
+      "titularidades": 5,
+      "minutos": 447
+     },
+     {
+      "jugador": "Mohamed Belloumi",
+      "pos": "M",
+      "titularidades": 3,
+      "minutos": 250
+     },
+     {
+      "jugador": "Sorba Thomas",
+      "pos": "M",
+      "titularidades": 3,
+      "minutos": 238
+     },
+     {
+      "jugador": "Lucas Gourna-Douath",
+      "pos": "M",
+      "titularidades": 3,
+      "minutos": 231
+     },
+     {
+      "jugador": "Oliver McBurnie",
+      "pos": "F",
+      "titularidades": 4,
+      "minutos": 354
+     }
+    ],
+    "fuerza": {
+     "valor": 99.1,
+     "A_goles": 100,
+     "B_minutos": 100,
+     "C_puntos": 97.0,
+     "goles_asist": 12.0,
+     "minutos": 3793,
+     "puntos": 97,
+     "mejor": {
+      "goles_asist": 12.0,
+      "minutos": 3793,
+      "puntos": 100
+     }
+    },
+    "revisiones": [],
+    "fallos_summary": [],
+    "probable": true
+   },
+   "visita_xi": {
+    "equipo": "Tottenham Hotspur",
+    "liga": "eng.1",
+    "ventana_partidos": 5,
+    "ventana": [
+     {
+      "fecha": "2026-12-06",
+      "event_id": "401879209",
+      "rivales": [
+       "Tottenham Hotspur",
+       "Arsenal"
+      ],
+      "formacion": "4-5-1"
+     },
+     {
+      "fecha": "2026-12-03",
+      "event_id": "401878749",
+      "rivales": [
+       "Tottenham Hotspur",
+       "Fulham"
+      ],
+      "formacion": "4-3-3"
+     },
+     {
+      "fecha": "2026-11-29",
+      "event_id": "401879224",
+      "rivales": [
+       "Sunderland",
+       "Tottenham Hotspur"
+      ],
+      "formacion": "4-5-1"
+     },
+     {
+      "fecha": "2026-11-21",
+      "event_id": "401878754",
+      "rivales": [
+       "Tottenham Hotspur",
+       "Ipswich Town"
+      ],
+      "formacion": "4-5-1"
+     },
+     {
+      "fecha": "2026-11-07",
+      "event_id": "401878758",
+      "rivales": [
+       "Leeds United",
+       "Tottenham Hotspur"
+      ],
+      "formacion": "4-3-3"
+     }
+    ],
+    "formacion": "4-5-1",
+    "jugadores": [
+     {
+      "jugador": "Antonín Kinsky",
+      "pos": "G",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Jan Paul van Hecke",
+      "pos": "D",
+      "titularidades": 5,
+      "minutos": 405
+     },
+     {
+      "jugador": "Micky van de Ven",
+      "pos": "D",
+      "titularidades": 4,
+      "minutos": 360
+     },
+     {
+      "jugador": "Pedro Porro",
+      "pos": "D",
+      "titularidades": 4,
+      "minutos": 290
+     },
+     {
+      "jugador": "Andy Robertson",
+      "pos": "D",
+      "titularidades": 3,
+      "minutos": 270
+     },
+     {
+      "jugador": "Sandro Tonali",
+      "pos": "M",
+      "titularidades": 4,
+      "minutos": 360
+     },
+     {
+      "jugador": "Mohammed Kudus",
+      "pos": "M",
+      "titularidades": 4,
+      "minutos": 338
+     },
+     {
+      "jugador": "Mateus Fernandes",
+      "pos": "M",
+      "titularidades": 3,
+      "minutos": 245
+     },
+     {
+      "jugador": "Luca Williams-Barnett",
+      "pos": "M",
+      "titularidades": 3,
+      "minutos": 244
+     },
+     {
+      "jugador": "James Maddison",
+      "pos": "M",
+      "titularidades": 3,
+      "minutos": 206
+     },
+     {
+      "jugador": "Dominic Solanke",
+      "pos": "F",
+      "titularidades": 3,
+      "minutos": 244
+     }
+    ],
+    "fuerza": {
+     "valor": 98.8,
+     "A_goles": 100,
+     "B_minutos": 100,
+     "C_puntos": 96.1,
+     "goles_asist": 8.0,
+     "minutos": 3558,
+     "puntos": 73,
+     "mejor": {
+      "goles_asist": 8.0,
+      "minutos": 3558,
+      "puntos": 76
+     }
+    },
+    "revisiones": [],
+    "fallos_summary": [],
+    "probable": true
+   }
+  },
+  {
+   "fecha": "2026-12-14",
+   "liga": "esp.1",
+   "local": "Espanyol",
+   "visita": "Celta Vigo",
+   "local_xi": {
+    "equipo": "Espanyol",
+    "liga": "esp.1",
+    "ventana_partidos": 5,
+    "ventana": [
+     {
+      "fecha": "2026-12-04",
+      "event_id": "401882786",
+      "rivales": [
+       "Alavés",
+       "Espanyol"
+      ],
+      "formacion": "3-5-2"
+     },
+     {
+      "fecha": "2026-11-30",
+      "event_id": "401882792",
+      "rivales": [
+       "Espanyol",
+       "Getafe"
+      ],
+      "formacion": "5-3-2"
+     },
+     {
+      "fecha": "2026-11-20",
+      "event_id": "401882805",
+      "rivales": [
+       "Athletic Club",
+       "Espanyol"
+      ],
+      "formacion": "5-3-2"
+     },
+     {
+      "fecha": "2026-11-07",
+      "event_id": "401882813",
+      "rivales": [
+       "Espanyol",
+       "Deportivo"
+      ],
+      "formacion": "3-5-2"
+     },
+     {
+      "fecha": "2026-10-30",
+      "event_id": "401882817",
+      "rivales": [
+       "Villarreal",
+       "Espanyol"
+      ],
+      "formacion": "4-5-1"
+     }
+    ],
+    "formacion": "3-5-2",
+    "jugadores": [
+     {
+      "jugador": "Ángel Fortuño",
+      "pos": "G",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Omar El Hilali",
+      "pos": "D",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Leandro Cabrera",
+      "pos": "D",
+      "titularidades": 4,
+      "minutos": 360
+     },
+     {
+      "jugador": "Quilindschy Hartman",
+      "pos": "D",
+      "titularidades": 3,
+      "minutos": 265
+     },
+     {
+      "jugador": "Alejandro Santiago",
+      "pos": "M",
+      "titularidades": 5,
+      "minutos": 394
+     },
+     {
+      "jugador": "Pol Lozano",
+      "pos": "M",
+      "titularidades": 3,
+      "minutos": 270
+     },
+     {
+      "jugador": "Rafael Bauza",
+      "pos": "M",
+      "titularidades": 3,
+      "minutos": 270
+     },
+     {
+      "jugador": "Edu Expósito",
+      "pos": "M",
+      "titularidades": 3,
+      "minutos": 258
+     },
+     {
+      "jugador": "Javi Hernandez",
+      "pos": "M",
+      "titularidades": 2,
+      "minutos": 180
+     },
+     {
+      "jugador": "Roberto Fernández",
+      "pos": "F",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Pere Milla",
+      "pos": "F",
+      "titularidades": 3,
+      "minutos": 205
+     }
+    ],
+    "fuerza": {
+     "valor": 83.7,
+     "A_goles": 62.5,
+     "B_minutos": 99.2,
+     "C_puntos": 96.4,
+     "goles_asist": 5.0,
+     "minutos": 3661,
+     "puntos": 81,
+     "mejor": {
+      "goles_asist": 8.0,
+      "minutos": 3690,
+      "puntos": 84
+     }
+    },
+    "revisiones": [],
+    "fallos_summary": [],
+    "probable": true
+   },
+   "visita_xi": {
+    "equipo": "Celta Vigo",
+    "liga": "esp.1",
+    "ventana_partidos": 5,
+    "ventana": [
+     {
+      "fecha": "2026-12-05",
+      "event_id": "401882783",
+      "rivales": [
+       "Barcelona",
+       "Celta Vigo"
+      ],
+      "formacion": "3-4-3"
+     },
+     {
+      "fecha": "2026-11-29",
+      "event_id": "401882795",
+      "rivales": [
+       "Celta Vigo",
+       "Villarreal"
+      ],
+      "formacion": "3-4-3"
+     },
+     {
+      "fecha": "2026-11-21",
+      "event_id": "401882798",
+      "rivales": [
+       "Real Madrid",
+       "Celta Vigo"
+      ],
+      "formacion": "3-4-3"
+     },
+     {
+      "fecha": "2026-11-08",
+      "event_id": "401882815",
+      "rivales": [
+       "Celta Vigo",
+       "Levante"
+      ],
+      "formacion": "3-4-3"
+     },
+     {
+      "fecha": "2026-10-31",
+      "event_id": "401882818",
+      "rivales": [
+       "Rayo Vallecano",
+       "Celta Vigo"
+      ],
+      "formacion": "3-4-3"
+     }
+    ],
+    "formacion": "3-4-3",
+    "jugadores": [
+     {
+      "jugador": "Andrei Radu",
+      "pos": "G",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Sebastián Cáceres",
+      "pos": "D",
+      "titularidades": 4,
+      "minutos": 331
+     },
+     {
+      "jugador": "Marcos Alonso",
+      "pos": "D",
+      "titularidades": 4,
+      "minutos": 315
+     },
+     {
+      "jugador": "Javi Rodríguez",
+      "pos": "D",
+      "titularidades": 4,
+      "minutos": 315
+     },
+     {
+      "jugador": "Ilaix Moriba",
+      "pos": "M",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Javi Rueda",
+      "pos": "M",
+      "titularidades": 4,
+      "minutos": 292
+     },
+     {
+      "jugador": "Sergio Carreira",
+      "pos": "M",
+      "titularidades": 3,
+      "minutos": 270
+     },
+     {
+      "jugador": "Javi Galán",
+      "pos": "M",
+      "titularidades": 3,
+      "minutos": 227
+     },
+     {
+      "jugador": "Pablo Durán",
+      "pos": "F",
+      "titularidades": 3,
+      "minutos": 239
+     },
+     {
+      "jugador": "Hugo Álvarez",
+      "pos": "F",
+      "titularidades": 3,
+      "minutos": 202
+     },
+     {
+      "jugador": "Williot Swedberg",
+      "pos": "F",
+      "titularidades": 2,
+      "minutos": 149
+     }
+    ],
+    "fuerza": {
+     "valor": 92.0,
+     "A_goles": 80.0,
+     "B_minutos": 100,
+     "C_puntos": 100,
+     "goles_asist": 4.0,
+     "minutos": 3622,
+     "puntos": 11,
+     "mejor": {
+      "goles_asist": 5.0,
+      "minutos": 3622,
+      "puntos": 11
+     }
+    },
+    "revisiones": [],
+    "fallos_summary": [],
+    "probable": true
+   }
+  },
+  {
+   "fecha": "2026-12-14",
+   "liga": "gre.1",
+   "local": "Kifisia",
+   "visita": "OFI Crete",
+   "local_xi": {
+    "equipo": "Kifisia",
+    "liga": "gre.1",
+    "ventana_partidos": 5,
+    "ventana": [
+     {
+      "fecha": "2026-12-06",
+      "event_id": "401896718",
+      "rivales": [
+       "Asteras Tripoli",
+       "Kifisia"
+      ],
+      "formacion": "4-4-2"
+     },
+     {
+      "fecha": "2026-11-28",
+      "event_id": "401896808",
+      "rivales": [
+       "Kifisia",
+       "Kalamata"
+      ],
+      "formacion": "4-5-1"
+     },
+     {
+      "fecha": "2026-11-22",
+      "event_id": "401896724",
+      "rivales": [
+       "PAOK",
+       "Kifisia"
+      ],
+      "formacion": "4-4-2"
+     },
+     {
+      "fecha": "2026-11-07",
+      "event_id": "401896731",
+      "rivales": [
+       "Volos NFC",
+       "Kifisia"
+      ],
+      "formacion": "4-5-1"
+     },
+     {
+      "fecha": "2026-10-31",
+      "event_id": "401896738",
+      "rivales": [
+       "Kifisia",
+       "Olympiacos"
+      ],
+      "formacion": "4-4-2"
+     }
+    ],
+    "formacion": "4-4-2",
+    "jugadores": [
+     {
+      "jugador": "Moisés Ramírez",
+      "pos": "G",
+      "titularidades": 3,
+      "minutos": 270
+     },
+     {
+      "jugador": "Clément Jolibois",
+      "pos": "D",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Roshon van Eijma",
+      "pos": "D",
+      "titularidades": 4,
+      "minutos": 360
+     },
+     {
+      "jugador": "Leroy Abanda",
+      "pos": "D",
+      "titularidades": 4,
+      "minutos": 360
+     },
+     {
+      "jugador": "Tiago Manso",
+      "pos": "D",
+      "titularidades": 4,
+      "minutos": 360
+     },
+     {
+      "jugador": "Konstantinos Roukounakis",
+      "pos": "M",
+      "titularidades": 4,
+      "minutos": 360
+     },
+     {
+      "jugador": "Ángelo Sagal",
+      "pos": "M",
+      "titularidades": 4,
+      "minutos": 360
+     },
+     {
+      "jugador": "Imam Jagne",
+      "pos": "M",
+      "titularidades": 3,
+      "minutos": 270
+     },
+     {
+      "jugador": "Jordi Mboula",
+      "pos": "M",
+      "titularidades": 2,
+      "minutos": 180
+     },
+     {
+      "jugador": "Jorge Pombo",
+      "pos": "F",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Apóstolos Christópoulos",
+      "pos": "F",
+      "titularidades": 5,
+      "minutos": 450
+     }
+    ],
+    "fuerza": {
+     "valor": 100.0,
+     "A_goles": 100,
+     "B_minutos": 100,
+     "C_puntos": 100,
+     "goles_asist": 13.0,
+     "minutos": 3870,
+     "puntos": 68,
+     "mejor": {
+      "goles_asist": 13.0,
+      "minutos": 3870,
+      "puntos": 68
+     }
+    },
+    "revisiones": [],
+    "fallos_summary": [],
+    "probable": true
+   },
+   "visita_xi": {
+    "equipo": "OFI Crete",
+    "liga": "gre.1",
+    "ventana_partidos": 5,
+    "ventana": [
+     {
+      "fecha": "2026-12-06",
+      "event_id": "401896805",
+      "rivales": [
+       "OFI Crete",
+       "Iraklis"
+      ],
+      "formacion": "3-4-3"
+     },
+     {
+      "fecha": "2026-11-29",
+      "event_id": "401896722",
+      "rivales": [
+       "OFI Crete",
+       "Levadiakos"
+      ],
+      "formacion": "3-4-3"
+     },
+     {
+      "fecha": "2026-11-22",
+      "event_id": "401896726",
+      "rivales": [
+       "Panathinaikos",
+       "OFI Crete"
+      ],
+      "formacion": "3-4-3"
+     },
+     {
+      "fecha": "2026-11-08",
+      "event_id": "401896729",
+      "rivales": [
+       "OFI Crete",
+       "Atromitos"
+      ],
+      "formacion": "3-4-3"
+     },
+     {
+      "fecha": "2026-11-01",
+      "event_id": "401896735",
+      "rivales": [
+       "Panetolikos",
+       "OFI Crete"
+      ],
+      "formacion": "3-4-3"
+     }
+    ],
+    "formacion": "3-4-3",
+    "jugadores": [
+     {
+      "jugador": "Klidman Lilo",
+      "pos": "G",
+      "titularidades": 3,
+      "minutos": 270
+     },
+     {
+      "jugador": "Dimitris Nikolaou",
+      "pos": "D",
+      "titularidades": 4,
+      "minutos": 360
+     },
+     {
+      "jugador": "Christos Shelis",
+      "pos": "D",
+      "titularidades": 3,
+      "minutos": 270
+     },
+     {
+      "jugador": "Kresimir Krizmanic",
+      "pos": "D",
+      "titularidades": 3,
+      "minutos": 270
+     },
+     {
+      "jugador": "Andreas Bouchalakis",
+      "pos": "M",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Nicolaos Athanasiou",
+      "pos": "M",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Thanasis Androutsos",
+      "pos": "M",
+      "titularidades": 4,
+      "minutos": 360
+     },
+     {
+      "jugador": "Lorenzo Dickmann",
+      "pos": "M",
+      "titularidades": 3,
+      "minutos": 270
+     },
+     {
+      "jugador": "Thiago Thomas Nuss",
+      "pos": "F",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Taxiarchis Fountas",
+      "pos": "F",
+      "titularidades": 4,
+      "minutos": 360
+     },
+     {
+      "jugador": "Aitor Cantalapiedra",
+      "pos": "F",
+      "titularidades": 3,
+      "minutos": 270
+     }
+    ],
+    "fuerza": {
+     "valor": 98.5,
+     "A_goles": 100,
+     "B_minutos": 100,
+     "C_puntos": 95.1,
+     "goles_asist": 5.0,
+     "minutos": 3780,
+     "puntos": 78,
+     "mejor": {
+      "goles_asist": 5.0,
+      "minutos": 3780,
+      "puntos": 82
+     }
+    },
+    "revisiones": [],
+    "fallos_summary": [],
+    "probable": true
+   }
+  },
+  {
+   "fecha": "2026-12-14",
+   "liga": "ita.1",
+   "local": "Atalanta",
+   "visita": "Genoa",
+   "local_xi": {
+    "equipo": "Atalanta",
+    "liga": "ita.1",
+    "ventana_partidos": 5,
+    "ventana": [
+     {
+      "fecha": "2026-12-06",
+      "event_id": "401875029",
+      "rivales": [
+       "Lazio",
+       "Atalanta"
+      ],
+      "formacion": "4-5-1"
+     },
+     {
+      "fecha": "2026-11-30",
+      "event_id": "401875095",
+      "rivales": [
+       "Lecce",
+       "Atalanta"
+      ],
+      "formacion": "4-5-1"
+     },
+     {
+      "fecha": "2026-11-22",
+      "event_id": "401875001",
+      "rivales": [
+       "Atalanta",
+       "Internazionale"
+      ],
+      "formacion": "4-5-1"
+     },
+     {
+      "fecha": "2026-11-08",
+      "event_id": "401874800",
+      "rivales": [
+       "Monza",
+       "Atalanta"
+      ],
+      "formacion": "4-5-1"
+     },
+     {
+      "fecha": "2026-11-02",
+      "event_id": "401874971",
+      "rivales": [
+       "Atalanta",
+       "Parma"
+      ],
+      "formacion": "4-5-1"
+     }
+    ],
+    "formacion": "4-5-1",
+    "jugadores": [
+     {
+      "jugador": "Marco Sportiello",
+      "pos": "G",
+      "titularidades": 3,
+      "minutos": 270
+     },
+     {
+      "jugador": "Giorgio Scalvini",
+      "pos": "D",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Davide Zappacosta",
+      "pos": "D",
+      "titularidades": 5,
+      "minutos": 436
+     },
+     {
+      "jugador": "Raoul Bellanova",
+      "pos": "D",
+      "titularidades": 3,
+      "minutos": 238
+     },
+     {
+      "jugador": "Thomas Kristensen",
+      "pos": "D",
+      "titularidades": 2,
+      "minutos": 180
+     },
+     {
+      "jugador": "Nicola Zalewski",
+      "pos": "M",
+      "titularidades": 5,
+      "minutos": 411
+     },
+     {
+      "jugador": "Charles De Ketelaere",
+      "pos": "M",
+      "titularidades": 5,
+      "minutos": 389
+     },
+     {
+      "jugador": "Mario Pasalic",
+      "pos": "M",
+      "titularidades": 4,
+      "minutos": 360
+     },
+     {
+      "jugador": "Eljif Elmas",
+      "pos": "M",
+      "titularidades": 4,
+      "minutos": 316
+     },
+     {
+      "jugador": "Franck Kessié",
+      "pos": "M",
+      "titularidades": 3,
+      "minutos": 270
+     },
+     {
+      "jugador": "Nikola Krstovic",
+      "pos": "F",
+      "titularidades": 5,
+      "minutos": 441
+     }
+    ],
+    "fuerza": {
+     "valor": 98.7,
+     "A_goles": 100,
+     "B_minutos": 99.5,
+     "C_puntos": 96.2,
+     "goles_asist": 14.0,
+     "minutos": 3811,
+     "puntos": 75,
+     "mejor": {
+      "goles_asist": 14.0,
+      "minutos": 3831,
+      "puntos": 78
+     }
+    },
+    "revisiones": [],
+    "fallos_summary": [],
+    "probable": true
+   },
+   "visita_xi": {
+    "equipo": "Genoa",
+    "liga": "ita.1",
+    "ventana_partidos": 5,
+    "ventana": [
+     {
+      "fecha": "2026-12-06",
+      "event_id": "401875017",
+      "rivales": [
+       "Genoa",
+       "Torino"
+      ],
+      "formacion": "3-4-3"
+     },
+     {
+      "fecha": "2026-11-28",
+      "event_id": "401874977",
+      "rivales": [
+       "Internazionale",
+       "Genoa"
+      ],
+      "formacion": "3-4-3"
+     },
+     {
+      "fecha": "2026-11-22",
+      "event_id": "401874960",
+      "rivales": [
+       "Sassuolo",
+       "Genoa"
+      ],
+      "formacion": "3-4-3"
+     },
+     {
+      "fecha": "2026-11-08",
+      "event_id": "401875018",
+      "rivales": [
+       "Genoa",
+       "AC Milan"
+      ],
+      "formacion": "3-4-3"
+     },
+     {
+      "fecha": "2026-11-01",
+      "event_id": "401874968",
+      "rivales": [
+       "Lecce",
+       "Genoa"
+      ],
+      "formacion": "3-4-3"
+     }
+    ],
+    "formacion": "3-4-3",
+    "jugadores": [
+     {
+      "jugador": "Justin Bijlow",
+      "pos": "G",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Johan Vásquez",
+      "pos": "D",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Alessandro Marcandalli",
+      "pos": "D",
+      "titularidades": 5,
+      "minutos": 422
+     },
+     {
+      "jugador": "Leo Østigard",
+      "pos": "D",
+      "titularidades": 3,
+      "minutos": 270
+     },
+     {
+      "jugador": "Mikael Ellertsson",
+      "pos": "M",
+      "titularidades": 5,
+      "minutos": 442
+     },
+     {
+      "jugador": "Hamed Traoré",
+      "pos": "M",
+      "titularidades": 5,
+      "minutos": 388
+     },
+     {
+      "jugador": "Kingsley Ehizibue",
+      "pos": "M",
+      "titularidades": 4,
+      "minutos": 360
+     },
+     {
+      "jugador": "Samuel Wiafe",
+      "pos": "M",
+      "titularidades": 3,
+      "minutos": 234
+     },
+     {
+      "jugador": "Milutin Osmajic",
+      "pos": "F",
+      "titularidades": 5,
+      "minutos": 415
+     },
+     {
+      "jugador": "Junior Messias",
+      "pos": "F",
+      "titularidades": 5,
+      "minutos": 353
+     },
+     {
+      "jugador": "Vitinha",
+      "pos": "F",
+      "titularidades": 1,
+      "minutos": 90
+     }
+    ],
+    "fuerza": {
+     "valor": 92.1,
+     "A_goles": 83.3,
+     "B_minutos": 100.0,
+     "C_puntos": 95.8,
+     "goles_asist": 10.0,
+     "minutos": 3929,
+     "puntos": 69,
+     "mejor": {
+      "goles_asist": 12.0,
+      "minutos": 3930,
+      "puntos": 72
+     }
+    },
+    "revisiones": [],
+    "fallos_summary": [],
+    "probable": true
+   }
+  },
+  {
+   "fecha": "2026-12-14",
+   "liga": "ita.1",
+   "local": "Juventus",
+   "visita": "Monza",
+   "local_xi": {
+    "equipo": "Juventus",
+    "liga": "ita.1",
+    "ventana_partidos": 5,
+    "ventana": [
+     {
+      "fecha": "2026-12-06",
+      "event_id": "401875006",
+      "rivales": [
+       "Juventus",
+       "Udinese"
+      ],
+      "formacion": "3-4-3"
+     },
+     {
+      "fecha": "2026-11-29",
+      "event_id": "401874994",
+      "rivales": [
+       "Como",
+       "Juventus"
+      ],
+      "formacion": "3-5-2"
+     },
+     {
+      "fecha": "2026-11-22",
+      "event_id": "401875008",
+      "rivales": [
+       "Juventus",
+       "Venezia"
+      ],
+      "formacion": "4-5-1"
+     },
+     {
+      "fecha": "2026-11-08",
+      "event_id": "401875003",
+      "rivales": [
+       "Fiorentina",
+       "Juventus"
+      ],
+      "formacion": "4-4-2"
+     },
+     {
+      "fecha": "2026-11-01",
+      "event_id": "401874949",
+      "rivales": [
+       "Juventus",
+       "Napoli"
+      ],
+      "formacion": "4-4-2"
+     }
+    ],
+    "formacion": "4-4-2",
+    "jugadores": [
+     {
+      "jugador": "Guglielmo Vicario",
+      "pos": "G",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Bremer",
+      "pos": "D",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Pierre Kalulu",
+      "pos": "D",
+      "titularidades": 4,
+      "minutos": 351
+     },
+     {
+      "jugador": "Jhon Lucumí",
+      "pos": "D",
+      "titularidades": 3,
+      "minutos": 251
+     },
+     {
+      "jugador": "Juan Cabal",
+      "pos": "D",
+      "titularidades": 3,
+      "minutos": 212
+     },
+     {
+      "jugador": "Teun Koopmeiners",
+      "pos": "M",
+      "titularidades": 5,
+      "minutos": 443
+     },
+     {
+      "jugador": "Weston McKennie",
+      "pos": "M",
+      "titularidades": 5,
+      "minutos": 393
+     },
+     {
+      "jugador": "Zeki Çelik",
+      "pos": "M",
+      "titularidades": 3,
+      "minutos": 247
+     },
+     {
+      "jugador": "Douglas Luiz",
+      "pos": "M",
+      "titularidades": 3,
+      "minutos": 225
+     },
+     {
+      "jugador": "Randal Kolo Muani",
+      "pos": "F",
+      "titularidades": 4,
+      "minutos": 323
+     },
+     {
+      "jugador": "Nick Woltemade",
+      "pos": "F",
+      "titularidades": 4,
+      "minutos": 295
+     }
+    ],
+    "fuerza": {
+     "valor": 94.5,
+     "A_goles": 91.7,
+     "B_minutos": 100,
+     "C_puntos": 92.7,
+     "goles_asist": 11.0,
+     "minutos": 3728,
+     "puntos": 89,
+     "mejor": {
+      "goles_asist": 12.0,
+      "minutos": 3728,
+      "puntos": 96
+     }
+    },
+    "revisiones": [],
+    "fallos_summary": [],
+    "probable": true
+   },
+   "visita_xi": {
+    "equipo": "Monza",
+    "liga": "ita.1",
+    "ventana_partidos": 5,
+    "ventana": [
+     {
+      "fecha": "2026-12-05",
+      "event_id": "401874975",
+      "rivales": [
+       "Monza",
+       "Como"
+      ],
+      "formacion": "3-4-3"
+     },
+     {
+      "fecha": "2026-11-29",
+      "event_id": "401874769",
+      "rivales": [
+       "AS Roma",
+       "Monza"
+      ],
+      "formacion": "3-4-3"
+     },
+     {
+      "fecha": "2026-11-23",
+      "event_id": "401875009",
+      "rivales": [
+       "Monza",
+       "Fiorentina"
+      ],
+      "formacion": "3-5-2"
+     },
+     {
+      "fecha": "2026-11-08",
+      "event_id": "401874800",
+      "rivales": [
+       "Monza",
+       "Atalanta"
+      ],
+      "formacion": "3-5-2"
+     },
+     {
+      "fecha": "2026-10-31",
+      "event_id": "401874798",
+      "rivales": [
+       "Bologna",
+       "Monza"
+      ],
+      "formacion": "3-4-3"
+     }
+    ],
+    "formacion": "3-4-3",
+    "jugadores": [
+     {
+      "jugador": "Demba Thiam",
+      "pos": "G",
+      "titularidades": 3,
+      "minutos": 270
+     },
+     {
+      "jugador": "Eddy Kouadio",
+      "pos": "D",
+      "titularidades": 5,
+      "minutos": 366
+     },
+     {
+      "jugador": "Saba Goglichidze",
+      "pos": "D",
+      "titularidades": 4,
+      "minutos": 322
+     },
+     {
+      "jugador": "Lorenzo Lucchesi",
+      "pos": "D",
+      "titularidades": 3,
+      "minutos": 270
+     },
+     {
+      "jugador": "Ricardo Mangas",
+      "pos": "M",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Leonardo Colombo",
+      "pos": "M",
+      "titularidades": 5,
+      "minutos": 420
+     },
+     {
+      "jugador": "Samuele Birindelli",
+      "pos": "M",
+      "titularidades": 4,
+      "minutos": 304
+     },
+     {
+      "jugador": "Matteo Pessina",
+      "pos": "M",
+      "titularidades": 3,
+      "minutos": 265
+     },
+     {
+      "jugador": "Gustavo Varela",
+      "pos": "F",
+      "titularidades": 5,
+      "minutos": 431
+     },
+     {
+      "jugador": "Jay Robinson",
+      "pos": "F",
+      "titularidades": 4,
+      "minutos": 271
+     },
+     {
+      "jugador": "Dany Mota",
+      "pos": "F",
+      "titularidades": 3,
+      "minutos": 237
+     }
+    ],
+    "fuerza": {
+     "valor": 100.0,
+     "A_goles": 100,
+     "B_minutos": 100,
+     "C_puntos": 100,
+     "goles_asist": 9.0,
+     "minutos": 3733,
+     "puntos": 66,
+     "mejor": {
+      "goles_asist": 9.0,
+      "minutos": 3733,
+      "puntos": 66
+     }
+    },
+    "revisiones": [],
+    "fallos_summary": [],
+    "probable": true
+   }
+  },
+  {
+   "fecha": "2026-12-14",
+   "liga": "por.1",
+   "local": "Benfica",
+   "visita": "Braga",
+   "local_xi": {
+    "equipo": "Benfica",
+    "liga": "por.1",
+    "ventana_partidos": 5,
+    "ventana": [
+     {
+      "fecha": "2026-12-05",
+      "event_id": "401885379",
+      "rivales": [
+       "C.D. Nacional",
+       "Benfica"
+      ],
+      "formacion": "4-5-1"
+     },
+     {
+      "fecha": "2026-11-30",
+      "event_id": "401885386",
+      "rivales": [
+       "Benfica",
+       "FC Famalicao"
+      ],
+      "formacion": "4-5-1"
+     },
+     {
+      "fecha": "2026-11-08",
+      "event_id": "401885401",
+      "rivales": [
+       "Estrela",
+       "Benfica"
+      ],
+      "formacion": "4-5-1"
+     },
+     {
+      "fecha": "2026-11-02",
+      "event_id": "401885403",
+      "rivales": [
+       "Benfica",
+       "Alverca"
+      ],
+      "formacion": "4-5-1"
+     },
+     {
+      "fecha": "2026-10-26",
+      "event_id": "401885414",
+      "rivales": [
+       "Santa Clara",
+       "Benfica"
+      ],
+      "formacion": "4-5-1"
+     }
+    ],
+    "formacion": "4-5-1",
+    "jugadores": [
+     {
+      "jugador": "Samuel Soares",
+      "pos": "G",
+      "titularidades": 3,
+      "minutos": 270
+     },
+     {
+      "jugador": "Samuel Dahl",
+      "pos": "D",
+      "titularidades": 5,
+      "minutos": 444
+     },
+     {
+      "jugador": "Alexander Bah",
+      "pos": "D",
+      "titularidades": 5,
+      "minutos": 444
+     },
+     {
+      "jugador": "Tomás Araújo",
+      "pos": "D",
+      "titularidades": 5,
+      "minutos": 417
+     },
+     {
+      "jugador": "Clément Lenglet",
+      "pos": "D",
+      "titularidades": 5,
+      "minutos": 405
+     },
+     {
+      "jugador": "Gianluca Prestianni",
+      "pos": "M",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "João Palhinha",
+      "pos": "M",
+      "titularidades": 5,
+      "minutos": 418
+     },
+     {
+      "jugador": "Georgiy Sudakov",
+      "pos": "M",
+      "titularidades": 4,
+      "minutos": 360
+     },
+     {
+      "jugador": "Andreas Schjelderup",
+      "pos": "M",
+      "titularidades": 3,
+      "minutos": 211
+     },
+     {
+      "jugador": "Claudio Echeverri",
+      "pos": "M",
+      "titularidades": 3,
+      "minutos": 199
+     },
+     {
+      "jugador": "Vangelis Pavlidis",
+      "pos": "F",
+      "titularidades": 5,
+      "minutos": 434
+     }
+    ],
+    "fuerza": {
+     "valor": 100.0,
+     "A_goles": 100,
+     "B_minutos": 100,
+     "C_puntos": 100,
+     "goles_asist": 19.0,
+     "minutos": 4155,
+     "puntos": 153,
+     "mejor": {
+      "goles_asist": 19.0,
+      "minutos": 4155,
+      "puntos": 153
+     }
+    },
+    "revisiones": [],
+    "fallos_summary": [],
+    "probable": true
+   },
+   "visita_xi": {
+    "equipo": "Braga",
+    "liga": "por.1",
+    "ventana_partidos": 5,
+    "ventana": [
+     {
+      "fecha": "2026-12-05",
+      "event_id": "401885382",
+      "rivales": [
+       "Braga",
+       "Arouca"
+      ],
+      "formacion": "3-5-2"
+     },
+     {
+      "fecha": "2026-11-30",
+      "event_id": "401885391",
+      "rivales": [
+       "Casa Pia",
+       "Braga"
+      ],
+      "formacion": "4-5-1"
+     },
+     {
+      "fecha": "2026-11-08",
+      "event_id": "401885397",
+      "rivales": [
+       "Rio Ave",
+       "Braga"
+      ],
+      "formacion": "3-4-3"
+     },
+     {
+      "fecha": "2026-11-01",
+      "event_id": "401885409",
+      "rivales": [
+       "Braga",
+       "FC Famalicao"
+      ],
+      "formacion": "4-5-1"
+     },
+     {
+      "fecha": "2026-10-25",
+      "event_id": "401885416",
+      "rivales": [
+       "C.D. Nacional",
+       "Braga"
+      ],
+      "formacion": "3-4-3"
+     }
+    ],
+    "formacion": "4-5-1",
+    "jugadores": [
+     {
+      "jugador": "Bernardo",
+      "pos": "G",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Gustaf Lagerbielke",
+      "pos": "D",
+      "titularidades": 4,
+      "minutos": 360
+     },
+     {
+      "jugador": "Adrian Leon Barisic",
+      "pos": "D",
+      "titularidades": 4,
+      "minutos": 360
+     },
+     {
+      "jugador": "Diogo Travassos",
+      "pos": "D",
+      "titularidades": 3,
+      "minutos": 270
+     },
+     {
+      "jugador": "Víctor Gómez",
+      "pos": "D",
+      "titularidades": 3,
+      "minutos": 270
+     },
+     {
+      "jugador": "Ricardo Horta",
+      "pos": "M",
+      "titularidades": 5,
+      "minutos": 426
+     },
+     {
+      "jugador": "Gorby",
+      "pos": "M",
+      "titularidades": 4,
+      "minutos": 360
+     },
+     {
+      "jugador": "João Moutinho",
+      "pos": "M",
+      "titularidades": 4,
+      "minutos": 330
+     },
+     {
+      "jugador": "Gabri Martínez",
+      "pos": "M",
+      "titularidades": 4,
+      "minutos": 285
+     },
+     {
+      "jugador": "Mario Dorgeles",
+      "pos": "M",
+      "titularidades": 2,
+      "minutos": 175
+     },
+     {
+      "jugador": "Pau Víctor",
+      "pos": "F",
+      "titularidades": 4,
+      "minutos": 339
+     }
+    ],
+    "fuerza": {
+     "valor": 95.6,
+     "A_goles": 90.0,
+     "B_minutos": 98.7,
+     "C_puntos": 100,
+     "goles_asist": 9.0,
+     "minutos": 3856,
+     "puntos": 98,
+     "mejor": {
+      "goles_asist": 10.0,
+      "minutos": 3905,
+      "puntos": 98
+     }
+    },
+    "revisiones": [],
+    "fallos_summary": [],
+    "probable": true
+   }
+  },
+  {
+   "fecha": "2026-12-14",
+   "liga": "tur.1",
+   "local": "Gaziantep FK",
+   "visita": "Besiktas",
+   "local_xi": {
+    "equipo": "Gaziantep FK",
+    "liga": "tur.1",
+    "ventana_partidos": 5,
+    "ventana": [
+     {
+      "fecha": "2026-12-05",
+      "event_id": "401888232",
+      "rivales": [
+       "Konyaspor",
+       "Gaziantep FK"
+      ],
+      "formacion": "4-5-1"
+     },
+     {
+      "fecha": "2026-11-28",
+      "event_id": "401888368",
+      "rivales": [
+       "Gaziantep FK",
+       "Amed SFK"
+      ],
+      "formacion": "4-4-2"
+     },
+     {
+      "fecha": "2026-11-21",
+      "event_id": "401888247",
+      "rivales": [
+       "Genclerbirligi",
+       "Gaziantep FK"
+      ],
+      "formacion": "5-4-1"
+     },
+     {
+      "fecha": "2026-11-06",
+      "event_id": "401888256",
+      "rivales": [
+       "Gaziantep FK",
+       "Kasimpasa"
+      ],
+      "formacion": "5-4-1"
+     },
+     {
+      "fecha": "2026-11-01",
+      "event_id": "401888263",
+      "rivales": [
+       "Trabzonspor",
+       "Gaziantep FK"
+      ],
+      "formacion": "4-5-1"
+     }
+    ],
+    "formacion": "4-5-1",
+    "jugadores": [
+     {
+      "jugador": "Mehmet Ataberk Dadadeniz",
+      "pos": "G",
+      "titularidades": 3,
+      "minutos": 270
+     },
+     {
+      "jugador": "Deian Sorescu",
+      "pos": "D",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Myenty Abena",
+      "pos": "D",
+      "titularidades": 4,
+      "minutos": 360
+     },
+     {
+      "jugador": "Efe Sarikaya",
+      "pos": "D",
+      "titularidades": 4,
+      "minutos": 360
+     },
+     {
+      "jugador": "Arda Kizildag",
+      "pos": "D",
+      "titularidades": 3,
+      "minutos": 270
+     },
+     {
+      "jugador": "Drissa Camara",
+      "pos": "M",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Kacper Kozlowski",
+      "pos": "M",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Victor Gidado",
+      "pos": "M",
+      "titularidades": 4,
+      "minutos": 360
+     },
+     {
+      "jugador": "Ulrich Meleke",
+      "pos": "M",
+      "titularidades": 3,
+      "minutos": 270
+     },
+     {
+      "jugador": "Ogün Özçiçek",
+      "pos": "M",
+      "titularidades": 2,
+      "minutos": 180
+     },
+     {
+      "jugador": "Halil Dervisoglu",
+      "pos": "F",
+      "titularidades": 3,
+      "minutos": 270
+     }
+    ],
+    "fuerza": {
+     "valor": 70.0,
+     "A_goles": 100,
+     "B_minutos": 100,
+     "C_puntos": 0,
+     "goles_asist": 1.0,
+     "minutos": 3690,
+     "puntos": 0,
+     "mejor": {
+      "goles_asist": 1.0,
+      "minutos": 3690,
+      "puntos": 0
+     }
+    },
+    "revisiones": [],
+    "fallos_summary": [],
+    "probable": true
+   },
+   "visita_xi": {
+    "equipo": "Besiktas",
+    "liga": "tur.1",
+    "ventana_partidos": 5,
+    "ventana": [
+     {
+      "fecha": "2026-12-06",
+      "event_id": "401888230",
+      "rivales": [
+       "Besiktas",
+       "Samsunspor"
+      ],
+      "formacion": "5-4-1"
+     },
+     {
+      "fecha": "2026-11-30",
+      "event_id": "401888237",
+      "rivales": [
+       "Besiktas",
+       "Galatasaray"
+      ],
+      "formacion": "5-4-1"
+     },
+     {
+      "fecha": "2026-11-22",
+      "event_id": "401888246",
+      "rivales": [
+       "Konyaspor",
+       "Besiktas"
+      ],
+      "formacion": "5-4-1"
+     },
+     {
+      "fecha": "2026-11-08",
+      "event_id": "401888251",
+      "rivales": [
+       "Besiktas",
+       "Genclerbirligi"
+      ],
+      "formacion": "5-4-1"
+     },
+     {
+      "fecha": "2026-11-01",
+      "event_id": "401888262",
+      "rivales": [
+       "Kasimpasa",
+       "Besiktas"
+      ],
+      "formacion": "5-4-1"
+     }
+    ],
+    "formacion": "5-4-1",
+    "jugadores": [
+     {
+      "jugador": "Alexander Nübel",
+      "pos": "G",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Emmanuel Agbadou",
+      "pos": "D",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Salih Özcan",
+      "pos": "D",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Amir Murillo",
+      "pos": "D",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Emir Han Topcu",
+      "pos": "D",
+      "titularidades": 4,
+      "minutos": 360
+     },
+     {
+      "jugador": "Ridvan Yilmaz",
+      "pos": "D",
+      "titularidades": 4,
+      "minutos": 360
+     },
+     {
+      "jugador": "Leandro Trossard",
+      "pos": "M",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Wilfred Ndidi",
+      "pos": "M",
+      "titularidades": 4,
+      "minutos": 360
+     },
+     {
+      "jugador": "Orkun Kökçü",
+      "pos": "M",
+      "titularidades": 3,
+      "minutos": 270
+     },
+     {
+      "jugador": "Junior Olaitan",
+      "pos": "M",
+      "titularidades": 3,
+      "minutos": 270
+     },
+     {
+      "jugador": "Dusan Vlahovic",
+      "pos": "F",
+      "titularidades": 5,
+      "minutos": 450
+     }
+    ],
+    "fuerza": {
+     "valor": 96.4,
+     "A_goles": 90.9,
+     "B_minutos": 100,
+     "C_puntos": 100,
+     "goles_asist": 20.0,
+     "minutos": 4320,
+     "puntos": 104,
+     "mejor": {
+      "goles_asist": 22.0,
+      "minutos": 4320,
+      "puntos": 104
+     }
+    },
+    "revisiones": [],
+    "fallos_summary": [],
+    "probable": true
+   }
+  },
+  {
+   "fecha": "2026-12-16",
+   "liga": "col.1",
+   "local": "Atlético Bucaramanga",
+   "visita": "Independiente Santa Fe",
+   "local_xi": {
+    "equipo": "Atlético Bucaramanga",
+    "liga": "col.1",
+    "ventana_partidos": 5,
+    "ventana": [
+     {
+      "fecha": "2026-12-13",
+      "event_id": "401940753",
+      "rivales": [
+       "Independiente Santa Fe",
+       "Atlético Bucaramanga"
+      ],
+      "formacion": "4-4-2"
+     },
+     {
+      "fecha": "2026-12-09",
+      "event_id": "401937811",
+      "rivales": [
+       "América de Cali",
+       "Atlético Bucaramanga"
+      ],
+      "formacion": "4-4-2"
+     },
+     {
+      "fecha": "2026-12-06",
+      "event_id": "401937616",
+      "rivales": [
+       "Atlético Bucaramanga",
+       "Millonarios"
+      ],
+      "formacion": "4-3-3"
+     },
+     {
+      "fecha": "2026-12-01",
+      "event_id": "401936053",
+      "rivales": [
+       "Atlético Bucaramanga",
+       "Deportivo Cali"
+      ],
+      "formacion": "4-4-2"
+     },
+     {
+      "fecha": "2026-11-27",
+      "event_id": "401936055",
+      "rivales": [
+       "Deportivo Cali",
+       "Atlético Bucaramanga"
+      ],
+      "formacion": "4-3-3"
+     }
+    ],
+    "formacion": "4-4-2",
+    "jugadores": [
+     {
+      "jugador": "Cristopher Fiermarin",
+      "pos": "G",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "José Ortiz",
+      "pos": "D",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Carlos Romaña",
+      "pos": "D",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Aldair Gutiérrez",
+      "pos": "D",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Fredy Hinestroza",
+      "pos": "D",
+      "titularidades": 5,
+      "minutos": 327
+     },
+     {
+      "jugador": "Edwin Fabri Castro",
+      "pos": "M",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Felix Charrupí",
+      "pos": "M",
+      "titularidades": 5,
+      "minutos": 344
+     },
+     {
+      "jugador": "Fredy Salazar",
+      "pos": "M",
+      "titularidades": 4,
+      "minutos": 360
+     },
+     {
+      "jugador": "Leonardo Flores",
+      "pos": "M",
+      "titularidades": 4,
+      "minutos": 284
+     },
+     {
+      "jugador": "Enmerson Batalla",
+      "pos": "F",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Luciano Pons",
+      "pos": "F",
+      "titularidades": 5,
+      "minutos": 412
+     }
+    ],
+    "fuerza": {
+     "valor": 100.0,
+     "A_goles": 100,
+     "B_minutos": 100,
+     "C_puntos": 100,
+     "goles_asist": 18.0,
+     "minutos": 4427,
+     "puntos": 139,
+     "mejor": {
+      "goles_asist": 18.0,
+      "minutos": 4427,
+      "puntos": 139
+     }
+    },
+    "revisiones": [],
+    "fallos_summary": [],
+    "probable": true
+   },
+   "visita_xi": {
+    "equipo": "Independiente Santa Fe",
+    "liga": "col.1",
+    "ventana_partidos": 5,
+    "ventana": [
+     {
+      "fecha": "2026-12-13",
+      "event_id": "401940753",
+      "rivales": [
+       "Independiente Santa Fe",
+       "Atlético Bucaramanga"
+      ],
+      "formacion": "4-5-1"
+     },
+     {
+      "fecha": "2026-12-10",
+      "event_id": "401937810",
+      "rivales": [
+       "Independiente Santa Fe",
+       "Independiente Medellín"
+      ],
+      "formacion": "4-4-2"
+     },
+     {
+      "fecha": "2026-12-07",
+      "event_id": "401937614",
+      "rivales": [
+       "Once Caldas",
+       "Independiente Santa Fe"
+      ],
+      "formacion": "4-4-2"
+     },
+     {
+      "fecha": "2026-12-03",
+      "event_id": "401936042",
+      "rivales": [
+       "Atlético Nacional",
+       "Independiente Santa Fe"
+      ],
+      "formacion": "4-4-2"
+     },
+     {
+      "fecha": "2026-11-29",
+      "event_id": "401936045",
+      "rivales": [
+       "Independiente Santa Fe",
+       "Atlético Nacional"
+      ],
+      "formacion": "4-4-2"
+     }
+    ],
+    "formacion": "4-4-2",
+    "jugadores": [
+     {
+      "jugador": "Andrés Mosquera",
+      "pos": "G",
+      "titularidades": 4,
+      "minutos": 360
+     },
+     {
+      "jugador": "Víctor Moreno",
+      "pos": "D",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Emanuel Olivera",
+      "pos": "D",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Luis Palacios",
+      "pos": "D",
+      "titularidades": 5,
+      "minutos": 441
+     },
+     {
+      "jugador": "Helibelton Palacios",
+      "pos": "D",
+      "titularidades": 5,
+      "minutos": 431
+     },
+     {
+      "jugador": "Johan Torres",
+      "pos": "M",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Daniel Torres",
+      "pos": "M",
+      "titularidades": 5,
+      "minutos": 442
+     },
+     {
+      "jugador": "Emerson Rodríguez",
+      "pos": "M",
+      "titularidades": 5,
+      "minutos": 401
+     },
+     {
+      "jugador": "Omar Fernández",
+      "pos": "M",
+      "titularidades": 3,
+      "minutos": 224
+     },
+     {
+      "jugador": "Franco Fagúndez",
+      "pos": "F",
+      "titularidades": 5,
+      "minutos": 417
+     },
+     {
+      "jugador": "Nahuel Bustos",
+      "pos": "F",
+      "titularidades": 5,
+      "minutos": 372
+     }
+    ],
+    "fuerza": {
+     "valor": 100.0,
+     "A_goles": 100,
+     "B_minutos": 100,
+     "C_puntos": 100,
+     "goles_asist": 8.0,
+     "minutos": 4505,
+     "puntos": 85,
+     "mejor": {
+      "goles_asist": 8.0,
+      "minutos": 4505,
+      "puntos": 85
+     }
+    },
+    "revisiones": [],
+    "fallos_summary": [],
+    "probable": true
+   }
+  },
+  {
+   "fecha": "2026-12-16",
+   "liga": "gre.1",
+   "local": "Atromitos",
+   "visita": "AEK Athens",
+   "local_xi": {
+    "equipo": "Atromitos",
+    "liga": "gre.1",
+    "ventana_partidos": 5,
+    "ventana": [
+     {
+      "fecha": "2026-12-13",
+      "event_id": "401896712",
+      "rivales": [
+       "Atromitos",
+       "Olympiacos"
+      ],
+      "formacion": "4-5-1"
+     },
+     {
+      "fecha": "2026-12-07",
+      "event_id": "401896715",
+      "rivales": [
+       "Panetolikos",
+       "Atromitos"
+      ],
+      "formacion": "4-5-1"
+     },
+     {
+      "fecha": "2026-11-29",
+      "event_id": "401896719",
+      "rivales": [
+       "Atromitos",
+       "Panathinaikos"
+      ],
+      "formacion": "4-5-1"
+     },
+     {
+      "fecha": "2026-11-22",
+      "event_id": "401896727",
+      "rivales": [
+       "Levadiakos",
+       "Atromitos"
+      ],
+      "formacion": "4-5-1"
+     },
+     {
+      "fecha": "2026-11-08",
+      "event_id": "401896729",
+      "rivales": [
+       "OFI Crete",
+       "Atromitos"
+      ],
+      "formacion": "4-5-1"
+     }
+    ],
+    "formacion": "4-5-1",
+    "jugadores": [
+     {
+      "jugador": "Lefteris Choutesiotis",
+      "pos": "G",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Georgios Papadopoulos",
+      "pos": "D",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Hördur Magnússon",
+      "pos": "D",
+      "titularidades": 4,
+      "minutos": 360
+     },
+     {
+      "jugador": "Dimitris Tsakmakis",
+      "pos": "D",
+      "titularidades": 4,
+      "minutos": 360
+     },
+     {
+      "jugador": "Mattheos Mountes",
+      "pos": "D",
+      "titularidades": 4,
+      "minutos": 360
+     },
+     {
+      "jugador": "Thanasis Karamanis",
+      "pos": "M",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Serginho",
+      "pos": "M",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Steven Zuber",
+      "pos": "M",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Samuel Moutoussamy",
+      "pos": "M",
+      "titularidades": 4,
+      "minutos": 360
+     },
+     {
+      "jugador": "Kelvin Ofori",
+      "pos": "M",
+      "titularidades": 2,
+      "minutos": 180
+     },
+     {
+      "jugador": "Juan Perea",
+      "pos": "F",
+      "titularidades": 5,
+      "minutos": 450
+     }
+    ],
+    "fuerza": {
+     "valor": 100.0,
+     "A_goles": 100,
+     "B_minutos": 100,
+     "C_puntos": 100,
+     "goles_asist": 5.0,
+     "minutos": 4320,
+     "puntos": 19,
+     "mejor": {
+      "goles_asist": 5.0,
+      "minutos": 4320,
+      "puntos": 19
+     }
+    },
+    "revisiones": [],
+    "fallos_summary": [],
+    "probable": true
+   },
+   "visita_xi": {
+    "equipo": "AEK Athens",
+    "liga": "gre.1",
+    "ventana_partidos": 5,
+    "ventana": [
+     {
+      "fecha": "2026-12-13",
+      "event_id": "401896713",
+      "rivales": [
+       "AEK Athens",
+       "Volos NFC"
+      ],
+      "formacion": "4-4-2"
+     },
+     {
+      "fecha": "2026-11-29",
+      "event_id": "401896721",
+      "rivales": [
+       "AEK Athens",
+       "PAOK"
+      ],
+      "formacion": "4-4-2"
+     },
+     {
+      "fecha": "2026-11-21",
+      "event_id": "401896810",
+      "rivales": [
+       "Kalamata",
+       "AEK Athens"
+      ],
+      "formacion": "4-4-2"
+     },
+     {
+      "fecha": "2026-11-08",
+      "event_id": "401896733",
+      "rivales": [
+       "AEK Athens",
+       "Levadiakos"
+      ],
+      "formacion": "4-4-2"
+     },
+     {
+      "fecha": "2026-11-01",
+      "event_id": "401896736",
+      "rivales": [
+       "Panathinaikos",
+       "AEK Athens"
+      ],
+      "formacion": "4-4-2"
+     }
+    ],
+    "formacion": "4-4-2",
+    "jugadores": [
+     {
+      "jugador": "Thomas Strakosha",
+      "pos": "G",
+      "titularidades": 3,
+      "minutos": 270
+     },
+     {
+      "jugador": "Filipe Relvas",
+      "pos": "D",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Harold Moukoudi",
+      "pos": "D",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Stavros Pilios",
+      "pos": "D",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Lazaros Rota",
+      "pos": "D",
+      "titularidades": 4,
+      "minutos": 360
+     },
+     {
+      "jugador": "Milán Vitális",
+      "pos": "M",
+      "titularidades": 3,
+      "minutos": 270
+     },
+     {
+      "jugador": "Petros Mantalos",
+      "pos": "M",
+      "titularidades": 3,
+      "minutos": 270
+     },
+     {
+      "jugador": "Razvan Marin",
+      "pos": "M",
+      "titularidades": 3,
+      "minutos": 270
+     },
+     {
+      "jugador": "Lovro Majer",
+      "pos": "M",
+      "titularidades": 3,
+      "minutos": 270
+     },
+     {
+      "jugador": "Luka Jovic",
+      "pos": "F",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Barnabás Varga",
+      "pos": "F",
+      "titularidades": 4,
+      "minutos": 360
+     }
+    ],
+    "fuerza": {
+     "valor": 89.9,
+     "A_goles": 76.9,
+     "B_minutos": 100,
+     "C_puntos": 97.1,
+     "goles_asist": 10.0,
+     "minutos": 3870,
+     "puntos": 102,
+     "mejor": {
+      "goles_asist": 13.0,
+      "minutos": 3870,
+      "puntos": 105
+     }
+    },
+    "revisiones": [],
+    "fallos_summary": [],
+    "probable": true
+   }
+  }
+ ]
+}
