@@ -1,12 +1,12 @@
 # Tabla de momios y valor esperado — Semana 4 (Football AI Agenda)
 
-**Partidos:** 2026-12-11 al 2026-12-13, horas de Monterrey (CST). **Fuente de momios:** ESPN (API pública sin clave), DraftKings salvo que se indique otro proveedor. **Fecha de consulta:** 2026-12-13.
+**Partidos:** 2026-12-11 al 2026-12-13, horas de Monterrey (CST). **Fuente de momios:** ESPN (API pública sin clave), DraftKings salvo que se indique otro proveedor. **Fecha de consulta:** 2026-12-14.
 
 **Método:** EV = probabilidad Poisson (tabla-poisson-semana-4.md) × momio decimal − 1. Probabilidades calibradas (28 nov 2026): se encogen hacia las tasas base reales (α=0.35) antes de calcular el EV; la probabilidad cruda queda en prob_cruda de ev.json. Semáforo (base de Luis, regla v5): verde prob ≥ 60% y momio ≥ 2.0; amarillo EV ≥ 0 y prob ≥ 25% y momio < 8.0; rojo todo lo demás (EV < 0, prob < 25% o momio ≥ 8.0). La línea del total varía por partido (la publicada por DraftKings: 2.5, 3.5 o 4.5); el P(over) se calculó para esa línea desde los xG. BTTS: probabilidad Poisson completa (ambos anotan); el EV se calcula solo con momio BSD (llave 'bsd' en momios.json); sin esa llave no lleva EV porque ESPN/DraftKings no trae momio de BTTS en esta fuente.
 
 | Fecha | Partido | 1X2 (decimal) | EV 1 / X / 2 | Total (línea) | EV Más / Menos | Spread (línea local) | EV Spread local / visitante | P(BTTS) | Mejor pick | EV | Semáforo |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-13 | Guadalajara vs Cruz Azul | 2.10 / 3.40 / 3.45 | -11.7% / +3.2% / -4.7% | 2.5 (1.95 / 1.80) | -0.1% / -12.1% | -0.5 (2.05 / 1.69) | -13.8% / -2.1% | 51.7% | Córners menos 9.5 | +42.2% | 🟢 Verde |
+| 2026-12-13 | Guadalajara vs Cruz Azul | 2.10 / 3.40 / 3.45 | -11.7% / +3.2% / -4.7% | 2.5 (1.95 / 1.80) | -0.1% / -12.1% | -0.5 (2.05 / 1.69) | -13.8% / -2.1% | 51.7% | Empate | +3.2% | 🟡 Amarillo |
 | 2026-12-12 | Fulham vs Brentford | 3.05 / 3.45 / 2.35 | +1.4% / -2.7% / -9.4% | 2.5 (1.77 / 2.05) | -3.8% / -6.4% | +0.5 (1.59 / 2.25) | -2.4% / -13.2% | 51.9% | Local | +1.4% | 🟡 Amarillo |
 | 2026-12-12 | Ipswich Town vs Newcastle United | 3.70 / 3.55 / 2.00 | +22.7% / +3.7% / -24.8% | 2.5 (1.77 / 2.05) | -10.0% / +0.8% | +0.5 (1.80 / 1.91) | +12.3% / -28.2% | 49.2% | Local | +22.7% | 🟡 Amarillo |
 | 2026-12-12 | Liverpool vs Leeds United | 2.00 / 3.70 / 3.65 | -22.1% / +7.2% / +17.1% | 2.5 (1.65 / 2.25) | -6.9% / -2.4% | -0.5 (1.87 / 1.80) | -27.2% / +9.9% | 56.1% | Visita | +17.1% | 🟡 Amarillo |
@@ -17,7 +17,7 @@
 | 2026-12-13 | Crystal Palace vs Manchester United | 3.10 / 3.65 / 2.20 | +55.7% / -9.4% / -45.1% | 2.5 (1.61 / 2.30) | +15.6% / -35.6% | +0.5 (1.65 / 2.10) | +23.5% / -47.6% | 68.8% | Local | +55.7% | 🟡 Amarillo |
 | 2026-12-13 | Sunderland vs Nottingham Forest | 3.95 / 3.15 / 2.10 | +45.2% / +7.9% / -39.1% | 2.5 (2.45 / 1.56) | +5.0% / -11.1% | +0.5 (1.71 / 2.00) | +21.7% / -42.0% | 44.1% | Local | +45.2% | 🟡 Amarillo |
 | 2026-12-11 | Elche vs Sevilla | 3.95 / 3.50 / 1.95 | +15.1% / -13.1% / -10.1% | 2.5 (1.95 / 1.87) | +9.6% / -18.0% | +0.5 (1.83 / 1.87) | -1.1% / -13.9% | 45.9% | Local | +15.1% | 🟡 Amarillo |
-| 2026-12-12 | Levante vs Alavés | 2.60 / 3.40 / 2.70 | -15.7% / +1.0% / +2.2% | 2.5 (1.83 / 1.95) | -10.8% / +0.2% | -0.5 (2.45 / 1.49) | -20.5% / +0.5% | 47.0% | Visita | +2.2% | 🟡 Amarillo |
+| 2026-12-12 | Levante vs Alavés | 2.60 / 3.40 / 2.70 | -15.7% / +1.0% / +2.2% | 2.5 (1.83 / 1.95) | -10.8% / +0.2% | -0.5 (2.45 / 1.49) | -20.5% / +0.5% | 47.0% | AH visitante +0.5 | +2.2% | 🟡 Amarillo |
 | 2026-12-12 | Málaga vs Barcelona | 17.00 / 10.00 / 1.13 | +375.7% / +109.9% / -42.2% | 4.5 (2.20 / 1.67) | +56.0% / -51.5% | +2.5 (1.87 / 1.83) | -8.4% / -6.4% | 52.4% | Local | +375.7% | 🔴 Rojo |
 | 2026-12-12 | Real Betis vs Racing Santander | 1.43 / 5.25 / 6.00 | -39.7% / +48.4% / +78.1% | 3.5 (1.69 / 2.20) | -28.5% / +26.9% | -1.5 (1.91 / 1.77) | -37.9% / +19.4% | 59.1% | Visita | +78.1% | 🟡 Amarillo |
 | 2026-12-12 | Villarreal vs Rayo Vallecano | 1.65 / 4.30 / 4.90 | -21.0% / +32.3% / +3.8% | 3.5 (2.25 / 1.65) | -80.8% / +50.4% | -0.5 (1.57 / 2.25) | -24.5% / +16.9% | 44.4% | Menos 3.5 | +50.4% | 🟡 Amarillo |
@@ -74,19 +74,19 @@
 | 2026-12-12 | Gil Vicente vs Sporting CP | 4.60 / 3.80 / 1.74 | +96.4% / +20.9% / -55.6% | 2.5 (1.87 / 1.87) | -12.9% / -0.2% | +0.5 (2.05 / 1.67) | +52.7% / -57.5% | 47.4% | Local | +96.4% | 🟡 Amarillo |
 | 2026-12-12 | Maritimo vs Rio Ave | 2.10 / 3.30 / 3.50 | -16.3% / +1.7% / +2.7% | 2.5 (2.05 / 1.74) | +2.2% / -12.7% | -0.5 (2.05 / 1.69) | -18.3% / +1.6% | 50.7% | AH visitante +0.5 | +3.7% | 🟡 Amarillo |
 | 2026-12-13 | Casa Pia vs C.D. Nacional | 2.15 / 3.20 / 3.60 | -6.2% / +2.6% / -12.4% | 2.5 (2.15 / 1.65) | -1.8% / -10.6% | -0.5 (2.05 / 1.69) | -10.6% / -4.7% | 46.3% | Empate | +2.6% | 🟡 Amarillo |
-| 2026-12-13 | FC Porto vs Estrela | 1.13 / 9.00 / 17.00 | -35.2% / +120.3% / +212.2% | 3.5 (2.25 / 1.61) | -26.3% / +8.0% | -2.5 (2.30 / 1.54) | -11.2% / -5.4% | 46.2% | Visita | +212.2% | 🔴 Rojo |
+| 2026-12-13 | FC Porto vs Estrela | 1.14 / 8.50 / 16.00 | -34.7% / +108.0% / +193.8% | 3.5 (2.25 / 1.59) | -26.3% / +6.8% | -2.5 (2.40 / 1.51) | -7.3% / -7.1% | 46.2% | Visita | +193.8% | 🔴 Rojo |
 | 2026-12-13 | Moreirense vs FC Famalicao | 2.90 / 3.00 / 2.65 | +15.9% / -15.6% / -15.5% | 2.5 (2.30 / 1.59) | +40.0% / -37.9% | +0.5 (1.48 / 2.50) | +0.5% / -20.3% | 59.4% | Más 2.5 | +40.0% | 🟢 Verde |
 | 2026-12-13 | Vitória de Guimaraes vs Alverca | 2.00 / 3.45 / 3.60 | -7.4% / +7.2% / -18.4% | 2.5 (1.87 / 1.87) | -12.9% / -0.1% | -0.5 (1.95 / 1.77) | -9.6% / -5.0% | 46.1% | Empate | +7.2% | 🟡 Amarillo |
 | 2026-12-12 | Iraklis vs Aris | 3.10 / 3.00 / 2.50 | +44.6% / -14.5% / -37.9% | 2.5 (2.40 / 1.54) | +35.2% / -32.7% | +0.5 (1.53 / 2.35) | +14.7% / -41.6% | 54.8% | Local | +44.6% | 🟡 Amarillo |
 | 2026-12-12 | Kalamata vs Panetolikos | 2.10 / 3.10 / 3.85 | +13.4% / -17.6% / -25.2% | 2.5 (2.15 / 1.65) | +14.3% / -22.9% | -0.5 (2.00 / 1.71) | +8.0% / -21.1% | 46.6% | Más 2.5 | +14.3% | 🟡 Amarillo |
-| 2026-12-12 | Levadiakos vs Asteras Tripoli | 2.10 / 3.15 / 3.80 | +7.7% / -11.5% / -21.7% | 2.5 (2.20 / 1.62) | +12.5% / -20.6% | -0.5 (2.00 / 1.71) | +2.6% / -16.5% | 47.4% | Más 2.5 | +12.5% | 🟡 Amarillo |
+| 2026-12-12 | Levadiakos vs Asteras Tripoli | 2.10 / 3.15 / 3.80 | +7.7% / -11.5% / -21.7% | 2.5 (2.20 / 1.62) | +12.5% / -20.6% | -0.5 (2.00 / 1.71) | +2.6% / -16.5% | 47.4% | AH local -0.5 | +17.4% | 🟡 Amarillo |
 | 2026-12-13 | AEK Athens vs Volos NFC | 1.15 / 8.00 / 15.00 | -29.3% / +72.5% / +157.7% | 3.5 (2.00 / 1.74) | -1.0% / -12.1% | -2.5 (2.20 / 1.61) | +6.0% / -16.8% | 40.0% | Visita | +157.7% | 🔴 Rojo |
 | 2026-12-13 | Atromitos vs Olympiacos | 7.00 / 4.40 / 1.43 | +116.6% / +10.4% / -36.9% | 2.5 (1.80 / 1.95) | +13.1% / -27.5% | +1.5 (1.59 / 2.20) | -11.0% / -3.3% | 55.6% | Local | +116.6% | 🟡 Amarillo |
 | 2026-12-13 | PAOK vs Panathinaikos | 2.80 / 3.30 / 2.55 | -12.5% / -2.1% / -0.4% | 2.5 (1.91 / 1.80) | -9.6% / -5.2% | +0.5 (1.51 / 2.40) | -7.8% / -6.2% | 44.8% | Visita | -0.4% | 🔴 Rojo |
 | 2026-12-12 | Rosario Central vs River Plate | 4.50 / 3.25 / 1.91 | +116.0% / -0.1% / -59.4% | 2.5 (2.40 / 1.54) | +10.6% / -16.9% | +0.5 (1.87 / 1.83) | +47.2% / -61.0% | 44.6% | Local | +116.0% | 🟡 Amarillo |
 | 2026-12-13 | Independiente Santa Fe vs Atlético Bucaramanga | 1.83 / 3.25 / 4.40 | +1.0% / -16.8% / -15.0% | 2.5 (2.25 / 1.61) | +27.2% / -30.2% | -0.5 (1.80 / 1.91) | -0.9% / -14.2% | 48.7% | Más 2.5 | +27.2% | 🟡 Amarillo |
 
-**Resumen:** 6 verdes, 60 amarillos, 13 rojos, 0 pendientes, 0 terminados sin momio.
-Único(s) sin valor: Málaga–Barcelona (mejor EV +375.7%, Local), Atlético Madrid–Valencia (mejor EV +204.9%, Visita), Real Madrid–Osasuna (mejor EV +327.2%, Visita), VfB Stuttgart–1. FC Union Berlin (mejor EV +11.4%, Empate), Alanyaspor–Samsunspor (mejor EV +624.9%, Local), Eyupspor–Galatasaray (mejor EV +380.1%, Local), Goztepe–Konyaspor (mejor EV +241.2%, Visita), Heerenveen–Go Ahead Eagles (mejor EV +4.9%, Empate), Ajax Amsterdam–SC Cambuur (mejor EV +85.9%, Visita), PSV Eindhoven–Telstar (mejor EV +133.9%, Visita), FC Porto–Estrela (mejor EV +212.2%, Visita), AEK Athens–Volos NFC (mejor EV +157.7%, Visita), PAOK–Panathinaikos (mejor EV -0.4%, Visita).
+**Resumen:** 5 verdes, 61 amarillos, 13 rojos, 0 pendientes, 0 terminados sin momio.
+Único(s) sin valor: Málaga–Barcelona (mejor EV +375.7%, Local), Atlético Madrid–Valencia (mejor EV +204.9%, Visita), Real Madrid–Osasuna (mejor EV +327.2%, Visita), VfB Stuttgart–1. FC Union Berlin (mejor EV +11.4%, Empate), Alanyaspor–Samsunspor (mejor EV +624.9%, Local), Eyupspor–Galatasaray (mejor EV +380.1%, Local), Goztepe–Konyaspor (mejor EV +241.2%, Visita), Heerenveen–Go Ahead Eagles (mejor EV +4.9%, Empate), Ajax Amsterdam–SC Cambuur (mejor EV +85.9%, Visita), PSV Eindhoven–Telstar (mejor EV +133.9%, Visita), FC Porto–Estrela (mejor EV +193.8%, Visita), AEK Athens–Volos NFC (mejor EV +157.7%, Visita), PAOK–Panathinaikos (mejor EV -0.4%, Visita).
 
 **Advertencia:** el modelo Poisson usa solo los últimos partidos por equipo y puede exagerar rachas; los EV extremos reflejan desacuerdo fuerte entre el modelo y el mercado, no una certeza.
