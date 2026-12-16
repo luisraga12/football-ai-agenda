@@ -62,8 +62,12 @@ Uso:
 import argparse
 import glob
 import json
+import math
 import os
+import re
 import sys
+import unicodedata
+from collections import defaultdict
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from poisson_core import p_over, p_spread_cover  # noqa: E402
@@ -124,6 +128,104 @@ def cal_1x2(p1, px, p2):
     q = [cal(p1, BASE_1X2[0]), cal(px, BASE_1X2[1]), cal(p2, BASE_1X2[2])]
     s = sum(q)
     return [x / s * 100 for x in q]
+
+
+
+# ---- Valor de plantilla (regresión M1, 16 dic 2026, aprobado por Luis) ----
+# Peso medido por regresión sobre 347 partidos terminados (semanas 1-4,
+# predicción pre-partido): beta=0.28 sobre log(valor_local/valor_visita),
+# IC95 bootstrap [0.16, 0.45]. Fuera de muestra (entrena S1-3, prueba S4):
+# log-loss 1.0622 -> 1.0197, Brier 0.6392 -> 0.6090, acierto favorito
+# 47.1% -> 50.4%. DELTA_CLARO no se cablea: con beta incluido no mejoró
+# fuera de muestra (1.0236). Valores: data/valores-plantilla.json
+# (Transfermarkt, pulls 29-30 nov 2026). Sin match de ambos equipos no
+# se ajusta nada: nada inventado.
+BETA_VALOR = 0.28
+LIGA_VALOR = {"Premier League": "eng.1", "LaLiga": "esp.1",
+              "Bundesliga": "ger.1", "Serie A": "ita.1", "Ligue 1": "fra.1",
+              "Eredivisie": "ned.1", "Turkish Super Lig": "tur.1",
+              "Liga MX": "mex.1", "MLS": "usa.1",
+              "Champions League": "uefa.champions",
+              "Europa League": "uefa.europa", "Brazilian Serie A": "bra.1",
+              "Argentine Liga Profesional de Fútbol": "arg.1",
+              "Colombian Primera A": "col.1",
+              "Portuguese Primeira Liga": "por.1",
+              "Danish Superliga": "den.1", "Greek Super League": "gre.1"}
+_GENERIC_VALOR = {"fc", "cf", "cd", "ac", "as", "rc", "sc", "club",
+                  "deportivo", "afc", "sv", "vfb", "borussia", "cfc", "ssc",
+                  "ss", "ca", "ud", "acf", "us", "rsc", "sl", "sk", "scu",
+                  "kv", "fsv", "tc", "de", "sco", "ogc", "aj", "estac",
+                  "rcd", "bc", "gnk", "nk", "fk", "jk", "tsg", "calcio",
+                  "saint"}
+_ALIASES_VALOR = {"lafc": "los angeles fc", "pumas unam": "unam pumas",
+                  "internazionale": "inter milan", "hamburg": "hamburger",
+                  "cologne": "koln", "deportivo": "a coruna",
+                  "ferencvaros": "ferencvarosi",
+                  "rb salzburg": "red bull salzburg",
+                  "erzurum bb": "erzurumspor",
+                  "sparta prague": "sparta praha"}
+
+
+def _norm_valor(s):
+    s = (s or "").replace("ø", "o").replace("Ø", "o").replace("æ", "ae") \
+        .replace("Æ", "ae").replace("đ", "d").replace("ł", "l").replace("'", "")
+    s = unicodedata.normalize("NFKD", s)
+    s = "".join(c for c in s if not unicodedata.combining(c)).lower()
+    s = s.replace("ß", "ss")
+    s = re.sub(r"[^a-z0-9]+", " ", s)
+    return " ".join(t for t in s.split()
+                    if t not in _GENERIC_VALOR and not t.isdigit())
+
+
+def cargar_valores_plantilla(raiz_repo):
+    """data/valores-plantilla.json -> {liga: {nombre_norm: valor_eur}}."""
+    ruta = os.path.join(raiz_repo, "data", "valores-plantilla.json")
+    if not os.path.exists(ruta):
+        return {}
+    v = json.load(open(ruta))
+    by_liga = defaultdict(dict)
+    for c in v["clubes"].values():
+        for lg in c["ligas"]:
+            by_liga[lg][_norm_valor(c["nombre"])] = c["valor_eur"]
+    return by_liga
+
+
+def _match_valor(team, liga, by_liga):
+    cands = by_liga.get(liga, {})
+    if not cands:
+        return None
+    key = _norm_valor(team)
+    raw = re.sub(r"[^a-z0-9]+", " ", (team or "").lower()).strip()
+    key = _ALIASES_VALOR.get(raw, _ALIASES_VALOR.get(key, key))
+    if key in cands:
+        return cands[key]
+    kt = set(key.split())
+    best = None
+    for nk, val in cands.items():
+        nt = set(nk.split())
+        inter = len(kt & nt)
+        if not inter:
+            continue
+        score = inter / min(len(kt), len(nt))
+        cand = (score, inter, -len(nt), val)
+        if best is None or cand[:3] > best[:3]:
+            best = cand
+    return best[3] if best and best[0] >= 0.8 else None
+
+
+def ajuste_valor(p1c, pxc, p2c, home, away, liga_nombre, by_liga):
+    """Aplica beta*log-ratio al 1X2 calibrado. Devuelve (p1,px,p2,logratio)
+    con logratio None si falta algún valor (sin ajuste)."""
+    liga = LIGA_VALOR.get(liga_nombre)
+    vh = _match_valor(home, liga, by_liga) if liga else None
+    va = _match_valor(away, liga, by_liga) if liga else None
+    if not vh or not va:
+        return p1c, pxc, p2c, None
+    lr = math.log(vh / va)
+    q = [p1c * math.exp(BETA_VALOR * lr), pxc,
+         p2c * math.exp(-BETA_VALOR * lr)]
+    s = sum(q)
+    return q[0] / s * 100, q[1] / s * 100, q[2] / s * 100, lr
 
 
 def fmt_pct(valor):
@@ -219,6 +321,7 @@ def main():
         os.path.abspath(__file__)))
     corners_por_equipo, base_corners = cargar_corners_por_equipo(
         raiz_repo, os.path.join(raiz_repo, 'data', f'semana-{semana}'))
+    valores_plantilla = cargar_valores_plantilla(raiz_repo)
     DIAS = {'2026-11-24': '11/24 nov', '2026-11-25': '11/25 nov',
             '2026-11-26': '11/26 nov', '2026-11-27': '11/27 nov',
             '2026-11-28': '11/28 nov',
@@ -249,6 +352,8 @@ def main():
         # Probabilidades CALIBRADAS (ver docstring): se usan en todos los
         # mercados y en el EV; la cruda queda en prob_cruda para diagnóstico.
         p1c, pxc, p2c = cal_1x2(r['p1'], r['px'], r['p2'])
+        p1c, pxc, p2c, logratio_valor = ajuste_valor(
+            p1c, pxc, p2c, home, away, m['liga_nombre'], valores_plantilla)
         bttsc = cal(r['btts'], BASE_BTTS)
         over25c = cal(r['over25'], BASE_OVER25)
         fila = {'fecha': m['fecha'], 'fecha_txt': DIAS.get(m['fecha'], m['fecha']),
@@ -264,6 +369,7 @@ def main():
                 # ESPN (recolectar_momios.py); nunca se inventa.
                 'estado_partido': m.get('estado_partido', 'pre'),
                 'marcador': m.get('marcador'),
+                'logratio_valor_plantilla': logratio_valor,
                 'mercados': {}, 'mejor_pick': None,
                 'mejor_ev': None, 'semaforo': None}
         # BTTS para TODOS los partidos (orden del jefe, 24 nov 2026):
