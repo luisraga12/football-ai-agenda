@@ -37,7 +37,7 @@
 | 2026-12-19 | 11:30 | Bundesliga | RB Leipzig | Borussia Dortmund | 1.59 | 2.03 | 30.6% | 21.4% | 48.0% | 70.1% | 69.2% |
 | 2026-12-19 | 11:30 | Greek Super League | Asteras Tripoli | PAOK | 0.53 | 1.86 | 9.7% | 20.6% | 69.7% | 42.7% | 34.6% |
 | 2026-12-19 | 11:45 | Eredivisie | Fortuna Sittard | Sparta Rotterdam | 1.81 | 0.83 | 60.4% | 22.7% | 16.9% | 49.2% | 47.3% |
-| 2026-12-19 | 12:00 | Greek Super League | Kifisia | Atromitos | 2.90 | 0.80 | 80.1% | 12.5% | 7.4% | 71.4% | 52.0% |
+| 2026-12-19 | 12:00 | Greek Super League | Kifisia | Atromitos | 3.86 | 0.80 | 89.3% | 7.0% | 3.7% | 84.4% | 53.8% |
 | 2026-12-19 | 12:00 | Portuguese Primeira Liga | Alverca | Gil Vicente | 1.43 | 0.90 | 49.5% | 26.9% | 23.7% | 41.3% | 45.2% |
 | 2026-12-19 | 13:45 | Serie A | AS Roma | Juventus | 2.99 | 1.01 | 77.0% | 13.3% | 9.7% | 76.2% | 60.5% |
 | 2026-12-19 | 14:00 | LaLiga | Barcelona | Real Sociedad | 6.32 | 0.68 | 98.4% | 1.2% | 0.4% | 97.0% | 49.2% |
@@ -68,7 +68,7 @@
 | 2026-12-20 | 11:00 | Serie A | Genoa | Udinese | 1.64 | 1.27 | 46.1% | 24.3% | 29.6% | 55.6% | 57.9% |
 | 2026-12-20 | 11:30 | LaLiga | Alavés | Elche | 1.81 | 0.41 | 71.8% | 20.6% | 7.6% | 38.1% | 28.0% |
 | 2026-12-20 | 11:30 | LaLiga | Getafe | Levante | 0.00 | 1.17 | 0.0% | 31.2% | 68.8% | 11.3% | 0.0% |
-| 2026-12-20 | 11:30 | Greek Super League | Aris | AEK Athens | 0.88 | 1.33 | 24.7% | 28.1% | 47.2% | 38.0% | 43.0% |
+| 2026-12-20 | 11:30 | Greek Super League | Aris | AEK Athens | 0.53 | 1.73 | 10.8% | 22.4% | 66.8% | 39.2% | 33.7% |
 | 2026-12-20 | 12:00 | Portuguese Primeira Liga | Estrela | Maritimo | 2.51 | 0.77 | 75.2% | 15.4% | 9.4% | 63.7% | 49.4% |
 | 2026-12-20 | 12:30 | Bundesliga | Schalke 04 | Borussia Mönchengladbach | 1.37 | 1.58 | 33.1% | 24.4% | 42.5% | 56.4% | 59.1% |
 | 2026-12-20 | 13:00 | Eredivisie | PSV Eindhoven | PEC Zwolle | 2.86 | 0.60 | 83.5% | 11.3% | 5.2% | 67.1% | 42.3% |
@@ -76,7 +76,7 @@
 | 2026-12-20 | 14:00 | LaLiga | Deportivo | Real Madrid | 0.45 | 2.53 | 4.7% | 12.8% | 82.5% | 57.2% | 33.4% |
 | 2026-12-20 | 14:30 | Portuguese Primeira Liga | Santa Clara | Vitória de Guimaraes | 0.72 | 0.51 | 35.9% | 41.0% | 23.2% | 12.7% | 20.6% |
 
-Promedios de la tabla: xG local 1.70, xG visitante 1.27; P(1) media 46.4%, P(X) media 22.3%, P(2) media 31.3%.
+Promedios de la tabla: xG local 1.71, xG visitante 1.28; P(1) media 46.3%, P(X) media 22.1%, P(2) media 31.6%.
 
 ## (b) Tabla de cálculo por equipo (últimos 5 partidos de liga)
 
@@ -138,10 +138,10 @@ GF = goles a favor, GA = goles en contra en los últimos 5. Ataque = (GF/5) / pr
 | Bundesliga | TSG Hoffenheim | 6 | 8 | 1.20 | 1.60 | 0.623 | 0.831 | 12-13 H vs Bayern Munich 3-1; 12-05 A vs SC Freiburg 1-1; 11-29 H vs FC Augsburg 0-4; 11-21 A vs Eintracht Frankfurt 0-1; 11-08 H vs Schalke 04 2-1 |
 | Bundesliga | VfB Stuttgart | 7 | 8 | 1.40 | 1.60 | 0.727 | 0.831 | 12-12 H vs 1. FC Union Berlin 2-1; 12-06 A vs SV Elversberg 2-5; 11-28 H vs Eintracht Frankfurt 2-2; 11-21 A vs Schalke 04 0-0; 11-07 H vs Werder Bremen 1-0 |
 | Bundesliga | Werder Bremen | 8 | 9 | 1.60 | 1.80 | 0.831 | 0.935 | 12-13 H vs Bayer Leverkusen 0-3; 12-05 A vs Eintracht Frankfurt 1-2; 11-27 H vs Borussia Mönchengladbach 3-3; 11-22 H vs Hamburg SV 4-0; 11-07 A vs VfB Stuttgart 0-1 |
-| Greek Super League | AEK Athens | 10 | 5 | 2.00 | 1.00 | 1.397 | 0.698 | 12-13 H vs Volos NFC 4-0; 11-29 H vs PAOK 3-2; 11-21 A vs Kalamata 1-0; 11-08 H vs Levadiakos 2-1; 11-01 A vs Panathinaikos 0-2 |
+| Greek Super League | AEK Athens | 13 | 3 | 2.60 | 0.60 | 1.816 | 0.419 | 12-16 A vs Atromitos 3-0; 12-13 H vs Volos NFC 4-0; 11-29 H vs PAOK 3-2; 11-21 A vs Kalamata 1-0; 11-08 H vs Levadiakos 2-1 |
 | Greek Super League | Aris | 6 | 5 | 1.20 | 1.00 | 0.838 | 0.698 | 12-12 A vs Iraklis 2-1; 12-06 A vs Panathinaikos 0-2; 11-29 H vs Olympiacos 0-2; 11-23 A vs Asteras Tripoli 1-0; 11-07 H vs Panetolikos 3-0 |
 | Greek Super League | Asteras Tripoli | 3 | 7 | 0.60 | 1.40 | 0.419 | 0.978 | 12-12 A vs Levadiakos 1-1; 12-06 H vs Kifisia 1-4; 11-28 A vs Volos NFC 0-0; 11-23 H vs Aris 0-1; 11-08 H vs Kalamata 1-1 |
-| Greek Super League | Atromitos | 3 | 9 | 0.60 | 1.80 | 0.419 | 1.257 | 12-13 H vs Olympiacos 1-2; 12-07 A vs Panetolikos 1-2; 11-29 H vs Panathinaikos 0-4; 11-22 A vs Levadiakos 1-1; 11-08 A vs OFI Crete 0-0 |
+| Greek Super League | Atromitos | 3 | 12 | 0.60 | 2.40 | 0.419 | 1.676 | 12-16 H vs AEK Athens 0-3; 12-13 H vs Olympiacos 1-2; 12-07 A vs Panetolikos 1-2; 11-29 H vs Panathinaikos 0-4; 11-22 A vs Levadiakos 1-1 |
 | Greek Super League | Iraklis | 7 | 12 | 1.40 | 2.40 | 0.978 | 1.676 | 12-12 H vs Aris 1-2; 12-06 A vs OFI Crete 0-2; 11-28 H vs Panetolikos 3-0; 11-22 A vs Olympiacos 2-6; 11-08 H vs Panathinaikos 1-2 |
 | Greek Super League | Kalamata | 8 | 6 | 1.60 | 1.20 | 1.117 | 0.838 | 12-12 H vs Panetolikos 2-1; 12-06 H vs Levadiakos 3-1; 11-28 A vs Kifisia 2-2; 11-21 H vs AEK Athens 0-1; 11-08 A vs Asteras Tripoli 1-1 |
 | Greek Super League | Kifisia | 11 | 10 | 2.20 | 2.00 | 1.537 | 1.397 | 12-14 H vs OFI Crete 2-2; 12-06 A vs Asteras Tripoli 4-1; 11-28 H vs Kalamata 2-2; 11-22 A vs PAOK 0-4; 11-07 A vs Volos NFC 3-1 |
