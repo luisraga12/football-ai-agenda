@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generado_en": "2026-12-16T23:50:57Z",
-  "semana": "5-entresemana",
+  "generado_en": "2026-12-17T00:10:49Z",
+  "semana": "5",
   "fuente": "config + ev.json + verified_events.json + teams_last5.json + schedule_*.json + DETAIL embebido en partido.html (preservado) + summary ESPN por evento (estadio + alineacion oficial + standings + h2h; tabla regular MX para Liguilla; tabla UEL (apis/v2) para partidos UEL terminados)",
   "partidos_vivo": {
     "bayern-munich-vs-werder-bremen": {
@@ -5629,69 +5629,8 @@
           }
         ]
       },
-      "h2h": {
-        "resumen": "Serie empatada 2-2-1",
-        "etiqueta": "Last 5 Matchups",
-        "partidos": [
-          {
-            "fecha": "16 dic 2026",
-            "local": "Crystal Palace",
-            "visitante": "Sunderland",
-            "goles_local": "1",
-            "goles_visitante": "0"
-          },
-          {
-            "fecha": "17 ene 2026",
-            "local": "Sunderland",
-            "visitante": "Crystal Palace",
-            "goles_local": "2",
-            "goles_visitante": "1"
-          },
-          {
-            "fecha": "13 sep 2025",
-            "local": "Crystal Palace",
-            "visitante": "Sunderland",
-            "goles_local": "0",
-            "goles_visitante": "0"
-          },
-          {
-            "fecha": "4 feb 2017",
-            "local": "Crystal Palace",
-            "visitante": "Sunderland",
-            "goles_local": "0",
-            "goles_visitante": "4"
-          },
-          {
-            "fecha": "24 sep 2016",
-            "local": "Sunderland",
-            "visitante": "Crystal Palace",
-            "goles_local": "2",
-            "goles_visitante": "3"
-          }
-        ]
-      },
-      "standings": {
-        "home": {
-          "pos": "17",
-          "pts": "13",
-          "pj": "15",
-          "g": "3",
-          "e": "4",
-          "p": "8",
-          "dg": "-11",
-          "récord": "3-4-8"
-        },
-        "away": {
-          "pos": "20",
-          "pts": "11",
-          "pj": "15",
-          "g": "3",
-          "e": "2",
-          "p": "10",
-          "dg": "-16",
-          "récord": "3-2-10"
-        }
-      },
+      "h2h": null,
+      "standings": null,
       "lineup": {
         "alineacion_publicada": false,
         "jugadores": {
@@ -10486,10 +10425,10 @@
     "detalle": 76,
     "detalle_generado": 76,
     "detalle_preservado_embebido": 0,
-    "detalle_con_estadio": 76,
-    "detalle_con_alineacion_oficial": 8,
-    "detalle_con_standings": 70,
-    "detalle_con_h2h": 74,
+    "detalle_con_estadio": 0,
+    "detalle_con_alineacion_oficial": 0,
+    "detalle_con_standings": 0,
+    "detalle_con_h2h": 0,
     "avisos": [
       "Bayern Munich vs Werder Bremen: sin verified_events (espn_event_id en null)",
       "Bayern Munich vs Werder Bremen: competicion de Bayern Munich vs TSG Hoffenheim (2026-12-13) sin schedule",
