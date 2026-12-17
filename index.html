@@ -1158,7 +1158,7 @@ function __initPagina(){
   function bestEv(article){
     var chip = article.querySelector(".fifa-markets .fifa-mkt:nth-child(2) b.num, .chip.ev strong, .chip.ev-mid strong, .chip.ev-bad strong");
     if (!chip) return -Infinity;
-    var nums = chip.textContent.match(/[+−-]?\d+(?:[.,]\d+)? ?%/g);
+    var nums = chip.textContent.match(/[+−-]?\d{1,4}(?:[.,]\d{1,2})? ?%/g);
     if (!nums) return -Infinity;
     return Number.parseFloat(nums[nums.length - 1].replace("−", "-").replace(",", "."));
   }
@@ -1233,7 +1233,7 @@ function __initPagina(){
     });
     var chipEv = (function(){var m2=article.querySelector(".fifa-markets .fifa-mkt:nth-child(2)");if(!m2)return null;var t=m2.querySelector(".fifa-mkt-t"),n=m2.querySelector("b.num"),s=m2.querySelector(".fifa-mkt-s");if(!t||!n||!s||s.textContent.indexOf("Semáforo ")!==0)return null;return s.textContent.replace("Semáforo ","")+" · "+t.textContent+" "+n.textContent;})()
     if (!chip1x2 || !chipEv) return null;
-    var p = chip1x2.match(/(\d+(?:\.\d+)?)% · (\d+(?:\.\d+)?)% · (\d+(?:\.\d+)?)%/);
+    var p = chip1x2.match(/(\d{1,3}(?:\.\d{1,2})?)% · (\d{1,3}(?:\.\d{1,2})?)% · (\d{1,3}(?:\.\d{1,2})?)%/);
     if (!p) return null;
     var p1 = Number.parseFloat(p[1]), px = Number.parseFloat(p[2]), p2 = Number.parseFloat(p[3]);
     var m = chipEv.match(/^(\S+) · (.+) ([+−\-][\d.,]+)%$/);
@@ -1676,7 +1676,7 @@ const MarcadorEnVivo = (() => {
   function normNombre(s) {
     return (s || '').toLowerCase().normalize('NFD')
       .replace(/[̀-ͯ]/g, '')
-      .replace(/[^a-z0-9]+/g, '-').replace(/^-+/, '').replace(/-+$/, '');
+      .replace(/[^a-z0-9]+/g, '-').replace(/^-/, '').replace(/-$/, '');
   }
 
   function escHtml(s) {
@@ -2036,7 +2036,7 @@ var PARTIDOS_VIVO = {}; /* Ya no se embebe a mano (28 partidos): se llena con da
 
   function norm(s){
     return (s || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "")
-      .replace(/[^a-z0-9]+/g, "-").replace(/^-+/, "").replace(/-+$/, "");
+      .replace(/[^a-z0-9]+/g, "-").replace(/^-/, "").replace(/-$/, "");
   }
   function esc(s){
     return String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;")
@@ -2328,7 +2328,7 @@ var RADIO = {}; /* Integración Semana 7: la Radiografía llega por fetch
      mostrando "—". Se re-ejecuta cada 60 s. */
   function normTxt(s){
     return (s || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "")
-      .replace(/[^a-z0-9]+/g, "-").replace(/^-+/, "").replace(/-+$/, "");
+      .replace(/[^a-z0-9]+/g, "-").replace(/^-/, "").replace(/-$/, "");
   }
   function pintarMarcadores(){
     /* Novena ronda P1-9: el nombre en pantalla ("Hapoel Be'er Sheva") se vuelve al dato ("Hapoel Be'er") para buscar el partido en vivo.json. */ function nombreDato(n){ var mapa = {"Hapoel Be'er Sheva": "Hapoel Be'er"}; return mapa[n] || n; } /* Novena ronda P0-1: cuando un partido termina (o entra en descuento) con la página abierta, la tarjeta deja de mostrar picks pre-partido: se ocultan semáforo y derivados, y el bloque de momios/parlay/BSD se sustituye por la línea de terminado/descuento. Idempotente (data-sin-picks). */ function limpiarTarjeta(card, p, estado){ if (!card || card.getAttribute("data-sin-picks")) return; card.setAttribute("data-sin-picks", "1"); card.querySelectorAll(".match-link .chip.ev, .match-link .chip.ev-mid, .match-link .chip.ev-bad, .match-link .derived").forEach(function(el){ el.style.display = "none"; }); var odds = card.querySelector(".odds"); if (odds){ var nb = card.querySelectorAll(".team b"); var home = nb.length >= 2 ? nb[0].textContent : ""; var away = nb.length >= 2 ? nb[1].textContent : ""; var sc = (typeof p.marcador_local === "number" && typeof p.marcador_visita === "number") ? (p.marcador_local + " – " + p.marcador_visita) : "–"; var titulo = (estado === "post") ? ("Final: " + home + " " + sc + " " + away) : ("En vivo · " + (p.minuto || "descuento") + ": " + home + " " + sc + " " + away); var nota = (estado === "post") ? "Partido terminado sin momios: no hay EV ni pick." : "En vivo en el descuento: sin picks pre-partido."; odds.innerHTML = '<div class="derived-h"><span>Momios y valor esperado</span></div><p><b>' + titulo + '</b></p><p class="detail-note">' + nota + '</p>'; } if (estado === "post" && typeof p.marcador_local === "number" && typeof p.marcador_visita === "number"){ var sc2 = "Final: " + p.marcador_local + " – " + p.marcador_visita; card.querySelectorAll(".match-foot .chip").forEach(function(ch){ if (ch.textContent.indexOf("Momios ") === 0) ch.textContent = sc2; }); } /* 29 nov 2026 (defecto 5): al marcar la tarjeta como terminada (o en descuento, 90'+) también se oculta el botón "Sumar al parlay": el vivo de ESPN puede marcarla después de que cardHTML la pintó como próxima con el dato viejo. */ var addBtn = card.querySelector(".odds-add"); if (addBtn) addBtn.style.display = "none"; } function aplicar(datos){
@@ -2526,7 +2526,7 @@ var RADIO = {}; /* Integración Semana 7: la Radiografía llega por fetch
   /* ---------- Utilidades ---------- */
   function norm(s){
     return (s || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "")
-      .replace(/[^a-z0-9]+/g, "-").replace(/^-+/, "").replace(/-+$/, "");
+      .replace(/[^a-z0-9]+/g, "-").replace(/^-/, "").replace(/-$/, "");
   }
   function esc(s){
     return String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;")

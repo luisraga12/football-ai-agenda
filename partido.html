@@ -914,7 +914,7 @@ const MarcadorEnVivo = (() => {
   function normNombre(s) {
     return (s || '').toLowerCase().normalize('NFD')
       .replace(/[̀-ͯ]/g, '')
-      .replace(/[^a-z0-9]+/g, '-').replace(/^-+/, '').replace(/-+$/, '');
+      .replace(/[^a-z0-9]+/g, '-').replace(/^-/, '').replace(/-$/, '');
   }
 
   function escHtml(s) {
@@ -1397,7 +1397,7 @@ var DIAS = [
 var MESES = ["ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sep", "oct", "nov", "dic"];
 function norm(s){
     return (s || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "")
-      .replace(/[^a-z0-9]+/g, "-").replace(/^-+/, "").replace(/-+$/, "");
+      .replace(/[^a-z0-9]+/g, "-").replace(/^-/, "").replace(/-$/, "");
   }
 function esc(s){
     return String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;")
