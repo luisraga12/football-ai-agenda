@@ -52,6 +52,7 @@ import json
 import re
 import sys
 import unicodedata
+from rutas_seguras import validar_rutas_args  # noqa: E402
 
 
 def slug(texto):
@@ -300,6 +301,7 @@ def main():
                     help='tendencias.json de calcular_tendencias.py: '
                          'anade la racha por mercado por tarjeta')
     args = ap.parse_args()
+    validar_rutas_args(args)
 
     ev = json.load(open(args.ev))
     movs = {}
@@ -336,7 +338,7 @@ def main():
             print(f"Partidos: {len(bloques)} "
                   f"({sum(1 for p in ev['partidos'] if p['estado'] == 'con_momio')} "
                   "con momio). Ejemplo (primer partido):")
-            print(list(bloques.values())[0])
+            print(next(iter(bloques.values())))
             print("\nCSS:\n" + CSS)
         return
     html_texto = open(args.html).read()
@@ -362,7 +364,7 @@ def main():
         print("DRY-RUN: no se escribio nada. "
               f"{len(bloques)} bloques listos para inyectar.")
         print("Ejemplo (primer partido):")
-        print(list(bloques.values())[0])
+        print(next(iter(bloques.values())))
         print(f"\nUsa --apply --out {args.html} para escribir de verdad.")
         return
     salida = args.out or args.html

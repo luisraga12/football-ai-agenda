@@ -24,6 +24,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from poisson_core import attack_defense, expected_goals, match_probs  # noqa: E402
+from rutas_seguras import validar_rutas_args, semana_valida  # noqa: E402
 
 DIAS = {'2026-11-20': 'Vie 20 nov', '2026-11-21': 'Sáb 21 nov',
         '2026-11-22': 'Dom 22 nov', '2026-11-24': 'Mar 24 nov',
@@ -39,9 +40,10 @@ def main():
     ap.add_argument('--config', required=True)
     ap.add_argument('--out', default=None)
     args = ap.parse_args()
+    validar_rutas_args(args)
 
     cfg = json.load(open(args.config))
-    semana = cfg['semana']
+    semana = semana_valida(cfg['semana'])
     outdir = args.out or f"data/semana-{semana}"
     rawdir = os.path.join(outdir, 'raw')
 

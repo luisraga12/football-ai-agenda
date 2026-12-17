@@ -104,6 +104,7 @@ from datetime import datetime, timedelta, timezone
 # Modulo hermano (scripts/): los scripts siempre se corren como
 # `python3 scripts/*.py` desde la raiz del repo, asi que resuelve.
 from http_resiliente import descargar_json
+from rutas_seguras import validar_rutas_args, semana_valida  # noqa: E402
 
 CST = timezone(timedelta(hours=-6))
 BASE = "https://site.api.espn.com/apis/site/v2/sports/soccer"
@@ -165,9 +166,10 @@ def main():
     ap.add_argument('--out', default=None,
                     help='carpeta de salida (por defecto data/semana-N)')
     args = ap.parse_args()
+    validar_rutas_args(args)
 
     cfg = json.load(open(args.config))
-    semana = cfg['semana']
+    semana = semana_valida(cfg['semana'])
     outdir = args.out or f"data/semana-{semana}"
     rawdir = os.path.join(outdir, 'raw')
     os.makedirs(rawdir, exist_ok=True)

@@ -53,6 +53,7 @@ import shutil
 import subprocess
 import sys
 from datetime import date
+from rutas_seguras import comando_seguro, validar_rutas_args, semana_valida  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -99,7 +100,7 @@ def guardar_ayer(outdir):
 
 def run(cmd):
     print(f"$ {' '.join(cmd)}")
-    r = subprocess.run(cmd, cwd=ROOT)
+    r = subprocess.run(comando_seguro(cmd), cwd=ROOT)
     if r.returncode != 0:
         print(f"ERROR: el paso fallo con codigo {r.returncode}. "
               "No se genera ni se publica nada.")
@@ -111,9 +112,10 @@ def main():
     ap.add_argument('--config', required=True,
                     help='config de la semana, p. ej. scripts/config/semana-actual.json')
     args = ap.parse_args()
+    validar_rutas_args(args)
 
     cfg = json.load(open(os.path.join(ROOT, args.config)))
-    semana = cfg['semana']
+    semana = semana_valida(cfg['semana'])
     outdir = f"data/semana-{semana}"
 
     run([sys.executable, 'scripts/descubrir_partidos.py',

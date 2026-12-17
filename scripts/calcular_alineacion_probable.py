@@ -84,6 +84,7 @@ from zoneinfo import ZoneInfo
 # Modulo hermano (scripts/): los scripts siempre se corren como
 # `python3 scripts/*.py` desde la raiz del repo, asi que resuelve.
 from http_resiliente import descargar_json
+from rutas_seguras import ruta_segura, validar_rutas_args  # noqa: E402
 
 BASES = [
     "https://site.api.espn.com/apis/site/v2/sports/soccer",
@@ -139,7 +140,7 @@ def parse_substitutions(summary):
             continue
         minuto = int(m.group(1))
         text = k.get("text", "")
-        mm = re.search(r"\.\s*(.+?)\s+replaces\s+(.+?)\.", text)
+        mm = re.search(r"\.\s*([^.]+?)\s+replaces\s+([^.]+?)\.", text)
         if mm:
             entra[mm.group(1).strip()] = minuto
             sale[mm.group(2).strip()] = minuto
@@ -391,6 +392,7 @@ def main():
     ap.add_argument("--config", required=True)
     ap.add_argument("--out", required=True)
     args = ap.parse_args()
+    validar_rutas_args(args)
     cfg = json.load(open(args.config))
     out_dir = os.path.dirname(args.out)
     raw_dir = os.path.join(out_dir, "raw")
@@ -427,7 +429,8 @@ def main():
             xis, ventana_out, fallos = [], [], []
             per_player = {}
             for m in ventana:
-                path = os.path.join(raw_dir, f"summary_{liga}_{m['event_id']}.json")
+                path = ruta_segura(os.path.join(
+                    raw_dir, f"summary_{liga}_{m['event_id']}.json"))
                 if os.path.exists(path):
                     s = json.load(open(path))
                 else:

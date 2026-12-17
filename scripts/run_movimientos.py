@@ -17,9 +17,12 @@ Uso:
 import argparse
 import json
 import os
+import re
 import subprocess
 import sys
 import tempfile
+from rutas_seguras import (comando_seguro, nombre_semana_valido,
+                           validar_rutas_args)  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -35,6 +38,11 @@ def main():
     ap.add_argument('--fecha-hoy', default=None)
     ap.add_argument('--fecha-ayer', default=None)
     args = ap.parse_args()
+    validar_rutas_args(args)
+    args.semanas = [nombre_semana_valido(s) for s in args.semanas]
+    if args.ayer_commit and not re.fullmatch(
+            r'[0-9a-fA-F]{7,40}', args.ayer_commit):
+        ap.error('--ayer-commit debe ser un hash de commit')
 
     for semana in args.semanas:
         outdir = os.path.join(ROOT, 'data', semana)
@@ -70,7 +78,7 @@ def main():
             cmd += ['--fecha-hoy', args.fecha_hoy]
         if args.fecha_ayer:
             cmd += ['--fecha-ayer', args.fecha_ayer]
-        r = subprocess.run(cmd, cwd=ROOT)
+        r = subprocess.run(comando_seguro(cmd), cwd=ROOT)
         if args.ayer_commit:
             os.unlink(ayer_path)
         if r.returncode != 0:

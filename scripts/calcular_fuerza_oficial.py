@@ -44,6 +44,7 @@ from datetime import datetime, timezone
 # Modulo hermano (scripts/): los scripts siempre se corren como
 # `python3 scripts/*.py` desde la raiz del repo, asi que resuelve.
 import calcular_alineacion_probable as cap
+from rutas_seguras import semana_valida, validar_rutas_args  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TOPE_PUNTOS = 12
@@ -161,12 +162,13 @@ def main():
     ap.add_argument("--mapas", default="data/mapas.json")
     ap.add_argument("--salida", default="data/fuerza_xi.json")
     args = ap.parse_args()
+    validar_rutas_args(args)
 
     mapas = json.load(open(os.path.join(ROOT, args.mapas), encoding="utf-8"))
     # mapas.json guarda la semana de la ULTIMA regeneracion, que puede
     # ser la de entre semana ("2-entresemana"); los archivos de la
     # semana cuelgan del numero base ("2").
-    semana = str(mapas.get("semana", "2")).split("-")[0]
+    semana = semana_valida(mapas.get("semana", "2")).split("-")[0]
     partidos_vivo = mapas.get("partidos_vivo") or {}
     detalle = mapas.get("detalle") or {}
 

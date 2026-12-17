@@ -42,6 +42,7 @@ import re
 import sys
 import unicodedata
 from datetime import date, timedelta
+from rutas_seguras import ruta_segura, validar_rutas_args  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -176,6 +177,8 @@ def main():
     ap.add_argument('--fecha-ayer', default=None,
                     help='fecha de ayer (defecto: ayer)')
     args = ap.parse_args()
+    validar_rutas_args(args)
+    args.hoy = ruta_segura(args.hoy)  # ev.json de hoy (ruta)
 
     hoy = json.load(open(args.hoy))
     ayer = json.load(open(args.ayer))

@@ -31,6 +31,7 @@ from datetime import datetime, timezone, timedelta
 # Modulo hermano (scripts/): los scripts siempre se corren como
 # `python3 scripts/*.py` desde la raiz del repo, asi que resuelve.
 from http_resiliente import descargar_json
+from rutas_seguras import ruta_segura, validar_rutas_args, semana_valida  # noqa: E402
 
 CST = timezone(timedelta(hours=-6))
 BASE = "https://site.api.espn.com/apis/site/v2/sports/soccer"
@@ -66,9 +67,10 @@ def main():
     ap.add_argument('--out', default=None,
                     help='carpeta de salida (por defecto data/semana-N)')
     args = ap.parse_args()
+    validar_rutas_args(args)
 
     cfg = json.load(open(args.config))
-    semana = cfg['semana']
+    semana = semana_valida(cfg['semana'])
     ligas = cfg['ligas']
     fechas = cfg['fechas']
     partidos = cfg['partidos']
@@ -84,7 +86,8 @@ def main():
         for d in fechas:
             dstr = d.replace('-', '')
             data = fetch(f"{BASE}/{lg}/scoreboard?dates={dstr}")
-            with open(os.path.join(rawdir, f"scoreboard_{lg}_{dstr}.json"), 'w') as f:
+            with open(ruta_segura(os.path.join(
+                        rawdir, f"scoreboard_{lg}_{dstr}.json")), 'w') as f:
                 json.dump(data, f)
             for e in data.get('events', []):
                 comp = e['competitions'][0]
@@ -134,7 +137,8 @@ def main():
     teams_last5 = {}
     for tid, (lg, name) in sorted(equipos.items(), key=lambda kv: kv[1][1]):
         d = fetch(f"{BASE}/{lg}/teams/{tid}/schedule")
-        with open(os.path.join(rawdir, f"schedule_{lg}_{tid}.json"), 'w') as f:
+        with open(ruta_segura(os.path.join(
+                        rawdir, f"schedule_{lg}_{tid}.json")), 'w') as f:
             json.dump(d, f)
         completed = []
         for e in d.get('events', []):
@@ -209,7 +213,8 @@ def main():
             except Exception as ex:
                 print(f"  !! no se pudo {lg} {dstr}: {ex}")
                 continue
-            with open(os.path.join(rawdir, f"avg_{lg}_{dstr}.json"), 'w') as f:
+            with open(ruta_segura(os.path.join(
+                        rawdir, f"avg_{lg}_{dstr}.json")), 'w') as f:
                 json.dump(d, f)
             m = h = a = 0
             for e in d.get('events', []):

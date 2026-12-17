@@ -1006,7 +1006,7 @@ article.match[data-status="live"]{border-color:rgba(220,38,38,.75)} article.matc
   <div class="detail-overlay" id="detailOverlay" role="dialog" aria-modal="true" aria-labelledby="detailTitle" hidden>
     <div class="detail-modal">
       <div class="detail-head">
-        <div><h3 id="detailTitle"></h3><p id="detailSub"></p></div>
+        <div><h3 id="detailTitle">Detalle del partido</h3><p id="detailSub"></p></div>
         <button class="detail-close" id="detailClose" type="button" aria-label="Cerrar detalle">×</button>
       </div>
       <div class="detail-body" id="detailBody"></div>
@@ -1158,9 +1158,9 @@ function __initPagina(){
   function bestEv(article){
     var chip = article.querySelector(".fifa-markets .fifa-mkt:nth-child(2) b.num, .chip.ev strong, .chip.ev-mid strong, .chip.ev-bad strong");
     if (!chip) return -Infinity;
-    var nums = chip.textContent.match(/[+−\-]?\d+(?:[.,]\d+)?\s*%/g);
+    var nums = chip.textContent.match(/[+−-]?\d+(?:[.,]\d+)? ?%/g);
     if (!nums) return -Infinity;
-    return parseFloat(nums[nums.length - 1].replace("−", "-").replace(",", "."));
+    return Number.parseFloat(nums[nums.length - 1].replace("−", "-").replace(",", "."));
   }
   function applySort(){
     sortLists.forEach(function(list){
@@ -1171,7 +1171,7 @@ function __initPagina(){
           var d = bestEv(b) - bestEv(a);
           if (d !== 0) return d;
         }
-        return parseInt(a.getAttribute("data-orig"), 10) - parseInt(b.getAttribute("data-orig"), 10);
+        return Number.parseInt(a.getAttribute("data-orig"), 10) - Number.parseInt(b.getAttribute("data-orig"), 10);
       });
       cards.forEach(function(c){ list.appendChild(c); });
     });
@@ -1213,14 +1213,14 @@ function __initPagina(){
       if (!sp) return;
       var t = sp.textContent.trim();
       if (t.indexOf(mercado + " ") === 0){
-        out = { odds: parseFloat(t.slice(mercado.length + 1)) };
+        out = { odds: Number.parseFloat(t.slice(mercado.length + 1)) };
       }
     });
     if (!out){
     var btn = article.querySelector(".add-btn");
     if (btn){
       var pick = (btn.getAttribute("data-pick") || "").split("·").pop().trim();
-      var od = parseFloat(btn.getAttribute("data-odds"));
+      var od = Number.parseFloat(btn.getAttribute("data-odds"));
       if (pick && pick.toLowerCase().indexOf(mercado.toLowerCase()) === 0 && od > 1) out = {odds: od};
     }
   }
@@ -1233,13 +1233,13 @@ function __initPagina(){
     });
     var chipEv = (function(){var m2=article.querySelector(".fifa-markets .fifa-mkt:nth-child(2)");if(!m2)return null;var t=m2.querySelector(".fifa-mkt-t"),n=m2.querySelector("b.num"),s=m2.querySelector(".fifa-mkt-s");if(!t||!n||!s||s.textContent.indexOf("Semáforo ")!==0)return null;return s.textContent.replace("Semáforo ","")+" · "+t.textContent+" "+n.textContent;})()
     if (!chip1x2 || !chipEv) return null;
-    var p = chip1x2.match(/([\d.]+)% · ([\d.]+)% · ([\d.]+)%/);
+    var p = chip1x2.match(/(\d+(?:\.\d+)?)% · (\d+(?:\.\d+)?)% · (\d+(?:\.\d+)?)%/);
     if (!p) return null;
-    var p1 = parseFloat(p[1]), px = parseFloat(p[2]), p2 = parseFloat(p[3]);
+    var p1 = Number.parseFloat(p[1]), px = Number.parseFloat(p[2]), p2 = Number.parseFloat(p[3]);
     var m = chipEv.match(/^(\S+) · (.+) ([+−\-][\d.,]+)%$/);
     if (!m) return null;
     var mercado = m[2].trim();
-    var ev = parseFloat(m[3].replace("−", "-").replace(",", "."));
+    var ev = Number.parseFloat(m[3].replace("−", "-").replace(",", "."));
     var evT = vEv(ev);
     var probs = [{n:"local", v:p1}, {n:"empate", v:px}, {n:"visita", v:p2}];
     probs.sort(function(a, b){ return b.v - a.v; });
@@ -1266,17 +1266,17 @@ function __initPagina(){
         return (fav.n === "visita" ? "La visita es favorita casi segura (" : "El local es favorito casi seguro (") + vInt(fav.v) + "%), pero el momio no paga: el valor está en los goles (" + mercado + ", " + evT + ").";
       }
       var btn = article.querySelector(".add-btn");
-      var prob = btn ? parseFloat(btn.getAttribute("data-prob")) : NaN;
-      if (isNaN(prob)){
+      var prob = btn ? Number.parseFloat(btn.getAttribute("data-prob")) : Number.NaN;
+      if (Number.isNaN(prob)){
         var od2 = vOddsDe(article, mercado);
         if (od2 && od2.odds > 1) prob = (ev / 100 + 1) / od2.odds * 100;
       }
       /* 29 nov 2026 (Portland, "?%"): el botón del parlay solo existe en picks verdes; sin botón y sin momio localizable, la prob del pick es la del dato (data-mejor-prob en la tarjeta), nunca inventada. */
-      if (isNaN(prob)){
-        var mpT = parseFloat(article.getAttribute("data-mejor-prob"));
-        if (!isNaN(mpT)) prob = mpT;
+      if (Number.isNaN(prob)){
+        var mpT = Number.parseFloat(article.getAttribute("data-mejor-prob"));
+        if (!Number.isNaN(mpT)) prob = mpT;
       }
-      return "El modelo le da un " + (isNaN(prob) ? "?" : vDec(prob)) + "% al " + mercado + " y el momio paga: " + vCalif(ev) + " (" + evT + ").";
+      return "El modelo le da un " + (Number.isNaN(prob) ? "?" : vDec(prob)) + "% al " + mercado + " y el momio paga: " + vCalif(ev) + " (" + evT + ").";
     }
     // 2b. Mercados no 1X2 (Spread y otros): la probabilidad es la del propio
     // pick, nunca la 1X2 del local o la visita. El botón del parlay trae la
@@ -1285,17 +1285,17 @@ function __initPagina(){
     // inventa ninguna.
     if (mercado.indexOf("Local") !== 0 && mercado.indexOf("Visita") !== 0){
       var btnS = article.querySelector(".add-btn");
-      var probS = btnS ? parseFloat(btnS.getAttribute("data-prob")) : NaN;
-      if (isNaN(probS)){
+      var probS = btnS ? Number.parseFloat(btnS.getAttribute("data-prob")) : Number.NaN;
+      if (Number.isNaN(probS)){
         var odS = vOddsDe(article, mercado);
         if (odS && odS.odds > 1) probS = (ev / 100 + 1) / odS.odds * 100;
       }
       /* 29 nov 2026 (Portland, "?%"): mismo fallback que en totales; sin botón, la prob es la del dato. */
-      if (isNaN(probS)){
-        var mpS = parseFloat(article.getAttribute("data-mejor-prob"));
-        if (!isNaN(mpS)) probS = mpS;
+      if (Number.isNaN(probS)){
+        var mpS = Number.parseFloat(article.getAttribute("data-mejor-prob"));
+        if (!Number.isNaN(mpS)) probS = mpS;
       }
-      if (isNaN(probS)){
+      if (Number.isNaN(probS)){
         return "El modelo ve valor en " + mercado + " (" + evT + "), sin probabilidad publicada para ese mercado.";
       }
       return "El modelo le da un " + vDec(probS) + "% al " + mercado + " y el momio paga: " + vCalif(ev) + " (" + evT + ").";
@@ -1398,8 +1398,8 @@ function __initPagina(){
     btn.addEventListener("click", function(){
       slip.push({
         name: btn.getAttribute("data-pick"),
-        odds: parseFloat(btn.getAttribute("data-odds")),
-        prob: parseFloat(btn.getAttribute("data-prob"))
+        odds: Number.parseFloat(btn.getAttribute("data-odds")),
+        prob: Number.parseFloat(btn.getAttribute("data-prob"))
       });
       btn.disabled = true;
       btn.textContent = "En tu parlay ✓";
@@ -1436,7 +1436,7 @@ function __initPagina(){
         var btn = findAddBtn(name);
         if (!btn) return;
         seen[name] = true;
-        out.push({ name: name, odds: parseFloat(btn.getAttribute("data-odds")), prob: parseFloat(btn.getAttribute("data-prob")) });
+        out.push({ name: name, odds: Number.parseFloat(btn.getAttribute("data-odds")), prob: Number.parseFloat(btn.getAttribute("data-prob")) });
       });
       return out;
     } catch (e) { return []; }
@@ -1511,11 +1511,11 @@ function __initPagina(){
   function money(n){ return "$" + fmt(n,2); }
 
   function calc(){
-    var p = parseFloat(probRange.value) / 100;
-    var odds = parseFloat(oddsInput.value);
-    var stake = parseFloat(stakeInput.value);
+    var p = Number.parseFloat(probRange.value) / 100;
+    var odds = Number.parseFloat(oddsInput.value);
+    var stake = Number.parseFloat(stakeInput.value);
     probOut.textContent = probRange.value + "%";
-    if (!(odds > 1) || !(stake > 0) || isNaN(odds) || isNaN(stake)){
+    if (!(odds > 1) || !(stake > 0) || Number.isNaN(odds) || Number.isNaN(stake)){
       calcVerdict.className = "calc-verdict mid";
       calcVerdict.textContent = "Revisa el momio (debe ser mayor a 1.00) y la cantidad para calcular.";
       return;
@@ -1676,7 +1676,7 @@ const MarcadorEnVivo = (() => {
   function normNombre(s) {
     return (s || '').toLowerCase().normalize('NFD')
       .replace(/[̀-ͯ]/g, '')
-      .replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
+      .replace(/[^a-z0-9]+/g, '-').replace(/^-+/, '').replace(/-+$/, '');
   }
 
   function escHtml(s) {
@@ -1685,12 +1685,12 @@ const MarcadorEnVivo = (() => {
   }
 
   function tsDe(v) {
-    if (typeof v === 'number' && isFinite(v)) {
+    if (typeof v === 'number' && Number.isFinite(v)) {
       return v < 100000000000 ? v * 1000 : v;
     }
     if (typeof v === 'string' && v) {
       const t = Date.parse(v);
-      return isNaN(t) ? null : t;
+      return Number.isNaN(t) ? null : t;
     }
     return null;
   }
@@ -1698,18 +1698,18 @@ const MarcadorEnVivo = (() => {
   function numDe() {
     for (let i = 0; i < arguments.length; i++) {
       const v = arguments[i];
-      if (typeof v === 'number' && isFinite(v)) return v;
-      if (typeof v === 'string' && v !== '' && isFinite(Number(v))) return Number(v);
+      if (typeof v === 'number' && Number.isFinite(v)) return v;
+      if (typeof v === 'string' && v !== '' && Number.isFinite(Number(v))) return Number(v);
     }
     return null;
   }
 
   // "88'" -> 88; 88 -> 88; "Full Time" / "" -> null.
   function minutoDe(v) {
-    if (typeof v === 'number' && isFinite(v)) return Math.floor(v);
+    if (typeof v === 'number' && Number.isFinite(v)) return Math.floor(v);
     if (typeof v === 'string' && v) {
-      const n = parseInt(v, 10);
-      return isNaN(n) ? null : n;
+      const n = Number.parseInt(v, 10);
+      return Number.isNaN(n) ? null : n;
     }
     return null;
   }
@@ -1846,7 +1846,7 @@ const MarcadorEnVivo = (() => {
         for (const c of comp.competitors || []) {
           if (!c || !c.team) continue;
           const sc = (c.score === undefined || c.score === null) ? null : Number(c.score);
-          if (sc === null || isNaN(sc)) continue;
+          if (sc === null || Number.isNaN(sc)) continue;
           if (c.homeAway === 'home') hs = sc;
           else if (c.homeAway === 'away') as = sc;
         }
@@ -2036,7 +2036,7 @@ var PARTIDOS_VIVO = {}; /* Ya no se embebe a mano (28 partidos): se llena con da
 
   function norm(s){
     return (s || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "")
-      .replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
+      .replace(/[^a-z0-9]+/g, "-").replace(/^-+/, "").replace(/-+$/, "");
   }
   function esc(s){
     return String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;")
@@ -2091,7 +2091,7 @@ var XI_PROBABLE = {}; /* Integración Semana 7: el XI probable y la Fuerza
   window.__setRADIO = function(m){ RADIO = m; };
   window.__setXI = function(m){ XI_PROBABLE = m; };
   function fxiColor(v){
-    var n = parseFloat(v);
+    var n = Number.parseFloat(v);
     if (n >= 90) return "fxi-green";
     if (n >= 75) return "fxi-amber";
     return "fxi-red";
@@ -2328,7 +2328,7 @@ var RADIO = {}; /* Integración Semana 7: la Radiografía llega por fetch
      mostrando "—". Se re-ejecuta cada 60 s. */
   function normTxt(s){
     return (s || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "")
-      .replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
+      .replace(/[^a-z0-9]+/g, "-").replace(/^-+/, "").replace(/-+$/, "");
   }
   function pintarMarcadores(){
     /* Novena ronda P1-9: el nombre en pantalla ("Hapoel Be'er Sheva") se vuelve al dato ("Hapoel Be'er") para buscar el partido en vivo.json. */ function nombreDato(n){ var mapa = {"Hapoel Be'er Sheva": "Hapoel Be'er"}; return mapa[n] || n; } /* Novena ronda P0-1: cuando un partido termina (o entra en descuento) con la página abierta, la tarjeta deja de mostrar picks pre-partido: se ocultan semáforo y derivados, y el bloque de momios/parlay/BSD se sustituye por la línea de terminado/descuento. Idempotente (data-sin-picks). */ function limpiarTarjeta(card, p, estado){ if (!card || card.getAttribute("data-sin-picks")) return; card.setAttribute("data-sin-picks", "1"); card.querySelectorAll(".match-link .chip.ev, .match-link .chip.ev-mid, .match-link .chip.ev-bad, .match-link .derived").forEach(function(el){ el.style.display = "none"; }); var odds = card.querySelector(".odds"); if (odds){ var nb = card.querySelectorAll(".team b"); var home = nb.length >= 2 ? nb[0].textContent : ""; var away = nb.length >= 2 ? nb[1].textContent : ""; var sc = (typeof p.marcador_local === "number" && typeof p.marcador_visita === "number") ? (p.marcador_local + " – " + p.marcador_visita) : "–"; var titulo = (estado === "post") ? ("Final: " + home + " " + sc + " " + away) : ("En vivo · " + (p.minuto || "descuento") + ": " + home + " " + sc + " " + away); var nota = (estado === "post") ? "Partido terminado sin momios: no hay EV ni pick." : "En vivo en el descuento: sin picks pre-partido."; odds.innerHTML = '<div class="derived-h"><span>Momios y valor esperado</span></div><p><b>' + titulo + '</b></p><p class="detail-note">' + nota + '</p>'; } if (estado === "post" && typeof p.marcador_local === "number" && typeof p.marcador_visita === "number"){ var sc2 = "Final: " + p.marcador_local + " – " + p.marcador_visita; card.querySelectorAll(".match-foot .chip").forEach(function(ch){ if (ch.textContent.indexOf("Momios ") === 0) ch.textContent = sc2; }); } /* 29 nov 2026 (defecto 5): al marcar la tarjeta como terminada (o en descuento, 90'+) también se oculta el botón "Sumar al parlay": el vivo de ESPN puede marcarla después de que cardHTML la pintó como próxima con el dato viejo. */ var addBtn = card.querySelector(".odds-add"); if (addBtn) addBtn.style.display = "none"; } function aplicar(datos){
@@ -2526,7 +2526,7 @@ var RADIO = {}; /* Integración Semana 7: la Radiografía llega por fetch
   /* ---------- Utilidades ---------- */
   function norm(s){
     return (s || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "")
-      .replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
+      .replace(/[^a-z0-9]+/g, "-").replace(/^-+/, "").replace(/-+$/, "");
   }
   function esc(s){
     return String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;")
@@ -2562,11 +2562,11 @@ var RADIO = {}; /* Integración Semana 7: la Radiografía llega por fetch
     return (evPct >= 0 ? "+" : "-") + v.toFixed(1) + "%";
   }
   function fmtMomio(x){
-    if (typeof x !== "number" || !isFinite(x)) return "—";
+    if (typeof x !== "number" || !Number.isFinite(x)) return "—";
     return x.toFixed(2);
   }
   function fmtLinea(x){
-    if (typeof x !== "number" || !isFinite(x)) return "";
+    if (typeof x !== "number" || !Number.isFinite(x)) return "";
     return (x === Math.round(x)) ? String(Math.round(x)) : x.toFixed(1);
   }
 
@@ -2618,18 +2618,18 @@ var RADIO = {}; /* Integración Semana 7: la Radiografía llega por fetch
   var MESES = ["ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sep", "oct", "nov", "dic"];
   function dayInfo(fecha){
     var parts = (fecha || "").split("-");
-    var y = parseInt(parts[0], 10), mo = parseInt(parts[1], 10), d = parseInt(parts[2], 10);
+    var y = Number.parseInt(parts[0], 10), mo = Number.parseInt(parts[1], 10), d = Number.parseInt(parts[2], 10);
     var dt = new Date(y, mo - 1, d);
-    var w = isNaN(dt.getTime()) ? 0 : dt.getDay();
+    var w = Number.isNaN(dt.getTime()) ? 0 : dt.getDay();
     var info = DIAS[w] || DIAS[0];
     return {code: info.code, corto: info.corto, largo: info.largo, dia: d, mes: mo};
   }
   function semanaLabel(semana){
     if (typeof semana === "number") return "Semana " + semana;
     var s = String(semana || "");
-    var m = s.match(/^(\d+)[-_ ]*(.*)$/);
+    var m = s.match(/^(\d+)/);
     if (m){
-      var resto = (m[2] || "").replace(/-/g, " ").replace(/entresemana/g, "entre semana").trim();
+      var resto = s.slice(m[1].length).replace(/^[-_ ]+/, "").replace(/-/g, " ").replace(/entresemana/g, "entre semana").trim();
       return "Semana " + m[1] + (resto ? " " + resto : "");
     }
     return "Semana " + s;
@@ -2643,8 +2643,8 @@ var RADIO = {}; /* Integración Semana 7: la Radiografía llega por fetch
       if (!max || f > max) max = f;
     });
     if (!min) return "";
-    var d1 = parseInt(min.split("-")[2], 10), d2 = parseInt(max.split("-")[2], 10);
-    mes = parseInt(min.split("-")[1], 10);
+    var d1 = Number.parseInt(min.split("-")[2], 10), d2 = Number.parseInt(max.split("-")[2], 10);
+    mes = Number.parseInt(min.split("-")[1], 10);
     var mm = MESES[mes - 1] || "";
     if (d1 === d2) return "Datos reales · " + d1 + " " + mm;
     return "Datos reales · " + d1 + "–" + d2 + " " + mm;
@@ -2666,7 +2666,7 @@ var RADIO = {}; /* Integración Semana 7: la Radiografía llega por fetch
   function probDe(ev, momio){
     if (typeof ev !== "number" || typeof momio !== "number" || !(momio > 0)) return null;
     var p = (ev + 1) / momio * 100;
-    if (!isFinite(p) || p < 0 || p > 100) return null;
+    if (!Number.isFinite(p) || p < 0 || p > 100) return null;
     return p;
   }
   /* 1X2: partidos sin momio traen la probabilidad del modelo en
@@ -2691,7 +2691,7 @@ var RADIO = {}; /* Integración Semana 7: la Radiografía llega por fetch
   function semaforoDe(m){
     if (m == null || typeof m.mejor_ev !== "number" || m.mejor_pick == null) return null; if (m.estado_partido === "post" || (m.estado_partido === "in" && typeof m._minuto === "string" && /^90/.test(m._minuto.trim()))) return null; // Novena ronda P0-1/P1-1: terminado o en descuento (90'+) no tiene semáforo ni pick pre-partido.
     var s = (m.semaforo || "").toLowerCase();
-    var evPct = m.mejor_ev * 100; var pick = String(m.mejor_pick || ""); if (pick.indexOf("Spread") === 0){ var b = (typeof bsdDePartido === "function") ? bsdDePartido(m) : null; var sp = (m.mercados && m.mercados.spread) ? m.mercados.spread : null; var ah = (b && b.asian_handicap) ? b.asian_handicap : null; if (sp && ah && typeof ah.line === "number" && typeof sp.home_linea === "number" && sp.home_linea === ah.line && ah.push !== true && typeof sp.p_cubre_local === "number"){ var evB = null; if (pick.indexOf("Spread local") === 0 && typeof ah.home === "number") evB = (sp.p_cubre_local / 100) * ah.home - 1; else if (pick.indexOf("Spread visita") === 0 && typeof ah.away === "number") evB = ((100 - sp.p_cubre_local) / 100) * ah.away - 1; if (typeof evB === "number" && isFinite(evB)){ evPct = evB * 100; s = ""; } } } // Novena ronda P1-3: EV del semáforo con el momio BSD (el que muestra la tarjeta) cuando el pick es spread y la línea coincide; s="" para que el color se derive de ese EV.
+    var evPct = m.mejor_ev * 100; var pick = String(m.mejor_pick || ""); if (pick.indexOf("Spread") === 0){ var b = (typeof bsdDePartido === "function") ? bsdDePartido(m) : null; var sp = (m.mercados && m.mercados.spread) ? m.mercados.spread : null; var ah = (b && b.asian_handicap) ? b.asian_handicap : null; if (sp && ah && typeof ah.line === "number" && typeof sp.home_linea === "number" && sp.home_linea === ah.line && ah.push !== true && typeof sp.p_cubre_local === "number"){ var evB = null; if (pick.indexOf("Spread local") === 0 && typeof ah.home === "number") evB = (sp.p_cubre_local / 100) * ah.home - 1; else if (pick.indexOf("Spread visita") === 0 && typeof ah.away === "number") evB = ((100 - sp.p_cubre_local) / 100) * ah.away - 1; if (typeof evB === "number" && Number.isFinite(evB)){ evPct = evB * 100; s = ""; } } } // Novena ronda P1-3: EV del semáforo con el momio BSD (el que muestra la tarjeta) cuando el pick es spread y la línea coincide; s="" para que el color se derive de ese EV.
     if (s === "verde" || (s === "" && evPct >= 5)) return {color: "Verde", cls: "ev", value: "1", ev: evPct};
     if (s === "amarillo" || (s === "" && evPct >= 0)) return {color: "Amarillo", cls: "ev-mid", value: "0", ev: evPct};
     if (s === "rojo" || (s === "" && evPct < 0)) return {color: "Rojo", cls: "ev-bad", value: "0", ev: evPct};
@@ -2744,10 +2744,10 @@ function cargarBSD(){
   });
 }
 function evBSD(p, momio){
-  if (typeof p !== "number" || !isFinite(p) || typeof momio !== "number" || !isFinite(momio) || momio <= 0) return null;
+  if (typeof p !== "number" || !Number.isFinite(p) || typeof momio !== "number" || !Number.isFinite(momio) || momio <= 0) return null;
   return (p / 100) * momio - 1;
 }
-function fmtLineaSigno(x){ if (typeof x !== "number" || !isFinite(x)) return ""; return (x > 0 ? "+" : "") + fmtLinea(x); }
+function fmtLineaSigno(x){ if (typeof x !== "number" || !Number.isFinite(x)) return ""; return (x > 0 ? "+" : "") + fmtLinea(x); }
 function celdaBSD(label, momio, nota){ return '<div class="dcell"><span>' + esc(label) + ' ' + fmtMomio(momio) + '</span> <b class="num">' + esc(nota) + '</b></div>'; }
 function renderBSD(m, b){
   if (!b) return "";
@@ -2795,10 +2795,10 @@ function renderBSD(m, b){
 function htmlBSD(m, datos){ return renderBSD(m, bsdDePartido(m, datos)); }
 /* ---------- Fin del módulo BSD ---------- */
 function celdaMomio(label, momio, ev, prob, sinEtiqueta){
-    if (typeof prob === "number" && isFinite(prob) && (typeof momio !== "number" || typeof ev !== "number" || !isFinite(momio) || !isFinite(ev))){
+    if (typeof prob === "number" && Number.isFinite(prob) && (typeof momio !== "number" || typeof ev !== "number" || !Number.isFinite(momio) || !Number.isFinite(ev))){
       return '<div class="dcell"><span>' + esc(label) + '</span> <b class="num">' + fmt1(prob) + '%</b>' + (sinEtiqueta ? '' : '<span>prob. del modelo, sin momio</span>') + '</div>';
     }
-    if (typeof momio !== "number" || typeof ev !== "number" || !isFinite(momio) || !isFinite(ev)){
+    if (typeof momio !== "number" || typeof ev !== "number" || !Number.isFinite(momio) || !Number.isFinite(ev)){
       return '<div class="dcell"><span>' + esc(label) + '</span><b class="num">pendiente</b></div>';
     }
     return '<div class="dcell"><span>' + esc(label) + ' ' + fmtMomio(momio) + '</span><b class="num" style="color:' + evColor(ev * 100) + '">' + fmtEvPct(ev * 100) + '</b></div>';
@@ -2813,10 +2813,10 @@ function celdaMomio(label, momio, ev, prob, sinEtiqueta){
     var f = fx ? fx[key] : null;
     if (!f || !f.local || !f.visita) return null;
     var rH = f.local.r, rA = f.visita.r;
-    if (typeof rH !== "number" || typeof rA !== "number" || !isFinite(rH) || !isFinite(rA) || rH <= 0 || rA <= 0) return null;
+    if (typeof rH !== "number" || typeof rA !== "number" || !Number.isFinite(rH) || !Number.isFinite(rA) || rH <= 0 || rA <= 0) return null;
     var p1 = p12.p1 * rH, px = p12.px, p2 = p12.p2 * rA;
     var s = p1 + px + p2;
-    if (!isFinite(s) || s <= 0) return null;
+    if (!Number.isFinite(s) || s <= 0) return null;
     return {p1: p1 / s * 100, px: px / s * 100, p2: p2 / s * 100, ajustado: true};
   }
   /* Color de la recomendación publicada (resultados.json): el semáforo de la tarjeta usa el color de E1 (verde/amarillo/rojo). */
@@ -2848,7 +2848,7 @@ var sem = semaforoDe(m);
     var cr = crestFor(key, home, away);
     var hora = (m.hora || "").slice(0, 5); var enVivo = (m.estado_partido === "in"); var evNum = (sem && typeof sem.ev === "number") ? sem.ev : null; var badgeTxt = terminado ? "Final" : (enVivo ? "En vivo" : (evNum === null ? "Sin valor aún" : (evNum >= 5 ? "Valor alto" : (evNum > 0 ? "Valor medio" : "Sin valor")))); var badgeCls = terminado ? "fifa-badge final" : (enVivo ? "fifa-badge live" : (evNum === null ? "fifa-badge none" : (evNum >= 5 ? "fifa-badge alto" : (evNum > 0 ? "fifa-badge medio" : "fifa-badge none")))); var ratingNum = terminado ? "—" : (evNum === null ? "—" : ((evNum >= 0 ? "+" : "") + Math.round(evNum))); var ratingPick = terminado ? "Final" : (sem ? m.mejor_pick : "Sin EV"); var ratingCls = terminado ? "ev-none" : (sem ? sem.cls : "ev-none");
     var h = "";
-    h += '<article class="match" data-day="' + di.code + '" data-league="' + li.code + '" data-status="' + (terminado ? "finished" : (m.estado_partido === "in" ? "live" : "upcoming")) + '" data-value="' + (sem ? sem.value : "0") + '" data-mejor-prob="' + (typeof m.mejor_prob === "number" && isFinite(m.mejor_prob) ? m.mejor_prob : "") + '">';
+    h += '<article class="match" data-day="' + di.code + '" data-league="' + li.code + '" data-status="' + (terminado ? "finished" : (m.estado_partido === "in" ? "live" : "upcoming")) + '" data-value="' + (sem ? sem.value : "0") + '" data-mejor-prob="' + (typeof m.mejor_prob === "number" && Number.isFinite(m.mejor_prob) ? m.mejor_prob : "") + '">';
     h += '<a class="match-link" href="partido.html?partido=' + key + '">';
     h += '<div class="match-top"><span class="m-league">' + esc(li.display) + '</span><span class="m-time num">' + esc(di.corto) + ' ' + di.dia + ' · ' + esc(hora) + '</span><span class="' + badgeCls + '">' + badgeTxt + '</span></div>';
     h += '<div class="fifa-hero"><div class="fifa-rating ' + ratingCls + '"><b class="fifa-num">' + ratingNum + '</b><span class="fifa-ev">EV %</span><span class="fifa-pick">' + esc(ratingPick) + '</span></div><div class="teams">';
@@ -3143,7 +3143,7 @@ var key = norm(m.home) + "-vs-" + norm(m.away);
     fetchJSON("data/vivo.json").then(function(j){
       if (j && (j.generado_en || j.actualizado_en)){
         var t = Date.parse(j.actualizado_en || j.generado_en);
-        if (!isNaN(t)) actualizadoTs = t;
+        if (!Number.isNaN(t)) actualizadoTs = t;
       }
       pintarActualizado();
     });
@@ -3221,8 +3221,8 @@ var key = norm(m.home) + "-vs-" + norm(m.away);
       window.__partidosListos = true;
       window.__integracion = {listo: true, partidos: partidos.length, errores: errores};
           /* Tareas 13 y 14 (28 nov 2026): secciones Parlay del día y Marcador en la portada, leyendo data/parlay-del-dia.json y data/resultados.json en vivo (nunca datos horneados). */
-    function fmtNumPort(x, n){ var v = Number(x); if (!isFinite(v)) return "—"; return v.toFixed(n).replace(".", ","); }
-    function fmtEvPort(x){ var v = Number(x); if (!isFinite(v)) return "—"; var pc = v * 100; return (pc >= 0 ? "+" : "") + pc.toFixed(1).replace(".", ",") + "%"; }
+    function fmtNumPort(x, n){ var v = Number(x); if (!Number.isFinite(v)) return "—"; return v.toFixed(n).replace(".", ","); }
+    function fmtEvPort(x){ var v = Number(x); if (!Number.isFinite(v)) return "—"; var pc = v * 100; return (pc >= 0 ? "+" : "") + pc.toFixed(1).replace(".", ",") + "%"; }
     function evaluarPiernaPort(leg, p){
       if (!p || p.estado !== "post" || !p.marcador) return null;
       var L = p.marcador.local, V = p.marcador.visita;
@@ -3296,7 +3296,7 @@ if (_parlayLleno && _parlayLleno.textContent.indexOf("Cargando") === -1) return;
     if (leg.pick === "Local") prEv = p12Ev.p1;
     else if (leg.pick === "Empate") prEv = p12Ev.px;
     else if (leg.pick === "Visita") prEv = p12Ev.p2;
-    if (typeof prEv === "number" && isFinite(prEv) && typeof leg.momio === "number" && leg.momio > 0){
+    if (typeof prEv === "number" && Number.isFinite(prEv) && typeof leg.momio === "number" && leg.momio > 0){
       probLeg = prEv;
       evLeg = prEv / 100 * leg.momio - 1;
     }
@@ -3312,7 +3312,7 @@ if (_parlayLleno && _parlayLleno.textContent.indexOf("Cargando") === -1) return;
           // (d) Defecto 5: el combinado se recalcula con las probs de ev.json: prob. combinada = producto de las probs de las piernas, EV = prob. combinada x momio combinado - 1.
   var probComb = PARLAY_DOC.prob_combinada, evComb = PARLAY_DOC.ev_combinado;
   var prodComb = 1, okComb = filas.length > 0;
-  filas.forEach(function(f){ if (typeof f.prob !== "number" || !isFinite(f.prob)) okComb = false; else prodComb *= f.prob / 100; });
+  filas.forEach(function(f){ if (typeof f.prob !== "number" || !Number.isFinite(f.prob)) okComb = false; else prodComb *= f.prob / 100; });
   if (okComb && typeof PARLAY_DOC.momio_combinado === "number" && PARLAY_DOC.momio_combinado > 0){
     probComb = prodComb * 100;
     evComb = prodComb * PARLAY_DOC.momio_combinado - 1;

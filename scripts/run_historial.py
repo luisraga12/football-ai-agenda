@@ -22,6 +22,8 @@ import argparse
 import os
 import subprocess
 import sys
+from rutas_seguras import (comando_seguro, nombre_semana_valido,
+                           validar_rutas_args)  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -33,6 +35,8 @@ def main():
     ap.add_argument("--semanas", nargs="+", default=SEMANAS,
                     help="p. ej. semana-1 semana-2")
     args = ap.parse_args()
+    validar_rutas_args(args)
+    args.semanas = [nombre_semana_valido(s) for s in args.semanas]
 
     for semana in args.semanas:
         outdir = os.path.join(ROOT, "data", semana)
@@ -53,7 +57,7 @@ def main():
                "--semana", semana]
         if os.path.exists(verif):
             cmd += ["--verificados", verif]
-        r = subprocess.run(cmd, cwd=ROOT)
+        r = subprocess.run(comando_seguro(cmd), cwd=ROOT)
         if r.returncode != 0:
             sys.exit(r.returncode)
 

@@ -66,6 +66,7 @@ import os
 import subprocess
 import sys
 import time
+from rutas_seguras import comando_seguro, semana_valida, validar_rutas_args  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -85,7 +86,7 @@ def run(cmd):
     """Corre un paso del pipeline; si falla, muere con su codigo."""
     inicio = time.time()
     print(f"$ {' '.join(cmd)}", flush=True)
-    r = subprocess.run(cmd, cwd=ROOT)
+    r = subprocess.run(comando_seguro(cmd), cwd=ROOT)
     dur = time.time() - inicio
     if r.returncode != 0:
         print(f"ERROR: bootstrap_entresemana: el paso {' '.join(cmd)} "
@@ -104,11 +105,12 @@ def main():
                     help="config vigente (por defecto semana-actual.json); "
                          "de el se deriva el config de entre semana")
     args = ap.parse_args()
+    validar_rutas_args(args)
 
     ruta_actual = os.path.join(ROOT, args.config)
     with open(ruta_actual, encoding="utf-8") as f:
         actual = json.load(f)
-    semana = str(actual.get("semana"))
+    semana = semana_valida(actual.get("semana"))
     base = os.path.dirname(args.config)
 
     if semana.endswith("-entresemana"):

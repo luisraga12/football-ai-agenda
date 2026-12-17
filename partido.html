@@ -687,7 +687,7 @@ function posBox(teamName, league, st){
       esc(st["récord"]) + ' · DG ' + esc(st.dg) + '</p></div>';
   }
 function fxiColor(v){
-    var n = parseFloat(v);
+    var n = Number.parseFloat(v);
     if (n >= 90) return "fxi-green";
     if (n >= 75) return "fxi-amber";
     return "fxi-red";
@@ -914,7 +914,7 @@ const MarcadorEnVivo = (() => {
   function normNombre(s) {
     return (s || '').toLowerCase().normalize('NFD')
       .replace(/[̀-ͯ]/g, '')
-      .replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
+      .replace(/[^a-z0-9]+/g, '-').replace(/^-+/, '').replace(/-+$/, '');
   }
 
   function escHtml(s) {
@@ -923,12 +923,12 @@ const MarcadorEnVivo = (() => {
   }
 
   function tsDe(v) {
-    if (typeof v === 'number' && isFinite(v)) {
+    if (typeof v === 'number' && Number.isFinite(v)) {
       return v < 100000000000 ? v * 1000 : v;
     }
     if (typeof v === 'string' && v) {
       const t = Date.parse(v);
-      return isNaN(t) ? null : t;
+      return Number.isNaN(t) ? null : t;
     }
     return null;
   }
@@ -936,18 +936,18 @@ const MarcadorEnVivo = (() => {
   function numDe() {
     for (let i = 0; i < arguments.length; i++) {
       const v = arguments[i];
-      if (typeof v === 'number' && isFinite(v)) return v;
-      if (typeof v === 'string' && v !== '' && isFinite(Number(v))) return Number(v);
+      if (typeof v === 'number' && Number.isFinite(v)) return v;
+      if (typeof v === 'string' && v !== '' && Number.isFinite(Number(v))) return Number(v);
     }
     return null;
   }
 
   // "88'" -> 88; 88 -> 88; "Full Time" / "" -> null.
   function minutoDe(v) {
-    if (typeof v === 'number' && isFinite(v)) return Math.floor(v);
+    if (typeof v === 'number' && Number.isFinite(v)) return Math.floor(v);
     if (typeof v === 'string' && v) {
-      const n = parseInt(v, 10);
-      return isNaN(n) ? null : n;
+      const n = Number.parseInt(v, 10);
+      return Number.isNaN(n) ? null : n;
     }
     return null;
   }
@@ -1084,7 +1084,7 @@ const MarcadorEnVivo = (() => {
         for (const c of comp.competitors || []) {
           if (!c || !c.team) continue;
           const sc = (c.score === undefined || c.score === null) ? null : Number(c.score);
-          if (sc === null || isNaN(sc)) continue;
+          if (sc === null || Number.isNaN(sc)) continue;
           if (c.homeAway === 'home') hs = sc;
           else if (c.homeAway === 'away') as = sc;
         }
@@ -1232,7 +1232,7 @@ const MarcadorEnVivo = (() => {
     estado = null;
     terminal = null;
     listo = false;
-    abierto = true; inicioMs = (typeof inicio === 'number' && isFinite(inicio)) ? inicio : null; /* BUG estado en vivo (26 nov 2026): ms del inicio (fecha+hora de ev.json). */
+    abierto = true; inicioMs = (typeof inicio === 'number' && Number.isFinite(inicio)) ? inicio : null; /* BUG estado en vivo (26 nov 2026): ms del inicio (fecha+hora de ev.json). */
     directoEnCurso = false;
     onLiveCb = (typeof onLive === 'function') ? onLive : null;
     render();
@@ -1340,7 +1340,7 @@ function liveCalc(xg, pPre, pOverPub, pBttsPub, linea, min, gh, ga, tdaH, tdaA){
   return r;
 }
 function liveEv(p, momio){
-  if (typeof p !== "number" || !isFinite(p) || typeof momio !== "number" || !isFinite(momio) || momio <= 0) return null;
+  if (typeof p !== "number" || !Number.isFinite(p) || typeof momio !== "number" || !Number.isFinite(momio) || momio <= 0) return null;
   return (p / 100) * momio - 1;
 }
 
@@ -1397,7 +1397,7 @@ var DIAS = [
 var MESES = ["ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sep", "oct", "nov", "dic"];
 function norm(s){
     return (s || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "")
-      .replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
+      .replace(/[^a-z0-9]+/g, "-").replace(/^-+/, "").replace(/-+$/, "");
   }
 function esc(s){
     return String(s == null ? "" : s).replace(/&/g, "&amp;").replace(/</g, "&lt;")
@@ -1432,11 +1432,11 @@ function fmtEvPct(evPct){
     return (evPct >= 0 ? "+" : "-") + v.toFixed(1) + "%";
   }
 function fmtMomio(x){
-    if (typeof x !== "number" || !isFinite(x)) return "—";
+    if (typeof x !== "number" || !Number.isFinite(x)) return "—";
     return x.toFixed(2);
   }
 function fmtLinea(x){
-    if (typeof x !== "number" || !isFinite(x)) return "";
+    if (typeof x !== "number" || !Number.isFinite(x)) return "";
     return (x === Math.round(x)) ? String(Math.round(x)) : x.toFixed(1);
   }
 function ligaInfo(liga){
@@ -1450,18 +1450,18 @@ function ligaInfo(liga){
   }
 function dayInfo(fecha){
     var parts = (fecha || "").split("-");
-    var y = parseInt(parts[0], 10), mo = parseInt(parts[1], 10), d = parseInt(parts[2], 10);
+    var y = Number.parseInt(parts[0], 10), mo = Number.parseInt(parts[1], 10), d = Number.parseInt(parts[2], 10);
     var dt = new Date(y, mo - 1, d);
-    var w = isNaN(dt.getTime()) ? 0 : dt.getDay();
+    var w = Number.isNaN(dt.getTime()) ? 0 : dt.getDay();
     var info = DIAS[w] || DIAS[0];
     return {code: info.code, corto: info.corto, largo: info.largo, dia: d, mes: mo};
   }
 function semanaLabel(semana){
     if (typeof semana === "number") return "Semana " + semana;
     var s = String(semana || "");
-    var m = s.match(/^(\d+)[-_ ]*(.*)$/);
+    var m = s.match(/^(\d+)/);
     if (m){
-      var resto = (m[2] || "").replace(/-/g, " ").replace(/entresemana/g, "entre semana").trim();
+      var resto = s.slice(m[1].length).replace(/^[-_ ]+/, "").replace(/-/g, " ").replace(/entresemana/g, "entre semana").trim();
       return "Semana " + m[1] + (resto ? " " + resto : "");
     }
     return "Semana " + s;
@@ -1481,7 +1481,7 @@ function crestFor(key, home, away){
 function probDe(ev, momio){
     if (typeof ev !== "number" || typeof momio !== "number" || !(momio > 0)) return null;
     var p = (ev + 1) / momio * 100;
-    if (!isFinite(p) || p < 0 || p > 100) return null;
+    if (!Number.isFinite(p) || p < 0 || p > 100) return null;
     return p;
   }
 function derivar1X2(m){
@@ -1512,20 +1512,20 @@ function ajustar1X2XI(p12, key){
     var sinAjuste = {p1: p12.p1, px: p12.px, p2: p12.p2, ajustado: false};
     var fx = (typeof FUERZA_XI !== "undefined") ? FUERZA_XI[key] : null;
     if (!fx || fx.alineacion_publicada !== true) return sinAjuste;
-    var rH = (fx.local && typeof fx.local.r === "number" && isFinite(fx.local.r) && fx.local.r > 0) ? fx.local.r : null;
-    var rA = (fx.visita && typeof fx.visita.r === "number" && isFinite(fx.visita.r) && fx.visita.r > 0) ? fx.visita.r : null;
+    var rH = (fx.local && typeof fx.local.r === "number" && Number.isFinite(fx.local.r) && fx.local.r > 0) ? fx.local.r : null;
+    var rA = (fx.visita && typeof fx.visita.r === "number" && Number.isFinite(fx.visita.r) && fx.visita.r > 0) ? fx.visita.r : null;
     if (rH === null && rA === null) return sinAjuste;
     var p1 = p12.p1 * (rH === null ? 1 : rH);
     var px = p12.px;
     var p2 = p12.p2 * (rA === null ? 1 : rA);
     var s = p1 + px + p2;
-    if (!(s > 0) || !isFinite(s)) return sinAjuste;
+    if (!(s > 0) || !Number.isFinite(s)) return sinAjuste;
     return {p1: p1 / s * 100, px: px / s * 100, p2: p2 / s * 100, ajustado: true};
   }
 function nombreEquipo(n){ var mapa = {"Hapoel Be'er": "Hapoel Be'er Sheva"}; return mapa[n] || n; } /* Novena ronda P1-9: nombre completo en pantalla (el dato trae "Hapoel Be'er"). */ function semaforoDe(m){
     if (m == null || typeof m.mejor_ev !== "number" || m.mejor_pick == null) return null; if (m.estado_partido === "post" || (m.estado_partido === "in" && typeof m._minuto === "string" && /^90/.test(m._minuto.trim()))) return null; // Novena ronda P0-1: terminado o en descuento (90'+) no tiene semáforo ni pick pre-partido.
     var s = (m.semaforo || "").toLowerCase();
-    var evPct = m.mejor_ev * 100; var pick = String(m.mejor_pick || ""); if (pick.indexOf("Spread") === 0){ var b = (typeof bsdDePartido === "function") ? bsdDePartido(m) : null; var sp = (m.mercados && m.mercados.spread) ? m.mercados.spread : null; var ah = (b && b.asian_handicap) ? b.asian_handicap : null; if (sp && ah && typeof ah.line === "number" && typeof sp.home_linea === "number" && sp.home_linea === ah.line && ah.push !== true && typeof sp.p_cubre_local === "number"){ var evB = null; if (pick.indexOf("Spread local") === 0 && typeof ah.home === "number") evB = (sp.p_cubre_local / 100) * ah.home - 1; else if (pick.indexOf("Spread visita") === 0 && typeof ah.away === "number") evB = ((100 - sp.p_cubre_local) / 100) * ah.away - 1; if (typeof evB === "number" && isFinite(evB)){ evPct = evB * 100; s = ""; } } } // Novena ronda P1-3: EV del semáforo con el momio BSD (el que muestra la tarjeta) cuando el pick es spread y la línea coincide; s="" para que el color se derive de ese EV.
+    var evPct = m.mejor_ev * 100; var pick = String(m.mejor_pick || ""); if (pick.indexOf("Spread") === 0){ var b = (typeof bsdDePartido === "function") ? bsdDePartido(m) : null; var sp = (m.mercados && m.mercados.spread) ? m.mercados.spread : null; var ah = (b && b.asian_handicap) ? b.asian_handicap : null; if (sp && ah && typeof ah.line === "number" && typeof sp.home_linea === "number" && sp.home_linea === ah.line && ah.push !== true && typeof sp.p_cubre_local === "number"){ var evB = null; if (pick.indexOf("Spread local") === 0 && typeof ah.home === "number") evB = (sp.p_cubre_local / 100) * ah.home - 1; else if (pick.indexOf("Spread visita") === 0 && typeof ah.away === "number") evB = ((100 - sp.p_cubre_local) / 100) * ah.away - 1; if (typeof evB === "number" && Number.isFinite(evB)){ evPct = evB * 100; s = ""; } } } // Novena ronda P1-3: EV del semáforo con el momio BSD (el que muestra la tarjeta) cuando el pick es spread y la línea coincide; s="" para que el color se derive de ese EV.
     if (s === "verde" || (s === "" && evPct >= 5)) return {color: "Verde", cls: "ev", value: "1", ev: evPct};
     if (s === "amarillo" || (s === "" && evPct >= 0)) return {color: "Amarillo", cls: "ev-mid", value: "0", ev: evPct};
     if (s === "rojo" || (s === "" && evPct < 0)) return {color: "Rojo", cls: "ev-bad", value: "0", ev: evPct};
@@ -1549,12 +1549,12 @@ function nombreEquipo(n){ var mapa = {"Hapoel Be'er": "Hapoel Be'er Sheva"}; ret
    color se decide solo por el momio (1.5 <= momio < 8.0 amarillo, si
    no rojo), porque no hay con qué aplicar la regla completa. */
 function evColor(probPct, momio){
-    if (typeof probPct === "number" && isFinite(probPct)){
-      if (probPct >= 60 && typeof momio === "number" && isFinite(momio) && momio >= 2.0) return "var(--accent-strong)";
-      if (typeof momio === "number" && isFinite(momio) && probPct / 100 * momio - 1 >= 0 && probPct >= 25 && momio < 8.0) return "var(--amber)";
+    if (typeof probPct === "number" && Number.isFinite(probPct)){
+      if (probPct >= 60 && typeof momio === "number" && Number.isFinite(momio) && momio >= 2.0) return "var(--accent-strong)";
+      if (typeof momio === "number" && Number.isFinite(momio) && probPct / 100 * momio - 1 >= 0 && probPct >= 25 && momio < 8.0) return "var(--amber)";
       return "var(--live)";
     }
-    if (typeof momio === "number" && isFinite(momio) && momio >= 1.5 && momio < 8.0) return "var(--amber)";
+    if (typeof momio === "number" && Number.isFinite(momio) && momio >= 1.5 && momio < 8.0) return "var(--amber)";
     return "var(--live)";
   }
 /* ---------- Mercados BSD (Bzzoiro, segunda fuente) · Séptima ronda, Tarea 1 ----------
@@ -1613,10 +1613,10 @@ function cargarBSD(){
   });
 }
 function evBSD(p, momio){
-  if (typeof p !== "number" || !isFinite(p) || typeof momio !== "number" || !isFinite(momio) || momio <= 0) return null;
+  if (typeof p !== "number" || !Number.isFinite(p) || typeof momio !== "number" || !Number.isFinite(momio) || momio <= 0) return null;
   return (p / 100) * momio - 1;
 }
-function fmtLineaSigno(x){ if (typeof x !== "number" || !isFinite(x)) return ""; return (x > 0 ? "+" : "") + fmtLinea(x); }
+function fmtLineaSigno(x){ if (typeof x !== "number" || !Number.isFinite(x)) return ""; return (x > 0 ? "+" : "") + fmtLinea(x); }
 function celdaBSD(label, momio, nota){ return '<div class="dcell"><span>' + esc(label) + ' ' + fmtMomio(momio) + '</span> <b class="num">' + esc(nota) + '</b></div>'; }
 function renderBSD(m, b){
   if (!b) return "";
@@ -1703,8 +1703,8 @@ function renderBSD(m, b){
 }
 function htmlBSD(m, datos){ return renderBSD(m, bsdDePartido(m, datos)); }
 /* ---------- Fin del módulo BSD ---------- */
-function celdaMomio(label, momio, ev, prob, sinEtiqueta){ if (typeof prob === "number" && isFinite(prob) && (typeof momio !== "number" || typeof ev !== "number" || !isFinite(momio) || !isFinite(ev))){ return '<div class="dcell"><span>' + esc(label) + '</span> <b class="num">' + fmt1(prob) + '%</b>' + (sinEtiqueta ? '' : '<span>prob. del modelo, sin momio</span>') + '</div>'; }
-    if (typeof momio !== "number" || typeof ev !== "number" || !isFinite(momio) || !isFinite(ev)){
+function celdaMomio(label, momio, ev, prob, sinEtiqueta){ if (typeof prob === "number" && Number.isFinite(prob) && (typeof momio !== "number" || typeof ev !== "number" || !Number.isFinite(momio) || !Number.isFinite(ev))){ return '<div class="dcell"><span>' + esc(label) + '</span> <b class="num">' + fmt1(prob) + '%</b>' + (sinEtiqueta ? '' : '<span>prob. del modelo, sin momio</span>') + '</div>'; }
+    if (typeof momio !== "number" || typeof ev !== "number" || !Number.isFinite(momio) || !Number.isFinite(ev)){
       return '<div class="dcell"><span>' + esc(label) + '</span><b class="num">pendiente</b></div>';
     }
     /* EV mas entendible (28 nov 2026, orden de Luis): la celda muestra la
@@ -1712,7 +1712,7 @@ function celdaMomio(label, momio, ev, prob, sinEtiqueta){ if (typeof prob === "n
        palabras simples (Conviene / No conviene). */
     var evPct100 = ev * 100;
     var veredicto = (evPct100 > 0) ? " · Conviene" : (evPct100 < 0) ? " · No conviene" : " · Sin valor";
-    if (typeof prob === "number" && isFinite(prob)){
+    if (typeof prob === "number" && Number.isFinite(prob)){
       return '<div class="dcell"><span>' + esc(label) + ' ' + fmtMomio(momio) + '</span><b class="num">' + fmt1(prob) + '%</b><span class="ev-sub" style="color:' + evColor(prob, momio) + '">EV ' + fmtEvPct(evPct100) + veredicto + '</span></div>';
     }
     return '<div class="dcell"><span>' + esc(label) + ' ' + fmtMomio(momio) + '</span><b class="num" style="color:' + evColor(null, momio) + '">' + fmtEvPct(evPct100) + '</b></div>';
@@ -1945,7 +1945,7 @@ function buildRADIOMap(rawData, tenData, partidos){
   function initVivo(m){
     var el = document.getElementById("vivoLine"); if (el && m && (m.estado_partido === "post" || m.estado_partido === "in") && m.marcador && typeof m.marcador.local === "number" && typeof m.marcador.visita === "number"){ var scV = esc(nombreEquipo(m.home)) + " " + m.marcador.local + " – " + m.marcador.visita + " " + esc(nombreEquipo(m.away)); if (m.estado_partido === "post") el.innerHTML = '<div class="partido"><b>' + scV + '</b><br>Final</div>'; else if (typeof m._minuto === "string" && m._minuto) el.innerHTML = '<div class="partido vivo"><b>' + scV + '</b><br>Minuto ' + esc(m._minuto) + ' · En vivo</div>'; else el.innerHTML = '<div class="partido vivo"><b>' + scV + '</b><br>En vivo</div>'; } /* Novena ronda P0-2: el recuadro se inicializa desde ev.json (la misma fuente que el encabezado), para que un partido terminado muestre Final con su marcador real y nunca "— — / En vivo"; el módulo solo actualiza partidos no terminados. */ if (m && m.estado_partido === "post"){ window.__detalle.vivo = false; /* 28 nov 2026: typo latente (era _detalle, undefined: rompía renderDetalle en partidos terminados después de pintar; el visible seguía bien porque innerHTML ya estaba puesto). */ return; }
     if (!el) return;
-    var pv = (typeof PARTIDOS_VIVO !== "undefined") ? PARTIDOS_VIVO[slug] : null; var inicio = null; if (m && m.fecha && m.hora) { var t = Date.parse(m.fecha + "T" + m.hora + ":00"); if (isFinite(t)) inicio = t; } /* BUG estado en vivo (26 nov 2026): la hora de inicio (ev.json, hora local) decide si el partido ya empezó. */
+    var pv = (typeof PARTIDOS_VIVO !== "undefined") ? PARTIDOS_VIVO[slug] : null; var inicio = null; if (m && m.fecha && m.hora) { var t = Date.parse(m.fecha + "T" + m.hora + ":00"); if (Number.isFinite(t)) inicio = t; } /* BUG estado en vivo (26 nov 2026): la hora de inicio (ev.json, hora local) decide si el partido ya empezó. */
     if (pv && typeof MarcadorEnVivo !== "undefined" && MarcadorEnVivo.init){
       try {
         MarcadorEnVivo.init([pv], el, 60000, inicio, onVivoUpdate);
@@ -2119,9 +2119,9 @@ function buildRADIOMap(rawData, tenData, partidos){
     var v23 = vivoStatsDe(slug);
     var est23 = (v23 && v23.estado) ? v23.estado : m.estado_partido;
     var min23 = null;
-    if (v23 && v23.estado === "in" && typeof v23.minuto === "string"){ var mm23 = parseInt(v23.minuto, 10); if (isFinite(mm23)) min23 = mm23; }
-    if (min23 === null && typeof m.minuto === "string"){ var mm23b = parseInt(m.minuto, 10); if (isFinite(mm23b)) min23 = mm23b; }
-    if (min23 === null && typeof m._minuto === "string"){ var mm23c = parseInt(m._minuto, 10); if (isFinite(mm23c)) min23 = mm23c; }
+    if (v23 && v23.estado === "in" && typeof v23.minuto === "string"){ var mm23 = Number.parseInt(v23.minuto, 10); if (Number.isFinite(mm23)) min23 = mm23; }
+    if (min23 === null && typeof m.minuto === "string"){ var mm23b = Number.parseInt(m.minuto, 10); if (Number.isFinite(mm23b)) min23 = mm23b; }
+    if (min23 === null && typeof m._minuto === "string"){ var mm23c = Number.parseInt(m._minuto, 10); if (Number.isFinite(mm23c)) min23 = mm23c; }
     var btn23 = (est23 !== "post") && !(est23 === "in" && min23 !== null && min23 >= 89);
     if (sem && sem.value === "1" && btn23){
       h += '<div class="odds-add"><button class="add-btn" type="button" data-pick="' + esc(m.home) + ' vs ' + esc(m.away) + ' · ' + esc(m.mejor_pick) + '" data-odds="' + esc(String(m.mejor_decimal)) + '" data-prob="' + fmt1(m.mejor_prob) + '">Sumar al parlay</button></div>';
@@ -2324,8 +2324,8 @@ function buildRADIOMap(rawData, tenData, partidos){
     else h += "<h4>Estadísticas del partido</h4>";
     h += '<div class="radio-head"><span>' + esc(home) + '</span><span class="radio-vs">vs</span><span>' + esc(away) + '</span></div>';
     filas.forEach(function(f){
-      var lok = (typeof f.local === "number" && isFinite(f.local));
-      var vok = (typeof f.visita === "number" && isFinite(f.visita));
+      var lok = (typeof f.local === "number" && Number.isFinite(f.local));
+      var vok = (typeof f.visita === "number" && Number.isFinite(f.visita));
       var lt = lok ? (f.pct ? (Math.round(f.local * 10) / 10 + "%") : String(f.local)) : "pendiente";
       var vt = vok ? (f.pct ? (Math.round(f.visita * 10) / 10 + "%") : String(f.visita)) : "pendiente";
       var hw = 0, aw = 0;
@@ -2413,7 +2413,7 @@ function buildRADIOMap(rawData, tenData, partidos){
         var pAj7 = (lado7 === "1") ? ajD.p1 : (lado7 === "X") ? ajD.px : ajD.p2;
         if (typeof mom7 === "number" && mom7 > 0 && typeof pAj7 === "number"){
           var evAj7 = ((pAj7 / 100) * mom7 - 1) * 100;
-          if (isFinite(evAj7)) evD = evAj7;
+          if (Number.isFinite(evAj7)) evD = evAj7;
         }
       }
     }
@@ -2440,7 +2440,7 @@ function buildRADIOMap(rawData, tenData, partidos){
             var mom11 = (lado11 === "1") ? mk12.momios.home : (lado11 === "X") ? mk12.momios.draw : mk12.momios.away;
             var pV11 = (lado11 === "1") ? r11.p1 : (lado11 === "X") ? r11.px : r11.p2;
             var evV11 = (typeof mom11 === "number" && mom11 > 0 && typeof pV11 === "number") ? liveEv(pV11, mom11) : null;
-            if (typeof evV11 === "number" && isFinite(evV11)) evD = evV11 * 100;
+            if (typeof evV11 === "number" && Number.isFinite(evV11)) evD = evV11 * 100;
           }
         }
       }
@@ -2550,15 +2550,15 @@ function recBlock(m){
   var rec = r.recomendacion;
 // 29 nov 2026 (defectos 7, 9 y 10 del jefe): la recomendación, el mejor valor y la alternativa amarilla muestran prob., momio y EV de ev.json (m), la misma fuente que la tabla de momios del detalle, no los guardados en resultados.json (que vienen de Poisson). El texto del pick se mantiene exacto; si el mercado no está en ev.json, se conservan los valores guardados. El color se calcula con la regla v5 (verde si prob. >= 60% y momio >= 2.0; amarillo si EV >= 0, prob. >= 25% y momio < 8.0; si no, rojo).
 function colorV5Pick(probPct, momio, ev){
-  if (typeof probPct !== 'number' || !isFinite(probPct) || typeof momio !== 'number' || !isFinite(momio)) return null;
+  if (typeof probPct !== 'number' || !Number.isFinite(probPct) || typeof momio !== 'number' || !Number.isFinite(momio)) return null;
   if (probPct >= 60 && momio >= 2.0) return 'verde';
-  if (typeof ev === 'number' && isFinite(ev) && ev >= 0 && probPct >= 25 && momio < 8.0) return 'amarillo';
+  if (typeof ev === 'number' && Number.isFinite(ev) && ev >= 0 && probPct >= 25 && momio < 8.0) return 'amarillo';
   return 'rojo';
 }
 function valoresEvPick(pick){
   if (typeof pick !== 'string' || !m) return null;
   var p = pick.trim();
-  var num = function(x){ return (typeof x === 'number' && isFinite(x)) ? x : null; };
+  var num = function(x){ return (typeof x === 'number' && Number.isFinite(x)) ? x : null; };
   var prob = null, momio = null, ev = null;
   var tF = (m.mercados && m.mercados.total) ? m.mercados.total : null;
   var ah = (m.mercados && m.mercados.asian_handicap) ? m.mercados.asian_handicap : null;
@@ -2612,9 +2612,9 @@ if (rec.alternativa_amarilla){
   if (vAlt) rec = Object.assign({}, rec, {alternativa_amarilla: Object.assign({}, rec.alternativa_amarilla, {prob: vAlt.prob, momio: vAlt.momio, ev: vAlt.ev})});
 }
   var cls = (rec.color === "verde") ? "ok" : (rec.color === "amarillo") ? "warn" : (rec.color === "rojo") ? "bad" : "pend";
-  function f1(x){ return (typeof x === "number" && isFinite(x)) ? x.toFixed(1) : "—"; }
-  function f2(x){ return (typeof x === "number" && isFinite(x)) ? x.toFixed(2) : "—"; }
-  function fEv(x){ if (typeof x !== "number" || !isFinite(x)) return "—"; var p = x * 100; return (p >= 0 ? "+" : "") + p.toFixed(1) + "%"; }
+  function f1(x){ return (typeof x === "number" && Number.isFinite(x)) ? x.toFixed(1) : "—"; }
+  function f2(x){ return (typeof x === "number" && Number.isFinite(x)) ? x.toFixed(2) : "—"; }
+  function fEv(x){ if (typeof x !== "number" || !Number.isFinite(x)) return "—"; var p = x * 100; return (p >= 0 ? "+" : "") + p.toFixed(1) + "%"; }
   var h = '<div class="rec-block"><h4>Recomendación</h4>';
   h += '<p><span class="tag ' + cls + '">' + esc(rec.color || "sin color") + '</span> <b>' + esc(rec.pick) + '</b> · momio ' + f2(rec.momio) + ' · prob. ' + f1(rec.prob) + '% · EV ' + fEv(rec.ev) + '</p>';
   if (rec.color === "rojo") h += '<p class="detail-note">No cumple la regla (prob. &lt; 25%, EV &lt; 0 o momio &ge; 8.0): mucho riesgo y mucha ganancia, o poco riesgo aparente y poca ganancia.</p>';
@@ -2643,8 +2643,8 @@ function renderDetalle(m, estDocs){
     LIVE_M = m;
     LIVE_ESTADO = {min: null, gh: null, ga: null};
     if (m.estado_partido === "in" && typeof m._minuto === "string"){
-      var mm0 = parseInt(m._minuto, 10);
-      if (isFinite(mm0)) LIVE_ESTADO.min = mm0;
+      var mm0 = Number.parseInt(m._minuto, 10);
+      if (Number.isFinite(mm0)) LIVE_ESTADO.min = mm0;
       if (m.marcador && typeof m.marcador.local === "number" && typeof m.marcador.visita === "number"){ LIVE_ESTADO.gh = m.marcador.local; LIVE_ESTADO.ga = m.marcador.visita; }
     }
     var p12live = derivar1X2(m);

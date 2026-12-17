@@ -101,6 +101,8 @@ import unicodedata
 import urllib.request
 from datetime import datetime
 from zoneinfo import ZoneInfo
+from http_resiliente import url_segura
+from rutas_seguras import validar_rutas_args  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 MX = ZoneInfo("America/Mexico_City")
@@ -444,7 +446,7 @@ def fetch_espn(liga_slug, fecha):
     ymd = fecha.replace("-", "")
     url = ("https://site.api.espn.com/apis/site/v2/sports/soccer/"
            f"{liga_slug}/scoreboard?dates={ymd}")
-    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+    req = urllib.request.Request(url_segura(url), headers={"User-Agent": "Mozilla/5.0"})
     with urllib.request.urlopen(req, timeout=30) as r:
         sb = json.load(r)
     res = {}
@@ -867,6 +869,7 @@ def main():
     ap.add_argument("--permitir-parcial", action="store_true",
                     help="escribir aunque falten resultados finales")
     args = ap.parse_args()
+    validar_rutas_args(args)
 
     semana = f"semana-{args.semana}"
     outdir = os.path.join(args.root, "data", semana)
