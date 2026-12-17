@@ -140,15 +140,22 @@ def parse_substitutions(summary):
             continue
         minuto = int(m.group(1))
         text = k.get("text", "") or ""
-        # Sin regex con backtracking (Sonar S8786): el texto ESPN es
+        # Sin regex (Sonar S8786): el texto ESPN es
         # "... . Entra replaces Sale."; se parte por puntos y se busca
-        # la primera ocurrencia de " replaces " entre espacios.
+        # la primera ocurrencia de "replaces" rodeada de espacios,
+        # con escaneo lineal sin backtracking.
         for seg in text.split(".")[1:-1]:
-            mrep = re.search(r"\s+replaces\s+", seg)
-            if not mrep:
+            pos = seg.find("replaces")
+            while pos != -1:
+                fin = pos + len("replaces")
+                if pos > 0 and seg[pos - 1].isspace() \
+                        and fin < len(seg) and seg[fin].isspace():
+                    break
+                pos = seg.find("replaces", pos + 1)
+            if pos == -1:
                 continue
-            nombre_entra = seg[:mrep.start()].strip()
-            nombre_sale = seg[mrep.end():].strip()
+            nombre_entra = seg[:pos].strip()
+            nombre_sale = seg[pos + len("replaces"):].strip()
             if nombre_entra and nombre_sale:
                 entra[nombre_entra] = minuto
                 sale[nombre_sale] = minuto
