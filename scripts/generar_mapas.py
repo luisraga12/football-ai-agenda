@@ -80,7 +80,9 @@ from datetime import date, datetime, timezone
 
 # Modulo hermano (scripts/): los scripts siempre se corren como
 # `python3 scripts/*.py` desde la raiz del repo, asi que resuelve.
-from http_resiliente import descargar_json, descargar_json_o_none
+from http_resiliente import (descargar_json, descargar_json_o_none,
+                             url_segura)
+from rutas_seguras import ruta_segura, semana_valida, validar_rutas_args  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -129,7 +131,7 @@ def cargar_configs(path_config):
     igual que generar_vivo.py. Devuelve (semana, partidos)."""
     with open(path_config, encoding="utf-8") as f:
         actual = json.load(f)
-    semana = str(actual.get("semana"))
+    semana = semana_valida(actual.get("semana"))
     partidos = list(actual.get("partidos") or [])
     base = os.path.dirname(path_config)
     if semana.endswith("-entresemana"):
@@ -203,7 +205,11 @@ def cargar_summary_cache(dirs, liga, event_id):
     """Summary guardado en raw/ por calcular_alineacion_probable.py
     (summary_{liga}_{event_id}.json); None si no hay ninguno."""
     for d in dirs:
-        p = os.path.join(d, "raw", f"summary_{liga}_{event_id}.json")
+        try:
+            p = ruta_segura(os.path.join(
+                d, "raw", f"summary_{liga}_{event_id}.json"))
+        except ValueError:
+            continue
         if not os.path.isfile(p):
             continue
         try:
@@ -409,8 +415,8 @@ def tabla_mx_regular():
         return _TABLA_MX_REGULAR or None
     _TABLA_MX_REGULAR = False
     try:
-        req = urllib.request.Request(
-            f"{ESPN_BASES[0]}/mex.1/scoreboard?dates=20261108",
+        req = urllib.request.Request(url_segura(
+            f"{ESPN_BASES[0]}/mex.1/scoreboard?dates=20261108"),
             headers={"User-Agent": "Mozilla/5.0"})
         with urllib.request.urlopen(req, timeout=20) as r:
             sb = json.load(r)
@@ -561,6 +567,7 @@ def main():
     ap.add_argument("--salida", default="data/mapas.json")
     ap.add_argument("--partido", default="partido.html")
     args = ap.parse_args()
+    validar_rutas_args(args)
 
     semana, partidos = cargar_configs(args.config)
     numero = str(semana).split("-")[0]

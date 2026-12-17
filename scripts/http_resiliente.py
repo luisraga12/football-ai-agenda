@@ -37,6 +37,7 @@ import ssl
 import sys
 import time
 import urllib.error
+import urllib.parse
 import urllib.request
 from http.client import RemoteDisconnected
 
@@ -62,8 +63,26 @@ def es_transitorio(exc):
     return False
 
 
+# Solo estos hosts: las URLs se arman con datos de config/API y
+# nadie debe poder redirigir una descarga a otro servidor (SSRF)
+# ni a esquemas locales (file://).
+HOSTS_PERMITIDOS = {
+    "site.api.espn.com",
+    "site.web.api.espn.com",
+    "sports.bzzoiro.com",
+}
+
+
+def url_segura(url):
+    partes = urllib.parse.urlparse(url)
+    if partes.scheme != "https" or partes.hostname not in HOSTS_PERMITIDOS:
+        raise ValueError(f"URL no permitida: {url!r}")
+    return url
+
+
 def _abrir(url, timeout, headers, opener):
-    req = urllib.request.Request(url, headers=headers or {"User-Agent": UA})
+    req = urllib.request.Request(url_segura(url),
+                                 headers=headers or {"User-Agent": UA})
     if opener is not None:
         with opener.open(req, timeout=timeout) as r:
             return json.load(r)

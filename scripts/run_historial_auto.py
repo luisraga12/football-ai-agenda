@@ -38,11 +38,13 @@ Uso:
 import argparse
 import json
 import os
+import re
 import subprocess
 import sys
 import tempfile
 from datetime import date, datetime, timedelta
 from zoneinfo import ZoneInfo
+from rutas_seguras import comando_seguro, validar_rutas_args  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 MX = ZoneInfo("America/Mexico_City")
@@ -53,6 +55,10 @@ def hoy_mexico():
 
 
 def _git(args, cwd=ROOT):
+    # Solo lectura: log/show. Nada de comandos que escriban o
+    # ejecuten hooks, vengan de donde vengan los argumentos.
+    if not args or args[0] not in ("log", "show"):
+        raise ValueError(f"subcomando git no permitido: {args!r}")
     r = subprocess.run(["git"] + args, cwd=cwd, capture_output=True,
                        text=True)
     if r.returncode != 0:
@@ -103,6 +109,9 @@ def resolver_pre_match(semana, dest_dir):
                 continue
             if not sha:
                 print(f"AVISO: sin commit de {rel} antes de {corte}.")
+                continue
+            if not re.fullmatch(r"[0-9a-f]{40}", sha):
+                print(f"AVISO: sha inesperado de git log: {sha!r}")
                 continue
             try:
                 contenido = _git(["show", f"{sha}:{rel}"])
@@ -155,6 +164,7 @@ def main():
     ap.add_argument("--permitir-parcial", action="store_true",
                     help="escribir aunque falten resultados finales")
     args = ap.parse_args()
+    validar_rutas_args(args)
 
     hoy = hoy_mexico()
     if hoy.weekday() != 0 and args.semana is None and not args.fecha:
@@ -199,7 +209,7 @@ def main():
         cmd += ["--tabla-pre", ruta]
     for ruta in evs_pre:
         cmd += ["--ev-pre", ruta]
-    r = subprocess.run(cmd, cwd=ROOT)
+    r = subprocess.run(comando_seguro(cmd), cwd=ROOT)
     return r.returncode
 
 

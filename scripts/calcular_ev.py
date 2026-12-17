@@ -71,6 +71,7 @@ from collections import defaultdict
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from poisson_core import p_over, p_spread_cover  # noqa: E402
+from rutas_seguras import validar_rutas_args, semana_valida  # noqa: E402
 
 
 def semaforo(prob_pct, momio=None):
@@ -306,9 +307,10 @@ def main():
     ap.add_argument('--config', required=True)
     ap.add_argument('--out', default=None)
     args = ap.parse_args()
+    validar_rutas_args(args)
 
     cfg = json.load(open(args.config))
-    semana = cfg['semana']
+    semana = semana_valida(cfg['semana'])
     outdir = args.out or f"data/semana-{semana}"
     rawdir = os.path.join(outdir, 'raw')
 
@@ -652,7 +654,7 @@ def main():
             # otras líneas quedan crudas (sin base medida para ellas).
             p_over_raw = p_over(r['xgh'], r['xga'], tot['linea'])
             p_over_linea = (cal(p_over_raw, BASE_OVER25)
-                            if tot['linea'] == 2.5 else p_over_raw)
+                            if math.isclose(tot['linea'], 2.5) else p_over_raw)
             ev_mas = ev(p_over_linea, tot['over'])
             ev_menos = ev(100 - p_over_linea, tot['under'])
             fila['mercados']['total'] = {

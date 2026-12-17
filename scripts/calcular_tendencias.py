@@ -50,6 +50,7 @@ import os
 import sys
 from datetime import date, datetime
 from zoneinfo import ZoneInfo
+from rutas_seguras import validar_rutas_args  # noqa: E402
 
 
 def fecha_mexico():
@@ -154,6 +155,7 @@ def main():
     ap.add_argument('--fecha', default=None,
                     help='fecha de calculo (por defecto hoy)')
     args = ap.parse_args()
+    validar_rutas_args(args)
 
     ev = json.load(open(args.ev))
     teams = json.load(open(args.teams_last5))

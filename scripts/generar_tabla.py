@@ -14,6 +14,7 @@ import argparse
 import json
 import os
 import statistics
+from rutas_seguras import validar_rutas_args, semana_valida  # noqa: E402
 
 
 def main():
@@ -21,9 +22,10 @@ def main():
     ap.add_argument('--config', required=True)
     ap.add_argument('--out', default=None)
     args = ap.parse_args()
+    validar_rutas_args(args)
 
     cfg = json.load(open(args.config))
-    semana = cfg['semana']
+    semana = semana_valida(cfg['semana'])
     outdir = args.out or f"data/semana-{semana}"
     rawdir = os.path.join(outdir, 'raw')
     res = json.load(open(os.path.join(rawdir, 'poisson_result.json')))

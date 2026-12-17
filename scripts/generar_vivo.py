@@ -95,6 +95,7 @@ from zoneinfo import ZoneInfo
 # Modulo hermano (scripts/): los scripts siempre se corren como
 # `python3 scripts/*.py` desde la raiz del repo, asi que resuelve.
 from http_resiliente import descargar_json
+from rutas_seguras import ruta_segura, semana_valida, validar_rutas_args  # noqa: E402
 
 MX = ZoneInfo("America/Mexico_City")
 UTC = timezone.utc
@@ -377,7 +378,7 @@ def _claves_existentes(log_dir, fechas):
     """
     claves = set()
     for fecha in fechas:
-        path = os.path.join(log_dir, f"{fecha}.jsonl")
+        path = ruta_segura(os.path.join(log_dir, f"{fecha}.jsonl"))
         if not os.path.isfile(path):
             continue
         try:
@@ -442,7 +443,7 @@ def registrar_snapshots(snapshots, log_dir, fecha_mx, fecha_ayer_mx=None):
     fechas = [fecha_mx] + ([fecha_ayer_mx] if fecha_ayer_mx else [])
     vistas = _claves_existentes(log_dir, fechas)
     os.makedirs(log_dir, exist_ok=True)
-    path = os.path.join(log_dir, f"{fecha_mx}.jsonl")
+    path = ruta_segura(os.path.join(log_dir, f"{fecha_mx}.jsonl"))
     escritos = 0
     with open(path, "a", encoding="utf-8") as f:
         for s in snapshots:
@@ -478,6 +479,7 @@ def cargar_config(path_config):
     with open(path_config, encoding="utf-8") as f:
         actual = json.load(f)
     semana = actual.get("semana")
+    semana_valida(semana)  # se usa en rutas; tipo original intacto
     partidos = list(actual.get("partidos") or [])
     base = os.path.dirname(path_config)
     entresemana = os.path.join(base, f"semana-{semana}-entresemana.json")
@@ -502,6 +504,7 @@ def main():
                     help="directorio del log de snapshots en vivo "
                          "(JSONL por fecha, Mexico; default data/live-log)")
     args = ap.parse_args()
+    validar_rutas_args(args)
 
     ahora_utc = datetime.now(UTC)
     ahora_iso = ahora_utc.strftime("%Y-%m-%dT%H:%M:%SZ")

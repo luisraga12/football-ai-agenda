@@ -87,6 +87,7 @@ from zoneinfo import ZoneInfo
 # `python3 scripts/*.py` desde la raiz del repo, asi que resuelve.
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from http_resiliente import descargar_json
+from rutas_seguras import validar_rutas_args  # noqa: E402
 
 MX = ZoneInfo("America/Mexico_City")
 CST = MX  # alias: la agenda es de Monterrey (CST, sin horario de verano)
@@ -194,6 +195,7 @@ def main():
                     help="carpeta de salida (por defecto: la del "
                          "config; para probar en seco)")
     args = ap.parse_args()
+    validar_rutas_args(args)
 
     ruta = args.config
     with open(ruta, encoding="utf-8") as f:

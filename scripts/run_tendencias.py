@@ -17,6 +17,8 @@ import argparse
 import os
 import subprocess
 import sys
+from rutas_seguras import (comando_seguro, nombre_semana_valido,
+                           validar_rutas_args)  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -28,6 +30,8 @@ def main():
     ap.add_argument('--semanas', nargs='+', default=SEMANAS,
                     help='p. ej. semana-2 semana-3 semana-2-entresemana')
     args = ap.parse_args()
+    validar_rutas_args(args)
+    args.semanas = [nombre_semana_valido(s) for s in args.semanas]
 
     for semana in args.semanas:
         outdir = os.path.join(ROOT, 'data', semana)
@@ -41,10 +45,10 @@ def main():
             print('AVISO: ' + semana + ' sin raw/teams_last5.json, '
                   'se salta. Corre recolectar_datos.py para esa semana.')
             continue
-        r = subprocess.run(
+        r = subprocess.run(comando_seguro(
             [sys.executable, 'scripts/calcular_tendencias.py',
              '--ev', ev, '--teams-last5', teams,
-             '--salida', salida], cwd=ROOT)
+             '--salida', salida]), cwd=ROOT)
         if r.returncode != 0:
             sys.exit(r.returncode)
 

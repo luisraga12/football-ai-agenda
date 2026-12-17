@@ -34,6 +34,7 @@ import json
 import os
 from datetime import datetime
 from zoneinfo import ZoneInfo
+from rutas_seguras import semana_valida, validar_rutas_args  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RESULTADOS = os.path.join(ROOT, "data", "resultados.json")
@@ -46,7 +47,7 @@ def _evs():
     with open(os.path.join(ROOT, "scripts", "config",
                            "semana-actual.json"),
               encoding="utf-8") as f:
-        semana = json.load(f)["semana"]
+        semana = semana_valida(json.load(f)["semana"])
     return [
         os.path.join(ROOT, "data", f"semana-{semana}", "ev.json"),
         os.path.join(ROOT, "data", f"semana-{semana}-entresemana",
@@ -76,6 +77,7 @@ def main():
     ap.add_argument("--fecha", default=None,
                     help="fecha YYYY-MM-DD (por defecto: hoy en America/Mexico_City)")
     args = ap.parse_args()
+    validar_rutas_args(args)
     hoy = args.fecha or datetime.now(ZoneInfo("America/Mexico_City")).date().isoformat()
 
     if os.path.exists(SALIDA):

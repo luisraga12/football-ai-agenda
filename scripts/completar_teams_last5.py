@@ -27,6 +27,7 @@ from datetime import datetime
 # Modulo hermano (scripts/): los scripts siempre se corren como
 # `python3 scripts/*.py` desde la raiz del repo, asi que resuelve.
 from http_resiliente import descargar_json
+from rutas_seguras import ruta_segura, validar_rutas_args, semana_valida  # noqa: E402
 
 BASE = "https://site.api.espn.com/apis/site/v2/sports/soccer"
 
@@ -60,9 +61,10 @@ def main():
     ap.add_argument('--out', default=None,
                     help='carpeta de salida (por defecto data/semana-N)')
     args = ap.parse_args()
+    validar_rutas_args(args)
 
     cfg = json.load(open(args.config))
-    semana = cfg['semana']
+    semana = semana_valida(cfg['semana'])
     cutoff = datetime.fromisoformat(cfg['cutoff'].replace('Z', '+00:00'))
 
     outdir = args.out or f"data/semana-{semana}"
@@ -86,7 +88,8 @@ def main():
 
     for name, (lg, tid) in sorted(faltantes.items(), key=lambda kv: kv[0]):
         d = fetch(f"{BASE}/{lg}/teams/{tid}/schedule")
-        with open(os.path.join(rawdir, f"schedule_{lg}_{tid}.json"), 'w') as f:
+        with open(ruta_segura(os.path.join(
+                rawdir, f"schedule_{lg}_{tid}.json")), 'w') as f:
             json.dump(d, f)
         completed = []
         for e in d.get('events', []):

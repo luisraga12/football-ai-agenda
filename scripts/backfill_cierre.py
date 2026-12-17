@@ -39,6 +39,7 @@ Reglas:
 import argparse
 import json
 import os
+import re
 import sys
 from datetime import datetime, timezone
 
@@ -52,6 +53,7 @@ from generar_vivo import (  # noqa: E402
     extraer_rojas_stats,
     summary,
 )
+from rutas_seguras import validar_rutas_args  # noqa: E402
 
 
 def main():
@@ -63,6 +65,7 @@ def main():
     ap.add_argument("--dry-run", action="store_true",
                     help="lista lo que haria sin escribir nada")
     args = ap.parse_args()
+    validar_rutas_args(args)
 
     with open(args.vivo, encoding="utf-8") as f:
         vivo = json.load(f)
@@ -81,6 +84,11 @@ def main():
         if not p.get("evento_id"):
             continue
         if args.desde and (p.get("fecha") or "") < args.desde:
+            continue
+        # La fecha se usa como nombre de archivo del log: debe ser
+        # YYYY-MM-DD, nada de rutas disfrazadas en vivo.json.
+        if not re.fullmatch(r"\d{4}-\d{2}-\d{2}",
+                            p.get("fecha") or ""):
             continue
         candidatos.append(p)
     print(f"{len(candidatos)} partidos terminados con evento_id "
@@ -125,7 +133,7 @@ def main():
             print(f"  [dry-run] {fecha}: {snap['home']} vs "
                   f"{snap['away']} TDA {snap['tda']} -> "
                   f"data/live-log/{fecha}.jsonl")
-        return 0
+        return 1 if fallidos else 0
 
     # Escritura: append-only por archivo de fecha-partido, con el
     # mismo anti-duplicado que el bucle en vivo (por si dos procesos
@@ -145,7 +153,7 @@ def main():
     print(f"Escritos: {escritos} snapshots de cierre (backfill=true).")
     print("Recuerda: son puntos finales para calibrar, no trayectoria;")
     print("la columna en vivo de resultados.json los ignora (parche M3).")
-    return 0
+    return 1 if fallidos else 0
 
 
 if __name__ == "__main__":

@@ -55,6 +55,7 @@ import json
 import os
 import re
 from zoneinfo import ZoneInfo
+from rutas_seguras import nombre_semana_valido, validar_rutas_args  # noqa: E402
 
 DIAS = ("Lun", "Mar", "Mié", "Jue", "Vie", "Sáb", "Dom")
 
@@ -264,6 +265,8 @@ def main():
     ap.add_argument("--fecha", default=None,
                     help="fecha de cálculo (por defecto hoy en México)")
     args = ap.parse_args()
+    validar_rutas_args(args)
+    args.semana = nombre_semana_valido(args.semana)
 
     filas = leer_tabla(args.tabla)
     res = leer_resultados(args.raw_dir)

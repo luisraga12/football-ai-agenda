@@ -49,7 +49,9 @@ from datetime import datetime, timezone, timedelta
 
 # Modulo hermano (scripts/): los scripts siempre se corren como
 # `python3 scripts/*.py` desde la raiz del repo, asi que resuelve.
-from http_resiliente import descargar_json, es_transitorio, ESPERA_BASE
+from http_resiliente import (descargar_json, es_transitorio,
+                             ESPERA_BASE, url_segura)
+from rutas_seguras import ruta_segura, validar_rutas_args, semana_valida  # noqa: E402
 
 CST = timezone(timedelta(hours=-6))
 BASE = "https://site.api.espn.com/apis/site/v2/sports/soccer"
@@ -296,7 +298,7 @@ def _bsd_headers():
         sys.path.insert(
             0, "/opt/muse/skills/custom-connector-setup/bin")
         from dynamic_credentials import add_surrogate_to_request
-        req = urllib.request.Request(BSD_BASE + "/")
+        req = urllib.request.Request(url_segura(BSD_BASE + "/"))
         add_surrogate_to_request(
             req, "custom.bzzoiro", allowed_hosts=["sports.bzzoiro.com"])
         return dict(req.header_items())
@@ -312,7 +314,7 @@ def _bsd_get(path, headers, contador):
     url = BSD_BASE + path
     for intento in range(1, INTENTOS_BSD + 1):
         contador[0] += 1
-        req = urllib.request.Request(url, headers={
+        req = urllib.request.Request(url_segura(url), headers={
         "User-Agent": "football-ai-agenda/1.0", **headers})
         try:
             with urllib.request.build_opener(_NoRedirect()).open(
@@ -686,9 +688,10 @@ def main():
     ap.add_argument('--out', default=None,
                     help='carpeta de salida (por defecto data/semana-N)')
     args = ap.parse_args()
+    validar_rutas_args(args)
 
     cfg = json.load(open(args.config))
-    semana = cfg['semana']
+    semana = semana_valida(cfg['semana'])
     ligas = cfg['ligas']
     fechas = cfg['fechas']
     partidos = cfg['partidos']
@@ -703,7 +706,8 @@ def main():
         for d in fechas:
             dstr = d.replace('-', '')
             data = fetch(f"{BASE}/{lg}/scoreboard?dates={dstr}")
-            with open(os.path.join(rawdir, f"odds_{lg}_{dstr}.json"), 'w') as f:
+            with open(ruta_segura(os.path.join(
+                        rawdir, f"odds_{lg}_{dstr}.json")), 'w') as f:
                 json.dump(data, f)
             for e in data.get('events', []):
                 comp = e['competitions'][0]
