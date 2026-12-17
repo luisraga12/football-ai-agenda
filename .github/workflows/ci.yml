@@ -1,0 +1,57 @@
+# CI de la Football AI Agenda: corre en cada PR contra main.
+# Sin dependencias externas: los scripts usan solo la librería estándar.
+name: CI
+
+on:
+  pull_request:
+    branches: [main]
+
+jobs:
+  pruebas:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      # 1. Todos los scripts compilan (atrapa errores de sintaxis).
+      - name: Compilar scripts
+        run: python -m compileall -q scripts
+
+      # 2. Los JSON que carga la página son válidos.
+      - name: Validar JSON de data/
+        run: |
+          python - <<'PY'
+          import glob, json, sys
+          archivos = sorted(glob.glob("data/*.json"))
+          for ruta in archivos:
+              with open(ruta, encoding="utf-8") as f:
+                  json.load(f)
+          print(f"{len(archivos)} JSON válidos")
+          PY
+
+      # 3. Prueba de humo del validador que pidió SonarCloud:
+      #    rutas dentro del repo pasan, rutas que escapan se rechazan.
+      - name: Probar rutas_seguras
+        run: |
+          python - <<'PY'
+          import sys
+          sys.path.insert(0, "scripts")
+          from rutas_seguras import ruta_segura, semana_valida
+
+          assert ruta_segura("data/mapas.json").endswith("data/mapas.json")
+          for mala in ("/etc/passwd", "../fuera.txt"):
+              try:
+                  ruta_segura(mala)
+              except ValueError:
+                  pass
+              else:
+                  raise AssertionError(f"debió rechazar {mala}")
+          assert semana_valida(5) == "5"
+          assert semana_valida("5-entresemana") == "5-entresemana"
+          print("rutas_seguras OK")
+          PY
+
+      # El CD ya existe: GitHub Pages publica solo al fusionar a main.
