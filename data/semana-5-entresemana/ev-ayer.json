@@ -39,6 +39,18 @@
       "no": 0.0868654974621601
      }
     },
+    "asian_handicap": {
+     "linea": 0.5,
+     "momios": {
+      "local": 1.919,
+      "visitante": 1.851
+     },
+     "p_cubre_local": 62.73614082560397,
+     "ev": {
+      "local": 0.20390654244334017,
+      "visitante": -0.3102459666819295
+     }
+    },
     "1X2": {
      "prob": {
       "1": 28.980830051660174,
@@ -766,12 +778,15 @@
    "liga": "Colombian Primera A",
    "proveedor": "DraftKings",
    "estado": "con_momio",
-   "estado_partido": "pre",
-   "marcador": null,
-   "mejor_pick": "Total 1.5 menos",
-   "mejor_ev": 0.21748033155429036,
-   "mejor_decimal": 3.135,
-   "mejor_prob": 38.83509829519268,
+   "estado_partido": "post",
+   "marcador": {
+    "local": 1,
+    "visita": 3
+   },
+   "mejor_pick": "Local",
+   "mejor_ev": 0.09083825879242857,
+   "mejor_decimal": 2.2,
+   "mejor_prob": 49.58355721783766,
    "prob_cruda": {
     "1": 67.91699766896002,
     "X": 23.073701148442257,
@@ -785,85 +800,25 @@
      "p_btts": 45.90673055636954,
      "p_no_btts": 54.09326944363046,
      "momios": {
-      "si": 1.752,
-      "no": 1.956
+      "si": 1.659,
+      "no": 2.09
      },
      "ev": {
-      "si": -0.1957140806524057,
-      "no": 0.05806435031741186
+      "si": -0.23840734006982933,
+      "no": 0.13054933137187663
      }
     },
     "asian_handicap": {
      "linea": -0.5,
      "momios": {
-      "local": 2.135,
-      "visitante": 1.656
+      "local": 2.155,
+      "visitante": 1.647
      },
      "p_cubre_local": 49.58355721783766,
      "ev": {
-      "local": 0.05860894660083393,
-      "visitante": -0.16510370752739167
+      "local": 0.06852565804440136,
+      "visitante": -0.16964118737778622
      }
-    },
-    "double_chance": {
-     "prob": {
-      "1X": 78.34690707742375,
-      "12": 71.2366501404139,
-      "X2": 50.41644278216234
-     },
-     "momios": null,
-     "ev": null
-    },
-    "draw_no_bet": {
-     "prob": {
-      "local": 69.60399895293219,
-      "visitante": 30.396001047067823
-     },
-     "momios": {
-      "local": 1.553,
-      "visitante": 2.32
-     },
-     "ev": {
-      "local": 0.08095010373903677,
-      "visitante": -0.29481277570802655
-     }
-    },
-    "over_under_15": {
-     "linea": 1.5,
-     "p_over": 61.16490170480732,
-     "momios": {
-      "over": 1.302,
-      "under": 3.135
-     },
-     "ev": {
-      "mas": -0.20363297980340866,
-      "menos": 0.21748033155429036
-     }
-    },
-    "over_under_35": {
-     "linea": 3.5,
-     "p_over": 15.503886104789592,
-     "momios": {
-      "over": 3.385,
-      "under": 1.265
-     },
-     "ev": {
-      "mas": -0.4751934553528724,
-      "menos": 0.06887584077441167
-     }
-    },
-    "total_corners": {
-     "linea": null,
-     "p_over": null,
-     "momios": null,
-     "ev": null,
-     "lambda_local": 4.034600389863548,
-     "lambda_visita": 5.367933723196881,
-     "lambda_total": 9.40253411306043,
-     "n_local": 4,
-     "n_visita": 4,
-     "base": 5.103801169590644,
-     "solo_lambda": true
     },
     "1X2": {
      "prob": {
