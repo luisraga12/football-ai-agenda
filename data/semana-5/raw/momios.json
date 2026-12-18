@@ -16,24 +16,27 @@
    "momios": {
     "proveedor": "DraftKings",
     "moneyline": {
-     "home": 1.303030303030303,
-     "draw": 5.75,
-     "away": 7.0
+     "home": 1.2352941176470589,
+     "draw": 6.5,
+     "away": 8.5
     },
     "total": {
-     "linea": 3.5,
-     "over": 1.6451612903225805,
-     "under": 2.25
+     "linea": 4.5,
+     "over": 2.15,
+     "under": 1.6896551724137931
     },
     "spread": {
-     "home_linea": -1.5,
-     "home": 1.7407407407407407,
-     "away_linea": 1.5,
-     "away": 1.9523809523809523
+     "home_linea": -2.5,
+     "home": 2.25,
+     "away_linea": 2.5,
+     "away": 1.5714285714285714
     }
    },
-   "estado_partido": "pre",
-   "marcador": null,
+   "estado_partido": "in",
+   "marcador": {
+    "local": 0,
+    "visita": 0
+   },
    "bsd": {
     "proveedor": "BSD-consensus",
     "bsd_event_id": 213789,
@@ -41,43 +44,39 @@
      "yes": 1.43,
      "no": 2.6
     },
-    "asian_handicap": {
-     "line": -2.5,
-     "home": 2.825,
-     "away": 1.393,
-     "push": "none",
-     "bookmakers": 38
-    },
+    "asian_handicap": null,
     "corners": {
      "line": 9.5,
      "over": 1.51,
      "under": 2.22,
-     "bookmakers": 11
+     "bookmakers": 12
     },
     "double_chance": {
-     "1X": 1.081,
-     "12": 1.124,
-     "X2": 3.369,
+     "1X": 1.063,
+     "12": 1.102,
+     "X2": 3.86,
      "bookmakers": 23
     },
     "draw_no_bet": {
-     "home": 1.114,
-     "away": 6.072,
+     "home": 1.086,
+     "away": 7.219,
      "bookmakers": 21
     },
     "over_under_15": {
      "line": 1.5,
-     "over": 1.047,
-     "under": 9.083,
+     "over": 1.05,
+     "under": 9.0,
      "bookmakers": 49
     },
     "over_under_35": {
      "line": 3.5,
-     "over": 1.627,
+     "over": 1.605,
      "under": 2.235,
      "bookmakers": 55
     },
-    "sin_momio": []
+    "sin_momio": [
+     "asian_handicap"
+    ]
    }
   },
   {
@@ -110,8 +109,12 @@
      "away": 2.15
     }
    },
-   "estado_partido": "pre",
-   "marcador": null,
+   "momio_recuperado": true,
+   "estado_partido": "post",
+   "marcador": {
+    "local": 2,
+    "visita": 6
+   },
    "bsd": {
     "proveedor": "BSD-consensus",
     "bsd_event_id": 210211,
@@ -119,29 +122,23 @@
      "yes": 1.3,
      "no": 3.2
     },
-    "asian_handicap": {
-     "line": 0.5,
-     "home": 1.7,
-     "away": 2.058,
-     "push": "none",
-     "bookmakers": 32
-    },
+    "asian_handicap": null,
     "corners": {
      "line": 9.5,
      "over": 1.44,
      "under": 2.585,
-     "bookmakers": 12
+     "bookmakers": 13
     },
     "double_chance": {
-     "1X": 1.659,
-     "12": 1.254,
-     "X2": 1.391,
+     "1X": 1.66,
+     "12": 1.25,
+     "X2": 1.398,
      "bookmakers": 24
     },
     "draw_no_bet": {
-     "home": 2.183,
-     "away": 1.654,
-     "bookmakers": 21
+     "home": 2.195,
+     "away": 1.651,
+     "bookmakers": 20
     },
     "over_under_15": {
      "line": 1.5,
@@ -153,9 +150,11 @@
      "line": 3.5,
      "over": 1.893,
      "under": 1.873,
-     "bookmakers": 56
+     "bookmakers": 54
     },
-    "sin_momio": []
+    "sin_momio": [
+     "asian_handicap"
+    ]
    }
   },
   {
@@ -174,18 +173,18 @@
     "moneyline": {
      "home": 9.5,
      "draw": 5.75,
-     "away": 1.2564102564102564
+     "away": 1.25
     },
     "total": {
      "linea": 3.5,
-     "over": 2.15,
-     "under": 1.6666666666666665
+     "over": 2.25,
+     "under": 1.625
     },
     "spread": {
      "home_linea": 1.5,
-     "home": 2.0,
+     "home": 1.9523809523809523,
      "away_linea": -1.5,
-     "away": 1.7142857142857144
+     "away": 1.7692307692307692
     }
    },
    "estado_partido": "pre",
@@ -197,43 +196,39 @@
      "yes": 1.63,
      "no": 2.15
     },
-    "asian_handicap": {
-     "line": 1.5,
-     "home": 1.983,
-     "away": 1.761,
-     "push": "none",
-     "bookmakers": 34
-    },
+    "asian_handicap": null,
     "corners": {
      "line": 9.5,
      "over": 1.63,
      "under": 2.08,
-     "bookmakers": 16
+     "bookmakers": 17
     },
     "double_chance": {
-     "1X": 3.71,
-     "12": 1.126,
-     "X2": 1.053,
+     "1X": 3.867,
+     "12": 1.125,
+     "X2": 1.043,
      "bookmakers": 23
     },
     "draw_no_bet": {
-     "home": 7.664,
-     "away": 1.076,
+     "home": 8.505,
+     "away": 1.065,
      "bookmakers": 21
     },
     "over_under_15": {
      "line": 1.5,
      "over": 1.125,
      "under": 5.525,
-     "bookmakers": 55
+     "bookmakers": 54
     },
     "over_under_35": {
      "line": 3.5,
-     "over": 2.065,
-     "under": 1.755,
+     "over": 2.013,
+     "under": 1.77,
      "bookmakers": 56
     },
-    "sin_momio": []
+    "sin_momio": [
+     "asian_handicap"
+    ]
    }
   },
   {
@@ -250,24 +245,27 @@
    "momios": {
     "proveedor": "DraftKings",
     "moneyline": {
-     "home": 1.6666666666666665,
-     "draw": 3.95,
-     "away": 4.8
+     "home": 1.7407407407407407,
+     "draw": 3.85,
+     "away": 4.4
     },
     "total": {
      "linea": 2.5,
-     "over": 1.6896551724137931,
-     "under": 2.1
+     "over": 1.7142857142857144,
+     "under": 2.05
     },
     "spread": {
      "home_linea": -0.5,
-     "home": 1.625,
+     "home": 1.6896551724137931,
      "away_linea": 0.5,
-     "away": 2.15
+     "away": 2.05
     }
    },
-   "estado_partido": "pre",
-   "marcador": null,
+   "estado_partido": "in",
+   "marcador": {
+    "local": 2,
+    "visita": 0
+   },
    "bsd": {
     "proveedor": "BSD-consensus",
     "bsd_event_id": 210951,
@@ -275,13 +273,7 @@
      "yes": 1.52,
      "no": 2.25
     },
-    "asian_handicap": {
-     "line": -0.5,
-     "home": 1.626,
-     "away": 2.194,
-     "push": "none",
-     "bookmakers": 33
-    },
+    "asian_handicap": null,
     "corners": {
      "line": 9.5,
      "over": 1.645,
@@ -289,14 +281,14 @@
      "bookmakers": 2
     },
     "double_chance": {
-     "1X": 1.161,
-     "12": 1.23,
-     "X2": 2.164,
+     "1X": 1.179,
+     "12": 1.24,
+     "X2": 2.087,
      "bookmakers": 9
     },
     "draw_no_bet": {
-     "home": 1.247,
-     "away": 3.525,
+     "home": 1.287,
+     "away": 3.292,
      "bookmakers": 11
     },
     "over_under_15": {
@@ -311,7 +303,9 @@
      "under": 1.45,
      "bookmakers": 61
     },
-    "sin_momio": []
+    "sin_momio": [
+     "asian_handicap"
+    ]
    }
   },
   {
@@ -326,8 +320,11 @@
    "proveedor": null,
    "estado": "pendiente",
    "momios": null,
-   "estado_partido": "pre",
-   "marcador": null,
+   "estado_partido": "post",
+   "marcador": {
+    "local": 3,
+    "visita": 0
+   },
    "bsd": {
     "proveedor": "BSD-consensus",
     "bsd_event_id": 216082,
@@ -335,13 +332,7 @@
      "yes": 1.57,
      "no": 2.15
     },
-    "asian_handicap": {
-     "line": -0.5,
-     "home": 2.258,
-     "away": 1.583,
-     "push": "none",
-     "bookmakers": 33
-    },
+    "asian_handicap": null,
     "corners": {
      "line": 9.5,
      "over": 1.85,
@@ -371,7 +362,9 @@
      "under": 1.35,
      "bookmakers": 65
     },
-    "sin_momio": []
+    "sin_momio": [
+     "asian_handicap"
+    ]
    }
   },
   {
@@ -404,8 +397,12 @@
      "away": 1.9523809523809523
     }
    },
-   "estado_partido": "pre",
-   "marcador": null,
+   "momio_recuperado": true,
+   "estado_partido": "post",
+   "marcador": {
+    "local": 0,
+    "visita": 0
+   },
    "bsd": {
     "proveedor": "BSD-consensus",
     "bsd_event_id": 216087,
@@ -413,13 +410,7 @@
      "yes": 1.58,
      "no": 2.15
     },
-    "asian_handicap": {
-     "line": 1.5,
-     "home": 1.7,
-     "away": 2.055,
-     "push": "none",
-     "bookmakers": 39
-    },
+    "asian_handicap": null,
     "corners": {
      "line": 9.5,
      "over": 1.715,
@@ -449,7 +440,9 @@
      "under": 1.59,
      "bookmakers": 63
     },
-    "sin_momio": []
+    "sin_momio": [
+     "asian_handicap"
+    ]
    }
   },
   {
@@ -466,9 +459,9 @@
    "momios": {
     "proveedor": "DraftKings",
     "moneyline": {
-     "home": 1.5,
+     "home": 1.4651162790697674,
      "draw": 4.3,
-     "away": 5.5
+     "away": 6.0
     },
     "total": {
      "linea": 2.5,
@@ -488,12 +481,12 @@
     "proveedor": "BSD-consensus",
     "bsd_event_id": 657222,
     "btts": {
-     "yes": 1.763,
-     "no": 1.989
+     "yes": 1.785,
+     "no": 1.958
     },
     "asian_handicap": {
      "line": -1.5,
-     "home": 2.355,
+     "home": 2.35,
      "away": 1.567,
      "push": "none",
      "bookmakers": 41
@@ -501,30 +494,30 @@
     "corners": {
      "line": 9.5,
      "over": 1.59,
-     "under": 2.169,
+     "under": 2.159,
      "bookmakers": 7
     },
     "double_chance": {
-     "1X": 1.118,
-     "12": 1.192,
-     "X2": 2.489,
+     "1X": 1.117,
+     "12": 1.194,
+     "X2": 2.49,
      "bookmakers": 12
     },
     "draw_no_bet": {
-     "home": 1.187,
-     "away": 4.405,
+     "home": 1.191,
+     "away": 4.361,
      "bookmakers": 11
     },
     "over_under_15": {
      "line": 1.5,
-     "over": 1.194,
-     "under": 4.299,
+     "over": 1.199,
+     "under": 4.249,
      "bookmakers": 63
     },
     "over_under_35": {
      "line": 3.5,
-     "over": 2.559,
-     "under": 1.469,
+     "over": 2.578,
+     "under": 1.463,
      "bookmakers": 63
     },
     "sin_momio": []
@@ -566,26 +559,20 @@
     "proveedor": "BSD-consensus",
     "bsd_event_id": 209686,
     "btts": {
-     "yes": 1.745,
-     "no": 1.98
+     "yes": 1.7,
+     "no": 2.0
     },
-    "asian_handicap": {
-     "line": -1.5,
-     "home": 2.006,
-     "away": 1.747,
-     "push": "none",
-     "bookmakers": 42
-    },
+    "asian_handicap": null,
     "corners": {
      "line": 9.5,
-     "over": 1.675,
-     "under": 2.095,
+     "over": 1.7,
+     "under": 2.11,
      "bookmakers": 21
     },
     "double_chance": {
      "1X": 1.084,
-     "12": 1.169,
-     "X2": 2.982,
+     "12": 1.17,
+     "X2": 2.969,
      "bookmakers": 27
     },
     "draw_no_bet": {
@@ -605,7 +592,9 @@
      "under": 1.59,
      "bookmakers": 50
     },
-    "sin_momio": []
+    "sin_momio": [
+     "asian_handicap"
+    ]
    }
   },
   {
@@ -647,17 +636,11 @@
      "yes": 1.48,
      "no": 2.45
     },
-    "asian_handicap": {
-     "line": -0.5,
-     "home": 1.925,
-     "away": 1.834,
-     "push": "none",
-     "bookmakers": 31
-    },
+    "asian_handicap": null,
     "corners": {
      "line": 9.5,
-     "over": 1.59,
-     "under": 2.255,
+     "over": 1.655,
+     "under": 2.135,
      "bookmakers": 21
     },
     "double_chance": {
@@ -673,17 +656,19 @@
     },
     "over_under_15": {
      "line": 1.5,
-     "over": 1.2,
-     "under": 4.265,
+     "over": 1.21,
+     "under": 4.24,
      "bookmakers": 54
     },
     "over_under_35": {
      "line": 3.5,
-     "over": 2.31,
+     "over": 2.435,
      "under": 1.52,
-     "bookmakers": 57
+     "bookmakers": 56
     },
-    "sin_momio": []
+    "sin_momio": [
+     "asian_handicap"
+    ]
    }
   },
   {
@@ -722,46 +707,42 @@
     "proveedor": "BSD-consensus",
     "bsd_event_id": 209690,
     "btts": {
-     "yes": 1.83,
-     "no": 1.89
+     "yes": 1.78,
+     "no": 1.92
     },
-    "asian_handicap": {
-     "line": -0.5,
-     "home": 1.739,
-     "away": 1.981,
-     "push": "none",
-     "bookmakers": 35
-    },
+    "asian_handicap": null,
     "corners": {
      "line": 9.5,
-     "over": 1.795,
-     "under": 1.975,
+     "over": 1.79,
+     "under": 2.0,
      "bookmakers": 20
     },
     "double_chance": {
-     "1X": 1.2,
-     "12": 1.277,
-     "X2": 1.985,
+     "1X": 1.194,
+     "12": 1.273,
+     "X2": 2.01,
      "bookmakers": 26
     },
     "draw_no_bet": {
-     "home": 1.325,
-     "away": 3.235,
+     "home": 1.323,
+     "away": 3.276,
      "bookmakers": 28
     },
     "over_under_15": {
      "line": 1.5,
      "over": 1.313,
-     "under": 3.25,
-     "bookmakers": 59
+     "under": 3.15,
+     "bookmakers": 58
     },
     "over_under_35": {
      "line": 3.5,
-     "over": 3.34,
+     "over": 3.1,
      "under": 1.305,
-     "bookmakers": 59
+     "bookmakers": 58
     },
-    "sin_momio": []
+    "sin_momio": [
+     "asian_handicap"
+    ]
    }
   },
   {
@@ -784,8 +765,8 @@
     },
     "total": {
      "linea": 2.5,
-     "over": 1.625,
-     "under": 2.3
+     "over": 1.5882352941176472,
+     "under": 2.35
     },
     "spread": {
      "home_linea": -0.5,
@@ -803,40 +784,38 @@
      "yes": 1.56,
      "no": 2.3
     },
-    "asian_handicap": {
-     "line": -0.5,
-     "home": 1.828,
-     "away": 1.894,
-     "push": "none",
-     "bookmakers": 38
-    },
+    "asian_handicap": null,
     "corners": {
      "line": 9.5,
      "over": 1.495,
      "under": 2.465,
-     "bookmakers": 2
+     "bookmakers": 20
     },
     "double_chance": {
-     "1X": 1.246,
-     "12": 1.256,
-     "X2": 1.936,
+     "1X": 1.243,
+     "12": 1.255,
+     "X2": 1.943,
      "bookmakers": 27
     },
-    "draw_no_bet": null,
+    "draw_no_bet": {
+     "home": 1.382,
+     "away": 2.946,
+     "bookmakers": 27
+    },
     "over_under_15": {
      "line": 1.5,
      "over": 1.19,
-     "under": 4.29,
-     "bookmakers": 60
+     "under": 3.9,
+     "bookmakers": 55
     },
     "over_under_35": {
      "line": 3.5,
-     "over": 2.523,
-     "under": 1.51,
-     "bookmakers": 62
+     "over": 2.48,
+     "under": 1.5,
+     "bookmakers": 55
     },
     "sin_momio": [
-     "draw_no_bet"
+     "asian_handicap"
     ]
    }
   },
@@ -854,9 +833,9 @@
    "momios": {
     "proveedor": "DraftKings",
     "moneyline": {
-     "home": 1.2564102564102564,
-     "draw": 6.5,
-     "away": 9.5
+     "home": 1.2352941176470589,
+     "draw": 7.0,
+     "away": 10.5
     },
     "total": {
      "linea": 3.5,
@@ -865,9 +844,9 @@
     },
     "spread": {
      "home_linea": -1.5,
-     "home": 1.6451612903225805,
+     "home": 1.625,
      "away_linea": 1.5,
-     "away": 2.1
+     "away": 2.15
     }
    },
    "estado_partido": "pre",
@@ -879,43 +858,39 @@
      "yes": 1.8,
      "no": 1.9
     },
-    "asian_handicap": {
-     "line": -1.5,
-     "home": 1.643,
-     "away": 2.134,
-     "push": "none",
-     "bookmakers": 37
-    },
+    "asian_handicap": null,
     "corners": {
      "line": 9.5,
-     "over": 1.455,
-     "under": 2.51,
+     "over": 1.46,
+     "under": 2.5,
      "bookmakers": 20
     },
     "double_chance": {
      "1X": 1.053,
-     "12": 1.108,
-     "X2": 4.003,
+     "12": 1.107,
+     "X2": 4.001,
      "bookmakers": 26
     },
     "draw_no_bet": {
-     "home": 1.072,
-     "away": 7.885,
+     "home": 1.073,
+     "away": 7.914,
      "bookmakers": 27
     },
     "over_under_15": {
      "line": 1.5,
-     "over": 1.085,
-     "under": 7.0,
-     "bookmakers": 57
+     "over": 1.115,
+     "under": 4.9,
+     "bookmakers": 56
     },
     "over_under_35": {
      "line": 3.5,
-     "over": 1.985,
-     "under": 1.785,
-     "bookmakers": 55
+     "over": 2.01,
+     "under": 1.765,
+     "bookmakers": 53
     },
-    "sin_momio": []
+    "sin_momio": [
+     "asian_handicap"
+    ]
    }
   },
   {
@@ -960,14 +935,14 @@
     "asian_handicap": null,
     "corners": {
      "line": 9.5,
-     "over": 1.39,
-     "under": 2.57,
+     "over": 1.38,
+     "under": 2.58,
      "bookmakers": 1
     },
     "double_chance": {
-     "1X": 1.028,
-     "12": 1.06,
-     "X2": 6.563,
+     "1X": 1.032,
+     "12": 1.061,
+     "X2": 6.336,
      "bookmakers": 14
     },
     "draw_no_bet": null,
@@ -1009,7 +984,7 @@
     },
     "total": {
      "linea": 2.5,
-     "over": 1.7407407407407407,
+     "over": 1.7142857142857144,
      "under": 2.1
     },
     "spread": {
@@ -1033,30 +1008,33 @@
      "line": 9.5,
      "over": 1.695,
      "under": 2.065,
-     "bookmakers": 2
+     "bookmakers": 13
     },
     "double_chance": {
-     "1X": 1.661,
-     "12": 1.282,
-     "X2": 1.342,
+     "1X": 1.669,
+     "12": 1.284,
+     "X2": 1.343,
+     "bookmakers": 22
+    },
+    "draw_no_bet": {
+     "home": 2.288,
+     "away": 1.591,
      "bookmakers": 21
     },
-    "draw_no_bet": null,
     "over_under_15": {
      "line": 1.5,
      "over": 1.2,
      "under": 4.1,
-     "bookmakers": 57
+     "bookmakers": 52
     },
     "over_under_35": {
      "line": 3.5,
      "over": 2.6,
      "under": 1.45,
-     "bookmakers": 60
+     "bookmakers": 55
     },
     "sin_momio": [
-     "asian_handicap",
-     "draw_no_bet"
+     "asian_handicap"
     ]
    }
   },
@@ -1107,27 +1085,27 @@
      "bookmakers": 11
     },
     "double_chance": {
-     "1X": 1.139,
-     "12": 1.178,
-     "X2": 2.461,
+     "1X": 1.133,
+     "12": 1.175,
+     "X2": 2.518,
      "bookmakers": 19
     },
     "draw_no_bet": {
-     "home": 1.205,
-     "away": 4.129,
+     "home": 1.199,
+     "away": 4.217,
      "bookmakers": 18
     },
     "over_under_15": {
      "line": 1.5,
      "over": 1.15,
      "under": 4.55,
-     "bookmakers": 57
+     "bookmakers": 58
     },
     "over_under_35": {
      "line": 3.5,
-     "over": 2.135,
-     "under": 1.685,
-     "bookmakers": 58
+     "over": 2.07,
+     "under": 1.65,
+     "bookmakers": 60
     },
     "sin_momio": [
      "asian_handicap"
@@ -1181,14 +1159,14 @@
      "bookmakers": 13
     },
     "double_chance": {
-     "1X": 1.296,
+     "1X": 1.293,
      "12": 1.32,
-     "X2": 1.675,
+     "X2": 1.674,
      "bookmakers": 22
     },
     "draw_no_bet": {
-     "home": 1.532,
-     "away": 2.42,
+     "home": 1.526,
+     "away": 2.433,
      "bookmakers": 21
     },
     "over_under_15": {
@@ -1201,7 +1179,7 @@
      "line": 3.5,
      "over": 3.45,
      "under": 1.27,
-     "bookmakers": 54
+     "bookmakers": 55
     },
     "sin_momio": [
      "asian_handicap"
@@ -1227,9 +1205,9 @@
      "away": 5.5
     },
     "total": {
-     "linea": 3.5,
-     "over": 1.606060606060606,
-     "under": 2.3
+     "linea": 4.5,
+     "over": 2.3,
+     "under": 1.5882352941176472
     },
     "spread": {
      "home_linea": -1.5,
@@ -1247,28 +1225,22 @@
      "yes": 1.3,
      "no": 3.15
     },
-    "asian_handicap": {
-     "line": -1.5,
-     "home": 2.046,
-     "away": 1.717,
-     "push": "none",
-     "bookmakers": 42
-    },
+    "asian_handicap": null,
     "corners": {
      "line": 9.5,
      "over": 1.45,
      "under": 2.495,
-     "bookmakers": 10
+     "bookmakers": 11
     },
     "double_chance": {
-     "1X": 1.138,
-     "12": 1.15,
-     "X2": 2.706,
+     "1X": 1.132,
+     "12": 1.149,
+     "X2": 2.754,
      "bookmakers": 21
     },
     "draw_no_bet": {
-     "home": 1.193,
-     "away": 4.37,
+     "home": 1.187,
+     "away": 4.473,
      "bookmakers": 21
     },
     "over_under_15": {
@@ -1279,11 +1251,13 @@
     },
     "over_under_35": {
      "line": 3.5,
-     "over": 1.6,
-     "under": 2.275,
-     "bookmakers": 58
+     "over": 1.58,
+     "under": 2.19,
+     "bookmakers": 57
     },
-    "sin_momio": []
+    "sin_momio": [
+     "asian_handicap"
+    ]
    }
   },
   {
@@ -1307,7 +1281,7 @@
     "total": {
      "linea": 3.5,
      "over": 1.9090909090909092,
-     "under": 1.8333333333333335
+     "under": 1.8695652173913042
     },
     "spread": {
      "home_linea": -1.5,
@@ -1325,13 +1299,7 @@
      "yes": 1.38,
      "no": 2.75
     },
-    "asian_handicap": {
-     "line": -0.5,
-     "home": 1.584,
-     "away": 2.24,
-     "push": "none",
-     "bookmakers": 34
-    },
+    "asian_handicap": null,
     "corners": {
      "line": 9.5,
      "over": 1.655,
@@ -1339,14 +1307,14 @@
      "bookmakers": 11
     },
     "double_chance": {
-     "1X": 1.188,
-     "12": 1.2,
-     "X2": 2.261,
-     "bookmakers": 20
+     "1X": 1.18,
+     "12": 1.198,
+     "X2": 2.328,
+     "bookmakers": 22
     },
     "draw_no_bet": {
-     "home": 1.277,
-     "away": 3.538,
+     "home": 1.261,
+     "away": 3.684,
      "bookmakers": 21
     },
     "over_under_15": {
@@ -1359,9 +1327,11 @@
      "line": 3.5,
      "over": 1.82,
      "under": 1.88,
-     "bookmakers": 54
+     "bookmakers": 52
     },
-    "sin_momio": []
+    "sin_momio": [
+     "asian_handicap"
+    ]
    }
   },
   {
@@ -1412,9 +1382,9 @@
    "momios": {
     "proveedor": "DraftKings",
     "moneyline": {
-     "home": 1.9523809523809523,
+     "home": 1.9090909090909092,
      "draw": 4.1,
-     "away": 3.05
+     "away": 3.2
     },
     "total": {
      "linea": 3.5,
@@ -1423,9 +1393,9 @@
     },
     "spread": {
      "home_linea": -0.5,
-     "home": 1.9090909090909092,
+     "home": 1.8695652173913042,
      "away_linea": 0.5,
-     "away": 1.7692307692307692
+     "away": 1.8333333333333335
     }
    },
    "estado_partido": "pre",
@@ -1437,40 +1407,38 @@
      "yes": 1.28,
      "no": 3.2
     },
-    "asian_handicap": {
-     "line": -0.5,
-     "home": 1.963,
-     "away": 1.768,
-     "push": "none",
-     "bookmakers": 38
-    },
+    "asian_handicap": null,
     "corners": {
      "line": 9.5,
      "over": 1.66,
      "under": 2.11,
-     "bookmakers": 2
+     "bookmakers": 10
     },
     "double_chance": {
-     "1X": 1.335,
-     "12": 1.219,
-     "X2": 1.813,
+     "1X": 1.316,
+     "12": 1.218,
+     "X2": 1.851,
      "bookmakers": 22
     },
-    "draw_no_bet": null,
+    "draw_no_bet": {
+     "home": 1.492,
+     "away": 2.525,
+     "bookmakers": 21
+    },
     "over_under_15": {
      "line": 1.5,
      "over": 1.081,
      "under": 6.96,
-     "bookmakers": 63
+     "bookmakers": 58
     },
     "over_under_35": {
      "line": 3.5,
-     "over": 1.843,
-     "under": 2.005,
-     "bookmakers": 63
+     "over": 1.847,
+     "under": 1.98,
+     "bookmakers": 56
     },
     "sin_momio": [
-     "draw_no_bet"
+     "asian_handicap"
     ]
    }
   },
@@ -1513,13 +1481,7 @@
      "yes": 1.45,
      "no": 2.5
     },
-    "asian_handicap": {
-     "line": -0.5,
-     "home": 1.746,
-     "away": 1.989,
-     "push": "none",
-     "bookmakers": 36
-    },
+    "asian_handicap": null,
     "corners": {
      "line": 9.5,
      "over": 1.58,
@@ -1527,14 +1489,14 @@
      "bookmakers": 10
     },
     "double_chance": {
-     "1X": 1.224,
-     "12": 1.233,
-     "X2": 2.05,
+     "1X": 1.212,
+     "12": 1.223,
+     "X2": 2.117,
      "bookmakers": 22
     },
     "draw_no_bet": {
-     "home": 1.342,
-     "away": 3.128,
+     "home": 1.32,
+     "away": 3.246,
      "bookmakers": 21
     },
     "over_under_15": {
@@ -1547,9 +1509,11 @@
      "line": 3.5,
      "over": 2.21,
      "under": 1.6,
-     "bookmakers": 55
+     "bookmakers": 54
     },
-    "sin_momio": []
+    "sin_momio": [
+     "asian_handicap"
+    ]
    }
   },
   {
@@ -1568,18 +1532,18 @@
     "moneyline": {
      "home": 5.75,
      "draw": 4.0,
-     "away": 1.5405405405405406
+     "away": 1.5714285714285714
     },
     "total": {
      "linea": 2.5,
-     "over": 1.8,
-     "under": 1.8695652173913042
+     "over": 1.8333333333333335,
+     "under": 1.9090909090909092
     },
     "spread": {
      "home_linea": 0.5,
      "home": 2.35,
      "away_linea": -0.5,
-     "away": 1.4878048780487805
+     "away": 1.526315789473684
     }
    },
    "estado_partido": "pre",
@@ -1593,10 +1557,10 @@
     },
     "asian_handicap": {
      "line": 0.5,
-     "home": 2.325,
-     "away": 1.529,
+     "home": 2.329,
+     "away": 1.531,
      "push": "none",
-     "bookmakers": 31
+     "bookmakers": 32
     },
     "corners": {
      "line": 9.5,
@@ -1605,27 +1569,29 @@
      "bookmakers": 1
     },
     "double_chance": {
-     "1X": 2.246,
-     "12": 1.198,
-     "X2": 1.108,
+     "1X": 2.27,
+     "12": 1.2,
+     "X2": 1.106,
      "bookmakers": 5
     },
-    "draw_no_bet": null,
+    "draw_no_bet": {
+     "home": 4.0,
+     "away": 1.204,
+     "bookmakers": 5
+    },
     "over_under_15": {
      "line": 1.5,
-     "over": 1.247,
-     "under": 3.713,
+     "over": 1.235,
+     "under": 3.7,
      "bookmakers": 64
     },
     "over_under_35": {
      "line": 3.5,
-     "over": 3.22,
-     "under": 1.31,
+     "over": 3.25,
+     "under": 1.29,
      "bookmakers": 64
     },
-    "sin_momio": [
-     "draw_no_bet"
-    ]
+    "sin_momio": []
    }
   },
   {
@@ -1642,20 +1608,20 @@
    "momios": {
     "proveedor": "DraftKings",
     "moneyline": {
-     "home": 2.15,
-     "draw": 3.3,
-     "away": 3.2
+     "home": 2.2,
+     "draw": 3.4,
+     "away": 3.25
     },
     "total": {
      "linea": 2.5,
-     "over": 1.9523809523809523,
-     "under": 1.7142857142857144
+     "over": 2.0,
+     "under": 1.7407407407407407
     },
     "spread": {
      "home_linea": -0.5,
-     "home": 2.05,
+     "home": 2.1,
      "away_linea": 0.5,
-     "away": 1.625
+     "away": 1.6451612903225805
     }
    },
    "estado_partido": "pre",
@@ -1683,14 +1649,18 @@
     "double_chance": {
      "1X": 1.288,
      "12": 1.278,
-     "X2": 1.596,
+     "X2": 1.598,
      "bookmakers": 5
     },
-    "draw_no_bet": null,
+    "draw_no_bet": {
+     "home": 1.562,
+     "away": 2.272,
+     "bookmakers": 5
+    },
     "over_under_15": {
      "line": 1.5,
      "over": 1.303,
-     "under": 3.3,
+     "under": 3.275,
      "bookmakers": 59
     },
     "over_under_35": {
@@ -1699,9 +1669,7 @@
      "under": 1.27,
      "bookmakers": 59
     },
-    "sin_momio": [
-     "draw_no_bet"
-    ]
+    "sin_momio": []
    }
   },
   {
@@ -1740,13 +1708,13 @@
     "proveedor": "BSD-consensus",
     "bsd_event_id": 219840,
     "btts": {
-     "yes": 1.855,
-     "no": 1.84
+     "yes": 1.892,
+     "no": 1.83
     },
     "asian_handicap": {
      "line": 0.5,
-     "home": 1.52,
-     "away": 2.377,
+     "home": 1.521,
+     "away": 2.334,
      "push": "none",
      "bookmakers": 24
     },
@@ -1763,13 +1731,13 @@
      "bookmakers": 5
     },
     "draw_no_bet": {
-     "home": 1.938,
-     "away": 1.772,
-     "bookmakers": 5
+     "home": 1.958,
+     "away": 1.76,
+     "bookmakers": 11
     },
     "over_under_15": {
      "line": 1.5,
-     "over": 1.37,
+     "over": 1.36,
      "under": 2.89,
      "bookmakers": 55
     },
@@ -1821,40 +1789,38 @@
      "yes": 1.58,
      "no": 2.25
     },
-    "asian_handicap": {
-     "line": -0.5,
-     "home": 2.436,
-     "away": 1.502,
-     "push": "none",
-     "bookmakers": 37
-    },
+    "asian_handicap": null,
     "corners": {
      "line": 9.5,
      "over": 2.245,
      "under": 1.59,
-     "bookmakers": 2
+     "bookmakers": 13
     },
     "double_chance": {
-     "1X": 1.462,
+     "1X": 1.457,
      "12": 1.295,
-     "X2": 1.495,
+     "X2": 1.51,
      "bookmakers": 22
     },
-    "draw_no_bet": null,
+    "draw_no_bet": {
+     "home": 1.82,
+     "away": 1.94,
+     "bookmakers": 22
+    },
     "over_under_15": {
      "line": 1.5,
      "over": 1.235,
      "under": 3.77,
-     "bookmakers": 59
+     "bookmakers": 55
     },
     "over_under_35": {
      "line": 3.5,
      "over": 2.835,
      "under": 1.405,
-     "bookmakers": 62
+     "bookmakers": 61
     },
     "sin_momio": [
-     "draw_no_bet"
+     "asian_handicap"
     ]
    }
   },
@@ -1897,13 +1863,7 @@
      "yes": 1.55,
      "no": 2.3
     },
-    "asian_handicap": {
-     "line": -0.5,
-     "home": 1.852,
-     "away": 1.87,
-     "push": "none",
-     "bookmakers": 38
-    },
+    "asian_handicap": null,
     "corners": {
      "line": 9.5,
      "over": 1.72,
@@ -1920,16 +1880,17 @@
     "over_under_15": {
      "line": 1.5,
      "over": 1.24,
-     "under": 3.805,
-     "bookmakers": 61
+     "under": 3.82,
+     "bookmakers": 62
     },
     "over_under_35": {
      "line": 3.5,
-     "over": 2.677,
-     "under": 1.457,
-     "bookmakers": 63
+     "over": 2.67,
+     "under": 1.46,
+     "bookmakers": 64
     },
     "sin_momio": [
+     "asian_handicap",
      "draw_no_bet"
     ]
    }
@@ -1973,28 +1934,22 @@
      "yes": 1.65,
      "no": 2.075
     },
-    "asian_handicap": {
-     "line": -0.5,
-     "home": 1.781,
-     "away": 1.93,
-     "push": "none",
-     "bookmakers": 30
-    },
+    "asian_handicap": null,
     "corners": {
      "line": 9.5,
-     "over": 1.955,
-     "under": 1.81,
-     "bookmakers": 14
+     "over": 1.92,
+     "under": 1.78,
+     "bookmakers": 15
     },
     "double_chance": {
-     "1X": 1.23,
-     "12": 1.277,
-     "X2": 1.903,
+     "1X": 1.221,
+     "12": 1.274,
+     "X2": 1.933,
      "bookmakers": 23
     },
     "draw_no_bet": {
-     "home": 1.378,
-     "away": 2.977,
+     "home": 1.36,
+     "away": 3.049,
      "bookmakers": 21
     },
     "over_under_15": {
@@ -2009,7 +1964,9 @@
      "under": 1.37,
      "bookmakers": 60
     },
-    "sin_momio": []
+    "sin_momio": [
+     "asian_handicap"
+    ]
    }
   },
   {
@@ -2051,18 +2008,12 @@
      "yes": 1.45,
      "no": 2.45
     },
-    "asian_handicap": {
-     "line": 0.5,
-     "home": 1.981,
-     "away": 1.739,
-     "push": "none",
-     "bookmakers": 36
-    },
+    "asian_handicap": null,
     "corners": {
      "line": 9.5,
-     "over": 1.99,
-     "under": 1.71,
-     "bookmakers": 1
+     "over": 1.865,
+     "under": 1.885,
+     "bookmakers": 2
     },
     "double_chance": {
      "1X": 1.995,
@@ -2073,21 +2024,23 @@
     "draw_no_bet": {
      "home": 3.0,
      "away": 1.337,
-     "bookmakers": 6
+     "bookmakers": 11
     },
     "over_under_15": {
      "line": 1.5,
-     "over": 1.17,
-     "under": 4.25,
+     "over": 1.18,
+     "under": 4.1,
      "bookmakers": 61
     },
     "over_under_35": {
      "line": 3.5,
-     "over": 2.21,
-     "under": 1.57,
+     "over": 2.26,
+     "under": 1.54,
      "bookmakers": 60
     },
-    "sin_momio": []
+    "sin_momio": [
+     "asian_handicap"
+    ]
    }
   },
   {
@@ -2129,39 +2082,34 @@
      "yes": 1.38,
      "no": 2.66
     },
-    "asian_handicap": {
-     "line": 0.5,
-     "home": 1.672,
-     "away": 2.074,
-     "push": "none",
-     "bookmakers": 34
-    },
+    "asian_handicap": null,
     "corners": {
      "line": 9.5,
-     "over": 1.71,
-     "under": 1.99,
-     "bookmakers": 1
+     "over": 1.56,
+     "under": 2.22,
+     "bookmakers": 2
     },
     "double_chance": {
-     "1X": 1.637,
-     "12": 1.24,
-     "X2": 1.371,
+     "1X": 1.656,
+     "12": 1.243,
+     "X2": 1.36,
      "bookmakers": 7
     },
     "draw_no_bet": null,
     "over_under_15": {
      "line": 1.5,
      "over": 1.145,
-     "under": 5.11,
+     "under": 5.145,
      "bookmakers": 61
     },
     "over_under_35": {
      "line": 3.5,
-     "over": 2.115,
+     "over": 2.12,
      "under": 1.68,
      "bookmakers": 59
     },
     "sin_momio": [
+     "asian_handicap",
      "draw_no_bet"
     ]
    }
@@ -2181,19 +2129,19 @@
     "proveedor": "DraftKings",
     "moneyline": {
      "home": 2.55,
-     "draw": 3.6,
-     "away": 2.5
+     "draw": 3.65,
+     "away": 2.55
     },
     "total": {
      "linea": 2.5,
-     "over": 1.606060606060606,
+     "over": 1.625,
      "under": 2.2
     },
     "spread": {
      "home_linea": 0.5,
-     "home": 1.5,
+     "home": 1.5128205128205128,
      "away_linea": -0.5,
-     "away": 2.35
+     "away": 2.4
     }
    },
    "estado_partido": "pre",
@@ -2205,13 +2153,7 @@
      "yes": 1.45,
      "no": 2.4
     },
-    "asian_handicap": {
-     "line": -0.5,
-     "home": 2.426,
-     "away": 1.496,
-     "push": "none",
-     "bookmakers": 36
-    },
+    "asian_handicap": null,
     "corners": {
      "line": 9.5,
      "over": 1.525,
@@ -2219,26 +2161,30 @@
      "bookmakers": 2
     },
     "double_chance": {
-     "1X": 1.47,
-     "12": 1.273,
-     "X2": 1.473,
+     "1X": 1.471,
+     "12": 1.274,
+     "X2": 1.474,
      "bookmakers": 7
     },
-    "draw_no_bet": null,
+    "draw_no_bet": {
+     "home": 1.862,
+     "away": 1.843,
+     "bookmakers": 6
+    },
     "over_under_15": {
      "line": 1.5,
      "over": 1.19,
-     "under": 4.355,
-     "bookmakers": 61
+     "under": 4.0,
+     "bookmakers": 63
     },
     "over_under_35": {
      "line": 3.5,
-     "over": 2.443,
-     "under": 1.527,
-     "bookmakers": 59
+     "over": 2.38,
+     "under": 1.525,
+     "bookmakers": 61
     },
     "sin_momio": [
-     "draw_no_bet"
+     "asian_handicap"
     ]
    }
   },
@@ -2258,18 +2204,18 @@
     "moneyline": {
      "home": 2.45,
      "draw": 3.15,
-     "away": 2.9
+     "away": 3.0
     },
     "total": {
      "linea": 2.5,
-     "over": 2.05,
-     "under": 1.6666666666666665
+     "over": 2.1,
+     "under": 1.6896551724137931
     },
     "spread": {
      "home_linea": -0.5,
-     "home": 2.3,
+     "home": 2.35,
      "away_linea": 0.5,
-     "away": 1.5128205128205128
+     "away": 1.526315789473684
     }
    },
    "estado_partido": "pre",
@@ -2278,13 +2224,13 @@
     "proveedor": "BSD-consensus",
     "bsd_event_id": 215602,
     "btts": {
-     "yes": 1.78,
-     "no": 1.87
+     "yes": 1.75,
+     "no": 1.88
     },
     "asian_handicap": {
      "line": -0.5,
-     "home": 2.5,
-     "away": 1.52,
+     "home": 2.465,
+     "away": 1.535,
      "push": "none",
      "bookmakers": 38
     },
@@ -2300,7 +2246,11 @@
      "X2": 1.486,
      "bookmakers": 5
     },
-    "draw_no_bet": null,
+    "draw_no_bet": {
+     "home": 1.71,
+     "away": 2.033,
+     "bookmakers": 3
+    },
     "over_under_15": {
      "line": 1.5,
      "over": 1.34,
@@ -2313,9 +2263,7 @@
      "under": 1.24,
      "bookmakers": 57
     },
-    "sin_momio": [
-     "draw_no_bet"
-    ]
+    "sin_momio": []
    }
   },
   {
@@ -2359,8 +2307,8 @@
     },
     "asian_handicap": {
      "line": -0.5,
-     "home": 1.764,
-     "away": 1.948,
+     "home": 1.765,
+     "away": 1.947,
      "push": "none",
      "bookmakers": 37
     },
@@ -2371,9 +2319,9 @@
      "bookmakers": 2
     },
     "double_chance": {
-     "1X": 1.178,
-     "12": 1.26,
-     "X2": 1.888,
+     "1X": 1.176,
+     "12": 1.264,
+     "X2": 1.886,
      "bookmakers": 5
     },
     "draw_no_bet": null,
@@ -2433,18 +2381,12 @@
      "yes": 1.83,
      "no": 1.8
     },
-    "asian_handicap": {
-     "line": -1.5,
-     "home": 1.562,
-     "away": 2.38,
-     "push": "none",
-     "bookmakers": 37
-    },
+    "asian_handicap": null,
     "corners": {
      "line": 9.5,
-     "over": 1.81,
-     "under": 1.87,
-     "bookmakers": 1
+     "over": 1.805,
+     "under": 1.945,
+     "bookmakers": 2
     },
     "double_chance": {
      "1X": 1.03,
@@ -2455,21 +2397,23 @@
     "draw_no_bet": {
      "home": 1.05,
      "away": 9.25,
-     "bookmakers": 4
+     "bookmakers": 11
     },
     "over_under_15": {
      "line": 1.5,
-     "over": 1.08,
+     "over": 1.07,
      "under": 7.115,
      "bookmakers": 66
     },
     "over_under_35": {
      "line": 3.5,
      "over": 1.927,
-     "under": 1.863,
+     "under": 1.873,
      "bookmakers": 68
     },
-    "sin_momio": []
+    "sin_momio": [
+     "asian_handicap"
+    ]
    }
   },
   {
@@ -2492,8 +2436,8 @@
     },
     "total": {
      "linea": 2.5,
-     "over": 1.606060606060606,
-     "under": 2.25
+     "over": 1.5714285714285714,
+     "under": 2.3
     },
     "spread": {
      "home_linea": -0.5,
@@ -2511,18 +2455,12 @@
      "yes": 1.58,
      "no": 2.15
     },
-    "asian_handicap": {
-     "line": -0.5,
-     "home": 1.555,
-     "away": 2.343,
-     "push": "none",
-     "bookmakers": 32
-    },
+    "asian_handicap": null,
     "corners": {
      "line": 9.5,
-     "over": 2.15,
-     "under": 1.58,
-     "bookmakers": 1
+     "over": 1.96,
+     "under": 1.79,
+     "bookmakers": 2
     },
     "double_chance": {
      "1X": 1.128,
@@ -2547,7 +2485,9 @@
      "under": 1.46,
      "bookmakers": 63
     },
-    "sin_momio": []
+    "sin_momio": [
+     "asian_handicap"
+    ]
    }
   },
   {
@@ -2589,13 +2529,7 @@
      "yes": 2.1,
      "no": 1.61
     },
-    "asian_handicap": {
-     "line": -1.5,
-     "home": 1.95,
-     "away": 1.805,
-     "push": "none",
-     "bookmakers": 37
-    },
+    "asian_handicap": null,
     "corners": {
      "line": 9.5,
      "over": 2.05,
@@ -2603,9 +2537,9 @@
      "bookmakers": 2
     },
     "double_chance": {
-     "1X": 1.045,
-     "12": 1.143,
-     "X2": 3.157,
+     "1X": 1.04,
+     "12": 1.14,
+     "X2": 3.228,
      "bookmakers": 6
     },
     "draw_no_bet": {
@@ -2625,7 +2559,9 @@
      "under": 1.385,
      "bookmakers": 63
     },
-    "sin_momio": []
+    "sin_momio": [
+     "asian_handicap"
+    ]
    }
   },
   {
@@ -2667,13 +2603,7 @@
      "yes": 1.67,
      "no": 2.112
     },
-    "asian_handicap": {
-     "line": -1.5,
-     "home": 1.909,
-     "away": 1.817,
-     "push": "none",
-     "bookmakers": 39
-    },
+    "asian_handicap": null,
     "corners": {
      "line": 9.5,
      "over": 1.635,
@@ -2681,10 +2611,10 @@
      "bookmakers": 2
     },
     "double_chance": {
-     "1X": 1.082,
-     "12": 1.18,
-     "X2": 3.096,
-     "bookmakers": 5
+     "1X": 1.084,
+     "12": 1.147,
+     "X2": 3.08,
+     "bookmakers": 25
     },
     "draw_no_bet": null,
     "over_under_15": {
@@ -2700,6 +2630,7 @@
      "bookmakers": 62
     },
     "sin_momio": [
+     "asian_handicap",
      "draw_no_bet"
     ]
    }
@@ -2718,9 +2649,9 @@
    "momios": {
     "proveedor": "DraftKings",
     "moneyline": {
-     "home": 1.3125,
-     "draw": 5.5,
-     "away": 9.0
+     "home": 1.303030303030303,
+     "draw": 5.75,
+     "away": 9.5
     },
     "total": {
      "linea": 3.5,
@@ -2741,15 +2672,9 @@
     "bsd_event_id": 209688,
     "btts": {
      "yes": 1.834,
-     "no": 1.91
+     "no": 1.906
     },
-    "asian_handicap": {
-     "line": -1.5,
-     "home": 1.86,
-     "away": 1.882,
-     "push": "none",
-     "bookmakers": 44
-    },
+    "asian_handicap": null,
     "corners": {
      "line": 9.5,
      "over": 1.68,
@@ -2771,11 +2696,12 @@
     },
     "over_under_35": {
      "line": 3.5,
-     "over": 2.29,
-     "under": 1.617,
+     "over": 2.31,
+     "under": 1.613,
      "bookmakers": 63
     },
     "sin_momio": [
+     "asian_handicap",
      "draw_no_bet"
     ]
    }
@@ -2816,16 +2742,10 @@
     "proveedor": "BSD-consensus",
     "bsd_event_id": 209693,
     "btts": {
-     "yes": 1.827,
-     "no": 1.92
+     "yes": 1.815,
+     "no": 1.923
     },
-    "asian_handicap": {
-     "line": -0.5,
-     "home": 2.043,
-     "away": 1.701,
-     "push": "none",
-     "bookmakers": 38
-    },
+    "asian_handicap": null,
     "corners": {
      "line": 9.5,
      "over": 1.745,
@@ -2841,17 +2761,18 @@
     "draw_no_bet": null,
     "over_under_15": {
      "line": 1.5,
-     "over": 1.34,
-     "under": 3.135,
+     "over": 1.335,
+     "under": 3.2,
      "bookmakers": 56
     },
     "over_under_35": {
      "line": 3.5,
-     "over": 3.493,
-     "under": 1.287,
+     "over": 3.483,
+     "under": 1.29,
      "bookmakers": 55
     },
     "sin_momio": [
+     "asian_handicap",
      "draw_no_bet"
     ]
    }
@@ -2892,16 +2813,10 @@
     "proveedor": "BSD-consensus",
     "bsd_event_id": 209694,
     "btts": {
-     "yes": 1.742,
+     "yes": 1.736,
      "no": 2.006
     },
-    "asian_handicap": {
-     "line": -0.5,
-     "home": 2.223,
-     "away": 1.602,
-     "push": "none",
-     "bookmakers": 39
-    },
+    "asian_handicap": null,
     "corners": {
      "line": 9.5,
      "over": 1.825,
@@ -2917,17 +2832,18 @@
     "draw_no_bet": null,
     "over_under_15": {
      "line": 1.5,
-     "over": 1.317,
-     "under": 3.28,
+     "over": 1.313,
+     "under": 3.313,
      "bookmakers": 61
     },
     "over_under_35": {
      "line": 3.5,
-     "over": 3.387,
-     "under": 1.307,
+     "over": 3.323,
+     "under": 1.317,
      "bookmakers": 61
     },
     "sin_momio": [
+     "asian_handicap",
      "draw_no_bet"
     ]
    }
@@ -2974,21 +2890,21 @@
     "asian_handicap": null,
     "corners": {
      "line": 9.5,
-     "over": 1.945,
-     "under": 1.825,
+     "over": 1.925,
+     "under": 1.855,
      "bookmakers": 2
     },
     "double_chance": {
-     "1X": 1.192,
-     "12": 1.248,
-     "X2": 2.0,
-     "bookmakers": 5
+     "1X": 1.189,
+     "12": 1.27,
+     "X2": 1.99,
+     "bookmakers": 20
     },
     "draw_no_bet": null,
     "over_under_15": {
      "line": 1.5,
      "over": 1.28,
-     "under": 3.515,
+     "under": 3.51,
      "bookmakers": 61
     },
     "over_under_35": {
@@ -3017,9 +2933,9 @@
    "momios": {
     "proveedor": "DraftKings",
     "moneyline": {
-     "home": 4.0,
-     "draw": 3.55,
-     "away": 1.9523809523809523
+     "home": 3.85,
+     "draw": 3.5,
+     "away": 2.0
     },
     "total": {
      "linea": 2.5,
@@ -3028,9 +2944,9 @@
     },
     "spread": {
      "home_linea": 0.5,
-     "home": 1.8333333333333335,
+     "home": 1.8,
      "away_linea": -0.5,
-     "away": 1.8695652173913042
+     "away": 1.9090909090909092
     }
    },
    "estado_partido": "pre",
@@ -3110,18 +3026,18 @@
     "proveedor": "BSD-consensus",
     "bsd_event_id": 215683,
     "btts": {
-     "yes": 1.678,
-     "no": 2.09
+     "yes": 1.672,
+     "no": 2.1
     },
     "asian_handicap": null,
     "corners": {
      "line": 9.5,
-     "over": 1.57,
-     "under": 2.27,
+     "over": 1.53,
+     "under": 2.375,
      "bookmakers": 2
     },
     "double_chance": {
-     "1X": 3.82,
+     "1X": 3.78,
      "12": 1.106,
      "X2": 1.054,
      "bookmakers": 5
@@ -3136,7 +3052,7 @@
     "over_under_35": {
      "line": 3.5,
      "over": 1.88,
-     "under": 1.88,
+     "under": 1.923,
      "bookmakers": 61
     },
     "sin_momio": [
@@ -3187,15 +3103,15 @@
     "asian_handicap": null,
     "corners": {
      "line": 9.5,
-     "over": 2.105,
-     "under": 1.71,
+     "over": 1.99,
+     "under": 1.8,
      "bookmakers": 2
     },
     "double_chance": {
-     "1X": 1.35,
-     "12": 1.32,
-     "X2": 1.562,
-     "bookmakers": 5
+     "1X": 1.348,
+     "12": 1.346,
+     "X2": 1.544,
+     "bookmakers": 19
     },
     "draw_no_bet": null,
     "over_under_15": {
@@ -3326,13 +3242,7 @@
      "yes": 1.44,
      "no": 2.625
     },
-    "asian_handicap": {
-     "line": 0.5,
-     "home": 1.988,
-     "away": 1.737,
-     "push": "none",
-     "bookmakers": 37
-    },
+    "asian_handicap": null,
     "corners": {
      "line": 9.5,
      "over": 1.665,
@@ -3340,10 +3250,10 @@
      "bookmakers": 2
     },
     "double_chance": {
-     "1X": 1.984,
-     "12": 1.2,
-     "X2": 1.24,
-     "bookmakers": 5
+     "1X": 2.014,
+     "12": 1.214,
+     "X2": 1.248,
+     "bookmakers": 20
     },
     "draw_no_bet": null,
     "over_under_15": {
@@ -3359,6 +3269,7 @@
      "bookmakers": 60
     },
     "sin_momio": [
+     "asian_handicap",
      "draw_no_bet"
     ]
    }
@@ -3377,9 +3288,9 @@
    "momios": {
     "proveedor": "DraftKings",
     "moneyline": {
-     "home": 1.9090909090909092,
+     "home": 1.9523809523809523,
      "draw": 3.65,
-     "away": 3.55
+     "away": 3.45
     },
     "total": {
      "linea": 3.5,
@@ -3388,9 +3299,9 @@
     },
     "spread": {
      "home_linea": -0.5,
-     "home": 1.8695652173913042,
+     "home": 1.9090909090909092,
      "away_linea": 0.5,
-     "away": 1.8333333333333335
+     "away": 1.8
     }
    },
    "estado_partido": "pre",
@@ -3402,13 +3313,7 @@
      "yes": 1.45,
      "no": 2.606
     },
-    "asian_handicap": {
-     "line": -0.5,
-     "home": 1.886,
-     "away": 1.831,
-     "push": "none",
-     "bookmakers": 38
-    },
+    "asian_handicap": null,
     "corners": {
      "line": 9.5,
      "over": 1.9,
@@ -3435,6 +3340,7 @@
      "bookmakers": 61
     },
     "sin_momio": [
+     "asian_handicap",
      "draw_no_bet"
     ]
    }
@@ -3478,13 +3384,7 @@
      "yes": 1.5,
      "no": 2.5
     },
-    "asian_handicap": {
-     "line": -0.5,
-     "home": 2.071,
-     "away": 1.685,
-     "push": "none",
-     "bookmakers": 37
-    },
+    "asian_handicap": null,
     "corners": {
      "line": 9.5,
      "over": 1.92,
@@ -3492,10 +3392,10 @@
      "bookmakers": 2
     },
     "double_chance": {
-     "1X": 1.342,
-     "12": 1.248,
-     "X2": 1.692,
-     "bookmakers": 5
+     "1X": 1.358,
+     "12": 1.258,
+     "X2": 1.673,
+     "bookmakers": 19
     },
     "draw_no_bet": null,
     "over_under_15": {
@@ -3506,11 +3406,12 @@
     },
     "over_under_35": {
      "line": 3.5,
-     "over": 2.415,
-     "under": 1.54,
+     "over": 2.43,
+     "under": 1.535,
      "bookmakers": 64
     },
     "sin_momio": [
+     "asian_handicap",
      "draw_no_bet"
     ]
    }
@@ -3555,11 +3456,11 @@
      "no": 2.045
     },
     "asian_handicap": {
-     "line": 0.5,
-     "home": 1.946,
-     "away": 1.832,
-     "push": "none",
-     "bookmakers": 25
+     "line": 0.75,
+     "home": 1.796,
+     "away": 1.903,
+     "push": "half",
+     "bookmakers": 19
     },
     "corners": {
      "line": 9.5,
@@ -3568,22 +3469,22 @@
      "bookmakers": 1
     },
     "double_chance": {
-     "1X": 1.923,
-     "12": 1.248,
-     "X2": 1.208,
-     "bookmakers": 4
+     "1X": 1.866,
+     "12": 1.238,
+     "X2": 1.186,
+     "bookmakers": 5
     },
     "draw_no_bet": null,
     "over_under_15": {
      "line": 1.5,
      "over": 1.243,
-     "under": 3.66,
+     "under": 3.663,
      "bookmakers": 53
     },
     "over_under_35": {
      "line": 3.5,
      "over": 2.98,
-     "under": 1.343,
+     "under": 1.347,
      "bookmakers": 53
     },
     "sin_momio": [
@@ -3627,13 +3528,13 @@
     "proveedor": "BSD-consensus",
     "bsd_event_id": 219841,
     "btts": {
-     "yes": 1.706,
-     "no": 1.972
+     "yes": 1.735,
+     "no": 1.988
     },
     "asian_handicap": {
      "line": -0.5,
-     "home": 1.808,
-     "away": 1.972,
+     "home": 1.71,
+     "away": 1.983,
      "push": "none",
      "bookmakers": 30
     },
@@ -3644,10 +3545,10 @@
      "bookmakers": 1
     },
     "double_chance": {
-     "1X": 1.19,
-     "12": 1.248,
-     "X2": 1.98,
-     "bookmakers": 4
+     "1X": 1.178,
+     "12": 1.232,
+     "X2": 1.922,
+     "bookmakers": 5
     },
     "draw_no_bet": null,
     "over_under_15": {
@@ -3681,9 +3582,9 @@
    "momios": {
     "proveedor": "DraftKings",
     "moneyline": {
-     "home": 1.0833333333333333,
-     "draw": 10.0,
-     "away": 19.0
+     "home": 1.0714285714285714,
+     "draw": 10.5,
+     "away": 21.0
     },
     "total": {
      "linea": 3.5,
@@ -3692,9 +3593,9 @@
     },
     "spread": {
      "home_linea": -2.5,
-     "home": 1.8695652173913042,
+     "home": 1.8,
      "away_linea": 2.5,
-     "away": 1.7692307692307692
+     "away": 1.8333333333333335
     }
    },
    "estado_partido": "pre",
@@ -3708,10 +3609,10 @@
     },
     "asian_handicap": {
      "line": -2.5,
-     "home": 1.924,
-     "away": 1.846,
+     "home": 1.83,
+     "away": 1.939,
      "push": "none",
-     "bookmakers": 41
+     "bookmakers": 40
     },
     "corners": {
      "line": 10.5,
@@ -3734,8 +3635,8 @@
     },
     "over_under_35": {
      "line": 3.5,
-     "over": 2.025,
-     "under": 1.725,
+     "over": 2.01,
+     "under": 1.74,
      "bookmakers": 52
     },
     "sin_momio": [
@@ -3805,8 +3706,8 @@
     },
     "over_under_35": {
      "line": 3.5,
-     "over": 2.091,
-     "under": 1.649,
+     "over": 2.102,
+     "under": 1.641,
      "bookmakers": 52
     },
     "sin_momio": [
@@ -3854,13 +3755,7 @@
      "yes": 1.395,
      "no": 2.83
     },
-    "asian_handicap": {
-     "line": 0.0,
-     "home": 1.886,
-     "away": 1.963,
-     "push": "full",
-     "bookmakers": 10
-    },
+    "asian_handicap": null,
     "corners": {
      "line": 9.5,
      "over": 1.635,
@@ -3868,9 +3763,9 @@
      "bookmakers": 2
     },
     "double_chance": {
-     "1X": 1.548,
+     "1X": 1.542,
      "12": 1.242,
-     "X2": 1.452,
+     "X2": 1.458,
      "bookmakers": 5
     },
     "draw_no_bet": null,
@@ -3887,6 +3782,7 @@
      "bookmakers": 57
     },
     "sin_momio": [
+     "asian_handicap",
      "draw_no_bet"
     ]
    }
@@ -3930,13 +3826,7 @@
      "yes": 1.665,
      "no": 2.095
     },
-    "asian_handicap": {
-     "line": -0.25,
-     "home": 1.9,
-     "away": 1.876,
-     "push": "half",
-     "bookmakers": 27
-    },
+    "asian_handicap": null,
     "corners": {
      "line": 9.5,
      "over": 1.86,
@@ -3944,10 +3834,10 @@
      "bookmakers": 2
     },
     "double_chance": {
-     "1X": 1.321,
-     "12": 1.306,
-     "X2": 1.62,
-     "bookmakers": 21
+     "1X": 1.327,
+     "12": 1.315,
+     "X2": 1.629,
+     "bookmakers": 23
     },
     "draw_no_bet": null,
     "over_under_15": {
@@ -3963,6 +3853,7 @@
      "bookmakers": 63
     },
     "sin_momio": [
+     "asian_handicap",
      "draw_no_bet"
     ]
    }
@@ -4006,13 +3897,7 @@
      "yes": 1.93,
      "no": 1.79
     },
-    "asian_handicap": {
-     "line": -0.5,
-     "home": 2.28,
-     "away": 1.613,
-     "push": "none",
-     "bookmakers": 6
-    },
+    "asian_handicap": null,
     "corners": {
      "line": 9.5,
      "over": 1.975,
@@ -4020,10 +3905,10 @@
      "bookmakers": 2
     },
     "double_chance": {
-     "1X": 1.296,
-     "12": 1.336,
-     "X2": 1.624,
-     "bookmakers": 5
+     "1X": 1.294,
+     "12": 1.353,
+     "X2": 1.617,
+     "bookmakers": 19
     },
     "draw_no_bet": null,
     "over_under_15": {
@@ -4039,6 +3924,7 @@
      "bookmakers": 62
     },
     "sin_momio": [
+     "asian_handicap",
      "draw_no_bet"
     ]
    }
@@ -4079,16 +3965,10 @@
     "proveedor": "BSD-consensus",
     "bsd_event_id": 210215,
     "btts": {
-     "yes": 1.827,
-     "no": 1.95
+     "yes": 1.833,
+     "no": 1.91
     },
-    "asian_handicap": {
-     "line": -0.5,
-     "home": 2.002,
-     "away": 1.826,
-     "push": "none",
-     "bookmakers": 10
-    },
+    "asian_handicap": null,
     "corners": {
      "line": 9.5,
      "over": 1.965,
@@ -4104,9 +3984,9 @@
     "draw_no_bet": null,
     "over_under_15": {
      "line": 1.5,
-     "over": 1.357,
-     "under": 3.06,
-     "bookmakers": 57
+     "over": 1.353,
+     "under": 3.07,
+     "bookmakers": 58
     },
     "over_under_35": {
      "line": 3.5,
@@ -4115,6 +3995,7 @@
      "bookmakers": 56
     },
     "sin_momio": [
+     "asian_handicap",
      "draw_no_bet"
     ]
    }
@@ -4158,13 +4039,7 @@
      "yes": 1.64,
      "no": 2.2
     },
-    "asian_handicap": {
-     "line": -0.25,
-     "home": 1.973,
-     "away": 1.88,
-     "push": "half",
-     "bookmakers": 6
-    },
+    "asian_handicap": null,
     "corners": {
      "line": 9.5,
      "over": 2.04,
@@ -4186,11 +4061,12 @@
     },
     "over_under_35": {
      "line": 3.5,
-     "over": 2.965,
+     "over": 2.97,
      "under": 1.375,
      "bookmakers": 63
     },
     "sin_momio": [
+     "asian_handicap",
      "draw_no_bet"
     ]
    }
@@ -4234,13 +4110,7 @@
      "yes": 1.343,
      "no": 2.997
     },
-    "asian_handicap": {
-     "line": -0.5,
-     "home": 2.082,
-     "away": 1.659,
-     "push": "none",
-     "bookmakers": 35
-    },
+    "asian_handicap": null,
     "corners": {
      "line": 9.5,
      "over": 1.71,
@@ -4267,6 +4137,7 @@
      "bookmakers": 58
     },
     "sin_momio": [
+     "asian_handicap",
      "draw_no_bet"
     ]
    }
@@ -4310,13 +4181,7 @@
      "yes": 1.36,
      "no": 2.71
     },
-    "asian_handicap": {
-     "line": 0.5,
-     "home": 2.271,
-     "away": 1.559,
-     "push": "none",
-     "bookmakers": 34
-    },
+    "asian_handicap": null,
     "corners": {
      "line": 9.5,
      "over": 1.525,
@@ -4324,10 +4189,10 @@
      "bookmakers": 2
     },
     "double_chance": {
-     "1X": 2.265,
-     "12": 1.177,
-     "X2": 1.188,
-     "bookmakers": 4
+     "1X": 2.233,
+     "12": 1.186,
+     "X2": 1.171,
+     "bookmakers": 7
     },
     "draw_no_bet": null,
     "over_under_15": {
@@ -4343,6 +4208,7 @@
      "bookmakers": 53
     },
     "sin_momio": [
+     "asian_handicap",
      "draw_no_bet"
     ]
    }
@@ -4386,22 +4252,16 @@
      "yes": 1.5,
      "no": 2.5
     },
-    "asian_handicap": {
-     "line": -1.5,
-     "home": 2.111,
-     "away": 1.66,
-     "push": "none",
-     "bookmakers": 42
-    },
+    "asian_handicap": null,
     "corners": {
-     "line": 10.5,
-     "over": 1.99,
-     "under": 1.73,
-     "bookmakers": 1
+     "line": 9.5,
+     "over": 1.63,
+     "under": 2.135,
+     "bookmakers": 2
     },
     "double_chance": {
-     "1X": 1.119,
-     "12": 1.159,
+     "1X": 1.116,
+     "12": 1.16,
      "X2": 2.616,
      "bookmakers": 7
     },
@@ -4419,6 +4279,7 @@
      "bookmakers": 60
     },
     "sin_momio": [
+     "asian_handicap",
      "draw_no_bet"
     ]
    }
@@ -4459,26 +4320,20 @@
     "proveedor": "BSD-consensus",
     "bsd_event_id": 210949,
     "btts": {
-     "yes": 1.669,
-     "no": 2.053
+     "yes": 1.671,
+     "no": 2.05
     },
-    "asian_handicap": {
-     "line": -2.5,
-     "home": 1.826,
-     "away": 1.873,
-     "push": "none",
-     "bookmakers": 37
-    },
+    "asian_handicap": null,
     "corners": {
-     "line": 11.5,
-     "over": 2.07,
-     "under": 1.67,
+     "line": 9.5,
+     "over": 1.35,
+     "under": 2.74,
      "bookmakers": 1
     },
     "double_chance": {
-     "1X": 1.025,
-     "12": 1.053,
-     "X2": 6.583,
+     "1X": 1.02,
+     "12": 1.045,
+     "X2": 6.05,
      "bookmakers": 3
     },
     "draw_no_bet": null,
@@ -4495,6 +4350,7 @@
      "bookmakers": 61
     },
     "sin_momio": [
+     "asian_handicap",
      "draw_no_bet"
     ]
    }
@@ -4538,13 +4394,7 @@
      "yes": 1.36,
      "no": 3.0
     },
-    "asian_handicap": {
-     "line": 0.5,
-     "home": 1.549,
-     "away": 2.293,
-     "push": "none",
-     "bookmakers": 35
-    },
+    "asian_handicap": null,
     "corners": {
      "line": 9.5,
      "over": 1.74,
@@ -4571,6 +4421,7 @@
      "bookmakers": 53
     },
     "sin_momio": [
+     "asian_handicap",
      "draw_no_bet"
     ]
    }
@@ -4611,8 +4462,8 @@
     "proveedor": "BSD-consensus",
     "bsd_event_id": 215600,
     "btts": {
-     "yes": 1.851,
-     "no": 1.832
+     "yes": 1.856,
+     "no": 1.827
     },
     "asian_handicap": {
      "line": -0.5,
@@ -4693,28 +4544,32 @@
      "push": "none",
      "bookmakers": 36
     },
-    "corners": null,
+    "corners": {
+     "line": 9.5,
+     "over": 2.135,
+     "under": 1.645,
+     "bookmakers": 2
+    },
     "double_chance": {
-     "1X": 1.242,
+     "1X": 1.25,
      "12": 1.278,
-     "X2": 1.776,
+     "X2": 1.766,
      "bookmakers": 5
     },
     "draw_no_bet": null,
     "over_under_15": {
      "line": 1.5,
      "over": 1.29,
-     "under": 3.61,
+     "under": 3.57,
      "bookmakers": 61
     },
     "over_under_35": {
      "line": 3.5,
-     "over": 3.315,
-     "under": 1.33,
+     "over": 3.335,
+     "under": 1.32,
      "bookmakers": 61
     },
     "sin_momio": [
-     "corners",
      "draw_no_bet"
     ]
    }
@@ -4755,8 +4610,8 @@
     "proveedor": "BSD-consensus",
     "bsd_event_id": 215606,
     "btts": {
-     "yes": 1.799,
-     "no": 1.889
+     "yes": 1.801,
+     "no": 1.886
     },
     "asian_handicap": {
      "line": -0.5,
@@ -4826,13 +4681,7 @@
      "yes": 1.525,
      "no": 2.37
     },
-    "asian_handicap": {
-     "line": -1.5,
-     "home": 1.911,
-     "away": 1.784,
-     "push": "none",
-     "bookmakers": 36
-    },
+    "asian_handicap": null,
     "corners": {
      "line": 9.5,
      "over": 1.755,
@@ -4840,10 +4689,10 @@
      "bookmakers": 2
     },
     "double_chance": {
-     "1X": 1.094,
-     "12": 1.134,
-     "X2": 3.028,
-     "bookmakers": 5
+     "1X": 1.077,
+     "12": 1.138,
+     "X2": 2.872,
+     "bookmakers": 6
     },
     "draw_no_bet": null,
     "over_under_15": {
@@ -4859,6 +4708,7 @@
      "bookmakers": 54
     },
     "sin_momio": [
+     "asian_handicap",
      "draw_no_bet"
     ]
    }
@@ -4899,16 +4749,10 @@
     "proveedor": "BSD-consensus",
     "bsd_event_id": 216086,
     "btts": {
-     "yes": 1.66,
-     "no": 2.09
+     "yes": 1.655,
+     "no": 2.11
     },
-    "asian_handicap": {
-     "line": 0.5,
-     "home": 1.54,
-     "away": 2.43,
-     "push": "none",
-     "bookmakers": 32
-    },
+    "asian_handicap": null,
     "corners": {
      "line": 9.5,
      "over": 2.03,
@@ -4935,6 +4779,7 @@
      "bookmakers": 60
     },
     "sin_momio": [
+     "asian_handicap",
      "draw_no_bet"
     ]
    }
@@ -4960,13 +4805,7 @@
      "yes": 1.6,
      "no": 2.205
     },
-    "asian_handicap": {
-     "line": -0.5,
-     "home": 1.954,
-     "away": 1.746,
-     "push": "none",
-     "bookmakers": 36
-    },
+    "asian_handicap": null,
     "corners": {
      "line": 9.5,
      "over": 1.99,
@@ -4993,6 +4832,7 @@
      "bookmakers": 54
     },
     "sin_momio": [
+     "asian_handicap",
      "draw_no_bet"
     ]
    }
