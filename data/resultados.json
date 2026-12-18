@@ -1,6 +1,6 @@
 {
  "fecha_calculo": "2026-12-18",
- "generado_en_mx": "2026-12-18T10:20:08-06:00",
+ "generado_en_mx": "2026-12-18T10:20:34-06:00",
  "nota": "Recomendación: el pick con más probabilidad entre los de EV ≥ +5% en todos los mercados; color por la base de Luis (regla v5): verde (prob ≥ 60% y momio ≥ 2.0), amarillo (EV ≥ 0 y prob ≥ 25% y momio < 8.0) o rojo (todo lo demás: EV < 0, prob < 25% o momio ≥ 8.0). Alternativa amarilla: mayor EV entre los picks amarillos, distinto de la recomendación y con EV ≥ +50%. La columna en vivo usa el último snapshot del log (data/live-log); sin snapshots es 'sin datos', nunca inventada. La predicción en vivo invierte el xG de las probabilidades publicadas (no las ajustadas por XI).",
  "partidos": [
   {
@@ -292,16 +292,16 @@
     "alternativa_amarilla": {
      "pick": "Total 1.5 menos",
      "mercado": "Total 1.5",
-     "momio": 4.491,
+     "momio": 4.497,
      "prob": 52.8,
-     "ev": 1.3732983190228363
+     "ev": 1.376469058260008
     },
     "mejor_valor": {
      "pick": "Total 1.5 menos",
      "mercado": "Total 1.5",
-     "momio": 4.491,
+     "momio": 4.497,
      "prob": 52.8,
-     "ev": 1.3732983190228363,
+     "ev": 1.376469058260008,
      "color": "amarillo"
     },
     "mejor_verde": {
@@ -498,18 +498,18 @@
    "recomendacion": {
     "pick": "Spread visitante +1.5",
     "mercado": "Spread",
-    "momio": 2.1,
+    "momio": 2.05,
     "prob": 73.5,
-    "ev": 0.5425765019356079,
+    "ev": 0.50584848998476,
     "color": "verde",
     "semaforo": "verde",
     "cumple_regla": true,
     "alternativa_amarilla": {
      "pick": "Doble X2",
      "mercado": "Doble",
-     "momio": 4.051,
+     "momio": 4.037,
      "prob": 50.6,
-     "ev": 1.0501654226077912
+     "ev": 1.0430801804659717
     },
     "mejor_valor": {
      "pick": "Visita",
@@ -522,9 +522,9 @@
     "mejor_verde": {
      "pick": "Spread visitante +1.5",
      "mercado": "Spread",
-     "momio": 2.1,
+     "momio": 2.05,
      "prob": 73.5,
-     "ev": 0.5425765019356079,
+     "ev": 0.50584848998476,
      "color": "verde"
     }
    },
@@ -1437,11 +1437,11 @@
     "cumple_regla": true,
     "alternativa_amarilla": null,
     "mejor_valor": {
-     "pick": "AH visitante +1.5",
-     "mercado": "AH",
-     "momio": 2.317,
-     "prob": 50.8,
-     "ev": 0.17760880461154627,
+     "pick": "Total 3.5 más",
+     "mercado": "Total 3.5",
+     "momio": 1.927,
+     "prob": 59.3,
+     "ev": 0.1425071100698827,
      "color": "amarillo"
     },
     "mejor_verde": null
