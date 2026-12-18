@@ -182,16 +182,36 @@ def _norm(s):
     return re.sub(r"[^a-z0-9]", "", s.lower())
 
 
+def _dict(valor):
+    """Dict o {}: un dato ausente/nulo nunca debe tumbar la corrida
+    (18 dic 2026: mercados.1X2.momios null rompió _prob_1x2)."""
+    return valor if isinstance(valor, dict) else {}
+
+
+def _num(valor):
+    """Float o None si el dato falta o no es numérico."""
+    if isinstance(valor, bool):
+        return None
+    try:
+        return float(valor)
+    except (TypeError, ValueError):
+        return None
+
+
 def _prob_1x2(m):
     """Probabilidades 1X2 publicadas, como derivar1X2 en partido.html:
-    prob = (ev + 1) / momio * 100."""
-    x = m["1X2"]
+    prob = (ev + 1) / momio * 100. Sin mercados, sin 1X2 o con
+    momios/ev nulos (partido sin momio) devuelve None: sin datos,
+    nunca error."""
+    x = _dict(_dict(m).get("1X2"))
+    momios = _dict(x.get("momios"))
+    evs = _dict(x.get("ev"))
     out = {}
     for clave, momio_clave, ev_clave in (("p1", "home", "1"),
                                          ("px", "draw", "X"),
                                          ("p2", "away", "2")):
-        momio = x["momios"].get(momio_clave)
-        ev = x["ev"].get(ev_clave)
+        momio = _num(momios.get(momio_clave))
+        ev = _num(evs.get(ev_clave))
         if momio and ev is not None:
             out[clave] = (ev + 1) / momio * 100
     return out if len(out) == 3 else None
@@ -218,6 +238,8 @@ def _color_por_prob_ev(prob, momio=None):
     que semaforo() en calcular_ev.py y evColor en partido.html;
     mantener las tres sincronizadas. prob en %, momio decimal. Sin prob
     o sin momio no hay color (None), como en semaforo()."""
+    prob = _num(prob)
+    momio = _num(momio)
     if momio is None or prob is None:
         return None
     if prob >= 60 and momio >= 2.0:
@@ -240,7 +262,7 @@ def _candidatos(p):
     más/menos X.5 (Poisson de córners, momios BSD; su acierto no se
     evalúa con goles). Sin momio no hay EV: el pick no entra (nada
     inventado)."""
-    mercados = p.get("mercados") or {}
+    mercados = _dict(_dict(p).get("mercados"))
     picks = []
 
     def agregar(mercado, nombre, momio, ev, prob):
@@ -255,54 +277,54 @@ def _candidatos(p):
         picks.append({"mercado": mercado, "pick": nombre,
                       "momio": momio, "ev": ev, "prob": prob})
 
-    x12 = mercados.get("1X2") or {}
+    x12 = _dict(mercados.get("1X2"))
     if isinstance(x12.get("momios"), dict) and isinstance(x12.get("ev"), dict):
         for nombre, mk, ek in (("Local", "home", "1"),
                                ("Empate", "draw", "X"),
                                ("Visita", "away", "2")):
-            momio = x12["momios"].get(mk)
-            evv = x12["ev"].get(ek)
+            momio = _num(x12["momios"].get(mk))
+            evv = _num(x12["ev"].get(ek))
             prob = ((evv + 1) / momio * 100
                     if momio and evv is not None else None)
             agregar("1X2", nombre, momio, evv, prob)
-    tot = mercados.get("total") or {}
+    tot = _dict(mercados.get("total"))
     if isinstance(tot.get("momios"), dict) and isinstance(tot.get("ev"), dict):
-        linea = tot.get("linea")
-        p_over = tot.get("p_over")
+        linea = _num(tot.get("linea"))
+        p_over = _num(tot.get("p_over"))
         if linea is not None and p_over is not None:
             lt = _linea_txt(linea)
             agregar("Total", f"Más {lt}", tot["momios"].get("over"),
                     tot["ev"].get("mas"), p_over)
             agregar("Total", f"Menos {lt}", tot["momios"].get("under"),
                     tot["ev"].get("menos"), 100 - p_over)
-    spr = mercados.get("spread") or {}
+    spr = _dict(mercados.get("spread"))
     if isinstance(spr.get("momios"), dict) and isinstance(spr.get("ev"), dict):
-        pc = spr.get("p_cubre_local")
-        hl = spr["momios"].get("home_linea")
-        al = spr["momios"].get("away_linea")
+        pc = _num(spr.get("p_cubre_local"))
+        hl = _num(spr["momios"].get("home_linea"))
+        al = _num(spr["momios"].get("away_linea"))
         if pc is not None and hl is not None and al is not None:
             agregar("Spread", f"Spread local {hl:+.1f}",
                     spr["momios"].get("home"), spr["ev"].get("local"), pc)
             agregar("Spread", f"Spread visitante {al:+.1f}",
                     spr["momios"].get("away"), spr["ev"].get("visitante"),
                     100 - pc)
-    btts = mercados.get("btts") or {}
+    btts = _dict(mercados.get("btts"))
     if isinstance(btts.get("momios"), dict) and isinstance(btts.get("ev"), dict):
         agregar("BTTS", "BTTS Sí", btts["momios"].get("si"),
                 btts["ev"].get("si"), btts.get("p_btts"))
         agregar("BTTS", "BTTS No", btts["momios"].get("no"),
                 btts["ev"].get("no"), btts.get("p_no_btts"))
-    ah = mercados.get("asian_handicap") or {}
+    ah = _dict(mercados.get("asian_handicap"))
     if isinstance(ah.get("momios"), dict) and isinstance(ah.get("ev"), dict):
-        la = ah.get("linea")
-        pc_ah = ah.get("p_cubre_local")
+        la = _num(ah.get("linea"))
+        pc_ah = _num(ah.get("p_cubre_local"))
         if la is not None and pc_ah is not None:
             agregar("AH", f"AH local {la:+.1f}",
                     ah["momios"].get("local"), ah["ev"].get("local"), pc_ah)
             agregar("AH", f"AH visitante {(-la):+.1f}",
                     ah["momios"].get("visitante"),
                     ah["ev"].get("visitante"), 100 - pc_ah)
-    dob = mercados.get("double_chance") or {}
+    dob = _dict(mercados.get("double_chance"))
     if (isinstance(dob.get("momios"), dict)
             and isinstance(dob.get("ev"), dict)
             and isinstance(dob.get("prob"), dict)):
@@ -310,7 +332,7 @@ def _candidatos(p):
                               ("Doble X2", "X2")):
             agregar("Doble", nombre, dob["momios"].get(clave),
                     dob["ev"].get(clave), dob["prob"].get(clave))
-    dnb = mercados.get("draw_no_bet") or {}
+    dnb = _dict(mercados.get("draw_no_bet"))
     if (isinstance(dnb.get("momios"), dict)
             and isinstance(dnb.get("ev"), dict)
             and isinstance(dnb.get("prob"), dict)):
@@ -319,10 +341,10 @@ def _candidatos(p):
         agregar("DNB", "DNB visitante", dnb["momios"].get("visitante"),
                 dnb["ev"].get("visitante"), dnb["prob"].get("visitante"))
     for clave_ou in ("over_under_15", "over_under_35"):
-        ou = mercados.get(clave_ou) or {}
+        ou = _dict(mercados.get(clave_ou))
         if isinstance(ou.get("momios"), dict) and isinstance(ou.get("ev"), dict):
-            linea_ou = ou.get("linea")
-            p_over_ou = ou.get("p_over")
+            linea_ou = _num(ou.get("linea"))
+            p_over_ou = _num(ou.get("p_over"))
             if linea_ou is not None and p_over_ou is not None:
                 lt_ou = _linea_txt(linea_ou)
                 nombre_ou = f"Total {lt_ou}"
@@ -332,10 +354,10 @@ def _candidatos(p):
                 agregar(nombre_ou, f"{nombre_ou} menos",
                         ou["momios"].get("under"), ou["ev"].get("menos"),
                         100 - p_over_ou)
-    cor = mercados.get("total_corners") or {}
+    cor = _dict(mercados.get("total_corners"))
     if isinstance(cor.get("momios"), dict) and isinstance(cor.get("ev"), dict):
-        linea_cor = cor.get("linea")
-        p_over_cor = cor.get("p_over")
+        linea_cor = _num(cor.get("linea"))
+        p_over_cor = _num(cor.get("p_over"))
         if linea_cor is not None and p_over_cor is not None:
             lt_cor = _linea_txt(linea_cor)
             agregar("Córners", f"Córners más {lt_cor}",
@@ -350,6 +372,8 @@ def _candidatos(p):
 def _evaluar_pick(pick, gl, ga):
     """True si el pick acertó con el marcador final, False si falló,
     None si el formato no se reconoce (nunca se inventa un acierto)."""
+    if gl is None or ga is None:
+        return None
     if pick in ("Local", "Visita", "Empate"):
         real = "Local" if gl > ga else ("Visita" if ga > gl else "Empate")
         return pick == real
@@ -436,18 +460,24 @@ def _leer_log_vivo(log_dir):
                         s = json.loads(linea)
                     except json.JSONDecodeError:
                         continue
+                    if not isinstance(s, dict):
+                        continue
                     if s.get("cierre"):
                         continue
                     clave = (_norm(s.get("home")), _norm(s.get("away")))
                     if not all(clave):
                         continue
-                    cuando = s.get("cuando", "")
+                    cuando = s.get("cuando") or ""
+                    if not isinstance(cuando, str):
+                        cuando = str(cuando)
                     if clave not in ultimo or cuando >= ultimo[clave].get("cuando", ""):
                         ultimo[clave] = s
                     # Snapshot usable para la prediccion: con TDA de
                     # ambos lados. Los v1 (sin stats_completas) se
                     # aceptan si traen tda no nulo en ambos lados.
-                    tda = s.get("tda") or [None, None]
+                    tda = s.get("tda")
+                    if not isinstance(tda, list) or len(tda) < 2:
+                        tda = [None, None]
                     con_stats = (s.get("stats_completas") is True or
                                  (tda[0] is not None and tda[1] is not None))
                     if con_stats and (clave not in ultimo_con_stats or
@@ -463,9 +493,12 @@ def _leer_log_vivo(log_dir):
 def main():
     vivo_path = os.path.join(ROOT, "data", "vivo.json")
     with open(vivo_path, encoding="utf-8") as f:
-        vivo = json.load(f)
+        vivo = _dict(json.load(f))
     por_nombre = {}
-    for p in vivo.get("partidos", []):
+    partidos_vivo = vivo.get("partidos")
+    for p in partidos_vivo if isinstance(partidos_vivo, list) else []:
+        if not isinstance(p, dict):
+            continue
         por_nombre[(_norm(p.get("home")), _norm(p.get("away")))] = p
 
     log = _leer_log_vivo(os.path.join(ROOT, "data", "live-log"))
@@ -479,14 +512,17 @@ def main():
         # que publicar: falla fuerte.
         try:
             with open(os.path.join(ROOT, rel), encoding="utf-8") as f:
-                ev = json.load(f)
+                ev = _dict(json.load(f))
         except (OSError, ValueError):
             if config == "entresemana":
                 print(f"Sin {rel} (todavía no generado): se sigue "
                       "solo con el fin de semana.")
                 continue
             raise
-        for p in ev.get("partidos", []):
+        partidos_ev = ev.get("partidos")
+        for p in partidos_ev if isinstance(partidos_ev, list) else []:
+            if not isinstance(p, dict):
+                continue
             home, away = p.get("home"), p.get("away")
             clave = (_norm(home), _norm(away))
             v = por_nombre.get(clave, {})
@@ -613,9 +649,13 @@ def main():
                          "acierto": None}
             if snap is not None:
                 minuto = _parse_minuto(snap.get("minuto"))
-                tda = snap.get("tda") or [None, None]
-                marc = snap.get("marcador") or [None, None]
-                probs = _prob_1x2(p["mercados"])
+                tda = snap.get("tda")
+                if not isinstance(tda, list) or len(tda) < 2:
+                    tda = [None, None]
+                marc = snap.get("marcador")
+                if not isinstance(marc, list) or len(marc) < 2:
+                    marc = [None, None]
+                probs = _prob_1x2(p.get("mercados"))
                 pred = None
                 if minuto is not None and marc[0] is not None and probs:
                     xg = _invertir_xg(probs["p1"], probs["px"], probs["p2"])

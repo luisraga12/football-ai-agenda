@@ -25,37 +25,59 @@ def main():
     validar_rutas_args(args)
 
     cfg = json.load(open(args.config))
-    semana = semana_valida(cfg['semana'])
+    cfg = cfg if isinstance(cfg, dict) else {}
+    semana = semana_valida(cfg.get('semana'))
     outdir = args.out or f"data/semana-{semana}"
     rawdir = os.path.join(outdir, 'raw')
     res = json.load(open(os.path.join(rawdir, 'poisson_result.json')))
-    teams, rows, avgs = res['teams'], res['matches'], res['avgs']
-    LN = cfg['ligas']
-    fechas_txt = f"{cfg['fechas'][0]} al {cfg['fechas'][-1]}"
-    cutoff = cfg['cutoff'][:10]
+    res = res if isinstance(res, dict) else {}
+    teams = res.get('teams') if isinstance(res.get('teams'), dict) else {}
+    rows = res.get('matches') if isinstance(res.get('matches'), list) else []
+    avgs = res.get('avgs') if isinstance(res.get('avgs'), dict) else {}
+    LN = cfg.get('ligas') if isinstance(cfg.get('ligas'), dict) else {}
+    fechas = cfg.get('fechas') if isinstance(cfg.get('fechas'), list) else []
+    fechas_txt = f"{fechas[0]} al {fechas[-1]}" if fechas else 'sin fechas'
+    cutoff = str(cfg.get('cutoff') or '')[:10]
     n_partidos = len(rows)
     n_equipos = len(teams)
     # n de partidos por equipo usados (5 en ligas; 4 en competiciones
     # europeas, donde solo se han jugado 4 jornadas).
-    n_usados = min(t['n'] for t in teams.values())
+    _ns = [t['n'] for t in teams.values()
+           if isinstance(t, dict) and isinstance(t.get('n'), (int, float))]
+    n_usados = min(_ns) if _ns else 0
     # Ambito: "liga" en domesticas, "competicion" en europeas.
     ambito = ('competición' if all(lg.startswith('uefa.')
                                    for lg in avgs) else 'liga')
     # Orden por fecha+hora (pendiente del jefe, 22 nov 2026).
-    orden_fecha = {f: i for i, f in enumerate(cfg['fechas'])}
-    rows = sorted(rows, key=lambda r: (
-        orden_fecha.get(r.get('fecha_iso', ''), 99), r['hora']))
+    orden_fecha = {f: i for i, f in enumerate(fechas)}
+    rows = sorted((r for r in rows if isinstance(r, dict)), key=lambda r: (
+        orden_fecha.get(r.get('fecha_iso', ''), 99), r.get('hora') or ''))
+
+    def fmt(valor, decimales):
+        # Sin dato numérico se muestra —, nunca error de formato.
+        if not isinstance(valor, (int, float)):
+            return '—'
+        return f"{valor:.{decimales}f}"
+
+    def media(clave):
+        vals = [r[clave] for r in rows
+                if isinstance(r.get(clave), (int, float))]
+        return statistics.mean(vals) if vals else None
 
     def last5_str(name):
-        ms = teams[name]['matches']
+        equipo = teams.get(name) if isinstance(teams.get(name), dict) else {}
+        ms = equipo.get('matches')
         parts = []
-        for m in ms:
-            parts.append(f"{m['date'][5:10]} {'H' if m['home'] else 'A'} vs "
-                         f"{m['opp']} {m['gf']:.0f}-{m['ga']:.0f}")
+        for m in ms if isinstance(ms, list) else []:
+            if not isinstance(m, dict):
+                continue
+            parts.append(f"{str(m.get('date') or '')[5:10]} "
+                         f"{'H' if m.get('home') else 'A'} vs "
+                         f"{m.get('opp')} {fmt(m.get('gf'), 0)}-{fmt(m.get('ga'), 0)}")
         return "; ".join(parts)
 
     L = []
-    L.append(f"# Tabla de probabilidades Poisson — {cfg['nombre']} "
+    L.append(f"# Tabla de probabilidades Poisson — {cfg.get('nombre')} "
              "(Football AI Agenda)")
     L.append("")
     L.append(f"**Partidos:** {fechas_txt}, horas de Monterrey (CST). "
@@ -72,17 +94,17 @@ def main():
              "P(1) | P(X) | P(2) | P(+2.5) | P(ambos anotan) |")
     L.append("|---|---|---|---|---|---|---|---|---|---|---|---|")
     for r in rows:
-        L.append(f"| {r['fecha']} | {r['hora']} | {r['liga']} | {r['home']} | "
-                 f"{r['away']} | {r['xgh']:.2f} | {r['xga']:.2f} | {r['p1']:.1f}% | "
-                 f"{r['px']:.1f}% | {r['p2']:.1f}% | {r['over25']:.1f}% | "
-                 f"{r['btts']:.1f}% |")
+        L.append(f"| {r.get('fecha')} | {r.get('hora')} | {r.get('liga')} | {r.get('home')} | "
+                 f"{r.get('away')} | {fmt(r.get('xgh'), 2)} | {fmt(r.get('xga'), 2)} | {fmt(r.get('p1'), 1)}% | "
+                 f"{fmt(r.get('px'), 1)}% | {fmt(r.get('p2'), 1)}% | {fmt(r.get('over25'), 1)}% | "
+                 f"{fmt(r.get('btts'), 1)}% |")
     L.append("")
     L.append(f"Promedios de la tabla: xG local "
-             f"{statistics.mean(r['xgh'] for r in rows):.2f}, xG visitante "
-             f"{statistics.mean(r['xga'] for r in rows):.2f}; P(1) media "
-             f"{statistics.mean(r['p1'] for r in rows):.1f}%, P(X) media "
-             f"{statistics.mean(r['px'] for r in rows):.1f}%, P(2) media "
-             f"{statistics.mean(r['p2'] for r in rows):.1f}%.")
+             f"{fmt(media('xgh'), 2)}, xG visitante "
+             f"{fmt(media('xga'), 2)}; P(1) media "
+             f"{fmt(media('p1'), 1)}%, P(X) media "
+             f"{fmt(media('px'), 1)}%, P(2) media "
+             f"{fmt(media('p2'), 1)}%.")
     L.append("")
     L.append(f"## (b) Tabla de cálculo por equipo (últimos {n_usados} "
              f"partidos de {ambito})")
@@ -97,11 +119,12 @@ def main():
              f"Defensa | Últimos {n_usados} (fecha, H/A, rival, marcador "
              "desde el equipo) |")
     L.append("|---|---|---|---|---|---|---|---|---|")
-    for name in sorted(teams, key=lambda n: (teams[n]['league'], n)):
-        c = teams[name]
-        L.append(f"| {LN[c['league']]} | {name} | {c['gf']:.0f} | {c['ga']:.0f} | "
-                 f"{c['gf_pj']:.2f} | {c['ga_pj']:.2f} | {c['ataque']:.3f} | "
-                 f"{c['defensa']:.3f} | {last5_str(name)} |")
+    for name in sorted(teams, key=lambda n: (
+            (teams[n].get('league') or '') if isinstance(teams[n], dict) else '', n)):
+        c = teams[name] if isinstance(teams[name], dict) else {}
+        L.append(f"| {LN.get(c.get('league'), c.get('league'))} | {name} | {fmt(c.get('gf'), 0)} | {fmt(c.get('ga'), 0)} | "
+                 f"{fmt(c.get('gf_pj'), 2)} | {fmt(c.get('ga_pj'), 2)} | {fmt(c.get('ataque'), 3)} | "
+                 f"{fmt(c.get('defensa'), 3)} | {last5_str(name)} |")
     L.append("")
     L.append("## (c) Promedios de liga usados y cómo se calcularon")
     L.append("")
@@ -115,11 +138,12 @@ def main():
              "Prom. visitante | Prom. por equipo |")
     L.append("|---|---|---|---|---|---|---|---|---|")
     for lg in sorted(avgs):
-        a = avgs[lg]
-        L.append(f"| {LN[lg]} | {', '.join(a['dates'])} | {a['matches']} | "
-                 f"{a['home_goals']:.0f} | {a['away_goals']:.0f} | "
-                 f"{a['avg_total']:.3f} | {a['avg_home']:.3f} | "
-                 f"{a['avg_away']:.3f} | {a['avg_por_equipo']:.3f} |")
+        a = avgs[lg] if isinstance(avgs[lg], dict) else {}
+        dates = a.get('dates') if isinstance(a.get('dates'), list) else []
+        L.append(f"| {LN.get(lg, lg)} | {', '.join(str(d) for d in dates)} | {a.get('matches')} | "
+                 f"{fmt(a.get('home_goals'), 0)} | {fmt(a.get('away_goals'), 0)} | "
+                 f"{fmt(a.get('avg_total'), 3)} | {fmt(a.get('avg_home'), 3)} | "
+                 f"{fmt(a.get('avg_away'), 3)} | {fmt(a.get('avg_por_equipo'), 3)} |")
     L.append("")
     L.append("**Fórmulas aplicadas:**")
     L.append("")

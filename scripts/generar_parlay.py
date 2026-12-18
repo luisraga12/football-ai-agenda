@@ -58,9 +58,19 @@ UMBRAL_EV = 0.05
 MAX_PIERNAS = 3
 
 
+def _dict(valor):
+    """Dict o {}: un dato ausente/nulo nunca debe tumbar la corrida."""
+    return valor if isinstance(valor, dict) else {}
+
+
+def _num(valor):
+    return isinstance(valor, (int, float)) and not isinstance(valor, bool)
+
+
 def slug_de(p):
-    home = (p.get("home") or "").strip().lower()
-    away = (p.get("away") or "").strip().lower()
+    p = _dict(p)
+    home = str(p.get("home") or "").strip().lower()
+    away = str(p.get("away") or "").strip().lower()
     import re
     import unicodedata
 
@@ -82,7 +92,7 @@ def main():
 
     if os.path.exists(SALIDA):
         try:
-            previo = json.load(open(SALIDA))
+            previo = _dict(json.load(open(SALIDA)))
             if previo.get("fecha") == hoy and previo.get("piernas"):
                 print(f"parlay-del-dia.json ya existe para {hoy} "
                       f"({len(previo['piernas'])} piernas): no se sobrescribe.")
@@ -92,7 +102,7 @@ def main():
 
     try:
         with open(RESULTADOS, encoding="utf-8") as f:
-            res = json.load(f)
+            res = _dict(json.load(f))
     except (ValueError, OSError) as e:
         print(f"ERROR: no se pudo leer {RESULTADOS}: {e}. El parlay "
               "necesita las recomendaciones; no se escribe nada.")
@@ -102,11 +112,13 @@ def main():
     horas = {}
     for ruta in _evs():
         try:
-            doc = json.load(open(ruta))
+            doc = _dict(json.load(open(ruta)))
         except (ValueError, OSError):
             continue
-        for p in doc.get("partidos") or []:
-            horas[(p.get("home"), p.get("away"))] = p.get("hora")
+        partidos_doc = doc.get("partidos")
+        for p in partidos_doc if isinstance(partidos_doc, list) else []:
+            if isinstance(p, dict):
+                horas[(p.get("home"), p.get("away"))] = p.get("hora")
 
     def pierna_de(p, pick):
         return {
@@ -124,7 +136,10 @@ def main():
     verdes = []
     amarillas = []
     vistos = set()
-    for p in res.get("partidos") or []:
+    partidos_res = res.get("partidos")
+    for p in partidos_res if isinstance(partidos_res, list) else []:
+        if not isinstance(p, dict):
+            continue
         if p.get("fecha") != hoy:
             continue
         if p.get("estado") != "pre":
@@ -133,14 +148,16 @@ def main():
         if slug in vistos:
             continue
         vistos.add(slug)
-        rec = p.get("recomendacion") or {}
+        rec = _dict(p.get("recomendacion"))
         mv = rec.get("mejor_verde")
-        if isinstance(mv, dict) and mv.get("momio") is not None \
-                and isinstance(mv.get("ev"), (int, float)) \
+        if isinstance(mv, dict) and _num(mv.get("momio")) \
+                and _num(mv.get("prob")) \
+                and _num(mv.get("ev")) \
                 and mv["ev"] >= UMBRAL_EV:
             verdes.append(pierna_de(p, mv))
         elif rec.get("color") == "amarillo" and rec.get("cumple_regla") \
-                and isinstance(rec.get("ev"), (int, float)) \
+                and _num(rec.get("momio")) and _num(rec.get("prob")) \
+                and _num(rec.get("ev")) \
                 and rec["ev"] >= UMBRAL_EV:
             amarillas.append(pierna_de(p, rec))
     verdes.sort(key=lambda c: -c["ev"])

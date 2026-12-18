@@ -57,20 +57,26 @@ def slug(texto):
     return re.sub(r'[^a-z0-9]+', '-', sin_acentos.lower()).strip('-')
 
 
+def _dict(valor):
+    """Dict o {}: un dato ausente/nulo nunca debe tumbar la corrida."""
+    return valor if isinstance(valor, dict) else {}
+
+
 def id_partido(p):
-    return slug(f"{p['home']}-vs-{p['away']}")
+    p = _dict(p)
+    return slug(f"{p.get('home')}-vs-{p.get('away')}")
 
 
 def linea_total(p):
     """Linea de total publicada: 'mercados' (ev.json nuevo) o 'momios'
     (ev.json viejo, sin 'mercados'). None si no hay total."""
-    mercados = p.get('mercados') or {}
-    tot = mercados.get('total')
-    if tot and tot.get('linea') is not None:
+    mercados = _dict(_dict(p).get('mercados'))
+    tot = _dict(mercados.get('total'))
+    if tot.get('linea') is not None:
         return tot['linea']
-    momios = p.get('momios') or {}
-    tot = momios.get('total')
-    if tot and tot.get('linea') is not None:
+    momios = _dict(_dict(p).get('momios'))
+    tot = _dict(momios.get('total'))
+    if tot.get('linea') is not None:
         return tot['linea']
     return None
 
@@ -79,25 +85,25 @@ def ev_de_pick(p, pick):
     """EV de un pick ('Local', 'Mas 3.5', 'Spread local -1.5', ...)
     dentro de los mercados de ESTE partido. None si no se puede
     calcular (sin 'mercados', o el mercado no existe)."""
-    mercados = p.get('mercados')
+    mercados = _dict(_dict(p).get('mercados'))
     if not mercados or not pick:
         return None
-    m1x2 = mercados.get('1X2') or {}
-    evs = m1x2.get('ev') or {}
+    m1x2 = _dict(mercados.get('1X2'))
+    evs = _dict(m1x2.get('ev'))
     if pick == 'Local':
         return evs.get('1')
     if pick == 'Empate':
         return evs.get('X')
     if pick == 'Visita':
         return evs.get('2')
-    tot = mercados.get('total') or {}
-    evs_tot = tot.get('ev') or {}
+    tot = _dict(mercados.get('total'))
+    evs_tot = _dict(tot.get('ev'))
     if pick.startswith('Más '):
         return evs_tot.get('mas')
     if pick.startswith('Menos '):
         return evs_tot.get('menos')
-    spr = mercados.get('spread') or {}
-    evs_spr = spr.get('ev') or {}
+    spr = _dict(mercados.get('spread'))
+    evs_spr = _dict(spr.get('ev'))
     if pick.startswith('Spread local '):
         return evs_spr.get('local')
     if pick.startswith('Spread visitante '):
@@ -117,11 +123,17 @@ def flecha(delta_pp):
 
 def comparar(hoy, ayer):
     """Devuelve la lista de movimientos, un dict por partido de hoy."""
-    por_slug_ayer = {id_partido(p): p for p in ayer['partidos']}
+    partidos_ayer = _dict(ayer).get('partidos')
+    por_slug_ayer = {id_partido(p): p
+                     for p in partidos_ayer if isinstance(p, dict)} \
+        if isinstance(partidos_ayer, list) else {}
     movimientos = []
-    for p in hoy['partidos']:
+    partidos_hoy = _dict(hoy).get('partidos')
+    for p in partidos_hoy if isinstance(partidos_hoy, list) else []:
+        if not isinstance(p, dict):
+            continue
         ident = id_partido(p)
-        m = {'slug': ident, 'home': p['home'], 'away': p['away'],
+        m = {'slug': ident, 'home': p.get('home'), 'away': p.get('away'),
              'fecha': p.get('fecha'), 'hora': p.get('hora'),
              'proveedor': p.get('proveedor')}
         a = por_slug_ayer.get(ident)
@@ -150,7 +162,8 @@ def comparar(hoy, ayer):
             continue
         m['estado'] = 'con_momio'
         m['cambio_pick'] = m['mejor_pick_ayer'] != m['mejor_pick_hoy']
-        if m['ev_ayer'] is not None and m['ev_hoy'] is not None:
+        if isinstance(m['ev_ayer'], (int, float)) \
+                and isinstance(m['ev_hoy'], (int, float)):
             m['delta_ev_pp'] = (m['ev_hoy'] - m['ev_ayer']) * 100
         else:
             m['delta_ev_pp'] = None
@@ -164,7 +177,8 @@ def comparar(hoy, ayer):
 
 
 def fmt_pct(valor):
-    return f"{valor * 100:+.1f}%" if valor is not None else "—"
+    return (f"{valor * 100:+.1f}%"
+            if isinstance(valor, (int, float)) else "—")
 
 
 def main():
@@ -221,11 +235,14 @@ def main():
             if m.get('cambio_pick') and m.get('ev_pick_ayer_hoy') is not None:
                 viejo = (f" (pick de ayer hoy vale "
                          f"{fmt_pct(m['ev_pick_ayer_hoy'])})")
+            delta = m.get('delta_ev_pp')
+            delta_txt = (f" ({delta:+.1f} pp)"
+                         if isinstance(delta, (int, float)) else "")
             print(f"  {m.get('flecha')} {m['home']} vs {m['away']}: "
                   f"{m['mejor_pick_hoy']} "
                   f"{fmt_pct(m.get('ev_ayer'))} -> "
                   f"{fmt_pct(m.get('ev_hoy'))}"
-                  f" ({m.get('delta_ev_pp'):+.1f} pp)"
+                  f"{delta_txt}"
                   f"{pick}{linea}{viejo}")
 
 

@@ -90,7 +90,8 @@ def semaforo(prob_pct, momio=None):
     EV = prob/100 x momio − 1). El verde se evalúa primero. Misma regla
     que _color_por_prob_ev en generar_resultados.py y evColor en
     partido.html; mantener las tres sincronizadas."""
-    if momio is None or prob_pct is None:
+    if not isinstance(prob_pct, (int, float)) \
+            or not isinstance(momio, (int, float)):
         return None
     if prob_pct >= 60.0 and momio >= 2.0:
         return 'verde'
@@ -100,7 +101,24 @@ def semaforo(prob_pct, momio=None):
     return 'rojo'
 
 
+def _dict(valor):
+    """Dict o {}: un dato ausente/nulo nunca debe tumbar la corrida."""
+    return valor if isinstance(valor, dict) else {}
+
+
+def _decimal(valor):
+    """Float o None si el momio falta o no es numérico."""
+    if isinstance(valor, bool):
+        return None
+    try:
+        return float(valor)
+    except (TypeError, ValueError):
+        return None
+
+
 def ev(prob_pct, decimal):
+    prob_pct = _decimal(prob_pct)
+    decimal = _decimal(decimal)
     if prob_pct is None or decimal is None:
         return None
     return prob_pct / 100.0 * decimal - 1
@@ -183,11 +201,14 @@ def cargar_valores_plantilla(raiz_repo):
     ruta = os.path.join(raiz_repo, "data", "valores-plantilla.json")
     if not os.path.exists(ruta):
         return {}
-    v = json.load(open(ruta))
+    v = _dict(json.load(open(ruta)))
     by_liga = defaultdict(dict)
-    for c in v["clubes"].values():
-        for lg in c["ligas"]:
-            by_liga[lg][_norm_valor(c["nombre"])] = c["valor_eur"]
+    for c in _dict(v.get("clubes")).values():
+        if not isinstance(c, dict):
+            continue
+        for lg in c.get("ligas") or []:
+            if c.get("nombre") and c.get("valor_eur") is not None:
+                by_liga[lg][_norm_valor(c["nombre"])] = c["valor_eur"]
     return by_liga
 
 
@@ -262,15 +283,22 @@ def cargar_corners_por_equipo(raiz_repo, excluir_dir):
             datos = json.load(open(ruta))
         except (OSError, ValueError):
             continue
-        archivos.append((datos.get('fecha_calculo', ''), ruta, datos))
+        datos = _dict(datos)
+        archivos.append((str(datos.get('fecha_calculo') or ''), ruta, datos))
     archivos.sort(key=lambda t: (t[0], t[1]))
     por_equipo = {}
     total = 0
     n_partidos = 0
     for _fecha, _ruta, datos in archivos:
-        for partido in datos.get('partidos', []):
+        partidos_est = datos.get('partidos')
+        for partido in partidos_est if isinstance(partidos_est, list) else []:
+            if not isinstance(partido, dict):
+                continue
             corners = None
-            for est in partido.get('estadisticas', []):
+            estadisticas = partido.get('estadisticas')
+            for est in estadisticas if isinstance(estadisticas, list) else []:
+                if not isinstance(est, dict):
+                    continue
                 if est.get('clave') == 'corners':
                     corners = est
                     break
@@ -314,9 +342,12 @@ def main():
     outdir = args.out or f"data/semana-{semana}"
     rawdir = os.path.join(outdir, 'raw')
 
-    res = json.load(open(os.path.join(rawdir, 'poisson_result.json')))
-    momios = json.load(open(os.path.join(rawdir, 'momios.json')))
-    xg_por_partido = {(r['home'], r['away']): r for r in res['matches']}
+    res = _dict(json.load(open(os.path.join(rawdir, 'poisson_result.json'))))
+    momios = _dict(json.load(open(os.path.join(rawdir, 'momios.json'))))
+    matches_res = res.get('matches')
+    xg_por_partido = {(r.get('home'), r.get('away')): r
+                      for r in matches_res if isinstance(r, dict)} \
+        if isinstance(matches_res, list) else {}
     # Córners: historial por equipo de semanas anteriores (E2, 1 dic
     # 2026; ver cargar_corners_por_equipo). Se carga una sola vez.
     raiz_repo = os.path.dirname(os.path.dirname(
@@ -331,16 +362,20 @@ def main():
             '2026-12-05': '12/05 dic', '2026-12-06': '12/06 dic'}
 
     filas = []
-    for m in momios['partidos']:
+    partidos_momios = momios.get('partidos')
+    for m in partidos_momios if isinstance(partidos_momios, list) else []:
+        if not isinstance(m, dict) or not m.get('home') or not m.get('away'):
+            print('AVISO: partido sin home/away en momios.json; se omite.')
+            continue
         home, away = m['home'], m['away']
         if (home, away) not in xg_por_partido:
             # Partido excluido del Poisson (E2, 2 dic 2026; TBD sin
             # ultimos 5): sin probabilidades, sin EV; queda pendiente
             # sin inventar nada.
-            fila = {'fecha': m['fecha'], 'fecha_txt': DIAS.get(m['fecha'], m['fecha']),
-                'hora': m['fecha_cst'][11:], 'liga': m['liga_nombre'],
-                'home': home, 'away': away, 'proveedor': m['proveedor'],
-                'estado': m['estado'],
+            fila = {'fecha': m.get('fecha'), 'fecha_txt': DIAS.get(m.get('fecha'), m.get('fecha')),
+                'hora': (m.get('fecha_cst') or '')[11:], 'liga': m.get('liga_nombre'),
+                'home': home, 'away': away, 'proveedor': m.get('proveedor'),
+                'estado': m.get('estado'),
                 'estado_partido': m.get('estado_partido', 'pre'),
                 'marcador': m.get('marcador'),
                 'prob_cruda': None,
@@ -351,17 +386,35 @@ def main():
             print(f"PENDIENTE {home} vs {away}: sin Poisson, sin EV.")
             continue
         r = xg_por_partido[(home, away)]
+        if any(_decimal(r.get(k)) is None for k in
+               ('p1', 'px', 'p2', 'btts', 'over25', 'xgh', 'xga')):
+            # Poisson incompleto (dato nulo): pendiente, sin inventar.
+            fila = {'fecha': m.get('fecha'),
+                'fecha_txt': DIAS.get(m.get('fecha'), m.get('fecha')),
+                'hora': (m.get('fecha_cst') or '')[11:],
+                'liga': m.get('liga_nombre'),
+                'home': home, 'away': away, 'proveedor': m.get('proveedor'),
+                'estado': m.get('estado'),
+                'estado_partido': m.get('estado_partido', 'pre'),
+                'marcador': m.get('marcador'),
+                'prob_cruda': None,
+                'mejor_pick': None, 'mejor_ev': None,
+                'mejor_decimal': None, 'mejor_prob': None,
+                'semaforo': None, 'mercados': {}}
+            filas.append(fila)
+            print(f"PENDIENTE {home} vs {away}: Poisson sin datos, sin EV.")
+            continue
         # Probabilidades CALIBRADAS (ver docstring): se usan en todos los
         # mercados y en el EV; la cruda queda en prob_cruda para diagnóstico.
         p1c, pxc, p2c = cal_1x2(r['p1'], r['px'], r['p2'])
         p1c, pxc, p2c, logratio_valor = ajuste_valor(
-            p1c, pxc, p2c, home, away, m['liga_nombre'], valores_plantilla)
+            p1c, pxc, p2c, home, away, m.get('liga_nombre'), valores_plantilla)
         bttsc = cal(r['btts'], BASE_BTTS)
         over25c = cal(r['over25'], BASE_OVER25)
-        fila = {'fecha': m['fecha'], 'fecha_txt': DIAS.get(m['fecha'], m['fecha']),
-                'hora': m['fecha_cst'][11:], 'liga': m['liga_nombre'],
-                'home': home, 'away': away, 'proveedor': m['proveedor'],
-                'estado': m['estado'],
+        fila = {'fecha': m.get('fecha'), 'fecha_txt': DIAS.get(m.get('fecha'), m.get('fecha')),
+                'hora': (m.get('fecha_cst') or '')[11:], 'liga': m.get('liga_nombre'),
+                'home': home, 'away': away, 'proveedor': m.get('proveedor'),
+                'estado': m.get('estado'),
                 'prob_cruda': {'1': r['p1'], 'X': r['px'], '2': r['p2'],
                                'over25': r['over25'], 'btts': r['btts']},
                 # Estado real del partido en ESPN y marcador final (si lo
@@ -397,10 +450,10 @@ def main():
             momio_no = btts_bsd.get('no')
             if momio_si is not None and momio_no is not None:
                 fila['mercados']['btts']['momios'] = {
-                    'si': float(momio_si), 'no': float(momio_no)}
+                    'si': _decimal(momio_si), 'no': _decimal(momio_no)}
                 fila['mercados']['btts']['ev'] = {
-                    'si': ev(bttsc, float(momio_si)),
-                    'no': ev(100 - bttsc, float(momio_no))}
+                    'si': ev(bttsc, _decimal(momio_si)),
+                    'no': ev(100 - bttsc, _decimal(momio_no))}
         # Hándicap asiático con momio BSD (E1, 28 nov 2026; ejemplo del
         # jefe: Hamburg/empate, local +1.5 cubre ganar, empatar y perder
         # por 1): si momios.json trae la llave 'bsd' con asian_handicap
@@ -445,12 +498,12 @@ def main():
                     p_cubre_ah = min(max(p_cubre_ah, 0.0), 100.0)
                 fila['mercados']['asian_handicap'] = {
                     'linea': linea_ah,
-                    'momios': {'local': float(momio_ah_local),
-                               'visitante': float(momio_ah_visitante)},
+                    'momios': {'local': _decimal(momio_ah_local),
+                               'visitante': _decimal(momio_ah_visitante)},
                     'p_cubre_local': p_cubre_ah,
-                    'ev': {'local': ev(p_cubre_ah, float(momio_ah_local)),
+                    'ev': {'local': ev(p_cubre_ah, _decimal(momio_ah_local)),
                            'visitante': ev(100 - p_cubre_ah,
-                                           float(momio_ah_visitante))}}
+                                           _decimal(momio_ah_visitante))}}
             else:
                 print(f"AVISO {home} vs {away}: AH BSD sin línea .5 o sin "
                       "momios; no se publica.")
@@ -479,11 +532,11 @@ def main():
                         and m_x2 is not None):
                     fila['mercados']['double_chance'] = {
                         'prob': p_dob,
-                        'momios': {'1X': float(m_1x), '12': float(m_12),
-                                   'X2': float(m_x2)},
-                        'ev': {'1X': ev(p_dob['1X'], float(m_1x)),
-                               '12': ev(p_dob['12'], float(m_12)),
-                               'X2': ev(p_dob['X2'], float(m_x2))}}
+                        'momios': {'1X': _decimal(m_1x), '12': _decimal(m_12),
+                                   'X2': _decimal(m_x2)},
+                        'ev': {'1X': ev(p_dob['1X'], _decimal(m_1x)),
+                               '12': ev(p_dob['12'], _decimal(m_12)),
+                               'X2': ev(p_dob['X2'], _decimal(m_x2))}}
             if 'double_chance' not in fila['mercados']:
                 fila['mercados']['double_chance'] = {
                     'prob': p_dob, 'momios': None, 'ev': None}
@@ -506,11 +559,11 @@ def main():
                 if m_dnb_l is not None and m_dnb_v is not None:
                     fila['mercados']['draw_no_bet'] = {
                         'prob': p_dnb,
-                        'momios': {'local': float(m_dnb_l),
-                                   'visitante': float(m_dnb_v)},
-                        'ev': {'local': ev(p_dnb['local'], float(m_dnb_l)),
+                        'momios': {'local': _decimal(m_dnb_l),
+                                   'visitante': _decimal(m_dnb_v)},
+                        'ev': {'local': ev(p_dnb['local'], _decimal(m_dnb_l)),
                                'visitante': ev(p_dnb['visitante'],
-                                              float(m_dnb_v))}}
+                                              _decimal(m_dnb_v))}}
             if ('draw_no_bet' not in fila['mercados']
                     and p_dnb is not None):
                 fila['mercados']['draw_no_bet'] = {
@@ -533,10 +586,10 @@ def main():
                 fila['mercados'][clave_ou] = {
                     'linea': linea_ou,
                     'p_over': p_over_ou,
-                    'momios': {'over': float(m_ou_over),
-                               'under': float(m_ou_under)},
-                    'ev': {'mas': ev(p_over_ou, float(m_ou_over)),
-                           'menos': ev(100 - p_over_ou, float(m_ou_under))}}
+                    'momios': {'over': _decimal(m_ou_over),
+                               'under': _decimal(m_ou_under)},
+                    'ev': {'mas': ev(p_over_ou, _decimal(m_ou_over)),
+                           'menos': ev(100 - p_over_ou, _decimal(m_ou_under))}}
             # Total de córners con momio BSD (E2, 1 dic 2026): Poisson de
             # córners con λ de los últimos 5 partidos de cada equipo
             # (ver cargar_corners_por_equipo / lambda_corners).
@@ -572,11 +625,11 @@ def main():
                     fila['mercados']['total_corners'] = {
                         'linea': float(linea_cor),
                         'p_over': p_over_cor,
-                        'momios': {'over': float(m_cor_over),
-                                   'under': float(m_cor_under)},
-                        'ev': {'mas': ev(p_over_cor, float(m_cor_over)),
+                        'momios': {'over': _decimal(m_cor_over),
+                                   'under': _decimal(m_cor_under)},
+                        'ev': {'mas': ev(p_over_cor, _decimal(m_cor_over)),
                                'menos': ev(100 - p_over_cor,
-                                           float(m_cor_under))},
+                                           _decimal(m_cor_under))},
                         'lambda_local': lam_l,
                         'lambda_visita': lam_v,
                         'lambda_total': lam_l + lam_v,
@@ -624,12 +677,13 @@ def main():
             filas.append(fila)
             print(f"PENDIENTE {home} vs {away}: sin momio, sin EV.")
             continue
-        mm = m['momios']
+        mm = _dict(m.get('momios'))
         candidatos = []  # (nombre, ev)
         # 1X2 (blindaje, jefe 22 nov: un partido puede traer total/spread
         # pero no moneyline; en ese caso no se calcula 1X2, no se rompe).
-        ml = mm['moneyline']
-        if ml is not None:
+        ml = _dict(mm.get('moneyline'))
+        if ml and all(_decimal(ml.get(k)) is not None
+                      for k in ('home', 'draw', 'away')):
             evs_1x2 = {'1': ev(p1c, ml['home']),
                        'X': ev(pxc, ml['draw']),
                        '2': ev(p2c, ml['away'])}
@@ -648,8 +702,9 @@ def main():
             print(f"AVISO {home} vs {away}: trae total/spread pero no "
                   "moneyline; el 1X2 no lleva EV.")
         # Total: P(over) para la linea publicada
-        tot = mm['total']
-        if tot:
+        tot = _dict(mm.get('total'))
+        if tot and all(_decimal(tot.get(k)) is not None
+                       for k in ('linea', 'over', 'under')):
             # Calibración solo con línea 2.5 (la base medida, 58.3%);
             # otras líneas quedan crudas (sin base medida para ellas).
             p_over_raw = p_over(r['xgh'], r['xga'], tot['linea'])
@@ -665,8 +720,9 @@ def main():
             candidatos += [(f"Más {linea_txt}", ev_mas),
                            (f"Menos {linea_txt}", ev_menos)]
         # Spread
-        spr = mm['spread']
-        if spr:
+        spr = _dict(mm.get('spread'))
+        if spr and all(_decimal(spr.get(k)) is not None
+                       for k in ('home_linea', 'away_linea', 'home', 'away')):
             # CONSISTENCIA CON EL 1X2 (igual que el AH, auditoría 28 nov
             # 2026): la línea ±0.5 ES el 1X2 (local +0.5 cubre con ganar
             # o empatar, local −0.5 solo ganando); antes se calibraba con
@@ -701,36 +757,40 @@ def main():
         # (generar_resultados.py).
         ah = fila['mercados'].get('asian_handicap')
         if isinstance(ah, dict) and isinstance(ah.get('ev'), dict):
-            la = ah.get('linea')
-            pc_ah = ah.get('p_cubre_local')
+            la = _decimal(ah.get('linea'))
+            pc_ah = _decimal(ah.get('p_cubre_local'))
             if la is not None and pc_ah is not None:
                 candidatos += [(f"AH local {la:+.1f}",
-                            ah['ev']['local']),
+                            ah['ev'].get('local')),
                            (f"AH visitante {-la:+.1f}",
-                            ah['ev']['visitante'])]
+                            ah['ev'].get('visitante'))]
         # Doble oportunidad, DNB, totales 1.5/3.5 y córners (E2, 1 dic
         # 2026): entran al mejor pick con los mismos nombres que
         # _candidatos/_evaluar_pick esperan (generar_resultados.py).
         dob = fila['mercados'].get('double_chance')
         if isinstance(dob, dict) and isinstance(dob.get('ev'), dict):
-            candidatos += [('Doble 1X', dob['ev']['1X']),
-                           ('Doble 12', dob['ev']['12']),
-                           ('Doble X2', dob['ev']['X2'])]
+            candidatos += [('Doble 1X', dob['ev'].get('1X')),
+                           ('Doble 12', dob['ev'].get('12')),
+                           ('Doble X2', dob['ev'].get('X2'))]
         dnb = fila['mercados'].get('draw_no_bet')
         if isinstance(dnb, dict) and isinstance(dnb.get('ev'), dict):
-            candidatos += [('DNB local', dnb['ev']['local']),
-                           ('DNB visitante', dnb['ev']['visitante'])]
+            candidatos += [('DNB local', dnb['ev'].get('local')),
+                           ('DNB visitante', dnb['ev'].get('visitante'))]
         for clave_ou in ('over_under_15', 'over_under_35'):
             ou = fila['mercados'].get(clave_ou)
-            if isinstance(ou, dict) and isinstance(ou.get('ev'), dict):
+            if (isinstance(ou, dict) and isinstance(ou.get('ev'), dict)
+                    and _decimal(ou.get('linea')) is not None):
                 lt = '%g' % ou['linea']
-                candidatos += [(f"Total {lt} más", ou['ev']['mas']),
-                               (f"Total {lt} menos", ou['ev']['menos'])]
+                candidatos += [(f"Total {lt} más", ou['ev'].get('mas')),
+                               (f"Total {lt} menos", ou['ev'].get('menos'))]
         cor = fila['mercados'].get('total_corners')
-        if isinstance(cor, dict) and isinstance(cor.get('ev'), dict):
+        if (isinstance(cor, dict) and isinstance(cor.get('ev'), dict)
+                and _decimal(cor.get('linea')) is not None):
             lc = '%g' % cor['linea']
-            candidatos += [(f"Córners más {lc}", cor['ev']['mas']),
-                           (f"Córners menos {lc}", cor['ev']['menos'])]
+            candidatos += [(f"Córners más {lc}", cor['ev'].get('mas')),
+                           (f"Córners menos {lc}", cor['ev'].get('menos'))]
+        candidatos = [(n, e) for n, e in candidatos
+                      if isinstance(e, (int, float))]
         if not candidatos:
             # No hay ningun mercado con EV (no deberia pasar: el momio
             # solo es "con_momio" si trae al menos un mercado). Se deja
@@ -747,79 +807,80 @@ def main():
         # del fragmento: data-odds / data-prob). Se resuelven desde los
         # mercados ya calculados, no se inventan.
         if mejor_nombre == 'Local':
-            fila['mejor_decimal'] = ml['home'] if ml is not None else None
+            fila['mejor_decimal'] = ml.get('home') if ml else None
             fila['mejor_prob'] = p1c
         elif mejor_nombre == 'Empate':
-            fila['mejor_decimal'] = ml['draw'] if ml is not None else None
+            fila['mejor_decimal'] = ml.get('draw') if ml else None
             fila['mejor_prob'] = pxc
         elif mejor_nombre == 'Visita':
-            fila['mejor_decimal'] = ml['away'] if ml is not None else None
+            fila['mejor_decimal'] = ml.get('away') if ml else None
             fila['mejor_prob'] = p2c
         elif mejor_nombre.startswith('Doble '):
             lado = mejor_nombre.split()[-1]
-            fila['mejor_decimal'] = (fila['mercados']['double_chance']
-                                     ['momios'][lado])
-            fila['mejor_prob'] = (fila['mercados']['double_chance']
-                                  ['prob'][lado])
+            _dob = _dict(fila['mercados'].get('double_chance'))
+            fila['mejor_decimal'] = _dict(_dob.get('momios')).get(lado)
+            fila['mejor_prob'] = _dict(_dob.get('prob')).get(lado)
         elif mejor_nombre.startswith('DNB '):
             lado = 'local' if mejor_nombre == 'DNB local' else 'visitante'
-            fila['mejor_decimal'] = (fila['mercados']['draw_no_bet']
-                                     ['momios'][lado])
-            fila['mejor_prob'] = (fila['mercados']['draw_no_bet']
-                                  ['prob'][lado])
+            _dnb = _dict(fila['mercados'].get('draw_no_bet'))
+            fila['mejor_decimal'] = _dict(_dnb.get('momios')).get(lado)
+            fila['mejor_prob'] = _dict(_dnb.get('prob')).get(lado)
         elif mejor_nombre.startswith('Total '):
             linea_txt = mejor_nombre.split()[1]
             clave_ou = ('over_under_15' if linea_txt == '1.5'
                         else 'over_under_35')
-            mercado_ou = fila['mercados'][clave_ou]
+            mercado_ou = _dict(fila['mercados'].get(clave_ou))
+            _p_ou = _decimal(mercado_ou.get('p_over'))
             if mejor_nombre.endswith('más'):
-                fila['mejor_decimal'] = mercado_ou['momios']['over']
-                fila['mejor_prob'] = mercado_ou['p_over']
+                fila['mejor_decimal'] = _dict(mercado_ou.get('momios')).get('over')
+                fila['mejor_prob'] = _p_ou
             else:
-                fila['mejor_decimal'] = mercado_ou['momios']['under']
-                fila['mejor_prob'] = 100 - mercado_ou['p_over']
+                fila['mejor_decimal'] = _dict(mercado_ou.get('momios')).get('under')
+                fila['mejor_prob'] = 100 - _p_ou if _p_ou is not None else None
         elif mejor_nombre.startswith('Córners '):
-            mercado_cor = fila['mercados']['total_corners']
+            mercado_cor = _dict(fila['mercados'].get('total_corners'))
+            _p_cor = _decimal(mercado_cor.get('p_over'))
             if mejor_nombre.startswith('Córners más'):
-                fila['mejor_decimal'] = mercado_cor['momios']['over']
-                fila['mejor_prob'] = mercado_cor['p_over']
+                fila['mejor_decimal'] = _dict(mercado_cor.get('momios')).get('over')
+                fila['mejor_prob'] = _p_cor
             else:
-                fila['mejor_decimal'] = mercado_cor['momios']['under']
-                fila['mejor_prob'] = 100 - mercado_cor['p_over']
+                fila['mejor_decimal'] = _dict(mercado_cor.get('momios')).get('under')
+                fila['mejor_prob'] = 100 - _p_cor if _p_cor is not None else None
         elif mejor_nombre.startswith('Más '):
             # Aqui tot es el total crudo {linea, over, under}, sin 'momios'.
-            fila['mejor_decimal'] = tot['over'] if tot else None
-            fila['mejor_prob'] = (fila['mercados']['total']['p_over']
+            fila['mejor_decimal'] = tot.get('over') if tot else None
+            fila['mejor_prob'] = (_dict(fila['mercados'].get('total')).get('p_over')
                                     if tot else None)
         elif mejor_nombre.startswith('Menos '):
-            fila['mejor_decimal'] = tot['under'] if tot else None
-            fila['mejor_prob'] = (100 - fila['mercados']['total']['p_over']
-                                    if tot else None)
+            _p_tot = _decimal(_dict(fila['mercados'].get('total')).get('p_over'))
+            fila['mejor_decimal'] = tot.get('under') if tot else None
+            fila['mejor_prob'] = (100 - _p_tot
+                                    if tot and _p_tot is not None else None)
         elif mejor_nombre.startswith('Spread local '):
             # Aqui spr es el spread crudo {home_linea, home, ...}.
-            fila['mejor_decimal'] = spr['home'] if spr else None
-            fila['mejor_prob'] = (fila['mercados']['spread']['p_cubre_local']
+            fila['mejor_decimal'] = spr.get('home') if spr else None
+            fila['mejor_prob'] = (_dict(fila['mercados'].get('spread')).get('p_cubre_local')
                                     if spr else None)
         elif mejor_nombre.startswith('Spread visitante '):
-            fila['mejor_decimal'] = spr['away'] if spr else None
-            fila['mejor_prob'] = (100 - fila['mercados']['spread']
-                                    ['p_cubre_local'] if spr else None)
+            _pc_spr = _decimal(_dict(fila['mercados'].get('spread')).get('p_cubre_local'))
+            fila['mejor_decimal'] = spr.get('away') if spr else None
+            fila['mejor_prob'] = (100 - _pc_spr
+                                    if spr and _pc_spr is not None else None)
         elif mejor_nombre.startswith('AH local '):
-            fila['mejor_decimal'] = (fila['mercados']['asian_handicap']
-                                        ['momios']['local'])
-            fila['mejor_prob'] = (fila['mercados']['asian_handicap']
-                                    ['p_cubre_local'])
+            _ah = _dict(fila['mercados'].get('asian_handicap'))
+            fila['mejor_decimal'] = _dict(_ah.get('momios')).get('local')
+            fila['mejor_prob'] = _ah.get('p_cubre_local')
         elif mejor_nombre.startswith('AH visitante '):
-            fila['mejor_decimal'] = (fila['mercados']['asian_handicap']
-                                        ['momios']['visitante'])
-            fila['mejor_prob'] = (100 - fila['mercados']['asian_handicap']
-                                    ['p_cubre_local'])
+            _ah = _dict(fila['mercados'].get('asian_handicap'))
+            _pc_ah = _decimal(_ah.get('p_cubre_local'))
+            fila['mejor_decimal'] = _dict(_ah.get('momios')).get('visitante')
+            fila['mejor_prob'] = 100 - _pc_ah if _pc_ah is not None else None
         else:
             fila['mejor_decimal'] = None
             fila['mejor_prob'] = None
         fila['semaforo'] = semaforo(fila['mejor_prob'],
                                     fila['mejor_decimal'])
-        icono = {'verde': '🟢', 'amarillo': '🟡', 'rojo': '🔴'}[fila['semaforo']]
+        icono = {'verde': '🟢', 'amarillo': '🟡', 'rojo': '🔴'}.get(fila['semaforo'], '⚪')
         print(f"{icono} {home} vs {away}: mejor pick {mejor_nombre} "
               f"{mejor_ev * 100:+.1f}% ({fila['semaforo']})")
         filas.append(fila)
@@ -831,6 +892,10 @@ def main():
     # revision del lunes 23 nov incluye 'mercados' (EV por mercado) y el
     # decimal/probabilidad del mejor pick, para que el fragmento de
     # integracion no tenga que leer raw/ev_result.json.
+    _momios_crudos = {(m.get('home'), m.get('away')): m.get('momios')
+                      for m in (partidos_momios
+                                if isinstance(partidos_momios, list) else [])
+                      if isinstance(m, dict)}
     compacto = {'semana': semana, 'partidos': [
         {'home': f['home'], 'away': f['away'], 'fecha': f['fecha'],
          'hora': f['hora'], 'liga': f['liga'],
@@ -842,9 +907,9 @@ def main():
          'mejor_prob': f.get('mejor_prob'),
          'prob_cruda': f.get('prob_cruda'),
          'semaforo': f['semaforo'], 'mercados': f['mercados'],
-         'momios': (momios['partidos'][i]['momios']
-                    if filas[i]['estado'] == 'con_momio' else None)}
-        for i, f in enumerate(filas)]}
+         'momios': (_momios_crudos.get((f['home'], f['away']))
+                    if f['estado'] == 'con_momio' else None)}
+        for f in filas]}
     json.dump(compacto, open(os.path.join(outdir, 'ev.json'), 'w'),
               indent=1, ensure_ascii=False)
 
@@ -853,11 +918,11 @@ def main():
     L.append(f"# Tabla de momios y valor esperado — {cfg['nombre']} "
              "(Football AI Agenda)")
     L.append("")
-    L.append(f"**Partidos:** {cfg['fechas'][0]} al {cfg['fechas'][-1]}, "
+    L.append(f"**Partidos:** {(cfg.get('fechas') or ['?'])[0]} al {(cfg.get('fechas') or ['?'])[-1]}, "
              "horas de Monterrey (CST). **Fuente de momios:** ESPN (API "
              "pública sin clave), DraftKings salvo que se indique otro "
              "proveedor. **Fecha de consulta:** "
-             f"{momios['fecha_consulta']}.")
+             f"{momios.get('fecha_consulta')}.")
     L.append("")
     L.append("**Método:** EV = probabilidad Poisson "
              f"(tabla-poisson-semana-{semana}.md) × momio decimal − 1. "
@@ -879,12 +944,12 @@ def main():
     L.append("|---|---|---|---|---|---|---|---|---|---|---|")
     for f in filas:
         if f['estado'] != 'con_momio':
-            btts_p = f['mercados'].get('btts', {}).get('p_btts')
+            btts_p = _dict(_dict(f.get('mercados')).get('btts')).get('p_btts')
             btts_txt = f"{btts_p:.1f}%" if btts_p is not None else '—'
-            if f.get('estado_partido') == 'post' and f.get('marcador'):
+            if f.get('estado_partido') == 'post' and isinstance(f.get('marcador'), dict):
                 marc = f['marcador']
                 partido_txt = (f"{f['home']} vs {f['away']} "
-                               f"(Final {marc['local']}–{marc['visita']})")
+                               f"(Final {marc.get('local')}–{marc.get('visita')})")
                 estado_txt = '🏁 Terminado sin momio'
             else:
                 partido_txt = f"{f['home']} vs {f['away']}"
@@ -893,33 +958,42 @@ def main():
                      "pendiente | — | — | — | — | — | "
                      f"{btts_txt} | — | — | {estado_txt} |")
             continue
-        m1x2 = f['mercados'].get('1X2')
-        if m1x2 is not None:
+        m1x2 = _dict(_dict(f.get('mercados')).get('1X2'))
+        if isinstance(m1x2.get('momios'), dict) and isinstance(m1x2.get('ev'), dict):
             ml = m1x2['momios']
             evs = m1x2['ev']
-            ml_txt = (f"{fmt_dec(ml['home'])} / {fmt_dec(ml['draw'])} / "
-                      f"{fmt_dec(ml['away'])}")
-            ml_ev = (f"{fmt_pct(evs['1'])} / {fmt_pct(evs['X'])} / "
-                     f"{fmt_pct(evs['2'])}")
+            ml_txt = (f"{fmt_dec(ml.get('home'))} / {fmt_dec(ml.get('draw'))} / "
+                      f"{fmt_dec(ml.get('away'))}")
+            ml_ev = (f"{fmt_pct(evs.get('1'))} / {fmt_pct(evs.get('X'))} / "
+                     f"{fmt_pct(evs.get('2'))}")
         else:
             ml_txt = '—'
             ml_ev = '—'
-        tot = f['mercados'].get('total')
-        spr = f['mercados'].get('spread')
+        tot = _dict(_dict(f.get('mercados')).get('total'))
+        if not (isinstance(tot.get('momios'), dict)
+                and isinstance(tot.get('ev'), dict)
+                and _decimal(tot.get('linea')) is not None):
+            tot = None
+        spr = _dict(_dict(f.get('mercados')).get('spread'))
+        if not (isinstance(spr.get('momios'), dict)
+                and isinstance(spr.get('ev'), dict)
+                and _decimal(spr.get('home_linea')) is not None):
+            spr = None
         prov = f" ({f['proveedor']})" if f['proveedor'] != 'DraftKings' \
             else ''
-        tot_txt = (f"{tot['linea']:.1f} ({fmt_dec(tot['momios']['over'])} / "
-                   f"{fmt_dec(tot['momios']['under'])})") if tot else '—'
-        tot_ev = (f"{fmt_pct(tot['ev']['mas'])} / "
-                  f"{fmt_pct(tot['ev']['menos'])}") if tot else '—'
+        tot_txt = (f"{tot['linea']:.1f} ({fmt_dec(tot['momios'].get('over'))} / "
+                   f"{fmt_dec(tot['momios'].get('under'))})") if tot else '—'
+        tot_ev = (f"{fmt_pct(tot['ev'].get('mas'))} / "
+                  f"{fmt_pct(tot['ev'].get('menos'))}") if tot else '—'
         spr_txt = (f"{spr['home_linea']:+.1f} "
-                   f"({fmt_dec(spr['momios']['home'])} / "
-                   f"{fmt_dec(spr['momios']['away'])})") if spr else '—'
-        spr_ev = (f"{fmt_pct(spr['ev']['local'])} / "
-                  f"{fmt_pct(spr['ev']['visitante'])}") if spr else '—'
+                   f"({fmt_dec(spr['momios'].get('home'))} / "
+                   f"{fmt_dec(spr['momios'].get('away'))})") if spr else '—'
+        spr_ev = (f"{fmt_pct(spr['ev'].get('local'))} / "
+                  f"{fmt_pct(spr['ev'].get('visitante'))}") if spr else '—'
         icono = {'verde': '🟢 Verde', 'amarillo': '🟡 Amarillo',
-                 'rojo': '🔴 Rojo'}[f['semaforo']]
-        btts_txt = f"{f['mercados']['btts']['p_btts']:.1f}%"
+                 'rojo': '🔴 Rojo'}.get(f.get('semaforo'), '—')
+        _btts_p = _decimal(_dict(_dict(f.get('mercados')).get('btts')).get('p_btts'))
+        btts_txt = f"{_btts_p:.1f}%" if _btts_p is not None else '—'
         L.append(f"| {f['fecha_txt']} | {f['home']} vs {f['away']}{prov} | "
                  f"{ml_txt} | {ml_ev} | {tot_txt} | "
                  f"{tot_ev} | {spr_txt} | {spr_ev} | {btts_txt} | "
@@ -933,16 +1007,16 @@ def main():
     n_post_sin_momio = sum(1 for f in filas
                            if f['estado'] != 'con_momio'
                            and f.get('estado_partido') == 'post')
-    n_dob = sum(1 for f in filas if 'double_chance' in f['mercados'])
-    n_dnb = sum(1 for f in filas if 'draw_no_bet' in f['mercados'])
+    n_dob = sum(1 for f in filas if 'double_chance' in _dict(f.get('mercados')))
+    n_dnb = sum(1 for f in filas if 'draw_no_bet' in _dict(f.get('mercados')))
     n_ou = sum(1 for f in filas
-               if 'over_under_15' in f['mercados']
-               or 'over_under_35' in f['mercados'])
+               if 'over_under_15' in _dict(f.get('mercados'))
+               or 'over_under_35' in _dict(f.get('mercados')))
     n_cor = sum(1 for f in filas
-                if 'total_corners' in f['mercados']
-                and not f['mercados']['total_corners'].get('solo_lambda'))
+                if 'total_corners' in _dict(f.get('mercados'))
+                and not _dict(_dict(f.get('mercados')).get('total_corners')).get('solo_lambda'))
     n_cor_lambda = sum(1 for f in filas
-                       if f['mercados'].get('total_corners', {}).get(
+                       if _dict(_dict(f.get('mercados')).get('total_corners')).get(
                            'solo_lambda'))
     L.append("")
     L.append(f"**Resumen:** {n_verde} verdes, {n_amar} amarillos, "
