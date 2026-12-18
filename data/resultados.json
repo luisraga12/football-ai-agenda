@@ -1,6 +1,6 @@
 {
  "fecha_calculo": "2026-12-18",
- "generado_en_mx": "2026-12-18T14:36:04-06:00",
+ "generado_en_mx": "2026-12-18T15:00:05-06:00",
  "nota": "Recomendación: el pick con más probabilidad entre los de EV ≥ +5% en todos los mercados; color por la base de Luis (regla v5): verde (prob ≥ 60% y momio ≥ 2.0), amarillo (EV ≥ 0 y prob ≥ 25% y momio < 8.0) o rojo (todo lo demás: EV < 0, prob < 25% o momio ≥ 8.0). Alternativa amarilla: mayor EV entre los picks amarillos, distinto de la recomendación y con EV ≥ +50%. La columna en vivo usa el último snapshot del log (data/live-log); sin snapshots es 'sin datos', nunca inventada. La predicción en vivo invierte el xG de las probabilidades publicadas (no las ajustadas por XI).",
  "partidos": [
   {
@@ -9,7 +9,7 @@
    "liga": "Bundesliga",
    "home": "Bayern Munich",
    "away": "Werder Bremen",
-   "estado": "pre",
+   "estado": "in",
    "marcador": {
     "local": 0,
     "visita": 0
@@ -50,10 +50,27 @@
    "acierto": null,
    "acierto_texto": "Pendiente",
    "vivo": {
-    "tiene_datos": false,
-    "motivo": "sin snapshots en data/live-log",
-    "ultimo_snapshot": null,
-    "prediccion": null,
+    "tiene_datos": true,
+    "motivo": null,
+    "ultimo_snapshot": {
+     "cuando": "2026-12-18T19:34:48Z",
+     "minuto": "4'",
+     "marcador": [
+      0,
+      0
+     ],
+     "tda": [
+      0,
+      0
+     ],
+     "rojas": []
+    },
+    "prediccion": {
+     "favorito": "Local",
+     "p1": 61.2,
+     "px": 26.9,
+     "p2": 11.8
+    },
     "acierto": null
    }
   },
@@ -63,9 +80,9 @@
    "liga": "Serie A",
    "home": "Frosinone",
    "away": "Lazio",
-   "estado": "in",
+   "estado": "post",
    "marcador": {
-    "local": 0,
+    "local": 2,
     "visita": 6
    },
    "recomendacion": {
@@ -88,8 +105,8 @@
     },
     "mejor_verde": null
    },
-   "acierto": null,
-   "acierto_texto": "Pendiente",
+   "acierto": true,
+   "acierto_texto": "Acertó",
    "vivo": {
     "tiene_datos": true,
     "motivo": null,
@@ -112,7 +129,7 @@
      "px": 0.0,
      "p2": 100.0
     },
-    "acierto": null
+    "acierto": true
    }
   },
   {
@@ -164,7 +181,7 @@
    "away": "Willem II",
    "estado": "in",
    "marcador": {
-    "local": 0,
+    "local": 2,
     "visita": 0
    },
    "recomendacion": {
@@ -206,23 +223,23 @@
     "tiene_datos": true,
     "motivo": null,
     "ultimo_snapshot": {
-     "cuando": "2026-12-18T19:08:46Z",
-     "minuto": "7'",
+     "cuando": "2026-12-18T19:34:48Z",
+     "minuto": "33'",
      "marcador": [
-      0,
+      2,
       0
      ],
      "tda": [
-      0,
+      2,
       0
      ],
      "rojas": []
     },
     "prediccion": {
-     "favorito": "Visita",
-     "p1": 26.0,
-     "px": 33.0,
-     "p2": 41.0
+     "favorito": "Local",
+     "p1": 92.6,
+     "px": 6.0,
+     "p2": 1.4
     },
     "acierto": null
    }
@@ -1117,17 +1134,17 @@
     "mejor_valor": {
      "pick": "Total 1.5 menos",
      "mercado": "Total 1.5",
-     "momio": 2.89,
+     "momio": 2.92,
      "prob": 62.7,
-     "ev": 0.813175335178336,
+     "ev": 0.8319972244708447,
      "color": "verde"
     },
     "mejor_verde": {
      "pick": "Total 1.5 menos",
      "mercado": "Total 1.5",
-     "momio": 2.89,
+     "momio": 2.92,
      "prob": 62.7,
-     "ev": 0.813175335178336,
+     "ev": 0.8319972244708447,
      "color": "verde"
     }
    },
@@ -2233,9 +2250,9 @@
     "mejor_verde": {
      "pick": "Total 3.5 más",
      "mercado": "Total 3.5",
-     "momio": 2.01,
+     "momio": 2.027,
      "prob": 62.8,
-     "ev": 0.2613400719456296,
+     "ev": 0.27200812230536897,
      "color": "verde"
     }
    },
@@ -3531,17 +3548,17 @@
  ],
  "resumen": {
   "pre_partido": {
+   "con_resultado": 12,
+   "aciertos": 9,
+   "fallos": 3,
+   "pct_acierto": 75.0,
+   "sin_datos": 0
+  },
+  "en_vivo": {
    "con_resultado": 11,
    "aciertos": 8,
    "fallos": 3,
    "pct_acierto": 72.7,
-   "sin_datos": 0
-  },
-  "en_vivo": {
-   "con_resultado": 10,
-   "aciertos": 7,
-   "fallos": 3,
-   "pct_acierto": 70.0,
    "sin_datos": 0
   }
  }
