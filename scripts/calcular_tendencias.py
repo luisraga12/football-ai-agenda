@@ -64,13 +64,20 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 
 def slug(nombre):
-    return (nombre.lower().replace(' ', '-').replace('á', 'a')
+    return (str(nombre or '').lower().replace(' ', '-').replace('á', 'a')
             .replace('é', 'e').replace('í', 'i').replace('ó', 'o')
             .replace('ö', 'o').replace('ü', 'u').replace('ä', 'a')
             .replace('ú', 'u'))
 
 
+def _dict(valor):
+    """Dict o {}: un dato ausente/nulo nunca debe tumbar la corrida."""
+    return valor if isinstance(valor, dict) else {}
+
+
 def fmt_linea(valor):
+    if not isinstance(valor, (int, float)):
+        return '—'
     return ('%.1f' % valor).rstrip('0').rstrip('.')
 
 
@@ -81,13 +88,22 @@ def tendencia_equipo(matches, linea_total, linea_spread):
     linea_total: linea publicada del partido (o 2.5 de referencia).
     linea_spread: linea de spread publicada para ESTE equipo, o None.
     """
-    n = len(matches)
+    matches = matches if isinstance(matches, list) else []
+    linea_total = linea_total if isinstance(linea_total, (int, float)) else 2.5
+    linea_spread = linea_spread if isinstance(linea_spread, (int, float)) else None
+    n = 0
     g = e = p = 0
     mas = menos = empuje = 0
     btts_si = btts_no = 0
     cubre = no_cubre = empuje_sp = 0
     for m in matches:
-        gf, ga = float(m['gf']), float(m['ga'])
+        if not isinstance(m, dict):
+            continue
+        try:
+            gf, ga = float(m.get('gf')), float(m.get('ga'))
+        except (TypeError, ValueError):
+            continue
+        n += 1
         if gf > ga:
             g += 1
         elif gf == ga:
@@ -157,14 +173,16 @@ def main():
     args = ap.parse_args()
     validar_rutas_args(args)
 
-    ev = json.load(open(args.ev))
-    teams = json.load(open(args.teams_last5))
+    ev = _dict(json.load(open(args.ev)))
+    teams = _dict(json.load(open(args.teams_last5)))
     semana = ev.get('semana', os.path.basename(
         os.path.dirname(args.ev)))
-    partidos = ev['partidos']
+    partidos = ev.get('partidos')
+    partidos = partidos if isinstance(partidos, list) else []
     # Ventana: la misma del Poisson (n de cada equipo; entre semana
     # son 4 jornadas UEFA, las ligas 5 partidos).
-    ventana_n = sorted({v['n'] for v in teams.values()}) if teams else []
+    ventana_n = sorted({v['n'] for v in teams.values()
+                        if isinstance(v, dict) and v.get('n') is not None})
     ventana = (f"últimos {ventana_n[0]} partidos de la competición"
                if len(ventana_n) == 1
                else f"últimos partidos de la competición {ventana_n}")
@@ -172,44 +190,46 @@ def main():
     out_partidos = []
     sin_datos = 0
     for p in partidos:
-        mercados = p.get('mercados') or {}
-        total = mercados.get('total') or {}
+        if not isinstance(p, dict):
+            continue
+        mercados = _dict(p.get('mercados'))
+        total = _dict(mercados.get('total'))
         linea_total = total.get('linea')
         linea_referencia = False
         if linea_total is None:
             # Partido pendiente sin linea publicada: referencia 2.5.
             linea_total = 2.5
             linea_referencia = True
-        spread = mercados.get('spread') or {}
-        momios_sp = spread.get('momios') or {}
+        spread = _dict(mercados.get('spread'))
+        momios_sp = _dict(spread.get('momios'))
         linea_local = momios_sp.get('home_linea')
         linea_visita = momios_sp.get('away_linea')
 
         entrada = {
-            'slug': slug(f"{p['home']}-vs-{p['away']}"),
-            'home': p['home'], 'away': p['away'],
+            'slug': slug(f"{p.get('home')}-vs-{p.get('away')}"),
+            'home': p.get('home'), 'away': p.get('away'),
             'fecha': p.get('fecha'), 'hora': p.get('hora'),
             'liga': p.get('liga'), 'estado': p.get('estado'),
             'linea_total': linea_total,
             'linea_referencia': linea_referencia,
         }
         for lado, nombre, linea_sp in (
-                ('local', p['home'], linea_local),
-                ('visita', p['away'], linea_visita)):
+                ('local', p.get('home'), linea_local),
+                ('visita', p.get('away'), linea_visita)):
             equipo = teams.get(nombre)
-            if equipo is None:
+            if not isinstance(equipo, dict):
                 entrada[lado] = None
                 sin_datos += 1
                 continue
-            t = tendencia_equipo(equipo['matches'], linea_total,
+            t = tendencia_equipo(equipo.get('matches'), linea_total,
                                  linea_sp)
             t['linea_total'] = linea_total
             entrada[lado] = t
         entrada['linea_tarjeta'] = (
             'Tendencias: '
-            + texto_equipo(p['home'], entrada['local'])
+            + texto_equipo(p.get('home'), entrada['local'])
             + ' — '
-            + texto_equipo(p['away'], entrada['visita']))
+            + texto_equipo(p.get('away'), entrada['visita']))
         out_partidos.append(entrada)
 
     out = {
