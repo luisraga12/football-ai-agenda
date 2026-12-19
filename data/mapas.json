@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado_en": "2026-12-19T16:13:29Z",
+  "generado_en": "2026-12-19T16:18:15Z",
   "semana": "5-entresemana",
   "fuente": "config + ev.json + verified_events.json + teams_last5.json + schedule_*.json + DETAIL embebido en partido.html (preservado) + summary ESPN por evento (estadio + alineacion oficial + standings + h2h; tabla regular MX para Liguilla; tabla UEL (apis/v2) para partidos UEL terminados)",
   "partidos_vivo": {
@@ -10058,12 +10058,124 @@
         }
       },
       "lineup": {
-        "alineacion_publicada": false,
+        "alineacion_publicada": true,
         "jugadores": {
-          "local": [],
-          "visita": []
+          "local": [
+            {
+              "jugador": "Mike Maignan",
+              "pos": "G",
+              "dorsal": "16"
+            },
+            {
+              "jugador": "Mario Gila",
+              "pos": "D",
+              "dorsal": "34"
+            },
+            {
+              "jugador": "Strahinja Pavlovic",
+              "pos": "D",
+              "dorsal": "31"
+            },
+            {
+              "jugador": "Koni De Winter",
+              "pos": "D",
+              "dorsal": "5"
+            },
+            {
+              "jugador": "Christian Pulisic",
+              "pos": "M",
+              "dorsal": "11"
+            },
+            {
+              "jugador": "Alphadjo Cissè",
+              "pos": "M",
+              "dorsal": "70"
+            },
+            {
+              "jugador": "Luka Modric",
+              "pos": "M",
+              "dorsal": "14"
+            },
+            {
+              "jugador": "Yunus Musah",
+              "pos": "M",
+              "dorsal": "80"
+            },
+            {
+              "jugador": "Davide Bartesaghi",
+              "pos": "M",
+              "dorsal": "33"
+            },
+            {
+              "jugador": "Diego Moreira",
+              "pos": "M",
+              "dorsal": "22"
+            },
+            {
+              "jugador": "Gonçalo Ramos",
+              "pos": "F",
+              "dorsal": "9"
+            }
+          ],
+          "visita": [
+            {
+              "jugador": "Jean Butez",
+              "pos": "G",
+              "dorsal": "1"
+            },
+            {
+              "jugador": "Trevoh Chalobah",
+              "pos": "D",
+              "dorsal": "99"
+            },
+            {
+              "jugador": "Marc-Oliver Kempf",
+              "pos": "D",
+              "dorsal": "2"
+            },
+            {
+              "jugador": "Álex Valle",
+              "pos": "D",
+              "dorsal": "3"
+            },
+            {
+              "jugador": "Jacobo Ramón",
+              "pos": "D",
+              "dorsal": "4"
+            },
+            {
+              "jugador": "Assane Diao",
+              "pos": "M",
+              "dorsal": "11"
+            },
+            {
+              "jugador": "Nico Paz",
+              "pos": "M",
+              "dorsal": "10"
+            },
+            {
+              "jugador": "Máximo Perrone",
+              "pos": "M",
+              "dorsal": "5"
+            },
+            {
+              "jugador": "Maxence Caqueret",
+              "pos": "M",
+              "dorsal": "8"
+            },
+            {
+              "jugador": "Lucas Da Cunha",
+              "pos": "M",
+              "dorsal": "7"
+            },
+            {
+              "jugador": "Tasos Douvikas",
+              "pos": "F",
+              "dorsal": "9"
+            }
+          ]
         },
-        "jugadores_en_roster": 0
+        "jugadores_en_roster": 47
       },
       "estadio": {
         "nombre": "San Siro",
@@ -18646,7 +18758,7 @@
     "detalle_generado": 76,
     "detalle_preservado_embebido": 0,
     "detalle_con_estadio": 76,
-    "detalle_con_alineacion_oficial": 32,
+    "detalle_con_alineacion_oficial": 33,
     "detalle_con_standings": 70,
     "detalle_con_h2h": 74,
     "avisos": [
