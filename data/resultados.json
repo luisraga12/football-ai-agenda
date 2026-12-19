@@ -1,6 +1,6 @@
 {
  "fecha_calculo": "2026-12-19",
- "generado_en_mx": "2026-12-19T16:48:57-06:00",
+ "generado_en_mx": "2026-12-19T17:35:58-06:00",
  "nota": "Recomendación: el pick con más probabilidad entre los de EV ≥ +5% en todos los mercados; color por la base de Luis (regla v5): verde (prob ≥ 60% y momio ≥ 2.0), amarillo (EV ≥ 0 y prob ≥ 25% y momio < 8.0) o rojo (todo lo demás: EV < 0, prob < 25% o momio ≥ 8.0). Alternativa amarilla: mayor EV entre los picks amarillos, distinto de la recomendación y con EV ≥ +50%. La columna en vivo usa el último snapshot del log (data/live-log); sin snapshots es 'sin datos', nunca inventada. La predicción en vivo invierte el xG de las probabilidades publicadas (no las ajustadas por XI).",
  "partidos": [
   {
@@ -718,7 +718,7 @@
    "liga": "LaLiga",
    "home": "Barcelona",
    "away": "Real Sociedad",
-   "estado": "in",
+   "estado": "post",
    "marcador": {
     "local": 3,
     "visita": 0
@@ -750,8 +750,8 @@
      "color": "verde"
     }
    },
-   "acierto": null,
-   "acierto_texto": "Pendiente",
+   "acierto": false,
+   "acierto_texto": "Falló",
    "vivo": {
     "tiene_datos": true,
     "motivo": null,
@@ -780,7 +780,7 @@
      "px": 0.0,
      "p2": 0.0
     },
-    "acierto": null
+    "acierto": true
    }
   },
   {
@@ -1702,7 +1702,7 @@
    "liga": "Eredivisie",
    "home": "FC Utrecht",
    "away": "Heerenveen",
-   "estado": "in",
+   "estado": "post",
    "marcador": {
     "local": 0,
     "visita": 0
@@ -1727,8 +1727,8 @@
     },
     "mejor_verde": null
    },
-   "acierto": null,
-   "acierto_texto": "Pendiente",
+   "acierto": false,
+   "acierto_texto": "Falló",
    "vivo": {
     "tiene_datos": true,
     "motivo": null,
@@ -1751,7 +1751,7 @@
      "px": 76.7,
      "p2": 15.3
     },
-    "acierto": null
+    "acierto": true
    }
   },
   {
@@ -1876,7 +1876,7 @@
    "liga": "Portuguese Primeira Liga",
    "home": "Arouca",
    "away": "Casa Pia",
-   "estado": "in",
+   "estado": "post",
    "marcador": {
     "local": 1,
     "visita": 1
@@ -1901,31 +1901,31 @@
     },
     "mejor_verde": null
    },
-   "acierto": null,
-   "acierto_texto": "Pendiente",
+   "acierto": true,
+   "acierto_texto": "Acertó",
    "vivo": {
     "tiene_datos": true,
     "motivo": null,
     "ultimo_snapshot": {
-     "cuando": "2026-12-19T21:43:20Z",
-     "minuto": "48'",
+     "cuando": "2026-12-19T22:08:57Z",
+     "minuto": "74'",
      "marcador": [
       1,
       1
      ],
      "tda": [
-      3,
-      2
+      4,
+      4
      ],
      "rojas": []
     },
     "prediccion": {
      "favorito": "Empate",
-     "p1": 31.2,
-     "px": 53.9,
-     "p2": 14.8
+     "p1": 14.1,
+     "px": 77.0,
+     "p2": 8.9
     },
-    "acierto": null
+    "acierto": true
    }
   },
   {
@@ -3898,17 +3898,17 @@
  ],
  "resumen": {
   "pre_partido": {
-   "con_resultado": 40,
-   "aciertos": 22,
-   "fallos": 18,
-   "pct_acierto": 55.0,
+   "con_resultado": 43,
+   "aciertos": 23,
+   "fallos": 20,
+   "pct_acierto": 53.5,
    "sin_datos": 0
   },
   "en_vivo": {
-   "con_resultado": 40,
-   "aciertos": 32,
+   "con_resultado": 43,
+   "aciertos": 35,
    "fallos": 8,
-   "pct_acierto": 80.0,
+   "pct_acierto": 81.4,
    "sin_datos": 0
   }
  }
