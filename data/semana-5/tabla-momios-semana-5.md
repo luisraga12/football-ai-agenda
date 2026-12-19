@@ -44,11 +44,11 @@
 | 2026-12-20 | Arsenal vs Manchester United | 1.38 / 5.50 / 7.00 | -14.5% / +21.6% / +13.0% | 3.5 (2.15 / 1.71) | +52.0% / -49.7% | -1.5 (1.95 / 1.74) | -1.6% / -13.6% | 57.7% | Más 3.5 | +52.0% | 🟢 Verde |
 | 2026-12-20 | Brighton & Hove Albion vs Ipswich Town | 1.32 / 5.50 / 9.00 | -38.5% / +92.1% / +66.9% | 3.5 (2.40 / 1.57) | -95.7% / +54.3% | -1.5 (1.83 / 1.87) | -47.3% / +33.2% | 41.0% | Empate | +92.1% | 🟡 Amarillo |
 | 2026-12-20 | Nottingham Forest vs Everton | 2.15 / 3.40 / 3.50 | +9.6% / -7.1% / -24.1% | 2.5 (2.05 / 1.77) | +17.9% / -24.8% | -0.5 (2.05 / 1.69) | +4.5% / -17.2% | 55.0% | Más 2.5 | +17.9% | 🟡 Amarillo |
-| 2026-12-20 | Sunderland vs Crystal Palace | 2.40 / 3.35 / 3.05 | -13.2% / -4.3% / +7.5% | 2.5 (2.00 / 1.80) | +17.8% / -26.0% | -0.5 (2.25 / 1.57) | -18.6% / +0.3% | 57.8% | Más 2.5 | +17.8% | 🟡 Amarillo |
+| 2026-12-20 | Sunderland vs Crystal Palace | 2.40 / 3.35 / 3.05 | -13.2% / -4.3% / +7.5% | 2.5 (2.05 / 1.77) | +20.7% / -27.3% | -0.5 (2.25 / 1.57) | -18.6% / +0.3% | 57.8% | Más 2.5 | +20.7% | 🟡 Amarillo |
 | 2026-12-20 | Alavés vs Elche | 1.83 / 3.65 / 4.40 | -3.5% / +0.3% / -12.6% | 2.5 (1.83 / 1.95) | -6.1% / -4.8% | -0.5 (1.77 / 1.95) | -6.8% / -7.6% | 46.0% | Empate | +0.3% | 🟡 Amarillo |
-| 2026-12-20 | Celta Vigo vs Atlético Madrid | 3.65 / 3.45 / 2.05 | -24.1% / -16.0% / +12.5% | 2.5 (1.95 / 1.83) | +20.8% / -30.1% | +0.5 (1.71 / 2.00) | -22.6% / +9.7% | 57.4% | Más 2.5 | +20.8% | 🟡 Amarillo |
-| 2026-12-20 | Deportivo vs Real Madrid | 11.00 / 7.00 / 1.22 | +22.8% / +31.7% / -14.4% | 3.5 (1.87 / 1.91) | -35.0% / +24.6% | +1.5 (2.25 / 1.56) | -12.6% / -4.9% | 47.9% | Empate | +31.7% | 🔴 Rojo |
-| 2026-12-20 | Getafe vs Levante | 2.50 / 3.10 / 3.10 | -29.0% / -3.2% / +25.1% | 2.5 (2.25 / 1.62) | -5.8% / -5.5% | -0.5 (2.35 / 1.54) | -33.3% / +10.3% | 36.2% | Visita | +25.1% | 🟡 Amarillo |
+| 2026-12-20 | Celta Vigo vs Atlético Madrid | 3.55 / 3.40 / 2.10 | -26.2% / -17.2% / +15.2% | 2.5 (2.00 / 1.83) | +23.7% / -30.1% | +0.5 (1.71 / 2.00) | -22.6% / +9.7% | 57.4% | Más 2.5 | +23.7% | 🟢 Verde |
+| 2026-12-20 | Deportivo vs Real Madrid | 12.00 / 7.00 / 1.21 | +33.9% / +31.7% / -15.2% | 3.5 (1.87 / 1.91) | -35.0% / +24.6% | +1.5 (2.25 / 1.56) | -12.6% / -4.9% | 47.9% | Local | +33.9% | 🔴 Rojo |
+| 2026-12-20 | Getafe vs Levante | 2.35 / 3.15 / 3.25 | -33.3% / -1.6% / +31.2% | 2.5 (2.25 / 1.62) | -5.8% / -5.5% | -0.5 (2.25 / 1.57) | -36.1% / +12.5% | 36.2% | Visita | +31.2% | 🟡 Amarillo |
 | 2026-12-20 | Rayo Vallecano vs Málaga | 1.56 / 4.40 / 5.50 | -24.3% / +29.2% / +20.9% | 2.5 (1.62 / 2.30) | -17.6% / +13.3% | -0.5 (1.50 / 2.40) | -27.0% / +23.2% | 51.0% | Empate | +29.2% | 🟡 Amarillo |
 | 2026-12-20 | 1. FC Union Berlin vs TSG Hoffenheim | 3.65 / 4.20 / 1.77 | -6.9% / +20.5% / -19.0% | 3.5 (2.15 / 1.69) | -61.5% / +38.7% | +0.5 (2.00 / 1.74) | +8.4% / -20.3% | 50.1% | Menos 3.5 | +38.7% | 🟡 Amarillo |
 | 2026-12-20 | SC Freiburg vs VfB Stuttgart | 2.00 / 3.55 / 3.35 | -6.3% / +1.8% / -18.1% | 2.5 (1.59 / 2.35) | -16.7% / +11.7% | -0.5 (1.95 / 1.77) | -8.5% / -6.0% | 48.2% | Menos 2.5 | +11.7% | 🟡 Amarillo |
@@ -60,7 +60,7 @@
 | 2026-12-20 | Atalanta vs Napoli | 2.40 / 3.75 / 2.55 | +12.8% / +16.6% / -44.1% | 3.5 (2.15 / 1.69) | -81.1% / +54.1% | -0.5 (2.30 / 1.54) | +8.1% / -18.3% | 45.5% | Menos 3.5 | +54.1% | 🟡 Amarillo |
 | 2026-12-20 | Fiorentina vs Bologna | 2.15 / 3.25 / 3.25 | -12.7% / +4.5% / -11.6% | 2.5 (1.87 / 1.87) | -15.3% / +2.3% | -0.5 (2.05 / 1.67) | -16.7% / -1.0% | 46.4% | Empate | +4.5% | 🟡 Amarillo |
 | 2026-12-20 | Genoa vs Udinese | 2.25 / 3.00 / 3.30 | -0.7% / -13.9% / -10.3% | 2.5 (2.30 / 1.61) | +31.9% / -31.5% | -0.5 (2.20 / 1.61) | -2.9% / -10.2% | 56.5% | Más 2.5 | +31.9% | 🟡 Amarillo |
-| 2026-12-20 | Torino vs Cagliari | 1.95 / 3.15 / 3.95 | -0.4% / -7.3% / -22.8% | 2.5 (2.05 / 1.74) | -3.1% / -8.2% | -0.5 (1.91 / 1.77) | -2.6% / -13.4% | 45.1% | Local | -0.4% | 🔴 Rojo |
+| 2026-12-20 | Torino vs Cagliari | 2.00 / 3.15 / 3.85 | +2.1% / -7.3% / -24.8% | 2.5 (2.05 / 1.74) | -3.1% / -8.2% | -0.5 (1.91 / 1.77) | -2.6% / -13.4% | 45.1% | Local | +2.1% | 🟡 Amarillo |
 | 2026-12-20 | Venezia vs Monza | 2.25 / 3.30 / 3.05 | -13.8% / +5.0% / -8.9% | 2.5 (1.87 / 1.91) | -12.3% / +1.3% | -0.5 (2.20 / 1.61) | -15.7% / -0.9% | 48.0% | Empate | +5.0% | 🟡 Amarillo |
 | 2026-12-20 | Feyenoord Rotterdam vs FC Twente | 2.05 / 4.00 / 3.10 | -21.1% / -9.9% / +20.9% | 3.5 (1.95 / 1.77) | +87.5% / -92.9% | -0.5 (1.95 / 1.74) | -24.9% / +7.1% | 66.3% | Más 3.5 | +87.5% | 🟡 Amarillo |
 | 2026-12-20 | Go Ahead Eagles vs Ajax Amsterdam | 4.90 / 4.60 / 1.57 | -39.8% / -13.6% / +8.3% | 3.5 (1.87 / 1.87) | -19.8% / +6.7% | +0.5 (2.35 / 1.53) | -27.0% / +5.2% | 48.8% | Visita | +8.3% | 🟡 Amarillo |
@@ -69,12 +69,12 @@
 | 2026-12-20 | SC Cambuur vs FC Groningen | 2.55 / 3.85 / 2.45 | -20.4% / -2.3% / +6.4% | 3.5 (2.00 / 1.77) | +88.3% / -89.6% | +0.5 (1.53 / 2.35) | -13.6% / +2.0% | 69.6% | Más 3.5 | +88.3% | 🟢 Verde |
 | 2026-12-20 | C.D. Nacional vs Moreirense | 2.50 / 3.00 / 3.05 | -1.6% / -4.2% / -12.5% | 2.5 (2.35 / 1.54) | +11.1% / -18.8% | -0.5 (2.40 / 1.51) | -5.5% / -8.3% | 48.3% | Más 2.5 | +11.1% | 🟡 Amarillo |
 | 2026-12-20 | Estrela vs Maritimo | 2.05 / 3.45 / 3.55 | +29.8% / -21.1% / -51.0% | 2.5 (1.91 / 1.83) | +14.9% / -27.0% | -0.5 (1.95 / 1.74) | +23.7% / -36.2% | 53.5% | Local | +29.8% | 🟢 Verde |
-| 2026-12-20 | Santa Clara vs Vitória de Guimaraes | 2.45 / 3.25 / 2.95 | -24.0% / +14.3% / -0.3% | 2.5 (2.15 / 1.67) | -8.9% / -3.9% | -0.5 (2.35 / 1.53) | -27.1% / +5.3% | 43.4% | Empate | +14.3% | 🟡 Amarillo |
+| 2026-12-20 | Santa Clara vs Vitória de Guimaraes | 2.50 / 3.15 / 2.95 | -22.5% / +10.8% / -0.3% | 2.5 (2.15 / 1.67) | -8.9% / -3.9% | -0.5 (2.35 / 1.53) | -27.1% / +5.3% | 43.4% | Empate | +10.8% | 🟡 Amarillo |
 | 2026-12-20 | Besiktas vs Caykur Rizespor | 1.38 / 5.50 / 6.50 | -8.4% / +18.6% / -20.0% | 3.5 (1.87 / 1.87) | +19.6% / -32.6% | -1.5 (1.95 / 1.77) | -21.4% / +5.7% | 62.4% | Más 3.5 | +19.6% | 🟡 Amarillo |
 | 2026-12-20 | Genclerbirligi vs Çorum FK | 2.65 / 3.30 / 2.65 | +13.3% / +2.6% / -30.7% | 2.5 (1.83 / 1.87) | -13.5% / -1.3% | -0.5 (2.50 / 1.48) | +6.9% / -15.5% | 44.7% | Local | +13.3% | 🟡 Amarillo |
 | 2026-12-20 | Samsunspor vs Gaziantep FK | pendiente | — | — | — | — | — | 48.5% | — | — | ⏳ Pendiente |
 
-**Resumen:** 7 verdes, 48 amarillos, 10 rojos, 1 pendientes, 1 terminados sin momio.
-Único(s) sin valor: Lecce–Internazionale (mejor EV +28.8%, Local), Kasimpasa–Fenerbahce (mejor EV +36.9%, Local), AFC Bournemouth–Coventry City (mejor EV +45.1%, Visita), Manchester City–Hull City (mejor EV +191.0%, Visita), Konyaspor–Eyupspor (mejor EV +29.8%, Visita), Deportivo–Real Madrid (mejor EV +31.7%, Empate), Olympiacos–Panetolikos (mejor EV +60.8%, Empate), Torino–Cagliari (mejor EV -0.4%, Local), NEC Nijmegen–ADO Den Haag (mejor EV +20.0%, Empate), PSV Eindhoven–PEC Zwolle (mejor EV +71.8%, Empate).
+**Resumen:** 8 verdes, 48 amarillos, 9 rojos, 1 pendientes, 1 terminados sin momio.
+Único(s) sin valor: Lecce–Internazionale (mejor EV +28.8%, Local), Kasimpasa–Fenerbahce (mejor EV +36.9%, Local), AFC Bournemouth–Coventry City (mejor EV +45.1%, Visita), Manchester City–Hull City (mejor EV +191.0%, Visita), Konyaspor–Eyupspor (mejor EV +29.8%, Visita), Deportivo–Real Madrid (mejor EV +33.9%, Local), Olympiacos–Panetolikos (mejor EV +60.8%, Empate), NEC Nijmegen–ADO Den Haag (mejor EV +20.0%, Empate), PSV Eindhoven–PEC Zwolle (mejor EV +71.8%, Empate).
 
 **Advertencia:** el modelo Poisson usa solo los últimos partidos por equipo y puede exagerar rachas; los EV extremos reflejan desacuerdo fuerte entre el modelo y el mercado, no una certeza.
