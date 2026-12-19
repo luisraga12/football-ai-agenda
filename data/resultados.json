@@ -1,6 +1,6 @@
 {
  "fecha_calculo": "2026-12-19",
- "generado_en_mx": "2026-12-19T12:13:48-06:00",
+ "generado_en_mx": "2026-12-19T12:40:49-06:00",
  "nota": "Recomendación: el pick con más probabilidad entre los de EV ≥ +5% en todos los mercados; color por la base de Luis (regla v5): verde (prob ≥ 60% y momio ≥ 2.0), amarillo (EV ≥ 0 y prob ≥ 25% y momio < 8.0) o rojo (todo lo demás: EV < 0, prob < 25% o momio ≥ 8.0). Alternativa amarilla: mayor EV entre los picks amarillos, distinto de la recomendación y con EV ≥ +50%. La columna en vivo usa el último snapshot del log (data/live-log); sin snapshots es 'sin datos', nunca inventada. La predicción en vivo invierte el xG de las probabilidades publicadas (no las ajustadas por XI).",
  "partidos": [
   {
@@ -622,7 +622,7 @@
    "liga": "Premier League",
    "home": "Liverpool",
    "away": "Tottenham Hotspur",
-   "estado": "pre",
+   "estado": "in",
    "marcador": {
     "local": 0,
     "visita": 0
@@ -656,10 +656,27 @@
    "acierto": null,
    "acierto_texto": "Pendiente",
    "vivo": {
-    "tiene_datos": false,
-    "motivo": "sin snapshots en data/live-log",
-    "ultimo_snapshot": null,
-    "prediccion": null,
+    "tiene_datos": true,
+    "motivo": null,
+    "ultimo_snapshot": {
+     "cuando": "2026-12-19T17:38:49Z",
+     "minuto": "9'",
+     "marcador": [
+      0,
+      0
+     ],
+     "tda": [
+      0,
+      0
+     ],
+     "rojas": []
+    },
+    "prediccion": {
+     "favorito": "Local",
+     "p1": 40.0,
+     "px": 34.2,
+     "p2": 25.9
+    },
     "acierto": null
    }
   },
@@ -754,23 +771,22 @@
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
-    "alternativa_amarilla": null,
+    "alternativa_amarilla": {
+     "pick": "Más 4.5",
+     "mercado": "Total",
+     "momio": 1.9523809523809523,
+     "prob": 82.7,
+     "ev": 0.6147849699267747
+    },
     "mejor_valor": {
      "pick": "Más 4.5",
      "mercado": "Total",
-     "momio": 2.0,
+     "momio": 1.9523809523809523,
      "prob": 82.7,
-     "ev": 0.6541699691932814,
-     "color": "verde"
+     "ev": 0.6147849699267747,
+     "color": "amarillo"
     },
-    "mejor_verde": {
-     "pick": "Más 4.5",
-     "mercado": "Total",
-     "momio": 2.0,
-     "prob": 82.7,
-     "ev": 0.6541699691932814,
-     "color": "verde"
-    }
+    "mejor_verde": null
    },
    "acierto": null,
    "acierto_texto": "Pendiente",
@@ -788,9 +804,9 @@
    "liga": "LaLiga",
    "home": "Osasuna",
    "away": "Villarreal",
-   "estado": "pre",
+   "estado": "in",
    "marcador": {
-    "local": 0,
+    "local": 1,
     "visita": 0
    },
    "recomendacion": {
@@ -829,10 +845,27 @@
    "acierto": null,
    "acierto_texto": "Pendiente",
    "vivo": {
-    "tiene_datos": false,
-    "motivo": "sin snapshots en data/live-log",
-    "ultimo_snapshot": null,
-    "prediccion": null,
+    "tiene_datos": true,
+    "motivo": null,
+    "ultimo_snapshot": {
+     "cuando": "2026-12-19T17:38:49Z",
+     "minuto": "8'",
+     "marcador": [
+      1,
+      0
+     ],
+     "tda": [
+      2,
+      0
+     ],
+     "rojas": []
+    },
+    "prediccion": {
+     "favorito": "Local",
+     "p1": 56.1,
+     "px": 24.9,
+     "p2": 19.0
+    },
     "acierto": null
    }
   },
@@ -1151,7 +1184,7 @@
    "liga": "Bundesliga",
    "home": "RB Leipzig",
    "away": "Borussia Dortmund",
-   "estado": "pre",
+   "estado": "in",
    "marcador": {
     "local": 0,
     "visita": 0
@@ -1179,10 +1212,27 @@
    "acierto": null,
    "acierto_texto": "Pendiente",
    "vivo": {
-    "tiene_datos": false,
-    "motivo": "sin snapshots en data/live-log",
-    "ultimo_snapshot": null,
-    "prediccion": null,
+    "tiene_datos": true,
+    "motivo": null,
+    "ultimo_snapshot": {
+     "cuando": "2026-12-19T17:38:49Z",
+     "minuto": "8'",
+     "marcador": [
+      0,
+      0
+     ],
+     "tda": [
+      1,
+      0
+     ],
+     "rojas": []
+    },
+    "prediccion": {
+     "favorito": "Local",
+     "p1": 39.8,
+     "px": 29.2,
+     "p2": 31.0
+    },
     "acierto": null
    }
   },
@@ -1250,7 +1300,7 @@
    "liga": "Greek Super League",
    "home": "Asteras Tripoli",
    "away": "PAOK",
-   "estado": "pre",
+   "estado": "in",
    "marcador": {
     "local": 0,
     "visita": 0
@@ -1284,10 +1334,27 @@
    "acierto": null,
    "acierto_texto": "Pendiente",
    "vivo": {
-    "tiene_datos": false,
-    "motivo": "sin snapshots en data/live-log",
-    "ultimo_snapshot": null,
-    "prediccion": null,
+    "tiene_datos": true,
+    "motivo": null,
+    "ultimo_snapshot": {
+     "cuando": "2026-12-19T17:38:49Z",
+     "minuto": "8'",
+     "marcador": [
+      0,
+      0
+     ],
+     "tda": [
+      0,
+      0
+     ],
+     "rojas": []
+    },
+    "prediccion": {
+     "favorito": "Visita",
+     "p1": 30.6,
+     "px": 29.0,
+     "p2": 40.4
+    },
     "acierto": null
    }
   },
@@ -1441,23 +1508,23 @@
     "tiene_datos": true,
     "motivo": null,
     "ultimo_snapshot": {
-     "cuando": "2026-12-19T17:13:31Z",
-     "minuto": "12'",
+     "cuando": "2026-12-19T17:38:49Z",
+     "minuto": "37'",
      "marcador": [
       0,
       0
      ],
      "tda": [
       0,
-      0
+      1
      ],
      "rojas": []
     },
     "prediccion": {
-     "favorito": "Local",
-     "p1": 47.0,
-     "px": 31.7,
-     "p2": 21.3
+     "favorito": "Empate",
+     "p1": 36.8,
+     "px": 41.2,
+     "p2": 22.0
     },
     "acierto": null
    }
@@ -1567,7 +1634,7 @@
    "liga": "Eredivisie",
    "home": "Excelsior",
    "away": "AZ Alkmaar",
-   "estado": "in",
+   "estado": "post",
    "marcador": {
     "local": 1,
     "visita": 3
@@ -1592,8 +1659,8 @@
     },
     "mejor_verde": null
    },
-   "acierto": null,
-   "acierto_texto": "Pendiente",
+   "acierto": true,
+   "acierto_texto": "Acertó",
    "vivo": {
     "tiene_datos": true,
     "motivo": null,
@@ -1616,7 +1683,7 @@
      "px": 0.1,
      "p2": 99.9
     },
-    "acierto": null
+    "acierto": true
    }
   },
   {
@@ -1729,9 +1796,9 @@
    "recomendacion": {
     "pick": "Doble 1X",
     "mercado": "Doble",
-    "momio": 1.325,
+    "momio": 1.322,
     "prob": 79.5,
-    "ev": 0.053155905500795075,
+    "ev": 0.050771401563812324,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
@@ -1826,11 +1893,11 @@
     "cumple_regla": true,
     "alternativa_amarilla": null,
     "mejor_valor": {
-     "pick": "Total 3.5 más",
-     "mercado": "Total 3.5",
-     "momio": 2.007,
+     "pick": "Más 3.5",
+     "mercado": "Total",
+     "momio": 2.0,
      "prob": 59.3,
-     "ev": 0.18993864551647888,
+     "ev": 0.18578838616490168,
      "color": "amarillo"
     },
     "mejor_verde": null
@@ -1841,23 +1908,23 @@
     "tiene_datos": true,
     "motivo": null,
     "ultimo_snapshot": {
-     "cuando": "2026-12-19T17:13:31Z",
-     "minuto": "53'",
+     "cuando": "2026-12-19T17:38:49Z",
+     "minuto": "79'",
      "marcador": [
       1,
       0
      ],
      "tda": [
-      2,
-      1
+      3,
+      2
      ],
      "rojas": []
     },
     "prediccion": {
      "favorito": "Local",
-     "p1": 93.6,
-     "px": 5.9,
-     "p2": 0.5
+     "p1": 96.3,
+     "px": 3.6,
+     "p2": 0.1
     },
     "acierto": null
    }
@@ -2237,9 +2304,9 @@
    "recomendacion": {
     "pick": "Córners más 9.5",
     "mercado": "Córners",
-    "momio": 1.53,
+    "momio": 1.515,
     "prob": 73.6,
-    "ev": 0.12580906915329204,
+    "ev": 0.11477172533806357,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
@@ -2247,9 +2314,9 @@
     "mejor_valor": {
      "pick": "Total 1.5 menos",
      "mercado": "Total 1.5",
-     "momio": 6.59,
+     "momio": 6.83,
      "prob": 20.3,
-     "ev": 0.33544991667800494,
+     "ev": 0.38408542198949536,
      "color": "rojo"
     },
     "mejor_verde": null
@@ -2440,9 +2507,9 @@
    "recomendacion": {
     "pick": "Córners menos 9.5",
     "mercado": "Córners",
-    "momio": 1.855,
+    "momio": 1.835,
     "prob": 84.2,
-    "ev": 0.5619636852151115,
+    "ev": 0.545123106398776,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
@@ -2450,9 +2517,9 @@
     "mejor_valor": {
      "pick": "Córners menos 9.5",
      "mercado": "Córners",
-     "momio": 1.855,
+     "momio": 1.835,
      "prob": 84.2,
-     "ev": 0.5619636852151115,
+     "ev": 0.545123106398776,
      "color": "amarillo"
     },
     "mejor_verde": null
@@ -3009,17 +3076,17 @@
     "mejor_valor": {
      "pick": "Córners menos 9.5",
      "mercado": "Córners",
-     "momio": 2.74,
+     "momio": 2.75,
      "prob": 61.2,
-     "ev": 0.677815076138722,
+     "ev": 0.6839384888253597,
      "color": "verde"
     },
     "mejor_verde": {
      "pick": "Córners menos 9.5",
      "mercado": "Córners",
-     "momio": 2.74,
+     "momio": 2.75,
      "prob": 61.2,
-     "ev": 0.677815076138722,
+     "ev": 0.6839384888253597,
      "color": "verde"
     }
    },
@@ -3223,9 +3290,9 @@
    "recomendacion": {
     "pick": "Córners más 9.5",
     "mercado": "Córners",
-    "momio": 1.755,
+    "momio": 1.695,
     "prob": 77.1,
-    "ev": 0.35278510479013114,
+    "ev": 0.30653604137850277,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
@@ -3233,9 +3300,9 @@
     "mejor_valor": {
      "pick": "Córners más 9.5",
      "mercado": "Córners",
-     "momio": 1.755,
+     "momio": 1.695,
      "prob": 77.1,
-     "ev": 0.35278510479013114,
+     "ev": 0.30653604137850277,
      "color": "amarillo"
     },
     "mejor_verde": null
@@ -3897,17 +3964,17 @@
  ],
  "resumen": {
   "pre_partido": {
-   "con_resultado": 30,
-   "aciertos": 18,
+   "con_resultado": 31,
+   "aciertos": 19,
    "fallos": 12,
-   "pct_acierto": 60.0,
+   "pct_acierto": 61.3,
    "sin_datos": 0
   },
   "en_vivo": {
-   "con_resultado": 29,
-   "aciertos": 24,
+   "con_resultado": 30,
+   "aciertos": 25,
    "fallos": 5,
-   "pct_acierto": 82.8,
+   "pct_acierto": 83.3,
    "sin_datos": 0
   }
  }
