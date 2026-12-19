@@ -28,11 +28,22 @@ Reglas (orden del jefe, 24 nov 2026; propuesta-vivo-cache.md):
      descubierto tarde. La siembra nunca inventa un resultado: la
      entrada programada no muestra marcador hasta que ESPN lo
      publique.
-  5. Solo se escribe si algo cambio: una entrada solo se actualiza
-     cuando cambia su contenido real (estado, minuto o marcador);
-     si nada cambio, el archivo no se reescribe y generado_en
-     conserva la hora del ultimo cambio real. Asi el historial de
-     git refleja cambios de verdad y no un commit cada 5 minutos.
+  5. Latido (heartbeat, 18 dic 2026 — cambia la regla anterior):
+     una entrada solo se actualiza cuando cambia su contenido real
+     (estado, minuto o marcador) y conserva su actualizado_en si no
+     cambio; PERO el archivo se reescribe en cada corrida en que al
+     menos una consulta a ESPN salio bien, aunque ningun partido
+     haya cambiado, para que generado_en siempre marque la ultima
+     corrida sana. Antes, si nada cambiaba, no se reescribia y
+     generado_en quedaba congelado en el ultimo cambio real (18 dic
+     2026: 15:41 CST todo el dia con ESPN respondiendo bien), y la
+     vigilancia de respaldo lo leia como marcador muerto y disparaba
+     respaldos en falso. Si TODAS las consultas a ESPN fallan y el
+     contenido no cambio, NO se reescribe: generado_en viejo ahi si
+     significa dato congelado de verdad y la vigilancia debe verlo.
+     Costo aceptado: un commit por corrida del workflow en ventana
+     de partidos (cada 5 min segun el cron) aunque solo cambie la
+     hora; a cambio generado_en es una senal de salud confiable.
   6. Los fallos se registran en data/vivo-log.json (ultimas 50 entradas)
      para auditarlos; vivo.json lleva solo un campo "advertencia" corto.
 
@@ -298,7 +309,8 @@ def contenido_igual(a, b):
     """True si dos entradas de vivo.json dicen lo mismo (estado,
     minuto, marcador, rojas, stats y cambios). actualizado_en y origen
     no cuentan: si el contenido no cambio, la entrada se conserva tal
-    cual para no reescribir el archivo cada 5 minutos."""
+    cual (su actualizado_en no avanza; el que avanza siempre es el
+    generado_en del archivo, ver regla 5)."""
     for campo in ("estado", "detalle", "minuto", "marcador_local",
                   "marcador_visita", "rojas", "stats", "cambios"):
         if a.get(campo) != b.get(campo):
@@ -546,6 +558,7 @@ def main():
     snapshots = []
     cierres = []  # M3: partidos que en esta corrida pasan in -> post
     consultados = 0
+    consultas_ok = 0  # scoreboards de ESPN que respondieron bien
     encontrados = 0
     for liga, fecha in pares:
         consultados += 1
@@ -556,6 +569,7 @@ def main():
                            "error": f"{type(e).__name__}: {e}"})
             print(f"FALLO {liga} {fecha}: {e}")
             continue
+        consultas_ok += 1
         eventos = datos.get("events") or []
         por_ids = {}
         for ev in eventos:
@@ -639,7 +653,8 @@ def main():
                                 "anterior": anterior})
             if anterior is not None and contenido_igual(anterior, ext):
                 # Sin cambio real: se conserva la entrada tal cual (con
-                # su actualizado_en), para no reescribir cada 5 minutos.
+                # su actualizado_en); solo avanza el generado_en del
+                # archivo (regla 5).
                 pass
             else:
                 nuevos[clave(ext)] = ext
@@ -719,22 +734,33 @@ def main():
     lista = [nuevos[k] for k in sorted(nuevos)]
     # Log de snapshots en vivo (append-only, uno por partido en juego
     # por corrida + un cierre por partido terminado; M3). Se escribe
-    # ANTES del early-return de "sin cambios": un snapshot nuevo se
-    # publica aunque vivo.json no haya cambiado.
+    # antes de decidir la escritura de vivo.json: un snapshot nuevo se
+    # publica aunque vivo.json no haya cambiado, y el latido de
+    # generado_en no crea snapshots (anti-duplicado intacto).
     n_snaps = registrar_snapshots(snapshots, args.live_log_dir, hoy_mx,
                                   ayer_mx)
     previos_lista = (viejo.get("partidos")
                      if isinstance(viejo, dict) else None)
-    if previos_lista == lista:
-        # Nada cambio: no se reescribe el archivo (generado_en
-        # conserva la hora del ultimo cambio real). Los fallos de
-        # esta corrida igual se registran.
+    sin_cambios = previos_lista == lista
+    if sin_cambios and consultas_ok == 0:
+        # Ninguna consulta a ESPN salio bien y el contenido es el
+        # mismo de antes: NO se reescribe. generado_en conserva su
+        # hora vieja a proposito, para que la vigilancia vea el dato
+        # congelado de verdad (regla 5). Los fallos igual se
+        # registran.
         if fallos:
             registrar_fallos(fallos, args.log)
-        print(f"vivo.json: sin cambios ({len(lista)} partidos, "
-              f"{len(fallos)} fallo(s), "
-              f"{n_snaps} snapshot(s) en esta corrida).")
+        print(f"vivo.json: sin cambios y sin consultas exitosas a ESPN "
+              f"({len(lista)} partidos, {len(fallos)} fallo(s), "
+              f"{n_snaps} snapshot(s) en esta corrida); "
+              "no se reescribe.")
         return 0
+    # Latido (regla 5, 18 dic 2026): aunque sin_cambios sea True, si
+    # al menos una consulta salio bien se reescribe el archivo con
+    # generado_en = ahora. Asi generado_en marca la ultima corrida
+    # sana y la vigilancia no confunde "sin cambios" con "muerto".
+    # Los snapshots ya se registraron arriba con su anti-duplicado:
+    # reescribir vivo.json no crea snapshots falsos.
     advertencia = None
     if fallos:
         advertencia = (f"{len(fallos)} fallo(s) en la ultima corrida "
@@ -766,11 +792,17 @@ def main():
     if fallos:
         registrar_fallos(fallos, args.log)
 
-    print(f"vivo.json: {len(lista)} partidos "
-          f"({encontrados} actualizados en esta corrida, "
-          f"{sembrados} sembrados del config, "
-          f"{len(fallos)} fallo(s), "
-          f"{n_snaps} snapshot(s) en esta corrida).")
+    if sin_cambios:
+        print(f"vivo.json: sin cambios de contenido ({len(lista)} "
+              f"partidos, {len(fallos)} fallo(s), "
+              f"{n_snaps} snapshot(s) en esta corrida); "
+              f"generado_en actualizado a {ahora_iso}.")
+    else:
+        print(f"vivo.json: {len(lista)} partidos "
+              f"({encontrados} actualizados en esta corrida, "
+              f"{sembrados} sembrados del config, "
+              f"{len(fallos)} fallo(s), "
+              f"{n_snaps} snapshot(s) en esta corrida).")
     return 0
 
 
