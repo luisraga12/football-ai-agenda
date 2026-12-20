@@ -1,6 +1,6 @@
 {
  "fecha_calculo": "2026-12-20",
- "generado_en_mx": "2026-12-20T14:58:22-06:00",
+ "generado_en_mx": "2026-12-20T15:52:24-06:00",
  "nota": "Recomendación: el pick con más probabilidad entre los de EV ≥ +5% en todos los mercados; color por la base de Luis (regla v5): verde (prob ≥ 60% y momio ≥ 2.0), amarillo (EV ≥ 0 y prob ≥ 25% y momio < 8.0) o rojo (todo lo demás: EV < 0, prob < 25% o momio ≥ 8.0). Alternativa amarilla: mayor EV entre los picks amarillos, distinto de la recomendación y con EV ≥ +50%. La columna en vivo usa el último snapshot del log (data/live-log); sin snapshots es 'sin datos', nunca inventada. La predicción en vivo invierte el xG de las probabilidades publicadas (no las ajustadas por XI).",
  "partidos": [
   {
@@ -2515,10 +2515,10 @@
    "liga": "LaLiga",
    "home": "Deportivo",
    "away": "Real Madrid",
-   "estado": "pre",
+   "estado": "in",
    "marcador": {
     "local": 0,
-    "visita": 0
+    "visita": 1
    },
    "recomendacion": {
     "pick": "Córners más 9.5",
@@ -2550,10 +2550,27 @@
    "acierto": null,
    "acierto_texto": "Pendiente",
    "vivo": {
-    "tiene_datos": false,
-    "motivo": "sin snapshots en data/live-log",
-    "ultimo_snapshot": null,
-    "prediccion": null,
+    "tiene_datos": true,
+    "motivo": null,
+    "ultimo_snapshot": {
+     "cuando": "2026-12-20T21:10:54Z",
+     "minuto": "52'",
+     "marcador": [
+      0,
+      1
+     ],
+     "tda": [
+      5,
+      3
+     ],
+     "rojas": []
+    },
+    "prediccion": {
+     "favorito": "Visita",
+     "p1": 2.5,
+     "px": 12.7,
+     "p2": 84.9
+    },
     "acierto": null
    }
   },
@@ -2795,9 +2812,9 @@
    "liga": "Bundesliga",
    "home": "Schalke 04",
    "away": "Borussia Mönchengladbach",
-   "estado": "in",
+   "estado": "post",
    "marcador": {
-    "local": 1,
+    "local": 2,
     "visita": 1
    },
    "recomendacion": {
@@ -2820,31 +2837,31 @@
     },
     "mejor_verde": null
    },
-   "acierto": null,
-   "acierto_texto": "Pendiente",
+   "acierto": false,
+   "acierto_texto": "Falló",
    "vivo": {
     "tiene_datos": true,
     "motivo": null,
     "ultimo_snapshot": {
-     "cuando": "2026-12-20T19:39:41Z",
-     "minuto": "52'",
+     "cuando": "2026-12-20T20:08:53Z",
+     "minuto": "81'",
      "marcador": [
       1,
       1
      ],
      "tda": [
-      2,
-      3
+      3,
+      5
      ],
      "rojas": []
     },
     "prediccion": {
      "favorito": "Empate",
-     "p1": 22.5,
-     "px": 48.0,
-     "p2": 29.4
+     "p1": 7.8,
+     "px": 81.0,
+     "p2": 11.3
     },
-    "acierto": null
+    "acierto": false
    }
   },
   {
@@ -3092,10 +3109,10 @@
    "liga": "Serie A",
    "home": "Atalanta",
    "away": "Napoli",
-   "estado": "pre",
+   "estado": "in",
    "marcador": {
-    "local": 0,
-    "visita": 0
+    "local": 1,
+    "visita": 2
    },
    "recomendacion": {
     "pick": "Menos 3.5",
@@ -3126,10 +3143,27 @@
    "acierto": null,
    "acierto_texto": "Pendiente",
    "vivo": {
-    "tiene_datos": false,
-    "motivo": "sin snapshots en data/live-log",
-    "ultimo_snapshot": null,
-    "prediccion": null,
+    "tiene_datos": true,
+    "motivo": null,
+    "ultimo_snapshot": {
+     "cuando": "2026-12-20T21:10:54Z",
+     "minuto": "65'",
+     "marcador": [
+      1,
+      2
+     ],
+     "tda": [
+      3,
+      4
+     ],
+     "rojas": []
+    },
+    "prediccion": {
+     "favorito": "Visita",
+     "p1": 3.1,
+     "px": 18.5,
+     "p2": 78.4
+    },
     "acierto": null
    }
   },
@@ -3583,9 +3617,9 @@
    "liga": "Eredivisie",
    "home": "PSV Eindhoven",
    "away": "PEC Zwolle",
-   "estado": "in",
+   "estado": "post",
    "marcador": {
-    "local": 0,
+    "local": 1,
     "visita": 0
    },
    "recomendacion": {
@@ -3607,39 +3641,39 @@
      "color": "rojo"
     },
     "mejor_verde": {
-     "pick": "Córners menos 9.5",
-     "mercado": "Córners",
-     "momio": 2.7,
-     "prob": 61.2,
-     "ev": 0.6533214253921713,
+     "pick": "AH visitante +2.5",
+     "mercado": "AH",
+     "momio": 2.047,
+     "prob": 61.5,
+     "ev": 0.25950050576664885,
      "color": "verde"
     }
    },
-   "acierto": null,
-   "acierto_texto": "Pendiente",
+   "acierto": true,
+   "acierto_texto": "Acertó",
    "vivo": {
     "tiene_datos": true,
     "motivo": null,
     "ultimo_snapshot": {
-     "cuando": "2026-12-20T19:39:41Z",
-     "minuto": "37'",
+     "cuando": "2026-12-20T20:31:06Z",
+     "minuto": "71'",
      "marcador": [
-      0,
+      1,
       0
      ],
      "tda": [
-      0,
-      0
+      4,
+      1
      ],
      "rojas": []
     },
     "prediccion": {
      "favorito": "Local",
-     "p1": 63.1,
-     "px": 29.3,
-     "p2": 7.6
+     "p1": 97.2,
+     "px": 2.8,
+     "p2": 0.1
     },
-    "acierto": null
+    "acierto": true
    }
   },
   {
@@ -3764,7 +3798,7 @@
    "liga": "Portuguese Primeira Liga",
    "home": "Estrela",
    "away": "Maritimo",
-   "estado": "in",
+   "estado": "post",
    "marcador": {
     "local": 1,
     "visita": 1
@@ -3796,8 +3830,8 @@
      "color": "verde"
     }
    },
-   "acierto": null,
-   "acierto_texto": "Pendiente",
+   "acierto": false,
+   "acierto_texto": "Falló",
    "vivo": {
     "tiene_datos": true,
     "motivo": null,
@@ -3820,7 +3854,7 @@
      "px": 72.2,
      "p2": 6.4
     },
-    "acierto": null
+    "acierto": true
    }
   },
   {
@@ -3829,7 +3863,7 @@
    "liga": "Portuguese Primeira Liga",
    "home": "Santa Clara",
    "away": "Vitória de Guimaraes",
-   "estado": "pre",
+   "estado": "in",
    "marcador": {
     "local": 0,
     "visita": 0
@@ -3864,10 +3898,27 @@
    "acierto": null,
    "acierto_texto": "Pendiente",
    "vivo": {
-    "tiene_datos": false,
-    "motivo": "sin snapshots en data/live-log",
-    "ultimo_snapshot": null,
-    "prediccion": null,
+    "tiene_datos": true,
+    "motivo": null,
+    "ultimo_snapshot": {
+     "cuando": "2026-12-20T21:10:54Z",
+     "minuto": "40'",
+     "marcador": [
+      0,
+      0
+     ],
+     "tda": [
+      1,
+      2
+     ],
+     "rojas": []
+    },
+    "prediccion": {
+     "favorito": "Empate",
+     "p1": 21.5,
+     "px": 49.3,
+     "p2": 29.2
+    },
     "acierto": null
    }
   },
@@ -4485,21 +4536,21 @@
     "visita": 3
    },
    "recomendacion": {
-    "pick": "BTTS No",
-    "mercado": "BTTS",
-    "momio": 2.09,
-    "prob": 54.1,
-    "ev": 0.13054933137187663,
+    "pick": "Local",
+    "mercado": "1X2",
+    "momio": 2.2,
+    "prob": 49.6,
+    "ev": 0.09083825879242857,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
     "alternativa_amarilla": null,
     "mejor_valor": {
-     "pick": "BTTS No",
-     "mercado": "BTTS",
-     "momio": 2.09,
-     "prob": 54.1,
-     "ev": 0.13054933137187663,
+     "pick": "Local",
+     "mercado": "1X2",
+     "momio": 2.2,
+     "prob": 49.6,
+     "ev": 0.09083825879242857,
      "color": "amarillo"
     },
     "mejor_verde": null
@@ -4598,17 +4649,17 @@
  ],
  "resumen": {
   "pre_partido": {
-   "con_resultado": 70,
-   "aciertos": 35,
-   "fallos": 35,
-   "pct_acierto": 50.0,
+   "con_resultado": 73,
+   "aciertos": 36,
+   "fallos": 37,
+   "pct_acierto": 49.3,
    "sin_datos": 0
   },
   "en_vivo": {
-   "con_resultado": 68,
-   "aciertos": 54,
-   "fallos": 14,
-   "pct_acierto": 79.4,
+   "con_resultado": 71,
+   "aciertos": 56,
+   "fallos": 15,
+   "pct_acierto": 78.9,
    "sin_datos": 0
   }
  }
