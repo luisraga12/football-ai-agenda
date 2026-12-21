@@ -1,6 +1,6 @@
 # Tabla de momios y valor esperado — Semana 5 (Football AI Agenda)
 
-**Partidos:** 2026-12-18 al 2026-12-20, horas de Monterrey (CST). **Fuente de momios:** ESPN (API pública sin clave), DraftKings salvo que se indique otro proveedor. **Fecha de consulta:** 2026-12-20.
+**Partidos:** 2026-12-18 al 2026-12-20, horas de Monterrey (CST). **Fuente de momios:** ESPN (API pública sin clave), DraftKings salvo que se indique otro proveedor. **Fecha de consulta:** 2026-12-21.
 
 **Método:** EV = probabilidad Poisson (tabla-poisson-semana-5.md) × momio decimal − 1. Probabilidades calibradas (28 nov 2026): se encogen hacia las tasas base reales (α=0.35) antes de calcular el EV; la probabilidad cruda queda en prob_cruda de ev.json. Semáforo (base de Luis, regla v5): verde prob ≥ 60% y momio ≥ 2.0; amarillo EV ≥ 0 y prob ≥ 25% y momio < 8.0; rojo todo lo demás (EV < 0, prob < 25% o momio ≥ 8.0). La línea del total varía por partido (la publicada por DraftKings: 2.5, 3.5 o 4.5); el P(over) se calculó para esa línea desde los xG. BTTS: probabilidad Poisson completa (ambos anotan); el EV se calcula solo con momio BSD (llave 'bsd' en momios.json); sin esa llave no lleva EV porque ESPN/DraftKings no trae momio de BTTS en esta fuente.
 
@@ -52,7 +52,7 @@
 | 2026-12-20 | Rayo Vallecano vs Málaga | 1.50 / 4.50 / 6.00 | -27.0% / +32.1% / +31.9% | 2.5 (1.61 / 2.30) | -18.5% / +13.3% | -1.5 (2.25 / 1.57) | -26.9% / +6.1% | 51.0% | Empate | +32.1% | 🟡 Amarillo |
 | 2026-12-20 | 1. FC Union Berlin vs TSG Hoffenheim | 4.20 / 4.20 / 1.65 | +7.2% / +20.5% / -24.7% | 3.5 (1.95 / 1.83) | -65.0% / +50.5% | +0.5 (2.15 / 1.62) | +16.6% / -25.6% | 50.1% | Menos 3.5 | +50.5% | 🟡 Amarillo |
 | 2026-12-20 | SC Freiburg vs VfB Stuttgart | 2.05 / 3.50 / 3.20 | -3.9% / +0.4% / -21.7% | 2.5 (1.61 / 2.30) | -15.7% / +9.3% | -0.5 (2.00 / 1.71) | -6.3% / -8.9% | 48.2% | Menos 2.5 | +9.3% | 🟡 Amarillo |
-| 2026-12-20 | Schalke 04 vs Borussia Mönchengladbach | 2.35 / 3.50 / 2.75 | -21.6% / +1.0% / +3.9% | 2.5 (1.62 / 2.30) | -6.3% / -2.6% | -0.5 (2.25 / 1.57) | -24.9% / +4.7% | 56.9% | Spread visitante +0.5 | +4.7% | 🟡 Amarillo |
+| 2026-12-20 | Schalke 04 vs Borussia Mönchengladbach | 2.35 / 3.50 / 2.75 | -21.6% / +1.0% / +3.9% | 2.5 (1.62 / 2.30) | -6.3% / -2.6% | -0.5 (2.25 / 1.57) | -24.9% / +4.7% | 56.9% | AH visitante +0.5 | +5.4% | 🟡 Amarillo |
 | 2026-12-20 | Aris vs AEK Athens | 4.30 / 3.65 / 1.83 | +8.0% / -0.6% / -12.6% | 2.5 (1.91 / 1.83) | -1.4% / -11.3% | +0.5 (1.95 / 1.77) | +2.2% / -15.7% | 48.0% | Local | +8.0% | 🟡 Amarillo |
 | 2026-12-20 | OFI Crete vs Kalamata | 1.77 / 3.60 / 4.60 | -19.6% / +12.2% / +7.7% | 2.5 (1.95 / 1.77) | -8.9% / -5.6% | -0.5 (1.74 / 1.95) | -20.9% / +6.6% | 47.9% | Empate | +12.2% | 🟡 Amarillo |
 | 2026-12-20 | Olympiacos vs Panetolikos | 1.07 / 11.00 / 23.00 | -14.5% / +60.8% / +29.1% | 3.5 (1.95 / 1.80) | +22.5% / -33.0% | -2.5 (1.77 / 1.95) | -19.5% / +6.4% | 52.3% | Empate | +60.8% | 🔴 Rojo |
@@ -63,18 +63,18 @@
 | 2026-12-20 | Torino vs Cagliari | 2.05 / 3.10 / 3.75 | +4.6% / -8.8% / -26.7% | 2.5 (2.15 / 1.69) | +1.6% / -10.9% | -0.5 (2.00 / 1.74) | +2.1% / -14.8% | 45.1% | Local | +4.6% | 🟡 Amarillo |
 | 2026-12-20 | Venezia vs Monza | 2.45 / 3.15 / 2.80 | -6.1% / +0.2% / -16.3% | 2.5 (1.91 / 1.87) | -10.4% / -0.7% | -0.5 (2.40 / 1.51) | -8.0% / -6.7% | 48.0% | Empate | +0.2% | 🟡 Amarillo |
 | 2026-12-20 | Feyenoord Rotterdam vs FC Twente | 1.95 / 3.90 / 3.40 | -24.9% / -12.1% / +32.5% | 3.5 (2.05 / 1.71) | +96.8% / -93.2% | -0.5 (1.87 / 1.80) | -28.1% / +10.7% | 66.3% | Más 3.5 | +96.8% | 🟢 Verde |
-| 2026-12-20 | Go Ahead Eagles vs Ajax Amsterdam | 4.70 / 4.30 / 1.62 | -42.2% / -19.3% / +12.0% | 3.5 (1.95 / 1.80) | -16.2% / +2.8% | +0.5 (2.20 / 1.59) | -31.7% / +9.5% | 48.8% | Visita | +12.0% | 🟡 Amarillo |
+| 2026-12-20 | Go Ahead Eagles vs Ajax Amsterdam | 4.70 / 4.30 / 1.62 | -42.2% / -19.3% / +12.0% | 3.5 (1.95 / 1.80) | -16.2% / +2.8% | +0.5 (2.20 / 1.59) | -31.7% / +9.5% | 48.8% | AH visitante -1.5 | +39.4% | 🟢 Verde |
 | 2026-12-20 | NEC Nijmegen vs ADO Den Haag | 1.50 / 4.80 / 5.50 | -10.1% / +17.6% / -14.5% | 3.5 (1.91 / 1.83) | -25.4% / +11.7% | -1.5 (2.20 / 1.59) | -13.5% / -3.6% | 55.8% | Empate | +17.6% | 🔴 Rojo |
 | 2026-12-20 | PSV Eindhoven vs PEC Zwolle | 1.08 / 11.00 / 20.00 | -16.3% / +80.0% / +27.2% | 4.5 (2.15 / 1.67) | -42.7% / +22.3% | -2.5 (1.69 / 2.05) | -32.6% / +23.2% | 51.0% | Empate | +80.0% | 🔴 Rojo |
 | 2026-12-20 | SC Cambuur vs FC Groningen | 2.60 / 3.85 / 2.40 | -18.9% / -2.3% / +4.2% | 3.5 (1.77 / 1.95) | +66.6% / -88.6% | +0.5 (1.56 / 2.30) | -12.0% / -0.1% | 69.6% | Más 3.5 | +66.6% | 🟡 Amarillo |
 | 2026-12-20 | C.D. Nacional vs Moreirense | 2.45 / 3.00 / 3.15 | -3.5% / -4.2% / -9.6% | 2.5 (2.35 / 1.54) | +11.1% / -18.8% | -0.5 (2.30 / 1.54) | -9.4% / -6.6% | 48.3% | Más 2.5 | +11.1% | 🟡 Amarillo |
-| 2026-12-20 | Estrela vs Maritimo | 2.15 / 3.30 / 3.45 | +36.2% / -24.6% / -52.4% | 2.5 (2.00 / 1.77) | +20.4% / -29.6% | -0.5 (2.05 / 1.67) | +29.8% / -38.9% | 53.5% | Local | +36.2% | 🟢 Verde |
+| 2026-12-20 | Estrela vs Maritimo | 2.15 / 3.30 / 3.45 | +36.2% / -24.6% / -52.4% | 2.5 (2.00 / 1.77) | +20.4% / -29.6% | -0.5 (2.05 / 1.67) | +29.8% / -38.9% | 53.5% | AH local -0.5 | +36.6% | 🟢 Verde |
 | 2026-12-20 | Santa Clara vs Vitória de Guimaraes | 2.65 / 3.10 / 2.75 | -17.8% / +9.1% / -7.1% | 2.5 (2.20 / 1.62) | -6.8% / -6.3% | -0.5 (2.50 / 1.47) | -22.5% / +1.1% | 43.4% | Empate | +9.1% | 🟡 Amarillo |
 | 2026-12-20 | Besiktas vs Caykur Rizespor | 1.33 / 5.75 / 7.50 | -11.8% / +24.0% / -7.7% | 3.5 (1.87 / 1.87) | +19.6% / -32.6% | -1.5 (1.80 / 1.87) | -27.6% / +11.7% | 62.4% | Empate | +24.0% | 🔴 Rojo |
 | 2026-12-20 | Genclerbirligi vs Çorum FK | 2.70 / 3.25 / 2.65 | +15.5% / +1.0% / -30.7% | 2.5 (1.95 / 1.80) | -7.8% / -5.0% | +0.5 (1.49 / 2.45) | +9.9% / -35.9% | 44.7% | Local | +15.5% | 🟡 Amarillo |
 | 2026-12-20 | Samsunspor vs Gaziantep FK (Final 1–1) | pendiente | — | — | — | — | — | 48.5% | — | — | 🏁 Terminado sin momio |
 
-**Resumen:** 8 verdes, 47 amarillos, 10 rojos, 0 pendientes, 2 terminados sin momio.
+**Resumen:** 9 verdes, 46 amarillos, 10 rojos, 0 pendientes, 2 terminados sin momio.
 Único(s) sin valor: Lecce–Internazionale (mejor EV +28.8%, Local), Kasimpasa–Fenerbahce (mejor EV +36.9%, Local), AFC Bournemouth–Coventry City (mejor EV +45.1%, Visita), Manchester City–Hull City (mejor EV +191.0%, Visita), Konyaspor–Eyupspor (mejor EV +29.8%, Visita), Deportivo–Real Madrid (mejor EV +45.1%, Local), Olympiacos–Panetolikos (mejor EV +60.8%, Empate), NEC Nijmegen–ADO Den Haag (mejor EV +17.6%, Empate), PSV Eindhoven–PEC Zwolle (mejor EV +80.0%, Empate), Besiktas–Caykur Rizespor (mejor EV +24.0%, Empate).
 
 **Advertencia:** el modelo Poisson usa solo los últimos partidos por equipo y puede exagerar rachas; los EV extremos reflejan desacuerdo fuerte entre el modelo y el mercado, no una certeza.
