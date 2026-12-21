@@ -6,19 +6,19 @@
 
 | Fecha | Partido | 1X2 (decimal) | EV 1 / X / 2 | Total (línea) | EV Más / Menos | Spread (línea local) | EV Spread local / visitante | P(BTTS) | Mejor pick | EV | Semáforo |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-26 | Aston Villa vs Leeds United | 2.25 / 3.40 / 3.15 | -3.5% / +2.4% / -14.9% | 2.5 (1.87 / 1.91) | -4.8% / -6.3% | -0.5 (2.10 / 1.62) | -9.9% / -7.2% | 51.6% | Empate | +2.4% | 🟡 Amarillo |
-| 2026-12-26 | Everton vs Sunderland | 1.87 / 3.45 / 4.40 | -24.5% / +2.1% / +32.1% | 2.5 (2.10 / 1.71) | +14.3% / -21.9% | -0.5 (1.77 / 1.87) | -28.5% / +11.5% | 54.5% | Visita | +32.1% | 🟡 Amarillo |
-| 2026-12-26 | Fulham vs Brighton & Hove Albion | 3.95 / 3.65 / 1.87 | -0.9% / +4.9% / -13.7% | 2.5 (1.77 / 2.00) | -19.2% / +8.7% | +0.5 (1.87 / 1.80) | +0.6% / -16.9% | 41.4% | Total 1.5 menos | +96.7% | 🟡 Amarillo |
-| 2026-12-26 | Hull City vs Liverpool | 5.75 / 4.50 / 1.51 | +102.7% / +39.8% / -49.0% | 2.5 (1.57 / 2.35) | -21.9% / +18.2% | +1.5 (1.54 / 2.25) | +2.1% / -24.2% | 48.1% | Local | +102.7% | 🟡 Amarillo |
-| 2026-12-26 | Ipswich Town vs Brentford | 4.30 / 4.20 / 1.71 | +5.6% / -1.6% / -10.9% | 2.5 (1.61 / 2.30) | -4.0% / -7.5% | +0.5 (2.05 / 1.65) | -1.6% / -14.5% | 48.9% | Local | +5.6% | 🔴 Rojo |
-| 2026-12-26 | Newcastle United vs Manchester City | 3.80 / 4.00 / 1.83 | +64.1% / +15.8% / -48.9% | 3.5 (2.25 / 1.61) | -40.6% / +18.2% | +0.5 (1.91 / 1.74) | +37.7% / -51.5% | 51.2% | Local | +64.1% | 🟡 Amarillo |
-| 2026-12-26 | Tottenham Hotspur vs AFC Bournemouth | 2.20 / 3.55 / 3.15 | +4.5% / +10.6% / -32.7% | 2.5 (1.74 / 2.05) | -20.1% / +10.9% | -0.5 (2.05 / 1.65) | -2.6% / -13.6% | 46.2% | Total 1.5 menos | +93.4% | 🟡 Amarillo |
-| 2026-12-27 | Coventry City vs Chelsea | 4.70 / 4.30 / 1.62 | -6.8% / -4.2% / -5.9% | 3.5 (2.30 / 1.59) | +52.8% / -46.7% | +0.5 (2.20 / 1.57) | -7.3% / -9.0% | 59.7% | Más 3.5 | +52.8% | 🟢 Verde |
-| 2026-12-27 | Crystal Palace vs Arsenal | 6.50 / 4.70 / 1.44 | +84.3% / +21.1% / -33.7% | 2.5 (1.57 / 2.35) | +6.3% / -24.0% | +1.5 (1.61 / 2.10) | -13.1% / -3.7% | 64.2% | Local | +84.3% | 🟡 Amarillo |
-| 2026-12-27 | Manchester United vs Nottingham Forest | 2.10 / 3.70 / 3.20 | -17.3% / -0.0% / +7.6% | 2.5 (1.69 / 2.15) | +2.9% / -16.0% | -0.5 (2.00 / 1.69) | -21.3% / +2.5% | 57.5% | Total 3.5 más | +16.5% | 🟡 Amarillo |
+| 2026-12-26 | Aston Villa vs Leeds United | 2.25 / 3.40 / 3.15 | -0.7% / +0.5% / -17.1% | 2.5 (1.87 / 1.91) | -1.4% / -9.7% | -0.5 (2.10 / 1.62) | -7.3% / -9.2% | 53.1% | Empate | +0.5% | 🟡 Amarillo |
+| 2026-12-26 | Everton vs Sunderland | 1.87 / 3.45 / 4.40 | -25.3% / +1.8% / +34.4% | 2.5 (2.10 / 1.71) | +15.0% / -22.4% | -0.5 (1.77 / 1.87) | -29.3% / +12.3% | 54.7% | Visita | +34.4% | 🟡 Amarillo |
+| 2026-12-26 | Fulham vs Brighton & Hove Albion | 3.95 / 3.65 / 1.87 | -1.4% / +3.5% / -12.7% | 2.5 (1.77 / 2.00) | -18.4% / +7.8% | +0.5 (1.87 / 1.80) | -0.3% / -16.0% | 41.4% | Total 1.5 menos | +90.8% | 🟡 Amarillo |
+| 2026-12-26 | Hull City vs Liverpool | 5.75 / 4.50 / 1.51 | +100.8% / +39.8% / -48.6% | 2.5 (1.57 / 2.35) | -21.8% / +18.1% | +1.5 (1.54 / 2.25) | +1.7% / -23.5% | 48.4% | Local | +100.8% | 🟡 Amarillo |
+| 2026-12-26 | Ipswich Town vs Brentford | 4.30 / 4.20 / 1.71 | +5.0% / -2.8% / -10.1% | 2.5 (1.61 / 2.30) | -2.9% / -9.1% | +0.5 (2.05 / 1.65) | -2.5% / -13.8% | 48.8% | Local | +5.0% | 🔴 Rojo |
+| 2026-12-26 | Newcastle United vs Manchester City | 3.80 / 4.00 / 1.83 | +62.7% / +16.1% / -48.4% | 3.5 (2.25 / 1.61) | -40.1% / +17.9% | +0.5 (1.91 / 1.74) | +37.2% / -51.0% | 51.5% | Local | +62.7% | 🟡 Amarillo |
+| 2026-12-26 | Tottenham Hotspur vs AFC Bournemouth | 2.20 / 3.55 / 3.15 | +3.8% / +10.7% / -31.9% | 2.5 (1.74 / 2.05) | -19.9% / +10.7% | -0.5 (2.05 / 1.65) | -3.3% / -13.1% | 46.4% | Total 1.5 menos | +92.1% | 🟡 Amarillo |
+| 2026-12-27 | Coventry City vs Chelsea | 4.70 / 4.30 / 1.62 | -8.7% / -4.7% / -5.1% | 3.5 (2.30 / 1.59) | +35.6% / -34.8% | +0.5 (2.20 / 1.57) | -8.5% / -8.2% | 57.0% | Más 3.5 | +35.6% | 🟡 Amarillo |
+| 2026-12-27 | Crystal Palace vs Arsenal | 6.50 / 4.70 / 1.44 | +81.0% / +19.9% / -32.6% | 2.5 (1.57 / 2.35) | +6.8% / -24.7% | +1.5 (1.61 / 2.10) | -14.3% / -2.1% | 64.3% | Local | +81.0% | 🟡 Amarillo |
+| 2026-12-27 | Manchester United vs Nottingham Forest | 2.10 / 3.70 / 3.20 | -18.2% / -0.8% / +9.5% | 2.5 (1.69 / 2.15) | +3.7% / -17.0% | -0.5 (2.00 / 1.69) | -22.0% / +3.1% | 57.6% | Total 3.5 más | +20.6% | 🟡 Amarillo |
 | 2026-12-27 | Santa Clara vs Estrela | 2.00 / 3.30 / 3.60 | -36.2% / -1.5% / +37.7% | 2.5 (1.95 / 1.74) | +4.0% / -18.7% | -0.5 (1.91 / 1.74) | -39.1% / +18.5% | 53.5% | Visita | +37.7% | 🟡 Amarillo |
 
-**Resumen:** 1 verdes, 9 amarillos, 1 rojos, 0 pendientes, 0 terminados sin momio.
-Único(s) sin valor: Ipswich Town–Brentford (mejor EV +5.6%, Local).
+**Resumen:** 0 verdes, 10 amarillos, 1 rojos, 0 pendientes, 0 terminados sin momio.
+Único(s) sin valor: Ipswich Town–Brentford (mejor EV +5.0%, Local).
 
 **Advertencia:** el modelo Poisson usa solo los últimos partidos por equipo y puede exagerar rachas; los EV extremos reflejan desacuerdo fuerte entre el modelo y el mercado, no una certeza.

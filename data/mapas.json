@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generado_en": "2026-12-21T22:41:08Z",
-  "semana": "6",
+  "generado_en": "2026-12-21T22:45:30Z",
+  "semana": "6-entresemana",
   "fuente": "config + ev.json + verified_events.json + teams_last5.json + schedule_*.json + DETAIL embebido en partido.html (preservado) + summary ESPN por evento (estadio + alineacion oficial + standings + h2h; tabla regular MX para Liguilla; tabla UEL (apis/v2) para partidos UEL terminados)",
   "partidos_vivo": {
     "aston-villa-vs-leeds-united": {
@@ -1690,8 +1690,69 @@
           }
         ]
       },
-      "h2h": null,
-      "standings": null,
+      "h2h": {
+        "resumen": "Serie empatada 2-2-1",
+        "etiqueta": "Last 5 Matchups",
+        "partidos": [
+          {
+            "fecha": "4 mar 2026",
+            "local": "Aston Villa",
+            "visitante": "Chelsea",
+            "goles_local": "1",
+            "goles_visitante": "4"
+          },
+          {
+            "fecha": "27 dic 2025",
+            "local": "Chelsea",
+            "visitante": "Aston Villa",
+            "goles_local": "1",
+            "goles_visitante": "2"
+          },
+          {
+            "fecha": "22 feb 2025",
+            "local": "Aston Villa",
+            "visitante": "Chelsea",
+            "goles_local": "2",
+            "goles_visitante": "1"
+          },
+          {
+            "fecha": "1 dic 2024",
+            "local": "Chelsea",
+            "visitante": "Aston Villa",
+            "goles_local": "3",
+            "goles_visitante": "0"
+          },
+          {
+            "fecha": "27 abr 2024",
+            "local": "Aston Villa",
+            "visitante": "Chelsea",
+            "goles_local": "2",
+            "goles_visitante": "2"
+          }
+        ]
+      },
+      "standings": {
+        "home": {
+          "pos": "10",
+          "pts": "23",
+          "pj": "16",
+          "g": "7",
+          "e": "2",
+          "p": "7",
+          "dg": "+1",
+          "récord": "7-2-7"
+        },
+        "away": {
+          "pos": "7",
+          "pts": "25",
+          "pj": "16",
+          "g": "6",
+          "e": "7",
+          "p": "3",
+          "dg": "+6",
+          "récord": "6-7-3"
+        }
+      },
       "lineup": {
         "alineacion_publicada": false,
         "jugadores": {
@@ -1819,8 +1880,69 @@
           }
         ]
       },
-      "h2h": null,
-      "standings": null,
+      "h2h": {
+        "resumen": "ATH lidera la serie 2-1-2",
+        "etiqueta": "Last 5 Matchups",
+        "partidos": [
+          {
+            "fecha": "22 mar 2026",
+            "local": "Athletic Club",
+            "visitante": "Real Betis",
+            "goles_local": "2",
+            "goles_visitante": "1"
+          },
+          {
+            "fecha": "31 ago 2025",
+            "local": "Real Betis",
+            "visitante": "Athletic Club",
+            "goles_local": "1",
+            "goles_visitante": "2"
+          },
+          {
+            "fecha": "2 feb 2025",
+            "local": "Real Betis",
+            "visitante": "Athletic Club",
+            "goles_local": "2",
+            "goles_visitante": "2"
+          },
+          {
+            "fecha": "3 nov 2024",
+            "local": "Athletic Club",
+            "visitante": "Real Betis",
+            "goles_local": "1",
+            "goles_visitante": "1"
+          },
+          {
+            "fecha": "25 feb 2024",
+            "local": "Real Betis",
+            "visitante": "Athletic Club",
+            "goles_local": "3",
+            "goles_visitante": "1"
+          }
+        ]
+      },
+      "standings": {
+        "home": {
+          "pos": "6",
+          "pts": "27",
+          "pj": "17",
+          "g": "7",
+          "e": "6",
+          "p": "4",
+          "dg": "+10",
+          "récord": "7-6-4"
+        },
+        "away": {
+          "pos": "4",
+          "pts": "31",
+          "pj": "17",
+          "g": "9",
+          "e": "4",
+          "p": "4",
+          "dg": "+4",
+          "récord": "9-4-4"
+        }
+      },
       "lineup": {
         "alineacion_publicada": false,
         "jugadores": {
@@ -2606,6 +2728,2112 @@
       "estadio": null,
       "sources": {
         "standings_header": "Greek Super League Standings"
+      },
+      "fuente_detalle": "generado"
+    },
+    "aston-villa-vs-leeds-united": {
+      "home": "Aston Villa",
+      "away": "Leeds United",
+      "league": "Premier League",
+      "day": "sáb",
+      "time": "Dec 26 · 06:30",
+      "espn_event_id": "401878737",
+      "lastFive": {
+        "home": [
+          {
+            "fecha": "13 dic 2026",
+            "rival": "Coventry City",
+            "local": false,
+            "goles_local": "0",
+            "goles_visitante": "6",
+            "resultado": "V",
+            "penaltis": false,
+            "competicion": "English Premier League"
+          },
+          {
+            "fecha": "5 dic 2026",
+            "rival": "Crystal Palace",
+            "local": true,
+            "goles_local": "3",
+            "goles_visitante": "3",
+            "resultado": "E",
+            "penaltis": false,
+            "competicion": "English Premier League"
+          },
+          {
+            "fecha": "2 dic 2026",
+            "rival": "Everton",
+            "local": true,
+            "goles_local": "2",
+            "goles_visitante": "1",
+            "resultado": "V",
+            "penaltis": false,
+            "competicion": "English Premier League"
+          },
+          {
+            "fecha": "28 nov 2026",
+            "rival": "Ipswich Town",
+            "local": false,
+            "goles_local": "2",
+            "goles_visitante": "2",
+            "resultado": "E",
+            "penaltis": false,
+            "competicion": "English Premier League"
+          },
+          {
+            "fecha": "21 nov 2026",
+            "rival": "Sunderland",
+            "local": true,
+            "goles_local": "0",
+            "goles_visitante": "0",
+            "resultado": "E",
+            "penaltis": false,
+            "competicion": "English Premier League"
+          }
+        ],
+        "away": [
+          {
+            "fecha": "19 dic 2026",
+            "rival": "Fulham",
+            "local": true,
+            "goles_local": "3",
+            "goles_visitante": "0",
+            "resultado": "V",
+            "penaltis": false,
+            "competicion": "English Premier League"
+          },
+          {
+            "fecha": "12 dic 2026",
+            "rival": "Liverpool",
+            "local": false,
+            "goles_local": "0",
+            "goles_visitante": "0",
+            "resultado": "E",
+            "penaltis": false,
+            "competicion": "English Premier League"
+          },
+          {
+            "fecha": "5 dic 2026",
+            "rival": "Ipswich Town",
+            "local": true,
+            "goles_local": "2",
+            "goles_visitante": "1",
+            "resultado": "V",
+            "penaltis": false,
+            "competicion": "English Premier League"
+          },
+          {
+            "fecha": "2 dic 2026",
+            "rival": "Manchester City",
+            "local": false,
+            "goles_local": "2",
+            "goles_visitante": "0",
+            "resultado": "D",
+            "penaltis": false,
+            "competicion": "English Premier League"
+          },
+          {
+            "fecha": "28 nov 2026",
+            "rival": "Coventry City",
+            "local": true,
+            "goles_local": "3",
+            "goles_visitante": "0",
+            "resultado": "V",
+            "penaltis": false,
+            "competicion": "English Premier League"
+          }
+        ]
+      },
+      "h2h": {
+        "resumen": "AVL lidera la serie 3-0-2",
+        "etiqueta": "Last 5 Matchups",
+        "partidos": [
+          {
+            "fecha": "21 feb 2026",
+            "local": "Aston Villa",
+            "visitante": "Leeds United",
+            "goles_local": "1",
+            "goles_visitante": "1"
+          },
+          {
+            "fecha": "23 nov 2025",
+            "local": "Leeds United",
+            "visitante": "Aston Villa",
+            "goles_local": "1",
+            "goles_visitante": "2"
+          },
+          {
+            "fecha": "13 ene 2023",
+            "local": "Aston Villa",
+            "visitante": "Leeds United",
+            "goles_local": "2",
+            "goles_visitante": "1"
+          },
+          {
+            "fecha": "2 oct 2022",
+            "local": "Leeds United",
+            "visitante": "Aston Villa",
+            "goles_local": "0",
+            "goles_visitante": "0"
+          },
+          {
+            "fecha": "17 jul 2022",
+            "local": "Aston Villa",
+            "visitante": "Leeds United",
+            "goles_local": "1",
+            "goles_visitante": "0"
+          }
+        ]
+      },
+      "standings": {
+        "home": {
+          "pos": "7",
+          "pts": "25",
+          "pj": "16",
+          "g": "6",
+          "e": "7",
+          "p": "3",
+          "dg": "+6",
+          "récord": "6-7-3"
+        },
+        "away": {
+          "pos": "5",
+          "pts": "27",
+          "pj": "16",
+          "g": "7",
+          "e": "6",
+          "p": "3",
+          "dg": "+10",
+          "récord": "7-6-3"
+        }
+      },
+      "lineup": {
+        "alineacion_publicada": false,
+        "jugadores": {
+          "local": [],
+          "visita": []
+        },
+        "jugadores_en_roster": 0
+      },
+      "estadio": {
+        "nombre": "Villa Park",
+        "ciudad": "Birmingham",
+        "pais": "England"
+      },
+      "sources": {
+        "standings_header": "English Premier League Standings"
+      },
+      "fuente_detalle": "generado"
+    },
+    "everton-vs-sunderland": {
+      "home": "Everton",
+      "away": "Sunderland",
+      "league": "Premier League",
+      "day": "sáb",
+      "time": "Dec 26 · 09:00",
+      "espn_event_id": "401879197",
+      "lastFive": {
+        "home": [
+          {
+            "fecha": "20 dic 2026",
+            "rival": "Nottingham Forest",
+            "local": false,
+            "goles_local": "2",
+            "goles_visitante": "1",
+            "resultado": "D",
+            "penaltis": false,
+            "competicion": "English Premier League"
+          },
+          {
+            "fecha": "13 dic 2026",
+            "rival": "Brighton & Hove Albion",
+            "local": false,
+            "goles_local": "2",
+            "goles_visitante": "1",
+            "resultado": "D",
+            "penaltis": false,
+            "competicion": "English Premier League"
+          },
+          {
+            "fecha": "6 dic 2026",
+            "rival": "Fulham",
+            "local": true,
+            "goles_local": "2",
+            "goles_visitante": "2",
+            "resultado": "E",
+            "penaltis": false,
+            "competicion": "English Premier League"
+          },
+          {
+            "fecha": "2 dic 2026",
+            "rival": "Aston Villa",
+            "local": false,
+            "goles_local": "2",
+            "goles_visitante": "1",
+            "resultado": "D",
+            "penaltis": false,
+            "competicion": "English Premier League"
+          },
+          {
+            "fecha": "29 nov 2026",
+            "rival": "Liverpool",
+            "local": true,
+            "goles_local": "1",
+            "goles_visitante": "1",
+            "resultado": "E",
+            "penaltis": false,
+            "competicion": "English Premier League"
+          }
+        ],
+        "away": [
+          {
+            "fecha": "20 dic 2026",
+            "rival": "Crystal Palace",
+            "local": true,
+            "goles_local": "2",
+            "goles_visitante": "2",
+            "resultado": "E",
+            "penaltis": false,
+            "competicion": "English Premier League"
+          },
+          {
+            "fecha": "13 dic 2026",
+            "rival": "Nottingham Forest",
+            "local": true,
+            "goles_local": "2",
+            "goles_visitante": "2",
+            "resultado": "E",
+            "penaltis": false,
+            "competicion": "English Premier League"
+          },
+          {
+            "fecha": "6 dic 2026",
+            "rival": "Newcastle United",
+            "local": false,
+            "goles_local": "0",
+            "goles_visitante": "1",
+            "resultado": "V",
+            "penaltis": false,
+            "competicion": "English Premier League"
+          },
+          {
+            "fecha": "2 dic 2026",
+            "rival": "Liverpool",
+            "local": false,
+            "goles_local": "2",
+            "goles_visitante": "1",
+            "resultado": "D",
+            "penaltis": false,
+            "competicion": "English Premier League"
+          },
+          {
+            "fecha": "29 nov 2026",
+            "rival": "Tottenham Hotspur",
+            "local": true,
+            "goles_local": "0",
+            "goles_visitante": "2",
+            "resultado": "D",
+            "penaltis": false,
+            "competicion": "English Premier League"
+          }
+        ]
+      },
+      "h2h": {
+        "resumen": "Serie empatada 2-2-1",
+        "etiqueta": "Last 5 Matchups",
+        "partidos": [
+          {
+            "fecha": "17 may 2026",
+            "local": "Everton",
+            "visitante": "Sunderland",
+            "goles_local": "1",
+            "goles_visitante": "3"
+          },
+          {
+            "fecha": "10 ene 2026",
+            "local": "Everton",
+            "visitante": "Sunderland",
+            "goles_local": "1",
+            "goles_visitante": "1"
+          },
+          {
+            "fecha": "3 nov 2025",
+            "local": "Sunderland",
+            "visitante": "Everton",
+            "goles_local": "1",
+            "goles_visitante": "1"
+          },
+          {
+            "fecha": "20 sep 2017",
+            "local": "Everton",
+            "visitante": "Sunderland",
+            "goles_local": "3",
+            "goles_visitante": "0"
+          },
+          {
+            "fecha": "25 feb 2017",
+            "local": "Everton",
+            "visitante": "Sunderland",
+            "goles_local": "2",
+            "goles_visitante": "0"
+          }
+        ]
+      },
+      "standings": {
+        "home": {
+          "pos": "14",
+          "pts": "18",
+          "pj": "16",
+          "g": "4",
+          "e": "6",
+          "p": "6",
+          "dg": "-5",
+          "récord": "4-6-6"
+        },
+        "away": {
+          "pos": "16",
+          "pts": "14",
+          "pj": "16",
+          "g": "3",
+          "e": "5",
+          "p": "8",
+          "dg": "-11",
+          "récord": "3-5-8"
+        }
+      },
+      "lineup": {
+        "alineacion_publicada": false,
+        "jugadores": {
+          "local": [],
+          "visita": []
+        },
+        "jugadores_en_roster": 0
+      },
+      "estadio": {
+        "nombre": "Hill Dickinson Stadium",
+        "ciudad": "Liverpool",
+        "pais": "England"
+      },
+      "sources": {
+        "standings_header": "English Premier League Standings"
+      },
+      "fuente_detalle": "generado"
+    },
+    "fulham-vs-brighton-hove-albion": {
+      "home": "Fulham",
+      "away": "Brighton & Hove Albion",
+      "league": "Premier League",
+      "day": "sáb",
+      "time": "Dec 26 · 09:00",
+      "espn_event_id": "401878734",
+      "lastFive": {
+        "home": [
+          {
+            "fecha": "19 dic 2026",
+            "rival": "Leeds United",
+            "local": false,
+            "goles_local": "3",
+            "goles_visitante": "0",
+            "resultado": "D",
+            "penaltis": false,
+            "competicion": "English Premier League"
+          },
+          {
+            "fecha": "12 dic 2026",
+            "rival": "Brentford",
+            "local": true,
+            "goles_local": "0",
+            "goles_visitante": "2",
+            "resultado": "D",
+            "penaltis": false,
+            "competicion": "English Premier League"
+          },
+          {
+            "fecha": "6 dic 2026",
+            "rival": "Everton",
+            "local": false,
+            "goles_local": "2",
+            "goles_visitante": "2",
+            "resultado": "E",
+            "penaltis": false,
+            "competicion": "English Premier League"
+          },
+          {
+            "fecha": "3 dic 2026",
+            "rival": "Tottenham Hotspur",
+            "local": false,
+            "goles_local": "1",
+            "goles_visitante": "1",
+            "resultado": "E",
+            "penaltis": false,
+            "competicion": "English Premier League"
+          },
+          {
+            "fecha": "29 nov 2026",
+            "rival": "AFC Bournemouth",
+            "local": true,
+            "goles_local": "1",
+            "goles_visitante": "2",
+            "resultado": "D",
+            "penaltis": false,
+            "competicion": "English Premier League"
+          }
+        ],
+        "away": [
+          {
+            "fecha": "20 dic 2026",
+            "rival": "Ipswich Town",
+            "local": true,
+            "goles_local": "4",
+            "goles_visitante": "0",
+            "resultado": "V",
+            "penaltis": false,
+            "competicion": "English Premier League"
+          },
+          {
+            "fecha": "13 dic 2026",
+            "rival": "Everton",
+            "local": true,
+            "goles_local": "2",
+            "goles_visitante": "1",
+            "resultado": "V",
+            "penaltis": false,
+            "competicion": "English Premier League"
+          },
+          {
+            "fecha": "5 dic 2026",
+            "rival": "Nottingham Forest",
+            "local": false,
+            "goles_local": "0",
+            "goles_visitante": "0",
+            "resultado": "E",
+            "penaltis": false,
+            "competicion": "English Premier League"
+          },
+          {
+            "fecha": "2 dic 2026",
+            "rival": "AFC Bournemouth",
+            "local": false,
+            "goles_local": "0",
+            "goles_visitante": "0",
+            "resultado": "E",
+            "penaltis": false,
+            "competicion": "English Premier League"
+          },
+          {
+            "fecha": "29 nov 2026",
+            "rival": "Newcastle United",
+            "local": true,
+            "goles_local": "0",
+            "goles_visitante": "1",
+            "resultado": "D",
+            "penaltis": false,
+            "competicion": "English Premier League"
+          }
+        ]
+      },
+      "h2h": {
+        "resumen": "FUL lidera la serie 3-1-1",
+        "etiqueta": "Last 5 Matchups",
+        "partidos": [
+          {
+            "fecha": "24 ene 2026",
+            "local": "Fulham",
+            "visitante": "Brighton & Hove Albion",
+            "goles_local": "2",
+            "goles_visitante": "1"
+          },
+          {
+            "fecha": "16 ago 2025",
+            "local": "Brighton & Hove Albion",
+            "visitante": "Fulham",
+            "goles_local": "1",
+            "goles_visitante": "1"
+          },
+          {
+            "fecha": "8 mar 2025",
+            "local": "Brighton & Hove Albion",
+            "visitante": "Fulham",
+            "goles_local": "2",
+            "goles_visitante": "1"
+          },
+          {
+            "fecha": "5 dic 2024",
+            "local": "Fulham",
+            "visitante": "Brighton & Hove Albion",
+            "goles_local": "3",
+            "goles_visitante": "1"
+          },
+          {
+            "fecha": "2 mar 2024",
+            "local": "Fulham",
+            "visitante": "Brighton & Hove Albion",
+            "goles_local": "3",
+            "goles_visitante": "0"
+          }
+        ]
+      },
+      "standings": {
+        "home": {
+          "pos": "17",
+          "pts": "13",
+          "pj": "16",
+          "g": "2",
+          "e": "7",
+          "p": "7",
+          "dg": "-8",
+          "récord": "2-7-7"
+        },
+        "away": {
+          "pos": "3",
+          "pts": "30",
+          "pj": "16",
+          "g": "9",
+          "e": "3",
+          "p": "4",
+          "dg": "+21",
+          "récord": "9-3-4"
+        }
+      },
+      "lineup": {
+        "alineacion_publicada": false,
+        "jugadores": {
+          "local": [],
+          "visita": []
+        },
+        "jugadores_en_roster": 0
+      },
+      "estadio": {
+        "nombre": "Craven Cottage",
+        "ciudad": "London",
+        "pais": "England"
+      },
+      "sources": {
+        "standings_header": "English Premier League Standings"
+      },
+      "fuente_detalle": "generado"
+    },
+    "hull-city-vs-liverpool": {
+      "home": "Hull City",
+      "away": "Liverpool",
+      "league": "Premier League",
+      "day": "sáb",
+      "time": "Dec 26 · 11:30",
+      "espn_event_id": "401878733",
+      "lastFive": {
+        "home": [
+          {
+            "fecha": "19 dic 2026",
+            "rival": "Manchester City",
+            "local": false,
+            "goles_local": "2",
+            "goles_visitante": "1",
+            "resultado": "D",
+            "penaltis": false,
+            "competicion": "English Premier League"
+          },
+          {
+            "fecha": "14 dic 2026",
+            "rival": "Tottenham Hotspur",
+            "local": true,
+            "goles_local": "2",
+            "goles_visitante": "0",
+            "resultado": "V",
+            "penaltis": false,
+            "competicion": "English Premier League"
+          },
+          {
+            "fecha": "5 dic 2026",
+            "rival": "AFC Bournemouth",
+            "local": false,
+            "goles_local": "0",
+            "goles_visitante": "2",
+            "resultado": "V",
+            "penaltis": false,
+            "competicion": "English Premier League"
+          },
+          {
+            "fecha": "2 dic 2026",
+            "rival": "Nottingham Forest",
+            "local": true,
+            "goles_local": "1",
+            "goles_visitante": "1",
+            "resultado": "E",
+            "penaltis": false,
+            "competicion": "English Premier League"
+          },
+          {
+            "fecha": "29 nov 2026",
+            "rival": "Crystal Palace",
+            "local": false,
+            "goles_local": "2",
+            "goles_visitante": "3",
+            "resultado": "V",
+            "penaltis": false,
+            "competicion": "English Premier League"
+          }
+        ],
+        "away": [
+          {
+            "fecha": "19 dic 2026",
+            "rival": "Tottenham Hotspur",
+            "local": true,
+            "goles_local": "2",
+            "goles_visitante": "1",
+            "resultado": "V",
+            "penaltis": false,
+            "competicion": "English Premier League"
+          },
+          {
+            "fecha": "12 dic 2026",
+            "rival": "Leeds United",
+            "local": true,
+            "goles_local": "0",
+            "goles_visitante": "0",
+            "resultado": "E",
+            "penaltis": false,
+            "competicion": "English Premier League"
+          },
+          {
+            "fecha": "5 dic 2026",
+            "rival": "Chelsea",
+            "local": false,
+            "goles_local": "3",
+            "goles_visitante": "0",
+            "resultado": "D",
+            "penaltis": false,
+            "competicion": "English Premier League"
+          },
+          {
+            "fecha": "2 dic 2026",
+            "rival": "Sunderland",
+            "local": true,
+            "goles_local": "2",
+            "goles_visitante": "1",
+            "resultado": "V",
+            "penaltis": false,
+            "competicion": "English Premier League"
+          },
+          {
+            "fecha": "29 nov 2026",
+            "rival": "Everton",
+            "local": false,
+            "goles_local": "1",
+            "goles_visitante": "1",
+            "resultado": "E",
+            "penaltis": false,
+            "competicion": "English Premier League"
+          }
+        ]
+      },
+      "h2h": {
+        "resumen": "Serie empatada 2-2-1",
+        "etiqueta": "Last 5 Matchups",
+        "partidos": [
+          {
+            "fecha": "4 feb 2017",
+            "local": "Hull City",
+            "visitante": "Liverpool",
+            "goles_local": "2",
+            "goles_visitante": "0"
+          },
+          {
+            "fecha": "24 sep 2016",
+            "local": "Liverpool",
+            "visitante": "Hull City",
+            "goles_local": "5",
+            "goles_visitante": "1"
+          },
+          {
+            "fecha": "28 abr 2015",
+            "local": "Hull City",
+            "visitante": "Liverpool",
+            "goles_local": "1",
+            "goles_visitante": "0"
+          },
+          {
+            "fecha": "25 oct 2014",
+            "local": "Liverpool",
+            "visitante": "Hull City",
+            "goles_local": "0",
+            "goles_visitante": "0"
+          },
+          {
+            "fecha": "1 ene 2014",
+            "local": "Liverpool",
+            "visitante": "Hull City",
+            "goles_local": "2",
+            "goles_visitante": "0"
+          }
+        ]
+      },
+      "standings": {
+        "home": {
+          "pos": "9",
+          "pts": "24",
+          "pj": "16",
+          "g": "6",
+          "e": "6",
+          "p": "4",
+          "dg": "+6",
+          "récord": "6-6-4"
+        },
+        "away": {
+          "pos": "4",
+          "pts": "29",
+          "pj": "16",
+          "g": "8",
+          "e": "5",
+          "p": "3",
+          "dg": "+7",
+          "récord": "8-5-3"
+        }
+      },
+      "lineup": {
+        "alineacion_publicada": false,
+        "jugadores": {
+          "local": [],
+          "visita": []
+        },
+        "jugadores_en_roster": 0
+      },
+      "estadio": {
+        "nombre": "The MKM Stadium",
+        "ciudad": "Hull",
+        "pais": "England"
+      },
+      "sources": {
+        "standings_header": "English Premier League Standings"
+      },
+      "fuente_detalle": "generado"
+    },
+    "ipswich-town-vs-brentford": {
+      "home": "Ipswich Town",
+      "away": "Brentford",
+      "league": "Premier League",
+      "day": "sáb",
+      "time": "Dec 26 · 09:00",
+      "espn_event_id": "401879196",
+      "lastFive": {
+        "home": [
+          {
+            "fecha": "20 dic 2026",
+            "rival": "Brighton & Hove Albion",
+            "local": false,
+            "goles_local": "4",
+            "goles_visitante": "0",
+            "resultado": "D",
+            "penaltis": false,
+            "competicion": "English Premier League"
+          },
+          {
+            "fecha": "12 dic 2026",
+            "rival": "Newcastle United",
+            "local": true,
+            "goles_local": "0",
+            "goles_visitante": "3",
+            "resultado": "D",
+            "penaltis": false,
+            "competicion": "English Premier League"
+          },
+          {
+            "fecha": "5 dic 2026",
+            "rival": "Leeds United",
+            "local": false,
+            "goles_local": "2",
+            "goles_visitante": "1",
+            "resultado": "D",
+            "penaltis": false,
+            "competicion": "English Premier League"
+          },
+          {
+            "fecha": "1 dic 2026",
+            "rival": "Coventry City",
+            "local": false,
+            "goles_local": "2",
+            "goles_visitante": "0",
+            "resultado": "D",
+            "penaltis": false,
+            "competicion": "English Premier League"
+          },
+          {
+            "fecha": "28 nov 2026",
+            "rival": "Aston Villa",
+            "local": true,
+            "goles_local": "2",
+            "goles_visitante": "2",
+            "resultado": "E",
+            "penaltis": false,
+            "competicion": "English Premier League"
+          }
+        ],
+        "away": [
+          {
+            "fecha": "19 dic 2026",
+            "rival": "Newcastle United",
+            "local": true,
+            "goles_local": "1",
+            "goles_visitante": "4",
+            "resultado": "D",
+            "penaltis": false,
+            "competicion": "English Premier League"
+          },
+          {
+            "fecha": "12 dic 2026",
+            "rival": "Fulham",
+            "local": false,
+            "goles_local": "0",
+            "goles_visitante": "2",
+            "resultado": "V",
+            "penaltis": false,
+            "competicion": "English Premier League"
+          },
+          {
+            "fecha": "5 dic 2026",
+            "rival": "Manchester City",
+            "local": true,
+            "goles_local": "1",
+            "goles_visitante": "1",
+            "resultado": "E",
+            "penaltis": false,
+            "competicion": "English Premier League"
+          },
+          {
+            "fecha": "2 dic 2026",
+            "rival": "Arsenal",
+            "local": true,
+            "goles_local": "1",
+            "goles_visitante": "1",
+            "resultado": "E",
+            "penaltis": false,
+            "competicion": "English Premier League"
+          },
+          {
+            "fecha": "28 nov 2026",
+            "rival": "Manchester United",
+            "local": false,
+            "goles_local": "0",
+            "goles_visitante": "4",
+            "resultado": "V",
+            "penaltis": false,
+            "competicion": "English Premier League"
+          }
+        ]
+      },
+      "h2h": {
+        "resumen": "BRE lidera la serie 4-0-1",
+        "etiqueta": "Last 5 Matchups",
+        "partidos": [
+          {
+            "fecha": "10 may 2025",
+            "local": "Ipswich Town",
+            "visitante": "Brentford",
+            "goles_local": "0",
+            "goles_visitante": "1"
+          },
+          {
+            "fecha": "26 oct 2024",
+            "local": "Brentford",
+            "visitante": "Ipswich Town",
+            "goles_local": "4",
+            "goles_visitante": "3"
+          },
+          {
+            "fecha": "10 abr 2019",
+            "local": "Brentford",
+            "visitante": "Ipswich Town",
+            "goles_local": "2",
+            "goles_visitante": "0"
+          },
+          {
+            "fecha": "18 sep 2018",
+            "local": "Ipswich Town",
+            "visitante": "Brentford",
+            "goles_local": "1",
+            "goles_visitante": "1"
+          },
+          {
+            "fecha": "7 abr 2018",
+            "local": "Brentford",
+            "visitante": "Ipswich Town",
+            "goles_local": "1",
+            "goles_visitante": "0"
+          }
+        ]
+      },
+      "standings": {
+        "home": {
+          "pos": "19",
+          "pts": "12",
+          "pj": "16",
+          "g": "3",
+          "e": "3",
+          "p": "10",
+          "dg": "-17",
+          "récord": "3-3-10"
+        },
+        "away": {
+          "pos": "6",
+          "pts": "25",
+          "pj": "16",
+          "g": "6",
+          "e": "7",
+          "p": "3",
+          "dg": "+12",
+          "récord": "6-7-3"
+        }
+      },
+      "lineup": {
+        "alineacion_publicada": false,
+        "jugadores": {
+          "local": [],
+          "visita": []
+        },
+        "jugadores_en_roster": 0
+      },
+      "estadio": {
+        "nombre": "Portman Road",
+        "ciudad": "Ipswich",
+        "pais": "England"
+      },
+      "sources": {
+        "standings_header": "English Premier League Standings"
+      },
+      "fuente_detalle": "generado"
+    },
+    "newcastle-united-vs-manchester-city": {
+      "home": "Newcastle United",
+      "away": "Manchester City",
+      "league": "Premier League",
+      "day": "sáb",
+      "time": "Dec 26 · 14:00",
+      "espn_event_id": "401878732",
+      "lastFive": {
+        "home": [
+          {
+            "fecha": "19 dic 2026",
+            "rival": "Brentford",
+            "local": false,
+            "goles_local": "1",
+            "goles_visitante": "4",
+            "resultado": "V",
+            "penaltis": false,
+            "competicion": "English Premier League"
+          },
+          {
+            "fecha": "12 dic 2026",
+            "rival": "Ipswich Town",
+            "local": false,
+            "goles_local": "0",
+            "goles_visitante": "3",
+            "resultado": "V",
+            "penaltis": false,
+            "competicion": "English Premier League"
+          },
+          {
+            "fecha": "6 dic 2026",
+            "rival": "Sunderland",
+            "local": true,
+            "goles_local": "0",
+            "goles_visitante": "1",
+            "resultado": "D",
+            "penaltis": false,
+            "competicion": "English Premier League"
+          },
+          {
+            "fecha": "2 dic 2026",
+            "rival": "Manchester United",
+            "local": true,
+            "goles_local": "2",
+            "goles_visitante": "1",
+            "resultado": "V",
+            "penaltis": false,
+            "competicion": "English Premier League"
+          },
+          {
+            "fecha": "29 nov 2026",
+            "rival": "Brighton & Hove Albion",
+            "local": false,
+            "goles_local": "0",
+            "goles_visitante": "1",
+            "resultado": "V",
+            "penaltis": false,
+            "competicion": "English Premier League"
+          }
+        ],
+        "away": [
+          {
+            "fecha": "19 dic 2026",
+            "rival": "Hull City",
+            "local": true,
+            "goles_local": "2",
+            "goles_visitante": "1",
+            "resultado": "V",
+            "penaltis": false,
+            "competicion": "English Premier League"
+          },
+          {
+            "fecha": "12 dic 2026",
+            "rival": "Chelsea",
+            "local": true,
+            "goles_local": "3",
+            "goles_visitante": "3",
+            "resultado": "E",
+            "penaltis": false,
+            "competicion": "English Premier League"
+          },
+          {
+            "fecha": "5 dic 2026",
+            "rival": "Brentford",
+            "local": false,
+            "goles_local": "1",
+            "goles_visitante": "1",
+            "resultado": "E",
+            "penaltis": false,
+            "competicion": "English Premier League"
+          },
+          {
+            "fecha": "2 dic 2026",
+            "rival": "Leeds United",
+            "local": true,
+            "goles_local": "2",
+            "goles_visitante": "0",
+            "resultado": "V",
+            "penaltis": false,
+            "competicion": "English Premier League"
+          },
+          {
+            "fecha": "29 nov 2026",
+            "rival": "Arsenal",
+            "local": false,
+            "goles_local": "2",
+            "goles_visitante": "2",
+            "resultado": "E",
+            "penaltis": false,
+            "competicion": "English Premier League"
+          }
+        ]
+      },
+      "h2h": {
+        "resumen": "MNC lidera la serie 4-1",
+        "etiqueta": "Last 5 Matchups",
+        "partidos": [
+          {
+            "fecha": "7 mar 2026",
+            "local": "Newcastle United",
+            "visitante": "Manchester City",
+            "goles_local": "1",
+            "goles_visitante": "3"
+          },
+          {
+            "fecha": "21 feb 2026",
+            "local": "Manchester City",
+            "visitante": "Newcastle United",
+            "goles_local": "2",
+            "goles_visitante": "1"
+          },
+          {
+            "fecha": "4 feb 2026",
+            "local": "Manchester City",
+            "visitante": "Newcastle United",
+            "goles_local": "3",
+            "goles_visitante": "1"
+          },
+          {
+            "fecha": "13 ene 2026",
+            "local": "Newcastle United",
+            "visitante": "Manchester City",
+            "goles_local": "0",
+            "goles_visitante": "2"
+          },
+          {
+            "fecha": "22 nov 2025",
+            "local": "Newcastle United",
+            "visitante": "Manchester City",
+            "goles_local": "2",
+            "goles_visitante": "1"
+          }
+        ]
+      },
+      "standings": {
+        "home": {
+          "pos": "8",
+          "pts": "25",
+          "pj": "16",
+          "g": "7",
+          "e": "4",
+          "p": "5",
+          "dg": "+4",
+          "récord": "7-4-5"
+        },
+        "away": {
+          "pos": "2",
+          "pts": "31",
+          "pj": "16",
+          "g": "9",
+          "e": "4",
+          "p": "3",
+          "dg": "+11",
+          "récord": "9-4-3"
+        }
+      },
+      "lineup": {
+        "alineacion_publicada": false,
+        "jugadores": {
+          "local": [],
+          "visita": []
+        },
+        "jugadores_en_roster": 0
+      },
+      "estadio": {
+        "nombre": "St. James' Park",
+        "ciudad": "Newcastle-upon-Tyne",
+        "pais": "England"
+      },
+      "sources": {
+        "standings_header": "English Premier League Standings"
+      },
+      "fuente_detalle": "generado"
+    },
+    "tottenham-hotspur-vs-afc-bournemouth": {
+      "home": "Tottenham Hotspur",
+      "away": "AFC Bournemouth",
+      "league": "Premier League",
+      "day": "sáb",
+      "time": "Dec 26 · 09:00",
+      "espn_event_id": "401878731",
+      "lastFive": {
+        "home": [
+          {
+            "fecha": "19 dic 2026",
+            "rival": "Liverpool",
+            "local": false,
+            "goles_local": "2",
+            "goles_visitante": "1",
+            "resultado": "D",
+            "penaltis": false,
+            "competicion": "English Premier League"
+          },
+          {
+            "fecha": "14 dic 2026",
+            "rival": "Hull City",
+            "local": false,
+            "goles_local": "2",
+            "goles_visitante": "0",
+            "resultado": "D",
+            "penaltis": false,
+            "competicion": "English Premier League"
+          },
+          {
+            "fecha": "6 dic 2026",
+            "rival": "Arsenal",
+            "local": true,
+            "goles_local": "1",
+            "goles_visitante": "1",
+            "resultado": "E",
+            "penaltis": false,
+            "competicion": "English Premier League"
+          },
+          {
+            "fecha": "3 dic 2026",
+            "rival": "Fulham",
+            "local": true,
+            "goles_local": "1",
+            "goles_visitante": "1",
+            "resultado": "E",
+            "penaltis": false,
+            "competicion": "English Premier League"
+          },
+          {
+            "fecha": "29 nov 2026",
+            "rival": "Sunderland",
+            "local": false,
+            "goles_local": "0",
+            "goles_visitante": "2",
+            "resultado": "V",
+            "penaltis": false,
+            "competicion": "English Premier League"
+          }
+        ],
+        "away": [
+          {
+            "fecha": "19 dic 2026",
+            "rival": "Coventry City",
+            "local": true,
+            "goles_local": "1",
+            "goles_visitante": "1",
+            "resultado": "E",
+            "penaltis": false,
+            "competicion": "English Premier League"
+          },
+          {
+            "fecha": "13 dic 2026",
+            "rival": "Arsenal",
+            "local": false,
+            "goles_local": "4",
+            "goles_visitante": "1",
+            "resultado": "D",
+            "penaltis": false,
+            "competicion": "English Premier League"
+          },
+          {
+            "fecha": "5 dic 2026",
+            "rival": "Hull City",
+            "local": true,
+            "goles_local": "0",
+            "goles_visitante": "2",
+            "resultado": "D",
+            "penaltis": false,
+            "competicion": "English Premier League"
+          },
+          {
+            "fecha": "2 dic 2026",
+            "rival": "Brighton & Hove Albion",
+            "local": true,
+            "goles_local": "0",
+            "goles_visitante": "0",
+            "resultado": "E",
+            "penaltis": false,
+            "competicion": "English Premier League"
+          },
+          {
+            "fecha": "29 nov 2026",
+            "rival": "Fulham",
+            "local": false,
+            "goles_local": "1",
+            "goles_visitante": "2",
+            "resultado": "V",
+            "penaltis": false,
+            "competicion": "English Premier League"
+          }
+        ]
+      },
+      "h2h": {
+        "resumen": "BOU lidera la serie 3-1-1",
+        "etiqueta": "Last 5 Matchups",
+        "partidos": [
+          {
+            "fecha": "7 ene 2026",
+            "local": "AFC Bournemouth",
+            "visitante": "Tottenham Hotspur",
+            "goles_local": "3",
+            "goles_visitante": "2"
+          },
+          {
+            "fecha": "30 ago 2025",
+            "local": "Tottenham Hotspur",
+            "visitante": "AFC Bournemouth",
+            "goles_local": "0",
+            "goles_visitante": "1"
+          },
+          {
+            "fecha": "9 mar 2025",
+            "local": "Tottenham Hotspur",
+            "visitante": "AFC Bournemouth",
+            "goles_local": "2",
+            "goles_visitante": "2"
+          },
+          {
+            "fecha": "5 dic 2024",
+            "local": "AFC Bournemouth",
+            "visitante": "Tottenham Hotspur",
+            "goles_local": "1",
+            "goles_visitante": "0"
+          },
+          {
+            "fecha": "31 dic 2023",
+            "local": "Tottenham Hotspur",
+            "visitante": "AFC Bournemouth",
+            "goles_local": "3",
+            "goles_visitante": "1"
+          }
+        ]
+      },
+      "standings": {
+        "home": {
+          "pos": "12",
+          "pts": "20",
+          "pj": "16",
+          "g": "5",
+          "e": "5",
+          "p": "6",
+          "dg": "0",
+          "récord": "5-5-6"
+        },
+        "away": {
+          "pos": "11",
+          "pts": "23",
+          "pj": "16",
+          "g": "6",
+          "e": "5",
+          "p": "5",
+          "dg": "0",
+          "récord": "6-5-5"
+        }
+      },
+      "lineup": {
+        "alineacion_publicada": false,
+        "jugadores": {
+          "local": [],
+          "visita": []
+        },
+        "jugadores_en_roster": 0
+      },
+      "estadio": {
+        "nombre": "Tottenham Hotspur Stadium",
+        "ciudad": "London",
+        "pais": "England"
+      },
+      "sources": {
+        "standings_header": "English Premier League Standings"
+      },
+      "fuente_detalle": "generado"
+    },
+    "coventry-city-vs-chelsea": {
+      "home": "Coventry City",
+      "away": "Chelsea",
+      "league": "Premier League",
+      "day": "dom",
+      "time": "Dec 27 · 08:00",
+      "espn_event_id": "401878736",
+      "lastFive": {
+        "home": [
+          {
+            "fecha": "19 dic 2026",
+            "rival": "AFC Bournemouth",
+            "local": false,
+            "goles_local": "1",
+            "goles_visitante": "1",
+            "resultado": "E",
+            "penaltis": false,
+            "competicion": "English Premier League"
+          },
+          {
+            "fecha": "13 dic 2026",
+            "rival": "Aston Villa",
+            "local": true,
+            "goles_local": "0",
+            "goles_visitante": "6",
+            "resultado": "D",
+            "penaltis": false,
+            "competicion": "English Premier League"
+          },
+          {
+            "fecha": "5 dic 2026",
+            "rival": "Manchester United",
+            "local": false,
+            "goles_local": "3",
+            "goles_visitante": "1",
+            "resultado": "D",
+            "penaltis": false,
+            "competicion": "English Premier League"
+          },
+          {
+            "fecha": "1 dic 2026",
+            "rival": "Ipswich Town",
+            "local": true,
+            "goles_local": "2",
+            "goles_visitante": "0",
+            "resultado": "V",
+            "penaltis": false,
+            "competicion": "English Premier League"
+          },
+          {
+            "fecha": "28 nov 2026",
+            "rival": "Leeds United",
+            "local": false,
+            "goles_local": "3",
+            "goles_visitante": "0",
+            "resultado": "D",
+            "penaltis": false,
+            "competicion": "English Premier League"
+          }
+        ],
+        "away": [
+          {
+            "fecha": "12 dic 2026",
+            "rival": "Manchester City",
+            "local": false,
+            "goles_local": "3",
+            "goles_visitante": "3",
+            "resultado": "E",
+            "penaltis": false,
+            "competicion": "English Premier League"
+          },
+          {
+            "fecha": "5 dic 2026",
+            "rival": "Liverpool",
+            "local": true,
+            "goles_local": "3",
+            "goles_visitante": "0",
+            "resultado": "V",
+            "penaltis": false,
+            "competicion": "English Premier League"
+          },
+          {
+            "fecha": "2 dic 2026",
+            "rival": "Crystal Palace",
+            "local": true,
+            "goles_local": "2",
+            "goles_visitante": "1",
+            "resultado": "V",
+            "penaltis": false,
+            "competicion": "English Premier League"
+          },
+          {
+            "fecha": "27 nov 2026",
+            "rival": "Nottingham Forest",
+            "local": false,
+            "goles_local": "3",
+            "goles_visitante": "2",
+            "resultado": "D",
+            "penaltis": false,
+            "competicion": "English Premier League"
+          },
+          {
+            "fecha": "21 nov 2026",
+            "rival": "Leeds United",
+            "local": true,
+            "goles_local": "1",
+            "goles_visitante": "4",
+            "resultado": "D",
+            "penaltis": false,
+            "competicion": "English Premier League"
+          }
+        ]
+      },
+      "h2h": {
+        "resumen": "CHE lidera la serie 2-0",
+        "etiqueta": "Last 2 Matchups",
+        "partidos": [
+          {
+            "fecha": "7 mar 2009",
+            "local": "Coventry City",
+            "visitante": "Chelsea",
+            "goles_local": "0",
+            "goles_visitante": "2"
+          },
+          {
+            "fecha": "9 oct 2001",
+            "local": "Coventry City",
+            "visitante": "Chelsea",
+            "goles_local": "0",
+            "goles_visitante": "2"
+          }
+        ]
+      },
+      "standings": {
+        "home": {
+          "pos": "15",
+          "pts": "16",
+          "pj": "16",
+          "g": "5",
+          "e": "1",
+          "p": "10",
+          "dg": "-17",
+          "récord": "5-1-10"
+        },
+        "away": {
+          "pos": "10",
+          "pts": "23",
+          "pj": "16",
+          "g": "7",
+          "e": "2",
+          "p": "7",
+          "dg": "+1",
+          "récord": "7-2-7"
+        }
+      },
+      "lineup": {
+        "alineacion_publicada": false,
+        "jugadores": {
+          "local": [],
+          "visita": []
+        },
+        "jugadores_en_roster": 0
+      },
+      "estadio": {
+        "nombre": "Coventry Building Society Arena",
+        "ciudad": "Coventry",
+        "pais": "England"
+      },
+      "sources": {
+        "standings_header": "English Premier League Standings"
+      },
+      "fuente_detalle": "generado"
+    },
+    "crystal-palace-vs-arsenal": {
+      "home": "Crystal Palace",
+      "away": "Arsenal",
+      "league": "Premier League",
+      "day": "dom",
+      "time": "Dec 27 · 13:00",
+      "espn_event_id": "401878735",
+      "lastFive": {
+        "home": [
+          {
+            "fecha": "20 dic 2026",
+            "rival": "Sunderland",
+            "local": false,
+            "goles_local": "2",
+            "goles_visitante": "2",
+            "resultado": "E",
+            "penaltis": false,
+            "competicion": "English Premier League"
+          },
+          {
+            "fecha": "13 dic 2026",
+            "rival": "Manchester United",
+            "local": true,
+            "goles_local": "2",
+            "goles_visitante": "1",
+            "resultado": "V",
+            "penaltis": false,
+            "competicion": "English Premier League"
+          },
+          {
+            "fecha": "5 dic 2026",
+            "rival": "Aston Villa",
+            "local": false,
+            "goles_local": "3",
+            "goles_visitante": "3",
+            "resultado": "E",
+            "penaltis": false,
+            "competicion": "English Premier League"
+          },
+          {
+            "fecha": "2 dic 2026",
+            "rival": "Chelsea",
+            "local": false,
+            "goles_local": "2",
+            "goles_visitante": "1",
+            "resultado": "D",
+            "penaltis": false,
+            "competicion": "English Premier League"
+          },
+          {
+            "fecha": "29 nov 2026",
+            "rival": "Hull City",
+            "local": true,
+            "goles_local": "2",
+            "goles_visitante": "3",
+            "resultado": "D",
+            "penaltis": false,
+            "competicion": "English Premier League"
+          }
+        ],
+        "away": [
+          {
+            "fecha": "20 dic 2026",
+            "rival": "Manchester United",
+            "local": true,
+            "goles_local": "3",
+            "goles_visitante": "2",
+            "resultado": "V",
+            "penaltis": false,
+            "competicion": "English Premier League"
+          },
+          {
+            "fecha": "13 dic 2026",
+            "rival": "AFC Bournemouth",
+            "local": true,
+            "goles_local": "4",
+            "goles_visitante": "1",
+            "resultado": "V",
+            "penaltis": false,
+            "competicion": "English Premier League"
+          },
+          {
+            "fecha": "6 dic 2026",
+            "rival": "Tottenham Hotspur",
+            "local": false,
+            "goles_local": "1",
+            "goles_visitante": "1",
+            "resultado": "E",
+            "penaltis": false,
+            "competicion": "English Premier League"
+          },
+          {
+            "fecha": "2 dic 2026",
+            "rival": "Brentford",
+            "local": false,
+            "goles_local": "1",
+            "goles_visitante": "1",
+            "resultado": "E",
+            "penaltis": false,
+            "competicion": "English Premier League"
+          },
+          {
+            "fecha": "29 nov 2026",
+            "rival": "Manchester City",
+            "local": true,
+            "goles_local": "2",
+            "goles_visitante": "2",
+            "resultado": "E",
+            "penaltis": false,
+            "competicion": "English Premier League"
+          }
+        ]
+      },
+      "h2h": {
+        "resumen": "ARS lidera la serie 4-0-1",
+        "etiqueta": "Last 5 Matchups",
+        "partidos": [
+          {
+            "fecha": "24 may 2026",
+            "local": "Crystal Palace",
+            "visitante": "Arsenal",
+            "goles_local": "1",
+            "goles_visitante": "2"
+          },
+          {
+            "fecha": "23 dic 2025",
+            "local": "Arsenal",
+            "visitante": "Crystal Palace",
+            "goles_local": "1",
+            "goles_visitante": "1"
+          },
+          {
+            "fecha": "26 oct 2025",
+            "local": "Arsenal",
+            "visitante": "Crystal Palace",
+            "goles_local": "1",
+            "goles_visitante": "0"
+          },
+          {
+            "fecha": "23 abr 2025",
+            "local": "Arsenal",
+            "visitante": "Crystal Palace",
+            "goles_local": "2",
+            "goles_visitante": "2"
+          },
+          {
+            "fecha": "21 dic 2024",
+            "local": "Crystal Palace",
+            "visitante": "Arsenal",
+            "goles_local": "1",
+            "goles_visitante": "5"
+          }
+        ]
+      },
+      "standings": {
+        "home": {
+          "pos": "18",
+          "pts": "12",
+          "pj": "16",
+          "g": "3",
+          "e": "3",
+          "p": "10",
+          "dg": "-16",
+          "récord": "3-3-10"
+        },
+        "away": {
+          "pos": "1",
+          "pts": "37",
+          "pj": "16",
+          "g": "11",
+          "e": "4",
+          "p": "1",
+          "dg": "+14",
+          "récord": "11-4-1"
+        }
+      },
+      "lineup": {
+        "alineacion_publicada": false,
+        "jugadores": {
+          "local": [],
+          "visita": []
+        },
+        "jugadores_en_roster": 0
+      },
+      "estadio": {
+        "nombre": "Selhurst Park",
+        "ciudad": "London",
+        "pais": "England"
+      },
+      "sources": {
+        "standings_header": "English Premier League Standings"
+      },
+      "fuente_detalle": "generado"
+    },
+    "manchester-united-vs-nottingham-forest": {
+      "home": "Manchester United",
+      "away": "Nottingham Forest",
+      "league": "Premier League",
+      "day": "dom",
+      "time": "Dec 27 · 10:30",
+      "espn_event_id": "401879195",
+      "lastFive": {
+        "home": [
+          {
+            "fecha": "20 dic 2026",
+            "rival": "Arsenal",
+            "local": false,
+            "goles_local": "3",
+            "goles_visitante": "2",
+            "resultado": "D",
+            "penaltis": false,
+            "competicion": "English Premier League"
+          },
+          {
+            "fecha": "13 dic 2026",
+            "rival": "Crystal Palace",
+            "local": false,
+            "goles_local": "2",
+            "goles_visitante": "1",
+            "resultado": "D",
+            "penaltis": false,
+            "competicion": "English Premier League"
+          },
+          {
+            "fecha": "5 dic 2026",
+            "rival": "Coventry City",
+            "local": true,
+            "goles_local": "3",
+            "goles_visitante": "1",
+            "resultado": "V",
+            "penaltis": false,
+            "competicion": "English Premier League"
+          },
+          {
+            "fecha": "2 dic 2026",
+            "rival": "Newcastle United",
+            "local": false,
+            "goles_local": "2",
+            "goles_visitante": "1",
+            "resultado": "D",
+            "penaltis": false,
+            "competicion": "English Premier League"
+          },
+          {
+            "fecha": "28 nov 2026",
+            "rival": "Brentford",
+            "local": true,
+            "goles_local": "0",
+            "goles_visitante": "4",
+            "resultado": "D",
+            "penaltis": false,
+            "competicion": "English Premier League"
+          }
+        ],
+        "away": [
+          {
+            "fecha": "20 dic 2026",
+            "rival": "Everton",
+            "local": true,
+            "goles_local": "2",
+            "goles_visitante": "1",
+            "resultado": "V",
+            "penaltis": false,
+            "competicion": "English Premier League"
+          },
+          {
+            "fecha": "13 dic 2026",
+            "rival": "Sunderland",
+            "local": false,
+            "goles_local": "2",
+            "goles_visitante": "2",
+            "resultado": "E",
+            "penaltis": false,
+            "competicion": "English Premier League"
+          },
+          {
+            "fecha": "5 dic 2026",
+            "rival": "Brighton & Hove Albion",
+            "local": true,
+            "goles_local": "0",
+            "goles_visitante": "0",
+            "resultado": "E",
+            "penaltis": false,
+            "competicion": "English Premier League"
+          },
+          {
+            "fecha": "2 dic 2026",
+            "rival": "Hull City",
+            "local": false,
+            "goles_local": "1",
+            "goles_visitante": "1",
+            "resultado": "E",
+            "penaltis": false,
+            "competicion": "English Premier League"
+          },
+          {
+            "fecha": "27 nov 2026",
+            "rival": "Chelsea",
+            "local": true,
+            "goles_local": "3",
+            "goles_visitante": "2",
+            "resultado": "V",
+            "penaltis": false,
+            "competicion": "English Premier League"
+          }
+        ]
+      },
+      "h2h": {
+        "resumen": "Serie empatada 2-2-1",
+        "etiqueta": "Last 5 Matchups",
+        "partidos": [
+          {
+            "fecha": "17 may 2026",
+            "local": "Manchester United",
+            "visitante": "Nottingham Forest",
+            "goles_local": "3",
+            "goles_visitante": "2"
+          },
+          {
+            "fecha": "1 nov 2025",
+            "local": "Nottingham Forest",
+            "visitante": "Manchester United",
+            "goles_local": "2",
+            "goles_visitante": "2"
+          },
+          {
+            "fecha": "1 abr 2025",
+            "local": "Nottingham Forest",
+            "visitante": "Manchester United",
+            "goles_local": "1",
+            "goles_visitante": "0"
+          },
+          {
+            "fecha": "7 dic 2024",
+            "local": "Manchester United",
+            "visitante": "Nottingham Forest",
+            "goles_local": "2",
+            "goles_visitante": "3"
+          },
+          {
+            "fecha": "28 feb 2024",
+            "local": "Nottingham Forest",
+            "visitante": "Manchester United",
+            "goles_local": "0",
+            "goles_visitante": "1"
+          }
+        ]
+      },
+      "standings": {
+        "home": {
+          "pos": "20",
+          "pts": "11",
+          "pj": "16",
+          "g": "2",
+          "e": "5",
+          "p": "9",
+          "dg": "-14",
+          "récord": "2-5-9"
+        },
+        "away": {
+          "pos": "13",
+          "pts": "18",
+          "pj": "16",
+          "g": "4",
+          "e": "6",
+          "p": "6",
+          "dg": "-4",
+          "récord": "4-6-6"
+        }
+      },
+      "lineup": {
+        "alineacion_publicada": false,
+        "jugadores": {
+          "local": [],
+          "visita": []
+        },
+        "jugadores_en_roster": 0
+      },
+      "estadio": {
+        "nombre": "Old Trafford",
+        "ciudad": "Manchester",
+        "pais": "England"
+      },
+      "sources": {
+        "standings_header": "English Premier League Standings"
+      },
+      "fuente_detalle": "generado"
+    },
+    "santa-clara-vs-estrela": {
+      "home": "Santa Clara",
+      "away": "Estrela",
+      "league": "Portuguese Primeira Liga",
+      "day": "dom",
+      "time": "Dec 27 · 09:30",
+      "espn_event_id": "401885351",
+      "lastFive": {
+        "home": [
+          {
+            "fecha": "20 dic 2026",
+            "rival": "Vitória de Guimaraes",
+            "local": true,
+            "goles_local": "1",
+            "goles_visitante": "1",
+            "resultado": "E",
+            "penaltis": false,
+            "competicion": "Portuguese Primeira Liga"
+          },
+          {
+            "fecha": "12 dic 2026",
+            "rival": "Estoril",
+            "local": false,
+            "goles_local": "2",
+            "goles_visitante": "0",
+            "resultado": "D",
+            "penaltis": false,
+            "competicion": "Portuguese Primeira Liga"
+          },
+          {
+            "fecha": "5 dic 2026",
+            "rival": "FC Porto",
+            "local": true,
+            "goles_local": "2",
+            "goles_visitante": "2",
+            "resultado": "E",
+            "penaltis": false,
+            "competicion": "Portuguese Primeira Liga"
+          },
+          {
+            "fecha": "28 nov 2026",
+            "rival": "Moreirense",
+            "local": false,
+            "goles_local": "0",
+            "goles_visitante": "2",
+            "resultado": "V",
+            "penaltis": false,
+            "competicion": "Portuguese Primeira Liga"
+          },
+          {
+            "fecha": "8 nov 2026",
+            "rival": "Gil Vicente",
+            "local": true,
+            "goles_local": "1",
+            "goles_visitante": "2",
+            "resultado": "D",
+            "penaltis": false,
+            "competicion": "Portuguese Primeira Liga"
+          }
+        ],
+        "away": [
+          {
+            "fecha": "20 dic 2026",
+            "rival": "Maritimo",
+            "local": true,
+            "goles_local": "1",
+            "goles_visitante": "1",
+            "resultado": "E",
+            "penaltis": false,
+            "competicion": "Portuguese Primeira Liga"
+          },
+          {
+            "fecha": "13 dic 2026",
+            "rival": "FC Porto",
+            "local": false,
+            "goles_local": "3",
+            "goles_visitante": "2",
+            "resultado": "D",
+            "penaltis": false,
+            "competicion": "Portuguese Primeira Liga"
+          },
+          {
+            "fecha": "6 dic 2026",
+            "rival": "Gil Vicente",
+            "local": true,
+            "goles_local": "1",
+            "goles_visitante": "0",
+            "resultado": "V",
+            "penaltis": false,
+            "competicion": "Portuguese Primeira Liga"
+          },
+          {
+            "fecha": "28 nov 2026",
+            "rival": "Vitória de Guimaraes",
+            "local": false,
+            "goles_local": "1",
+            "goles_visitante": "1",
+            "resultado": "E",
+            "penaltis": false,
+            "competicion": "Portuguese Primeira Liga"
+          },
+          {
+            "fecha": "8 nov 2026",
+            "rival": "Benfica",
+            "local": true,
+            "goles_local": "2",
+            "goles_visitante": "3",
+            "resultado": "D",
+            "penaltis": false,
+            "competicion": "Portuguese Primeira Liga"
+          }
+        ]
+      },
+      "h2h": {
+        "resumen": "Serie empatada 1-1-2",
+        "etiqueta": "Last 4 Matchups",
+        "partidos": [
+          {
+            "fecha": "7 feb 2026",
+            "local": "Estrela",
+            "visitante": "Santa Clara",
+            "goles_local": "1",
+            "goles_visitante": "0"
+          },
+          {
+            "fecha": "31 ago 2025",
+            "local": "Santa Clara",
+            "visitante": "Estrela",
+            "goles_local": "0",
+            "goles_visitante": "0"
+          },
+          {
+            "fecha": "23 feb 2025",
+            "local": "Estrela",
+            "visitante": "Santa Clara",
+            "goles_local": "0",
+            "goles_visitante": "0"
+          },
+          {
+            "fecha": "21 sep 2024",
+            "local": "Santa Clara",
+            "visitante": "Estrela",
+            "goles_local": "1",
+            "goles_visitante": "0"
+          }
+        ]
+      },
+      "standings": {
+        "home": {
+          "pos": "4",
+          "pts": "26",
+          "pj": "15",
+          "g": "7",
+          "e": "5",
+          "p": "3",
+          "dg": "+8",
+          "récord": "7-5-3"
+        },
+        "away": {
+          "pos": "14",
+          "pts": "15",
+          "pj": "15",
+          "g": "3",
+          "e": "6",
+          "p": "6",
+          "dg": "-5",
+          "récord": "3-6-6"
+        }
+      },
+      "lineup": {
+        "alineacion_publicada": false,
+        "jugadores": {
+          "local": [],
+          "visita": []
+        },
+        "jugadores_en_roster": 0
+      },
+      "estadio": {
+        "nombre": "Estádio de São Miguel",
+        "ciudad": "Ponta Delgada",
+        "pais": "Portugal"
+      },
+      "sources": {
+        "standings_header": "Portuguese Primeira Liga Standings"
       },
       "fuente_detalle": "generado"
     }
