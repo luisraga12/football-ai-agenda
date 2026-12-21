@@ -1,6 +1,6 @@
 {
  "fecha_calculo": "2026-12-20",
- "generado_en_mx": "2026-12-20T17:19:22-06:00",
+ "generado_en_mx": "2026-12-20T18:01:37-06:00",
  "nota": "Recomendación: el pick con más probabilidad entre los de EV ≥ +5% en todos los mercados; color por la base de Luis (regla v5): verde (prob ≥ 60% y momio ≥ 2.0), amarillo (EV ≥ 0 y prob ≥ 25% y momio < 8.0) o rojo (todo lo demás: EV < 0, prob < 25% o momio ≥ 8.0). Alternativa amarilla: mayor EV entre los picks amarillos, distinto de la recomendación y con EV ≥ +50%. La columna en vivo usa el último snapshot del log (data/live-log); sin snapshots es 'sin datos', nunca inventada. La predicción en vivo invierte el xG de las probabilidades publicadas (no las ajustadas por XI).",
  "partidos": [
   {
@@ -3811,9 +3811,9 @@
    "liga": "Portuguese Primeira Liga",
    "home": "Santa Clara",
    "away": "Vitória de Guimaraes",
-   "estado": "in",
+   "estado": "post",
    "marcador": {
-    "local": 0,
+    "local": 1,
     "visita": 1
    },
    "recomendacion": {
@@ -3836,8 +3836,8 @@
     },
     "mejor_verde": null
    },
-   "acierto": null,
-   "acierto_texto": "Pendiente",
+   "acierto": true,
+   "acierto_texto": "Acertó",
    "vivo": {
     "tiene_datos": true,
     "motivo": null,
@@ -3860,7 +3860,7 @@
      "px": 2.5,
      "p2": 97.5
     },
-    "acierto": null
+    "acierto": false
    }
   },
   {
@@ -4564,17 +4564,17 @@
  ],
  "resumen": {
   "pre_partido": {
-   "con_resultado": 73,
-   "aciertos": 35,
+   "con_resultado": 74,
+   "aciertos": 36,
    "fallos": 38,
-   "pct_acierto": 47.9,
+   "pct_acierto": 48.6,
    "sin_datos": 0
   },
   "en_vivo": {
-   "con_resultado": 73,
+   "con_resultado": 74,
    "aciertos": 58,
-   "fallos": 15,
-   "pct_acierto": 79.5,
+   "fallos": 16,
+   "pct_acierto": 78.4,
    "sin_datos": 0
   }
  }
