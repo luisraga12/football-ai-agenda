@@ -1,0 +1,3114 @@
+{
+ "semana": "Semana 6",
+ "config": "semana-actual.json",
+ "fecha_calculo": "2026-12-21",
+ "metodo": "XI más frecuente por posición de los últimos partidos + formación más usada; siempre PROBABLE (ESPN no publica XI probable). Ventana: últimos 5 de liga doméstica (fin de semana) o últimos 4 de la competición UEFA (entre semana), antes de la fecha del partido. Fuerza por XI: 0.40·goles+asistencias + 0.30·minutos + 0.30·puntos, cada componente en % vs el mejor XI posible en ese componente con la misma formación del XI probable (corrección 25 nov 2026: antes era un solo mejor XI 1-4-4-2 por minutos y el XI podía superarlo, p. ej. Atlas 65/63), con fracciones; calculada con nombres ESPN antes del MAPEO.",
+ "verificacion_nombres": "Los ~50 nombres señalados por el jefe el 24 nov 2026 fueron verificados uno por uno: los 60 son jugadores reales del equipo asignado (fichajes del verano 2026, con fuentes en EMPLEADO-1.md). No se añadió ningún reemplazo al MAPEO.",
+ "partidos": [
+  {
+   "fecha": "2026-12-26",
+   "liga": "eng.1",
+   "local": "Aston Villa",
+   "visita": "Leeds United",
+   "local_xi": {
+    "equipo": "Aston Villa",
+    "liga": "eng.1",
+    "ventana_partidos": 5,
+    "ventana": [
+     {
+      "fecha": "2026-12-13",
+      "event_id": "401879208",
+      "rivales": [
+       "Coventry City",
+       "Aston Villa"
+      ],
+      "formacion": "4-5-1"
+     },
+     {
+      "fecha": "2026-12-05",
+      "event_id": "401879215",
+      "rivales": [
+       "Aston Villa",
+       "Crystal Palace"
+      ],
+      "formacion": "4-5-1"
+     },
+     {
+      "fecha": "2026-12-02",
+      "event_id": "401878751",
+      "rivales": [
+       "Aston Villa",
+       "Everton"
+      ],
+      "formacion": "4-5-1"
+     },
+     {
+      "fecha": "2026-11-28",
+      "event_id": "401878752",
+      "rivales": [
+       "Ipswich Town",
+       "Aston Villa"
+      ],
+      "formacion": "4-5-1"
+     },
+     {
+      "fecha": "2026-11-21",
+      "event_id": "401878756",
+      "rivales": [
+       "Aston Villa",
+       "Sunderland"
+      ],
+      "formacion": "4-5-1"
+     }
+    ],
+    "formacion": "4-5-1",
+    "jugadores": [
+     {
+      "jugador": "Zion Suzuki",
+      "pos": "G",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Ian Maatsen",
+      "pos": "D",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Victor Lindelöf",
+      "pos": "D",
+      "titularidades": 4,
+      "minutos": 360
+     },
+     {
+      "jugador": "Pau Torres",
+      "pos": "D",
+      "titularidades": 4,
+      "minutos": 360
+     },
+     {
+      "jugador": "Taylor Harwood-Bellis",
+      "pos": "D",
+      "titularidades": 4,
+      "minutos": 338
+     },
+     {
+      "jugador": "Johan Manzambi",
+      "pos": "M",
+      "titularidades": 5,
+      "minutos": 336
+     },
+     {
+      "jugador": "John McGinn",
+      "pos": "M",
+      "titularidades": 4,
+      "minutos": 336
+     },
+     {
+      "jugador": "Boubacar Kamara",
+      "pos": "M",
+      "titularidades": 4,
+      "minutos": 315
+     },
+     {
+      "jugador": "João Gomes",
+      "pos": "M",
+      "titularidades": 3,
+      "minutos": 212
+     },
+     {
+      "jugador": "Alysson",
+      "pos": "M",
+      "titularidades": 3,
+      "minutos": 203
+     },
+     {
+      "jugador": "Nicolas Jackson",
+      "pos": "F",
+      "titularidades": 5,
+      "minutos": 380
+     }
+    ],
+    "fuerza": {
+     "valor": 100.0,
+     "A_goles": 100,
+     "B_minutos": 100,
+     "C_puntos": 100,
+     "goles_asist": 14.0,
+     "minutos": 3973,
+     "puntos": 96,
+     "mejor": {
+      "goles_asist": 14.0,
+      "minutos": 3973,
+      "puntos": 96
+     }
+    },
+    "revisiones": [],
+    "fallos_summary": [],
+    "probable": true
+   },
+   "visita_xi": {
+    "equipo": "Leeds United",
+    "liga": "eng.1",
+    "ventana_partidos": 5,
+    "ventana": [
+     {
+      "fecha": "2026-12-19",
+      "event_id": "401879201",
+      "rivales": [
+       "Leeds United",
+       "Fulham"
+      ],
+      "formacion": "4-5-1"
+     },
+     {
+      "fecha": "2026-12-12",
+      "event_id": "401878743",
+      "rivales": [
+       "Liverpool",
+       "Leeds United"
+      ],
+      "formacion": "3-4-3"
+     },
+     {
+      "fecha": "2026-12-05",
+      "event_id": "401879211",
+      "rivales": [
+       "Leeds United",
+       "Ipswich Town"
+      ],
+      "formacion": "3-4-3"
+     },
+     {
+      "fecha": "2026-12-02",
+      "event_id": "401879218",
+      "rivales": [
+       "Manchester City",
+       "Leeds United"
+      ],
+      "formacion": "3-4-3"
+     },
+     {
+      "fecha": "2026-11-28",
+      "event_id": "401879227",
+      "rivales": [
+       "Leeds United",
+       "Coventry City"
+      ],
+      "formacion": "3-4-3"
+     }
+    ],
+    "formacion": "3-4-3",
+    "jugadores": [
+     {
+      "jugador": "James Trafford",
+      "pos": "G",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Tarik Muharemovic",
+      "pos": "D",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Nico Elvedi",
+      "pos": "D",
+      "titularidades": 5,
+      "minutos": 438
+     },
+     {
+      "jugador": "James Justin",
+      "pos": "D",
+      "titularidades": 5,
+      "minutos": 363
+     },
+     {
+      "jugador": "Ethan Ampadu",
+      "pos": "M",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Ao Tanaka",
+      "pos": "M",
+      "titularidades": 5,
+      "minutos": 333
+     },
+     {
+      "jugador": "Jayden Bogle",
+      "pos": "M",
+      "titularidades": 4,
+      "minutos": 360
+     },
+     {
+      "jugador": "Gabriel Gudmundsson",
+      "pos": "M",
+      "titularidades": 4,
+      "minutos": 325
+     },
+     {
+      "jugador": "Dominic Calvert-Lewin",
+      "pos": "F",
+      "titularidades": 5,
+      "minutos": 437
+     },
+     {
+      "jugador": "Sean Longstaff",
+      "pos": "F",
+      "titularidades": 5,
+      "minutos": 359
+     },
+     {
+      "jugador": "Noah Okafor",
+      "pos": "F",
+      "titularidades": 3,
+      "minutos": 185
+     }
+    ],
+    "fuerza": {
+     "valor": 100.0,
+     "A_goles": 100,
+     "B_minutos": 100,
+     "C_puntos": 100,
+     "goles_asist": 11.0,
+     "minutos": 4150,
+     "puntos": 106,
+     "mejor": {
+      "goles_asist": 11.0,
+      "minutos": 4150,
+      "puntos": 106
+     }
+    },
+    "revisiones": [],
+    "fallos_summary": [],
+    "probable": true
+   }
+  },
+  {
+   "fecha": "2026-12-26",
+   "liga": "eng.1",
+   "local": "Everton",
+   "visita": "Sunderland",
+   "local_xi": {
+    "equipo": "Everton",
+    "liga": "eng.1",
+    "ventana_partidos": 5,
+    "ventana": [
+     {
+      "fecha": "2026-12-20",
+      "event_id": "401879198",
+      "rivales": [
+       "Nottingham Forest",
+       "Everton"
+      ],
+      "formacion": "4-5-1"
+     },
+     {
+      "fecha": "2026-12-13",
+      "event_id": "401878745",
+      "rivales": [
+       "Brighton & Hove Albion",
+       "Everton"
+      ],
+      "formacion": "4-5-1"
+     },
+     {
+      "fecha": "2026-12-06",
+      "event_id": "401879212",
+      "rivales": [
+       "Everton",
+       "Fulham"
+      ],
+      "formacion": "4-5-1"
+     },
+     {
+      "fecha": "2026-12-02",
+      "event_id": "401878751",
+      "rivales": [
+       "Aston Villa",
+       "Everton"
+      ],
+      "formacion": "4-5-1"
+     },
+     {
+      "fecha": "2026-11-29",
+      "event_id": "401879229",
+      "rivales": [
+       "Everton",
+       "Liverpool"
+      ],
+      "formacion": "4-5-1"
+     }
+    ],
+    "formacion": "4-5-1",
+    "jugadores": [
+     {
+      "jugador": "Jordan Pickford",
+      "pos": "G",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Jarrad Branthwaite",
+      "pos": "D",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Vitaliy Mykolenko",
+      "pos": "D",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Merlin Röhl",
+      "pos": "D",
+      "titularidades": 4,
+      "minutos": 310
+     },
+     {
+      "jugador": "James Tarkowski",
+      "pos": "D",
+      "titularidades": 2,
+      "minutos": 180
+     },
+     {
+      "jugador": "James Garner",
+      "pos": "M",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Kiernan Dewsbury-Hall",
+      "pos": "M",
+      "titularidades": 5,
+      "minutos": 449
+     },
+     {
+      "jugador": "Hayden Hackney",
+      "pos": "M",
+      "titularidades": 5,
+      "minutos": 334
+     },
+     {
+      "jugador": "Jack Grealish",
+      "pos": "M",
+      "titularidades": 4,
+      "minutos": 332
+     },
+     {
+      "jugador": "Tyler Dibling",
+      "pos": "M",
+      "titularidades": 4,
+      "minutos": 295
+     },
+     {
+      "jugador": "Thierno Barry",
+      "pos": "F",
+      "titularidades": 5,
+      "minutos": 415
+     }
+    ],
+    "fuerza": {
+     "valor": 91.2,
+     "A_goles": 85.7,
+     "B_minutos": 99.1,
+     "C_puntos": 90.5,
+     "goles_asist": 6.0,
+     "minutos": 4160,
+     "puntos": 19,
+     "mejor": {
+      "goles_asist": 7.0,
+      "minutos": 4197,
+      "puntos": 21
+     }
+    },
+    "revisiones": [],
+    "fallos_summary": [],
+    "probable": true
+   },
+   "visita_xi": {
+    "equipo": "Sunderland",
+    "liga": "eng.1",
+    "ventana_partidos": 5,
+    "ventana": [
+     {
+      "fecha": "2026-12-20",
+      "event_id": "401878738",
+      "rivales": [
+       "Sunderland",
+       "Crystal Palace"
+      ],
+      "formacion": "3-4-2"
+     },
+     {
+      "fecha": "2026-12-13",
+      "event_id": "401878741",
+      "rivales": [
+       "Sunderland",
+       "Nottingham Forest"
+      ],
+      "formacion": "3-4-3"
+     },
+     {
+      "fecha": "2026-12-06",
+      "event_id": "401878748",
+      "rivales": [
+       "Newcastle United",
+       "Sunderland"
+      ],
+      "formacion": "4-5-1"
+     },
+     {
+      "fecha": "2026-12-02",
+      "event_id": "401879219",
+      "rivales": [
+       "Liverpool",
+       "Sunderland"
+      ],
+      "formacion": "4-5-1"
+     },
+     {
+      "fecha": "2026-11-29",
+      "event_id": "401879224",
+      "rivales": [
+       "Sunderland",
+       "Tottenham Hotspur"
+      ],
+      "formacion": "4-5-1"
+     }
+    ],
+    "formacion": "4-5-1",
+    "jugadores": [
+     {
+      "jugador": "Robin Roefs",
+      "pos": "G",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Luke O'Nien",
+      "pos": "D",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Nordi Mukiele",
+      "pos": "D",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Reinildo Mandava",
+      "pos": "D",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Kevin Danso",
+      "pos": "D",
+      "titularidades": 4,
+      "minutos": 360
+     },
+     {
+      "jugador": "Jules Ahoka",
+      "pos": "M",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Trai Hume",
+      "pos": "M",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Chemsdine Talbi",
+      "pos": "M",
+      "titularidades": 4,
+      "minutos": 303
+     },
+     {
+      "jugador": "Chris Rigg",
+      "pos": "M",
+      "titularidades": 3,
+      "minutos": 270
+     },
+     {
+      "jugador": "Noah Sadiki",
+      "pos": "M",
+      "titularidades": 3,
+      "minutos": 262
+     },
+     {
+      "jugador": "Wilson Isidor",
+      "pos": "F",
+      "titularidades": 4,
+      "minutos": 292
+     }
+    ],
+    "fuerza": {
+     "valor": 100.0,
+     "A_goles": 100,
+     "B_minutos": 100,
+     "C_puntos": 100,
+     "goles_asist": 11.0,
+     "minutos": 4235,
+     "puntos": 51,
+     "mejor": {
+      "goles_asist": 11.0,
+      "minutos": 4235,
+      "puntos": 51
+     }
+    },
+    "revisiones": [],
+    "fallos_summary": [],
+    "probable": true
+   }
+  },
+  {
+   "fecha": "2026-12-26",
+   "liga": "eng.1",
+   "local": "Fulham",
+   "visita": "Brighton & Hove Albion",
+   "local_xi": {
+    "equipo": "Fulham",
+    "liga": "eng.1",
+    "ventana_partidos": 5,
+    "ventana": [
+     {
+      "fecha": "2026-12-19",
+      "event_id": "401879201",
+      "rivales": [
+       "Leeds United",
+       "Fulham"
+      ],
+      "formacion": "3-4-3"
+     },
+     {
+      "fecha": "2026-12-12",
+      "event_id": "401879206",
+      "rivales": [
+       "Fulham",
+       "Brentford"
+      ],
+      "formacion": "4-5-1"
+     },
+     {
+      "fecha": "2026-12-06",
+      "event_id": "401879212",
+      "rivales": [
+       "Everton",
+       "Fulham"
+      ],
+      "formacion": "4-5-1"
+     },
+     {
+      "fecha": "2026-12-03",
+      "event_id": "401878749",
+      "rivales": [
+       "Tottenham Hotspur",
+       "Fulham"
+      ],
+      "formacion": "4-5-1"
+     },
+     {
+      "fecha": "2026-11-29",
+      "event_id": "401879228",
+      "rivales": [
+       "Fulham",
+       "AFC Bournemouth"
+      ],
+      "formacion": "4-5-1"
+     }
+    ],
+    "formacion": "4-5-1",
+    "jugadores": [
+     {
+      "jugador": "Bernd Leno",
+      "pos": "G",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "David Affengruber",
+      "pos": "D",
+      "titularidades": 5,
+      "minutos": 442
+     },
+     {
+      "jugador": "Calvin Bassey",
+      "pos": "D",
+      "titularidades": 4,
+      "minutos": 360
+     },
+     {
+      "jugador": "Antonee Robinson",
+      "pos": "D",
+      "titularidades": 4,
+      "minutos": 360
+     },
+     {
+      "jugador": "Kenny Tete",
+      "pos": "D",
+      "titularidades": 4,
+      "minutos": 332
+     },
+     {
+      "jugador": "Sander Berge",
+      "pos": "M",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Shea Charles",
+      "pos": "M",
+      "titularidades": 5,
+      "minutos": 416
+     },
+     {
+      "jugador": "Alex Iwobi",
+      "pos": "M",
+      "titularidades": 4,
+      "minutos": 284
+     },
+     {
+      "jugador": "Ryan Sessegnon",
+      "pos": "M",
+      "titularidades": 3,
+      "minutos": 234
+     },
+     {
+      "jugador": "Josh King",
+      "pos": "M",
+      "titularidades": 2,
+      "minutos": 161
+     },
+     {
+      "jugador": "Rodrigo Muniz",
+      "pos": "F",
+      "titularidades": 5,
+      "minutos": 409
+     }
+    ],
+    "fuerza": {
+     "valor": 100.0,
+     "A_goles": 100,
+     "B_minutos": 100,
+     "C_puntos": 100,
+     "goles_asist": 6.0,
+     "minutos": 4050,
+     "puntos": 22,
+     "mejor": {
+      "goles_asist": 6.0,
+      "minutos": 4050,
+      "puntos": 22
+     }
+    },
+    "revisiones": [],
+    "fallos_summary": [],
+    "probable": true
+   },
+   "visita_xi": {
+    "equipo": "Brighton & Hove Albion",
+    "liga": "eng.1",
+    "ventana_partidos": 5,
+    "ventana": [
+     {
+      "fecha": "2026-12-20",
+      "event_id": "401878739",
+      "rivales": [
+       "Brighton & Hove Albion",
+       "Ipswich Town"
+      ],
+      "formacion": "4-5-1"
+     },
+     {
+      "fecha": "2026-12-13",
+      "event_id": "401878745",
+      "rivales": [
+       "Brighton & Hove Albion",
+       "Everton"
+      ],
+      "formacion": "4-5-1"
+     },
+     {
+      "fecha": "2026-12-05",
+      "event_id": "401878747",
+      "rivales": [
+       "Nottingham Forest",
+       "Brighton & Hove Albion"
+      ],
+      "formacion": "4-5-1"
+     },
+     {
+      "fecha": "2026-12-02",
+      "event_id": "401879223",
+      "rivales": [
+       "AFC Bournemouth",
+       "Brighton & Hove Albion"
+      ],
+      "formacion": "4-5-1"
+     },
+     {
+      "fecha": "2026-11-29",
+      "event_id": "401879231",
+      "rivales": [
+       "Brighton & Hove Albion",
+       "Newcastle United"
+      ],
+      "formacion": "4-5-1"
+     }
+    ],
+    "formacion": "4-5-1",
+    "jugadores": [
+     {
+      "jugador": "Bart Verbruggen",
+      "pos": "G",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Luka Vuskovic",
+      "pos": "D",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Ferdi Kadioglu",
+      "pos": "D",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Pascal Struijk",
+      "pos": "D",
+      "titularidades": 4,
+      "minutos": 360
+     },
+     {
+      "jugador": "Olivier Boscagli",
+      "pos": "D",
+      "titularidades": 3,
+      "minutos": 216
+     },
+     {
+      "jugador": "Pascal Gross",
+      "pos": "M",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Maxim De Cuyper",
+      "pos": "M",
+      "titularidades": 5,
+      "minutos": 405
+     },
+     {
+      "jugador": "Diego Gómez",
+      "pos": "M",
+      "titularidades": 5,
+      "minutos": 395
+     },
+     {
+      "jugador": "Chema Andrés",
+      "pos": "M",
+      "titularidades": 4,
+      "minutos": 360
+     },
+     {
+      "jugador": "Jack Hinshelwood",
+      "pos": "M",
+      "titularidades": 3,
+      "minutos": 227
+     },
+     {
+      "jugador": "Charalambos Kostoulas",
+      "pos": "F",
+      "titularidades": 3,
+      "minutos": 270
+     }
+    ],
+    "fuerza": {
+     "valor": 100.0,
+     "A_goles": 100,
+     "B_minutos": 100,
+     "C_puntos": 100,
+     "goles_asist": 10.0,
+     "minutos": 4090,
+     "puntos": 82,
+     "mejor": {
+      "goles_asist": 10.0,
+      "minutos": 4090,
+      "puntos": 82
+     }
+    },
+    "revisiones": [],
+    "fallos_summary": [],
+    "probable": true
+   }
+  },
+  {
+   "fecha": "2026-12-26",
+   "liga": "eng.1",
+   "local": "Hull City",
+   "visita": "Liverpool",
+   "local_xi": {
+    "equipo": "Hull City",
+    "liga": "eng.1",
+    "ventana_partidos": 5,
+    "ventana": [
+     {
+      "fecha": "2026-12-19",
+      "event_id": "401879199",
+      "rivales": [
+       "Manchester City",
+       "Hull City"
+      ],
+      "formacion": "5-3-2"
+     },
+     {
+      "fecha": "2026-12-14",
+      "event_id": "401879205",
+      "rivales": [
+       "Hull City",
+       "Tottenham Hotspur"
+      ],
+      "formacion": "5-3-2"
+     },
+     {
+      "fecha": "2026-12-05",
+      "event_id": "401879216",
+      "rivales": [
+       "AFC Bournemouth",
+       "Hull City"
+      ],
+      "formacion": "5-4-1"
+     },
+     {
+      "fecha": "2026-12-02",
+      "event_id": "401879220",
+      "rivales": [
+       "Hull City",
+       "Nottingham Forest"
+      ],
+      "formacion": "5-4-1"
+     },
+     {
+      "fecha": "2026-11-29",
+      "event_id": "401879230",
+      "rivales": [
+       "Crystal Palace",
+       "Hull City"
+      ],
+      "formacion": "5-4-1"
+     }
+    ],
+    "formacion": "5-4-1",
+    "jugadores": [
+     {
+      "jugador": "Konstantinos Tzolakis",
+      "pos": "G",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Nobel Mendy",
+      "pos": "D",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Semi Ajayi",
+      "pos": "D",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "John Egan",
+      "pos": "D",
+      "titularidades": 4,
+      "minutos": 353
+     },
+     {
+      "jugador": "Brooke Norton-Cuffy",
+      "pos": "D",
+      "titularidades": 3,
+      "minutos": 244
+     },
+     {
+      "jugador": "Lewie Coyle",
+      "pos": "D",
+      "titularidades": 3,
+      "minutos": 199
+     },
+     {
+      "jugador": "Regan Slater",
+      "pos": "M",
+      "titularidades": 5,
+      "minutos": 447
+     },
+     {
+      "jugador": "Sorba Thomas",
+      "pos": "M",
+      "titularidades": 5,
+      "minutos": 352
+     },
+     {
+      "jugador": "Lucas Gourna-Douath",
+      "pos": "M",
+      "titularidades": 4,
+      "minutos": 321
+     },
+     {
+      "jugador": "Matt Crooks",
+      "pos": "M",
+      "titularidades": 4,
+      "minutos": 312
+     },
+     {
+      "jugador": "Oliver McBurnie",
+      "pos": "F",
+      "titularidades": 3,
+      "minutos": 264
+     }
+    ],
+    "fuerza": {
+     "valor": 99.2,
+     "A_goles": 100,
+     "B_minutos": 100,
+     "C_puntos": 97.2,
+     "goles_asist": 8.0,
+     "minutos": 3929,
+     "puntos": 103,
+     "mejor": {
+      "goles_asist": 8.0,
+      "minutos": 3929,
+      "puntos": 106
+     }
+    },
+    "revisiones": [],
+    "fallos_summary": [],
+    "probable": true
+   },
+   "visita_xi": {
+    "equipo": "Liverpool",
+    "liga": "eng.1",
+    "ventana_partidos": 5,
+    "ventana": [
+     {
+      "fecha": "2026-12-19",
+      "event_id": "401879200",
+      "rivales": [
+       "Liverpool",
+       "Tottenham Hotspur"
+      ],
+      "formacion": "4-5-1"
+     },
+     {
+      "fecha": "2026-12-12",
+      "event_id": "401878743",
+      "rivales": [
+       "Liverpool",
+       "Leeds United"
+      ],
+      "formacion": "4-5-1"
+     },
+     {
+      "fecha": "2026-12-05",
+      "event_id": "401879213",
+      "rivales": [
+       "Chelsea",
+       "Liverpool"
+      ],
+      "formacion": "4-5-1"
+     },
+     {
+      "fecha": "2026-12-02",
+      "event_id": "401879219",
+      "rivales": [
+       "Liverpool",
+       "Sunderland"
+      ],
+      "formacion": "4-5-1"
+     },
+     {
+      "fecha": "2026-11-29",
+      "event_id": "401879229",
+      "rivales": [
+       "Everton",
+       "Liverpool"
+      ],
+      "formacion": "4-5-1"
+     }
+    ],
+    "formacion": "4-5-1",
+    "jugadores": [
+     {
+      "jugador": "Alisson Becker",
+      "pos": "G",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Jérémy Jacquet",
+      "pos": "D",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Milos Kerkez",
+      "pos": "D",
+      "titularidades": 4,
+      "minutos": 360
+     },
+     {
+      "jugador": "Ronald Araujo",
+      "pos": "D",
+      "titularidades": 4,
+      "minutos": 348
+     },
+     {
+      "jugador": "Virgil van Dijk",
+      "pos": "D",
+      "titularidades": 3,
+      "minutos": 270
+     },
+     {
+      "jugador": "Florian Wirtz",
+      "pos": "M",
+      "titularidades": 5,
+      "minutos": 442
+     },
+     {
+      "jugador": "Dominik Szoboszlai",
+      "pos": "M",
+      "titularidades": 5,
+      "minutos": 438
+     },
+     {
+      "jugador": "Bradley Barcola",
+      "pos": "M",
+      "titularidades": 3,
+      "minutos": 252
+     },
+     {
+      "jugador": "Alexis Mac Allister",
+      "pos": "M",
+      "titularidades": 3,
+      "minutos": 244
+     },
+     {
+      "jugador": "Trey Nyoni",
+      "pos": "M",
+      "titularidades": 3,
+      "minutos": 243
+     },
+     {
+      "jugador": "Alexander Isak",
+      "pos": "F",
+      "titularidades": 5,
+      "minutos": 401
+     }
+    ],
+    "fuerza": {
+     "valor": 86.3,
+     "A_goles": 66.7,
+     "B_minutos": 100,
+     "C_puntos": 98.8,
+     "goles_asist": 6.0,
+     "minutos": 4052,
+     "puntos": 82,
+     "mejor": {
+      "goles_asist": 9.0,
+      "minutos": 4052,
+      "puntos": 83
+     }
+    },
+    "revisiones": [],
+    "fallos_summary": [],
+    "probable": true
+   }
+  },
+  {
+   "fecha": "2026-12-26",
+   "liga": "eng.1",
+   "local": "Ipswich Town",
+   "visita": "Brentford",
+   "local_xi": {
+    "equipo": "Ipswich Town",
+    "liga": "eng.1",
+    "ventana_partidos": 5,
+    "ventana": [
+     {
+      "fecha": "2026-12-20",
+      "event_id": "401878739",
+      "rivales": [
+       "Brighton & Hove Albion",
+       "Ipswich Town"
+      ],
+      "formacion": "3-4-3"
+     },
+     {
+      "fecha": "2026-12-12",
+      "event_id": "401878744",
+      "rivales": [
+       "Ipswich Town",
+       "Newcastle United"
+      ],
+      "formacion": "3-4-3"
+     },
+     {
+      "fecha": "2026-12-05",
+      "event_id": "401879211",
+      "rivales": [
+       "Leeds United",
+       "Ipswich Town"
+      ],
+      "formacion": "3-4-3"
+     },
+     {
+      "fecha": "2026-12-01",
+      "event_id": "401879221",
+      "rivales": [
+       "Coventry City",
+       "Ipswich Town"
+      ],
+      "formacion": "4-5-1"
+     },
+     {
+      "fecha": "2026-11-28",
+      "event_id": "401878752",
+      "rivales": [
+       "Ipswich Town",
+       "Aston Villa"
+      ],
+      "formacion": "4-5-1"
+     }
+    ],
+    "formacion": "3-4-3",
+    "jugadores": [
+     {
+      "jugador": "Christian Walton",
+      "pos": "G",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Dara O'Shea",
+      "pos": "D",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Issa Diop",
+      "pos": "D",
+      "titularidades": 5,
+      "minutos": 405
+     },
+     {
+      "jugador": "Jacob Greaves",
+      "pos": "D",
+      "titularidades": 3,
+      "minutos": 270
+     },
+     {
+      "jugador": "Leif Davis",
+      "pos": "M",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Abdoul Ouattara",
+      "pos": "M",
+      "titularidades": 5,
+      "minutos": 443
+     },
+     {
+      "jugador": "Sasa Lukic",
+      "pos": "M",
+      "titularidades": 4,
+      "minutos": 296
+     },
+     {
+      "jugador": "Florentino",
+      "pos": "M",
+      "titularidades": 3,
+      "minutos": 258
+     },
+     {
+      "jugador": "Julio Enciso",
+      "pos": "F",
+      "titularidades": 5,
+      "minutos": 397
+     },
+     {
+      "jugador": "Fatawu Issahaku",
+      "pos": "F",
+      "titularidades": 4,
+      "minutos": 360
+     },
+     {
+      "jugador": "Emersonn",
+      "pos": "F",
+      "titularidades": 4,
+      "minutos": 265
+     }
+    ],
+    "fuerza": {
+     "valor": 100.0,
+     "A_goles": 100,
+     "B_minutos": 100,
+     "C_puntos": 100,
+     "goles_asist": 4.0,
+     "minutos": 4071,
+     "puntos": 10,
+     "mejor": {
+      "goles_asist": 4.0,
+      "minutos": 4071,
+      "puntos": 10
+     }
+    },
+    "revisiones": [],
+    "fallos_summary": [],
+    "probable": true
+   },
+   "visita_xi": {
+    "equipo": "Brentford",
+    "liga": "eng.1",
+    "ventana_partidos": 5,
+    "ventana": [
+     {
+      "fecha": "2026-12-19",
+      "event_id": "401879203",
+      "rivales": [
+       "Brentford",
+       "Newcastle United"
+      ],
+      "formacion": "4-5-1"
+     },
+     {
+      "fecha": "2026-12-12",
+      "event_id": "401879206",
+      "rivales": [
+       "Fulham",
+       "Brentford"
+      ],
+      "formacion": "4-5-1"
+     },
+     {
+      "fecha": "2026-12-05",
+      "event_id": "401879214",
+      "rivales": [
+       "Brentford",
+       "Manchester City"
+      ],
+      "formacion": "4-5-1"
+     },
+     {
+      "fecha": "2026-12-02",
+      "event_id": "401878750",
+      "rivales": [
+       "Brentford",
+       "Arsenal"
+      ],
+      "formacion": "4-4-2"
+     },
+     {
+      "fecha": "2026-11-28",
+      "event_id": "401879226",
+      "rivales": [
+       "Manchester United",
+       "Brentford"
+      ],
+      "formacion": "4-5-1"
+     }
+    ],
+    "formacion": "4-5-1",
+    "jugadores": [
+     {
+      "jugador": "Caoimhín Kelleher",
+      "pos": "G",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Sepp van den Berg",
+      "pos": "D",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Michael Kayode",
+      "pos": "D",
+      "titularidades": 5,
+      "minutos": 448
+     },
+     {
+      "jugador": "Keane Lewis-Potter",
+      "pos": "D",
+      "titularidades": 5,
+      "minutos": 375
+     },
+     {
+      "jugador": "Kristoffer Ajer",
+      "pos": "D",
+      "titularidades": 4,
+      "minutos": 360
+     },
+     {
+      "jugador": "Mamadou Sangare",
+      "pos": "M",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Vitaly Janelt",
+      "pos": "M",
+      "titularidades": 5,
+      "minutos": 440
+     },
+     {
+      "jugador": "Jaidon Anthony",
+      "pos": "M",
+      "titularidades": 5,
+      "minutos": 413
+     },
+     {
+      "jugador": "Dango Ouattara",
+      "pos": "M",
+      "titularidades": 5,
+      "minutos": 391
+     },
+     {
+      "jugador": "Mikkel Damsgaard",
+      "pos": "M",
+      "titularidades": 5,
+      "minutos": 365
+     },
+     {
+      "jugador": "Igor Thiago",
+      "pos": "F",
+      "titularidades": 3,
+      "minutos": 261
+     }
+    ],
+    "fuerza": {
+     "valor": 100.0,
+     "A_goles": 100,
+     "B_minutos": 100,
+     "C_puntos": 100,
+     "goles_asist": 11.0,
+     "minutos": 4403,
+     "puntos": 81,
+     "mejor": {
+      "goles_asist": 11.0,
+      "minutos": 4403,
+      "puntos": 81
+     }
+    },
+    "revisiones": [],
+    "fallos_summary": [],
+    "probable": true
+   }
+  },
+  {
+   "fecha": "2026-12-26",
+   "liga": "eng.1",
+   "local": "Newcastle United",
+   "visita": "Manchester City",
+   "local_xi": {
+    "equipo": "Newcastle United",
+    "liga": "eng.1",
+    "ventana_partidos": 5,
+    "ventana": [
+     {
+      "fecha": "2026-12-19",
+      "event_id": "401879203",
+      "rivales": [
+       "Brentford",
+       "Newcastle United"
+      ],
+      "formacion": "4-5-1"
+     },
+     {
+      "fecha": "2026-12-12",
+      "event_id": "401878744",
+      "rivales": [
+       "Ipswich Town",
+       "Newcastle United"
+      ],
+      "formacion": "4-5-1"
+     },
+     {
+      "fecha": "2026-12-06",
+      "event_id": "401878748",
+      "rivales": [
+       "Newcastle United",
+       "Sunderland"
+      ],
+      "formacion": "4-5-1"
+     },
+     {
+      "fecha": "2026-12-02",
+      "event_id": "401879217",
+      "rivales": [
+       "Newcastle United",
+       "Manchester United"
+      ],
+      "formacion": "4-5-1"
+     },
+     {
+      "fecha": "2026-11-29",
+      "event_id": "401879231",
+      "rivales": [
+       "Brighton & Hove Albion",
+       "Newcastle United"
+      ],
+      "formacion": "4-5-1"
+     }
+    ],
+    "formacion": "4-5-1",
+    "jugadores": [
+     {
+      "jugador": "Lukás Hornícek",
+      "pos": "G",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Malick Thiaw",
+      "pos": "D",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Lewis Hall",
+      "pos": "D",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Dan Burn",
+      "pos": "D",
+      "titularidades": 5,
+      "minutos": 448
+     },
+     {
+      "jugador": "Tino Livramento",
+      "pos": "D",
+      "titularidades": 2,
+      "minutos": 174
+     },
+     {
+      "jugador": "Lewis Miley",
+      "pos": "M",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Harvey Barnes",
+      "pos": "M",
+      "titularidades": 5,
+      "minutos": 436
+     },
+     {
+      "jugador": "Jacob Ramsey",
+      "pos": "M",
+      "titularidades": 5,
+      "minutos": 407
+     },
+     {
+      "jugador": "Anthony Elanga",
+      "pos": "M",
+      "titularidades": 3,
+      "minutos": 260
+     },
+     {
+      "jugador": "Joe Willock",
+      "pos": "M",
+      "titularidades": 3,
+      "minutos": 200
+     },
+     {
+      "jugador": "William Osula",
+      "pos": "F",
+      "titularidades": 3,
+      "minutos": 213
+     }
+    ],
+    "fuerza": {
+     "valor": 88.6,
+     "A_goles": 71.4,
+     "B_minutos": 100,
+     "C_puntos": 100,
+     "goles_asist": 10.0,
+     "minutos": 3990,
+     "puntos": 114,
+     "mejor": {
+      "goles_asist": 14.0,
+      "minutos": 3990,
+      "puntos": 114
+     }
+    },
+    "revisiones": [],
+    "fallos_summary": [],
+    "probable": true
+   },
+   "visita_xi": {
+    "equipo": "Manchester City",
+    "liga": "eng.1",
+    "ventana_partidos": 5,
+    "ventana": [
+     {
+      "fecha": "2026-12-19",
+      "event_id": "401879199",
+      "rivales": [
+       "Manchester City",
+       "Hull City"
+      ],
+      "formacion": "4-5-1"
+     },
+     {
+      "fecha": "2026-12-12",
+      "event_id": "401878742",
+      "rivales": [
+       "Manchester City",
+       "Chelsea"
+      ],
+      "formacion": "4-5-1"
+     },
+     {
+      "fecha": "2026-12-05",
+      "event_id": "401879214",
+      "rivales": [
+       "Brentford",
+       "Manchester City"
+      ],
+      "formacion": "4-5-1"
+     },
+     {
+      "fecha": "2026-12-02",
+      "event_id": "401879218",
+      "rivales": [
+       "Manchester City",
+       "Leeds United"
+      ],
+      "formacion": "4-5-1"
+     },
+     {
+      "fecha": "2026-11-29",
+      "event_id": "401878753",
+      "rivales": [
+       "Arsenal",
+       "Manchester City"
+      ],
+      "formacion": "4-5-1"
+     }
+    ],
+    "formacion": "4-5-1",
+    "jugadores": [
+     {
+      "jugador": "Gianluigi Donnarumma",
+      "pos": "G",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Marc Guéhi",
+      "pos": "D",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Josko Gvardiol",
+      "pos": "D",
+      "titularidades": 4,
+      "minutos": 360
+     },
+     {
+      "jugador": "Abdukodir Khusanov",
+      "pos": "D",
+      "titularidades": 4,
+      "minutos": 360
+     },
+     {
+      "jugador": "Matheus Nunes",
+      "pos": "D",
+      "titularidades": 3,
+      "minutos": 270
+     },
+     {
+      "jugador": "Elliot Anderson",
+      "pos": "M",
+      "titularidades": 5,
+      "minutos": 443
+     },
+     {
+      "jugador": "Enzo Fernández",
+      "pos": "M",
+      "titularidades": 5,
+      "minutos": 383
+     },
+     {
+      "jugador": "Jérémy Doku",
+      "pos": "M",
+      "titularidades": 4,
+      "minutos": 329
+     },
+     {
+      "jugador": "Iliman Ndiaye",
+      "pos": "M",
+      "titularidades": 4,
+      "minutos": 272
+     },
+     {
+      "jugador": "Ayyoub Bouaddi",
+      "pos": "M",
+      "titularidades": 3,
+      "minutos": 262
+     },
+     {
+      "jugador": "Erling Haaland",
+      "pos": "F",
+      "titularidades": 5,
+      "minutos": 450
+     }
+    ],
+    "fuerza": {
+     "valor": 100.0,
+     "A_goles": 100,
+     "B_minutos": 100,
+     "C_puntos": 100,
+     "goles_asist": 17.0,
+     "minutos": 4171,
+     "puntos": 97,
+     "mejor": {
+      "goles_asist": 17.0,
+      "minutos": 4171,
+      "puntos": 97
+     }
+    },
+    "revisiones": [],
+    "fallos_summary": [],
+    "probable": true
+   }
+  },
+  {
+   "fecha": "2026-12-26",
+   "liga": "eng.1",
+   "local": "Tottenham Hotspur",
+   "visita": "AFC Bournemouth",
+   "local_xi": {
+    "equipo": "Tottenham Hotspur",
+    "liga": "eng.1",
+    "ventana_partidos": 5,
+    "ventana": [
+     {
+      "fecha": "2026-12-19",
+      "event_id": "401879200",
+      "rivales": [
+       "Liverpool",
+       "Tottenham Hotspur"
+      ],
+      "formacion": "4-5-1"
+     },
+     {
+      "fecha": "2026-12-14",
+      "event_id": "401879205",
+      "rivales": [
+       "Hull City",
+       "Tottenham Hotspur"
+      ],
+      "formacion": "4-5-1"
+     },
+     {
+      "fecha": "2026-12-06",
+      "event_id": "401879209",
+      "rivales": [
+       "Tottenham Hotspur",
+       "Arsenal"
+      ],
+      "formacion": "4-5-1"
+     },
+     {
+      "fecha": "2026-12-03",
+      "event_id": "401878749",
+      "rivales": [
+       "Tottenham Hotspur",
+       "Fulham"
+      ],
+      "formacion": "4-3-3"
+     },
+     {
+      "fecha": "2026-11-29",
+      "event_id": "401879224",
+      "rivales": [
+       "Sunderland",
+       "Tottenham Hotspur"
+      ],
+      "formacion": "4-5-1"
+     }
+    ],
+    "formacion": "4-5-1",
+    "jugadores": [
+     {
+      "jugador": "Antonín Kinsky",
+      "pos": "G",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Micky van de Ven",
+      "pos": "D",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Andy Robertson",
+      "pos": "D",
+      "titularidades": 4,
+      "minutos": 322
+     },
+     {
+      "jugador": "Jan Paul van Hecke",
+      "pos": "D",
+      "titularidades": 4,
+      "minutos": 315
+     },
+     {
+      "jugador": "Pedro Porro",
+      "pos": "D",
+      "titularidades": 4,
+      "minutos": 314
+     },
+     {
+      "jugador": "Sandro Tonali",
+      "pos": "M",
+      "titularidades": 4,
+      "minutos": 360
+     },
+     {
+      "jugador": "Mohammed Kudus",
+      "pos": "M",
+      "titularidades": 4,
+      "minutos": 345
+     },
+     {
+      "jugador": "James Maddison",
+      "pos": "M",
+      "titularidades": 4,
+      "minutos": 312
+     },
+     {
+      "jugador": "Rodrigo Bentancur",
+      "pos": "M",
+      "titularidades": 3,
+      "minutos": 270
+     },
+     {
+      "jugador": "Luca Williams-Barnett",
+      "pos": "M",
+      "titularidades": 3,
+      "minutos": 252
+     },
+     {
+      "jugador": "Dominic Solanke",
+      "pos": "F",
+      "titularidades": 4,
+      "minutos": 359
+     }
+    ],
+    "fuerza": {
+     "valor": 98.8,
+     "A_goles": 100,
+     "B_minutos": 100,
+     "C_puntos": 96.1,
+     "goles_asist": 7.0,
+     "minutos": 3830,
+     "puntos": 49,
+     "mejor": {
+      "goles_asist": 7.0,
+      "minutos": 3830,
+      "puntos": 51
+     }
+    },
+    "revisiones": [],
+    "fallos_summary": [],
+    "probable": true
+   },
+   "visita_xi": {
+    "equipo": "AFC Bournemouth",
+    "liga": "eng.1",
+    "ventana_partidos": 5,
+    "ventana": [
+     {
+      "fecha": "2026-12-19",
+      "event_id": "401878740",
+      "rivales": [
+       "AFC Bournemouth",
+       "Coventry City"
+      ],
+      "formacion": "4-5-1"
+     },
+     {
+      "fecha": "2026-12-13",
+      "event_id": "401878746",
+      "rivales": [
+       "Arsenal",
+       "AFC Bournemouth"
+      ],
+      "formacion": "4-5-1"
+     },
+     {
+      "fecha": "2026-12-05",
+      "event_id": "401879216",
+      "rivales": [
+       "AFC Bournemouth",
+       "Hull City"
+      ],
+      "formacion": "4-5-1"
+     },
+     {
+      "fecha": "2026-12-02",
+      "event_id": "401879223",
+      "rivales": [
+       "AFC Bournemouth",
+       "Brighton & Hove Albion"
+      ],
+      "formacion": "4-5-1"
+     },
+     {
+      "fecha": "2026-11-29",
+      "event_id": "401879228",
+      "rivales": [
+       "Fulham",
+       "AFC Bournemouth"
+      ],
+      "formacion": "4-5-1"
+     }
+    ],
+    "formacion": "4-5-1",
+    "jugadores": [
+     {
+      "jugador": "Djordje Petrovic",
+      "pos": "G",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "António Silva",
+      "pos": "D",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "James Hill",
+      "pos": "D",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Adrien Truffert",
+      "pos": "D",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Adam Smith",
+      "pos": "D",
+      "titularidades": 5,
+      "minutos": 368
+     },
+     {
+      "jugador": "Tyler Adams",
+      "pos": "M",
+      "titularidades": 5,
+      "minutos": 423
+     },
+     {
+      "jugador": "Marcus Tavernier",
+      "pos": "M",
+      "titularidades": 4,
+      "minutos": 319
+     },
+     {
+      "jugador": "Alex Scott",
+      "pos": "M",
+      "titularidades": 4,
+      "minutos": 311
+     },
+     {
+      "jugador": "Rayan",
+      "pos": "M",
+      "titularidades": 4,
+      "minutos": 301
+     },
+     {
+      "jugador": "Justin Kluivert",
+      "pos": "M",
+      "titularidades": 3,
+      "minutos": 244
+     },
+     {
+      "jugador": "Evanilson",
+      "pos": "F",
+      "titularidades": 5,
+      "minutos": 391
+     }
+    ],
+    "fuerza": {
+     "valor": 100.0,
+     "A_goles": 100,
+     "B_minutos": 100,
+     "C_puntos": 100,
+     "goles_asist": 8.0,
+     "minutos": 4270,
+     "puntos": 54,
+     "mejor": {
+      "goles_asist": 8.0,
+      "minutos": 4270,
+      "puntos": 54
+     }
+    },
+    "revisiones": [],
+    "fallos_summary": [],
+    "probable": true
+   }
+  },
+  {
+   "fecha": "2026-12-27",
+   "liga": "eng.1",
+   "local": "Coventry City",
+   "visita": "Chelsea",
+   "local_xi": {
+    "equipo": "Coventry City",
+    "liga": "eng.1",
+    "ventana_partidos": 5,
+    "ventana": [
+     {
+      "fecha": "2026-12-19",
+      "event_id": "401878740",
+      "rivales": [
+       "AFC Bournemouth",
+       "Coventry City"
+      ],
+      "formacion": "3-4-3"
+     },
+     {
+      "fecha": "2026-12-13",
+      "event_id": "401879208",
+      "rivales": [
+       "Coventry City",
+       "Aston Villa"
+      ],
+      "formacion": "3-4-3"
+     },
+     {
+      "fecha": "2026-12-05",
+      "event_id": "401879210",
+      "rivales": [
+       "Manchester United",
+       "Coventry City"
+      ],
+      "formacion": "4-5-1"
+     },
+     {
+      "fecha": "2026-12-01",
+      "event_id": "401879221",
+      "rivales": [
+       "Coventry City",
+       "Ipswich Town"
+      ],
+      "formacion": "4-5-1"
+     },
+     {
+      "fecha": "2026-11-28",
+      "event_id": "401879227",
+      "rivales": [
+       "Leeds United",
+       "Coventry City"
+      ],
+      "formacion": "3-4-3"
+     }
+    ],
+    "formacion": "3-4-3",
+    "jugadores": [
+     {
+      "jugador": "Carl Rushworth",
+      "pos": "G",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Bobby Thomas",
+      "pos": "D",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Ethan Pinnock",
+      "pos": "D",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Stephen Mfuni",
+      "pos": "D",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Milan van Ewijk",
+      "pos": "M",
+      "titularidades": 5,
+      "minutos": 422
+     },
+     {
+      "jugador": "Victor Torp",
+      "pos": "M",
+      "titularidades": 4,
+      "minutos": 321
+     },
+     {
+      "jugador": "Gustavo Hamer",
+      "pos": "M",
+      "titularidades": 3,
+      "minutos": 257
+     },
+     {
+      "jugador": "Jay Da Silva",
+      "pos": "M",
+      "titularidades": 2,
+      "minutos": 180
+     },
+     {
+      "jugador": "Jack Rudoni",
+      "pos": "F",
+      "titularidades": 5,
+      "minutos": 397
+     },
+     {
+      "jugador": "Brandon Thomas-Asante",
+      "pos": "F",
+      "titularidades": 4,
+      "minutos": 332
+     },
+     {
+      "jugador": "Tatsuhiro Sakamoto",
+      "pos": "F",
+      "titularidades": 4,
+      "minutos": 317
+     }
+    ],
+    "fuerza": {
+     "valor": 97.9,
+     "A_goles": 100,
+     "B_minutos": 100,
+     "C_puntos": 93.0,
+     "goles_asist": 6.0,
+     "minutos": 4124,
+     "puntos": 40,
+     "mejor": {
+      "goles_asist": 6.0,
+      "minutos": 4124,
+      "puntos": 43
+     }
+    },
+    "revisiones": [],
+    "fallos_summary": [],
+    "probable": true
+   },
+   "visita_xi": {
+    "equipo": "Chelsea",
+    "liga": "eng.1",
+    "ventana_partidos": 5,
+    "ventana": [
+     {
+      "fecha": "2026-12-12",
+      "event_id": "401878742",
+      "rivales": [
+       "Manchester City",
+       "Chelsea"
+      ],
+      "formacion": "4-5-1"
+     },
+     {
+      "fecha": "2026-12-05",
+      "event_id": "401879213",
+      "rivales": [
+       "Chelsea",
+       "Liverpool"
+      ],
+      "formacion": "4-5-1"
+     },
+     {
+      "fecha": "2026-12-02",
+      "event_id": "401879222",
+      "rivales": [
+       "Chelsea",
+       "Crystal Palace"
+      ],
+      "formacion": "4-5-1"
+     },
+     {
+      "fecha": "2026-11-27",
+      "event_id": "401879225",
+      "rivales": [
+       "Nottingham Forest",
+       "Chelsea"
+      ],
+      "formacion": "4-5-1"
+     },
+     {
+      "fecha": "2026-11-21",
+      "event_id": "401879236",
+      "rivales": [
+       "Chelsea",
+       "Leeds United"
+      ],
+      "formacion": "4-5-1"
+     }
+    ],
+    "formacion": "4-5-1",
+    "jugadores": [
+     {
+      "jugador": "Emiliano Martínez",
+      "pos": "G",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Pep Chavarría",
+      "pos": "D",
+      "titularidades": 5,
+      "minutos": 427
+     },
+     {
+      "jugador": "Levi Colwill",
+      "pos": "D",
+      "titularidades": 4,
+      "minutos": 360
+     },
+     {
+      "jugador": "Josh Acheampong",
+      "pos": "D",
+      "titularidades": 4,
+      "minutos": 338
+     },
+     {
+      "jugador": "Marco Palestra",
+      "pos": "D",
+      "titularidades": 2,
+      "minutos": 149
+     },
+     {
+      "jugador": "Morgan Rogers",
+      "pos": "M",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Romeo Lavia",
+      "pos": "M",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Cole Palmer",
+      "pos": "M",
+      "titularidades": 5,
+      "minutos": 443
+     },
+     {
+      "jugador": "Moisés Caicedo",
+      "pos": "M",
+      "titularidades": 5,
+      "minutos": 436
+     },
+     {
+      "jugador": "Pedro Neto",
+      "pos": "M",
+      "titularidades": 4,
+      "minutos": 353
+     },
+     {
+      "jugador": "Emmanuel Emegha",
+      "pos": "F",
+      "titularidades": 3,
+      "minutos": 244
+     }
+    ],
+    "fuerza": {
+     "valor": 100.0,
+     "A_goles": 100,
+     "B_minutos": 100,
+     "C_puntos": 100,
+     "goles_asist": 16.0,
+     "minutos": 4267,
+     "puntos": 74,
+     "mejor": {
+      "goles_asist": 16.0,
+      "minutos": 4267,
+      "puntos": 74
+     }
+    },
+    "revisiones": [],
+    "fallos_summary": [],
+    "probable": true
+   }
+  },
+  {
+   "fecha": "2026-12-27",
+   "liga": "eng.1",
+   "local": "Crystal Palace",
+   "visita": "Arsenal",
+   "local_xi": {
+    "equipo": "Crystal Palace",
+    "liga": "eng.1",
+    "ventana_partidos": 5,
+    "ventana": [
+     {
+      "fecha": "2026-12-20",
+      "event_id": "401878738",
+      "rivales": [
+       "Sunderland",
+       "Crystal Palace"
+      ],
+      "formacion": "3-4-3"
+     },
+     {
+      "fecha": "2026-12-13",
+      "event_id": "401879207",
+      "rivales": [
+       "Crystal Palace",
+       "Manchester United"
+      ],
+      "formacion": "3-4-3"
+     },
+     {
+      "fecha": "2026-12-05",
+      "event_id": "401879215",
+      "rivales": [
+       "Aston Villa",
+       "Crystal Palace"
+      ],
+      "formacion": "3-4-3"
+     },
+     {
+      "fecha": "2026-12-02",
+      "event_id": "401879222",
+      "rivales": [
+       "Chelsea",
+       "Crystal Palace"
+      ],
+      "formacion": "3-4-3"
+     },
+     {
+      "fecha": "2026-11-29",
+      "event_id": "401879230",
+      "rivales": [
+       "Crystal Palace",
+       "Hull City"
+      ],
+      "formacion": "4-5-1"
+     }
+    ],
+    "formacion": "3-4-3",
+    "jugadores": [
+     {
+      "jugador": "Dean Henderson",
+      "pos": "G",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Chris Richards",
+      "pos": "D",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Axel Disasi",
+      "pos": "D",
+      "titularidades": 4,
+      "minutos": 360
+     },
+     {
+      "jugador": "Jaydee Canvot",
+      "pos": "D",
+      "titularidades": 3,
+      "minutos": 270
+     },
+     {
+      "jugador": "Adam Wharton",
+      "pos": "M",
+      "titularidades": 5,
+      "minutos": 448
+     },
+     {
+      "jugador": "Daichi Kamada",
+      "pos": "M",
+      "titularidades": 5,
+      "minutos": 432
+     },
+     {
+      "jugador": "Óscar Mingueza",
+      "pos": "M",
+      "titularidades": 4,
+      "minutos": 341
+     },
+     {
+      "jugador": "Ben Chilwell",
+      "pos": "M",
+      "titularidades": 3,
+      "minutos": 257
+     },
+     {
+      "jugador": "Jean-Philippe Mateta",
+      "pos": "F",
+      "titularidades": 4,
+      "minutos": 327
+     },
+     {
+      "jugador": "Yéremy Pino",
+      "pos": "F",
+      "titularidades": 4,
+      "minutos": 312
+     },
+     {
+      "jugador": "Darío Osorio",
+      "pos": "F",
+      "titularidades": 3,
+      "minutos": 191
+     }
+    ],
+    "fuerza": {
+     "valor": 97.0,
+     "A_goles": 93.8,
+     "B_minutos": 100,
+     "C_puntos": 98.2,
+     "goles_asist": 15.0,
+     "minutos": 3896,
+     "puntos": 54,
+     "mejor": {
+      "goles_asist": 16.0,
+      "minutos": 3896,
+      "puntos": 55
+     }
+    },
+    "revisiones": [],
+    "fallos_summary": [],
+    "probable": true
+   },
+   "visita_xi": {
+    "equipo": "Arsenal",
+    "liga": "eng.1",
+    "ventana_partidos": 5,
+    "ventana": [
+     {
+      "fecha": "2026-12-20",
+      "event_id": "401879204",
+      "rivales": [
+       "Arsenal",
+       "Manchester United"
+      ],
+      "formacion": "4-5-1"
+     },
+     {
+      "fecha": "2026-12-13",
+      "event_id": "401878746",
+      "rivales": [
+       "Arsenal",
+       "AFC Bournemouth"
+      ],
+      "formacion": "4-5-1"
+     },
+     {
+      "fecha": "2026-12-06",
+      "event_id": "401879209",
+      "rivales": [
+       "Tottenham Hotspur",
+       "Arsenal"
+      ],
+      "formacion": "4-5-1"
+     },
+     {
+      "fecha": "2026-12-02",
+      "event_id": "401878750",
+      "rivales": [
+       "Brentford",
+       "Arsenal"
+      ],
+      "formacion": "4-5-1"
+     },
+     {
+      "fecha": "2026-11-29",
+      "event_id": "401878753",
+      "rivales": [
+       "Arsenal",
+       "Manchester City"
+      ],
+      "formacion": "4-5-1"
+     }
+    ],
+    "formacion": "4-5-1",
+    "jugadores": [
+     {
+      "jugador": "David Raya",
+      "pos": "G",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Gabriel Magalhães",
+      "pos": "D",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "William Saliba",
+      "pos": "D",
+      "titularidades": 3,
+      "minutos": 270,
+      "corregido_de": "Ezri Konsa"
+     },
+     {
+      "jugador": "Ben White",
+      "pos": "D",
+      "titularidades": 3,
+      "minutos": 226
+     },
+     {
+      "jugador": "Riccardo Calafiori",
+      "pos": "D",
+      "titularidades": 3,
+      "minutos": 177
+     },
+     {
+      "jugador": "Martín Zubimendi",
+      "pos": "M",
+      "titularidades": 5,
+      "minutos": 405,
+      "corregido_de": "Bruno Guimarães"
+     },
+     {
+      "jugador": "Martin Ødegaard",
+      "pos": "M",
+      "titularidades": 5,
+      "minutos": 383
+     },
+     {
+      "jugador": "Noni Madueke",
+      "pos": "M",
+      "titularidades": 5,
+      "minutos": 376
+     },
+     {
+      "jugador": "Declan Rice",
+      "pos": "M",
+      "titularidades": 3,
+      "minutos": 270
+     },
+     {
+      "jugador": "Gabriel Martinelli",
+      "pos": "M",
+      "titularidades": 3,
+      "minutos": 230,
+      "corregido_de": "Christos Tzolis"
+     },
+     {
+      "jugador": "Kai Havertz",
+      "pos": "F",
+      "titularidades": 4,
+      "minutos": 323
+     }
+    ],
+    "fuerza": {
+     "valor": 100.0,
+     "A_goles": 100,
+     "B_minutos": 99.9,
+     "C_puntos": 100,
+     "goles_asist": 13.0,
+     "minutos": 3605,
+     "puntos": 87,
+     "mejor": {
+      "goles_asist": 13.0,
+      "minutos": 3608,
+      "puntos": 87
+     }
+    },
+    "revisiones": [],
+    "fallos_summary": [],
+    "probable": true
+   }
+  },
+  {
+   "fecha": "2026-12-27",
+   "liga": "eng.1",
+   "local": "Manchester United",
+   "visita": "Nottingham Forest",
+   "local_xi": {
+    "equipo": "Manchester United",
+    "liga": "eng.1",
+    "ventana_partidos": 5,
+    "ventana": [
+     {
+      "fecha": "2026-12-20",
+      "event_id": "401879204",
+      "rivales": [
+       "Arsenal",
+       "Manchester United"
+      ],
+      "formacion": "4-5-1"
+     },
+     {
+      "fecha": "2026-12-13",
+      "event_id": "401879207",
+      "rivales": [
+       "Crystal Palace",
+       "Manchester United"
+      ],
+      "formacion": "4-5-1"
+     },
+     {
+      "fecha": "2026-12-05",
+      "event_id": "401879210",
+      "rivales": [
+       "Manchester United",
+       "Coventry City"
+      ],
+      "formacion": "4-5-1"
+     },
+     {
+      "fecha": "2026-12-02",
+      "event_id": "401879217",
+      "rivales": [
+       "Newcastle United",
+       "Manchester United"
+      ],
+      "formacion": "4-5-1"
+     },
+     {
+      "fecha": "2026-11-28",
+      "event_id": "401879226",
+      "rivales": [
+       "Manchester United",
+       "Brentford"
+      ],
+      "formacion": "4-5-1"
+     }
+    ],
+    "formacion": "4-5-1",
+    "jugadores": [
+     {
+      "jugador": "Senne Lammens",
+      "pos": "G",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Harry Maguire",
+      "pos": "D",
+      "titularidades": 4,
+      "minutos": 360
+     },
+     {
+      "jugador": "Diogo Dalot",
+      "pos": "D",
+      "titularidades": 4,
+      "minutos": 357
+     },
+     {
+      "jugador": "Luke Shaw",
+      "pos": "D",
+      "titularidades": 4,
+      "minutos": 315
+     },
+     {
+      "jugador": "Leny Yoro",
+      "pos": "D",
+      "titularidades": 3,
+      "minutos": 270
+     },
+     {
+      "jugador": "Bruno Fernandes",
+      "pos": "M",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Youri Tielemans",
+      "pos": "M",
+      "titularidades": 4,
+      "minutos": 311
+     },
+     {
+      "jugador": "Kobbie Mainoo",
+      "pos": "M",
+      "titularidades": 3,
+      "minutos": 259
+     },
+     {
+      "jugador": "Bryan Mbeumo",
+      "pos": "M",
+      "titularidades": 3,
+      "minutos": 244
+     },
+     {
+      "jugador": "Andrey Santos",
+      "pos": "M",
+      "titularidades": 3,
+      "minutos": 228
+     },
+     {
+      "jugador": "Joshua Zirkzee",
+      "pos": "F",
+      "titularidades": 3,
+      "minutos": 198
+     }
+    ],
+    "fuerza": {
+     "valor": 90.0,
+     "A_goles": 81.8,
+     "B_minutos": 100,
+     "C_puntos": 90.9,
+     "goles_asist": 9.0,
+     "minutos": 3673,
+     "puntos": 30,
+     "mejor": {
+      "goles_asist": 11.0,
+      "minutos": 3673,
+      "puntos": 33
+     }
+    },
+    "revisiones": [],
+    "fallos_summary": [],
+    "probable": true
+   },
+   "visita_xi": {
+    "equipo": "Nottingham Forest",
+    "liga": "eng.1",
+    "ventana_partidos": 5,
+    "ventana": [
+     {
+      "fecha": "2026-12-20",
+      "event_id": "401879198",
+      "rivales": [
+       "Nottingham Forest",
+       "Everton"
+      ],
+      "formacion": "3-4-3"
+     },
+     {
+      "fecha": "2026-12-13",
+      "event_id": "401878741",
+      "rivales": [
+       "Sunderland",
+       "Nottingham Forest"
+      ],
+      "formacion": "3-4-3"
+     },
+     {
+      "fecha": "2026-12-05",
+      "event_id": "401878747",
+      "rivales": [
+       "Nottingham Forest",
+       "Brighton & Hove Albion"
+      ],
+      "formacion": "3-4-3"
+     },
+     {
+      "fecha": "2026-12-02",
+      "event_id": "401879220",
+      "rivales": [
+       "Hull City",
+       "Nottingham Forest"
+      ],
+      "formacion": "3-4-3"
+     },
+     {
+      "fecha": "2026-11-27",
+      "event_id": "401879225",
+      "rivales": [
+       "Nottingham Forest",
+       "Chelsea"
+      ],
+      "formacion": "3-4-3"
+     }
+    ],
+    "formacion": "3-4-3",
+    "jugadores": [
+     {
+      "jugador": "Matz Sels",
+      "pos": "G",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Jair Cunha",
+      "pos": "D",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Ousmane Diomande",
+      "pos": "D",
+      "titularidades": 4,
+      "minutos": 360
+     },
+     {
+      "jugador": "Murillo",
+      "pos": "D",
+      "titularidades": 4,
+      "minutos": 360
+     },
+     {
+      "jugador": "Daniel Muñoz",
+      "pos": "M",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Xaver Schlager",
+      "pos": "M",
+      "titularidades": 5,
+      "minutos": 432
+     },
+     {
+      "jugador": "Neco Williams",
+      "pos": "M",
+      "titularidades": 4,
+      "minutos": 339
+     },
+     {
+      "jugador": "Ryan Yates",
+      "pos": "M",
+      "titularidades": 3,
+      "minutos": 201
+     },
+     {
+      "jugador": "Morgan Gibbs-White",
+      "pos": "F",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Liam Delap",
+      "pos": "F",
+      "titularidades": 4,
+      "minutos": 318
+     },
+     {
+      "jugador": "Igor Jesus",
+      "pos": "F",
+      "titularidades": 3,
+      "minutos": 224
+     }
+    ],
+    "fuerza": {
+     "valor": 90.0,
+     "A_goles": 75.0,
+     "B_minutos": 100,
+     "C_puntos": 100,
+     "goles_asist": 9.0,
+     "minutos": 4074,
+     "puntos": 88,
+     "mejor": {
+      "goles_asist": 12.0,
+      "minutos": 4074,
+      "puntos": 88
+     }
+    },
+    "revisiones": [],
+    "fallos_summary": [],
+    "probable": true
+   }
+  },
+  {
+   "fecha": "2026-12-27",
+   "liga": "por.1",
+   "local": "Santa Clara",
+   "visita": "Estrela",
+   "local_xi": {
+    "equipo": "Santa Clara",
+    "liga": "por.1",
+    "ventana_partidos": 5,
+    "ventana": [
+     {
+      "fecha": "2026-12-20",
+      "event_id": "401885359",
+      "rivales": [
+       "Santa Clara",
+       "Vitória de Guimaraes"
+      ],
+      "formacion": "4-5-1"
+     },
+     {
+      "fecha": "2026-12-12",
+      "event_id": "401885373",
+      "rivales": [
+       "Estoril",
+       "Santa Clara"
+      ],
+      "formacion": "4-5-1"
+     },
+     {
+      "fecha": "2026-12-05",
+      "event_id": "401885377",
+      "rivales": [
+       "Santa Clara",
+       "FC Porto"
+      ],
+      "formacion": "4-5-1"
+     },
+     {
+      "fecha": "2026-11-28",
+      "event_id": "401885388",
+      "rivales": [
+       "Moreirense",
+       "Santa Clara"
+      ],
+      "formacion": "4-5-1"
+     },
+     {
+      "fecha": "2026-11-08",
+      "event_id": "401885396",
+      "rivales": [
+       "Santa Clara",
+       "Gil Vicente"
+      ],
+      "formacion": "4-3-3"
+     }
+    ],
+    "formacion": "4-5-1",
+    "jugadores": [
+     {
+      "jugador": "Lucas França",
+      "pos": "G",
+      "titularidades": 4,
+      "minutos": 360
+     },
+     {
+      "jugador": "Emanuel Moreira",
+      "pos": "D",
+      "titularidades": 4,
+      "minutos": 360
+     },
+     {
+      "jugador": "Guilherme Romão",
+      "pos": "D",
+      "titularidades": 4,
+      "minutos": 353
+     },
+     {
+      "jugador": "Pedro Pacheco",
+      "pos": "D",
+      "titularidades": 3,
+      "minutos": 270
+     },
+     {
+      "jugador": "Lucas Soares",
+      "pos": "D",
+      "titularidades": 3,
+      "minutos": 270
+     },
+     {
+      "jugador": "Djé",
+      "pos": "M",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Brenner",
+      "pos": "M",
+      "titularidades": 5,
+      "minutos": 405
+     },
+     {
+      "jugador": "Daniel Borges",
+      "pos": "M",
+      "titularidades": 4,
+      "minutos": 287
+     },
+     {
+      "jugador": "Vinícius Lopes",
+      "pos": "M",
+      "titularidades": 4,
+      "minutos": 261
+     },
+     {
+      "jugador": "João Gonçalves",
+      "pos": "M",
+      "titularidades": 3,
+      "minutos": 270
+     },
+     {
+      "jugador": "Gonçalo Paciência",
+      "pos": "F",
+      "titularidades": 3,
+      "minutos": 180
+     }
+    ],
+    "fuerza": {
+     "valor": 86.8,
+     "A_goles": 75.0,
+     "B_minutos": 99.4,
+     "C_puntos": 90.0,
+     "goles_asist": 3.0,
+     "minutos": 3509,
+     "puntos": 45,
+     "mejor": {
+      "goles_asist": 4.0,
+      "minutos": 3531,
+      "puntos": 50
+     }
+    },
+    "revisiones": [],
+    "fallos_summary": [],
+    "probable": true
+   },
+   "visita_xi": {
+    "equipo": "Estrela",
+    "liga": "por.1",
+    "ventana_partidos": 5,
+    "ventana": [
+     {
+      "fecha": "2026-12-20",
+      "event_id": "401885365",
+      "rivales": [
+       "Estrela",
+       "Maritimo"
+      ],
+      "formacion": "4-5-1"
+     },
+     {
+      "fecha": "2026-12-13",
+      "event_id": "401885369",
+      "rivales": [
+       "FC Porto",
+       "Estrela"
+      ],
+      "formacion": "4-5-1"
+     },
+     {
+      "fecha": "2026-12-06",
+      "event_id": "401885383",
+      "rivales": [
+       "Estrela",
+       "Gil Vicente"
+      ],
+      "formacion": "4-5-1"
+     },
+     {
+      "fecha": "2026-11-28",
+      "event_id": "401885385",
+      "rivales": [
+       "Vitória de Guimaraes",
+       "Estrela"
+      ],
+      "formacion": "5-4-1"
+     },
+     {
+      "fecha": "2026-11-08",
+      "event_id": "401885401",
+      "rivales": [
+       "Estrela",
+       "Benfica"
+      ],
+      "formacion": "4-5-1"
+     }
+    ],
+    "formacion": "4-5-1",
+    "jugadores": [
+     {
+      "jugador": "Leo Linck",
+      "pos": "G",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Luan Patrick",
+      "pos": "D",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Bernardo Schappo",
+      "pos": "D",
+      "titularidades": 5,
+      "minutos": 445
+     },
+     {
+      "jugador": "Lucas Mincarelli",
+      "pos": "D",
+      "titularidades": 4,
+      "minutos": 294
+     },
+     {
+      "jugador": "Stefan Lekovic",
+      "pos": "D",
+      "titularidades": 3,
+      "minutos": 270
+     },
+     {
+      "jugador": "Kevin Höög Jansson",
+      "pos": "M",
+      "titularidades": 5,
+      "minutos": 450
+     },
+     {
+      "jugador": "Lovro Zvonarek",
+      "pos": "M",
+      "titularidades": 5,
+      "minutos": 391
+     },
+     {
+      "jugador": "Ianis Stoica",
+      "pos": "M",
+      "titularidades": 5,
+      "minutos": 387
+     },
+     {
+      "jugador": "Joan Jordán",
+      "pos": "M",
+      "titularidades": 4,
+      "minutos": 340
+     },
+     {
+      "jugador": "Alisson Souza",
+      "pos": "M",
+      "titularidades": 3,
+      "minutos": 195
+     },
+     {
+      "jugador": "Leandro Antonetti",
+      "pos": "F",
+      "titularidades": 5,
+      "minutos": 447
+     }
+    ],
+    "fuerza": {
+     "valor": 100.0,
+     "A_goles": 100,
+     "B_minutos": 100,
+     "C_puntos": 100,
+     "goles_asist": 11.0,
+     "minutos": 4211,
+     "puntos": 54,
+     "mejor": {
+      "goles_asist": 11.0,
+      "minutos": 4211,
+      "puntos": 54
+     }
+    },
+    "revisiones": [],
+    "fallos_summary": [],
+    "probable": true
+   }
+  }
+ ]
+}
