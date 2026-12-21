@@ -1,6 +1,6 @@
 {
  "fecha_calculo": "2026-12-21",
- "generado_en_mx": "2026-12-21T16:45:31-06:00",
+ "generado_en_mx": "2026-12-21T16:58:30-06:00",
  "nota": "Recomendación: el pick con más probabilidad entre los de EV ≥ +5% en todos los mercados; color por la base de Luis (regla v5): verde (prob ≥ 60% y momio ≥ 2.0), amarillo (EV ≥ 0 y prob ≥ 25% y momio < 8.0) o rojo (todo lo demás: EV < 0, prob < 25% o momio ≥ 8.0). Alternativa amarilla: mayor EV entre los picks amarillos, distinto de la recomendación y con EV ≥ +50%. La columna en vivo usa el último snapshot del log (data/live-log); sin snapshots es 'sin datos', nunca inventada. La predicción en vivo invierte el xG de las probabilidades publicadas (no las ajustadas por XI).",
  "partidos": [
   {
@@ -605,31 +605,24 @@
     "visita": 3
    },
    "recomendacion": {
-    "pick": "Total 1.5 más",
-    "mercado": "Total 1.5",
-    "momio": 1.192,
-    "prob": 90.1,
-    "ev": 0.07382671217237746,
+    "pick": "AH visitante -1.5",
+    "mercado": "AH",
+    "momio": 1.996,
+    "prob": 64.6,
+    "ev": 0.28864499963602785,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
     "alternativa_amarilla": null,
     "mejor_valor": {
-     "pick": "Total 3.5 más",
-     "mercado": "Total 3.5",
-     "momio": 2.618,
-     "prob": 54.7,
-     "ev": 0.43170997165966885,
+     "pick": "AH visitante -1.5",
+     "mercado": "AH",
+     "momio": 1.996,
+     "prob": 64.6,
+     "ev": 0.28864499963602785,
      "color": "amarillo"
     },
-    "mejor_verde": {
-     "pick": "Córners más 9.5",
-     "mercado": "Córners",
-     "momio": 2.045,
-     "prob": 67.2,
-     "ev": 0.37427934012214514,
-     "color": "verde"
-    }
+    "mejor_verde": null
    },
    "acierto": null,
    "acierto_texto": "Pendiente",

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado_en": "2026-12-21T22:45:30Z",
+  "generado_en": "2026-12-21T22:58:28Z",
   "semana": "6-entresemana",
   "fuente": "config + ev.json + verified_events.json + teams_last5.json + schedule_*.json + DETAIL embebido en partido.html (preservado) + summary ESPN por evento (estadio + alineacion oficial + standings + h2h; tabla regular MX para Liguilla; tabla UEL (apis/v2) para partidos UEL terminados)",
   "partidos_vivo": {
@@ -2070,8 +2070,69 @@
           }
         ]
       },
-      "h2h": null,
-      "standings": null,
+      "h2h": {
+        "resumen": "FCP lidera la serie 3-0-2",
+        "etiqueta": "Last 5 Matchups",
+        "partidos": [
+          {
+            "fecha": "4 abr 2026",
+            "local": "FC Porto",
+            "visitante": "FC Famalicao",
+            "goles_local": "2",
+            "goles_visitante": "2"
+          },
+          {
+            "fecha": "18 dic 2025",
+            "local": "FC Porto",
+            "visitante": "FC Famalicao",
+            "goles_local": "4",
+            "goles_visitante": "1"
+          },
+          {
+            "fecha": "9 nov 2025",
+            "local": "FC Famalicao",
+            "visitante": "FC Porto",
+            "goles_local": "0",
+            "goles_visitante": "1"
+          },
+          {
+            "fecha": "18 abr 2025",
+            "local": "FC Porto",
+            "visitante": "FC Famalicao",
+            "goles_local": "2",
+            "goles_visitante": "1"
+          },
+          {
+            "fecha": "7 dic 2024",
+            "local": "FC Famalicao",
+            "visitante": "FC Porto",
+            "goles_local": "1",
+            "goles_visitante": "1"
+          }
+        ]
+      },
+      "standings": {
+        "home": {
+          "pos": "10",
+          "pts": "17",
+          "pj": "15",
+          "g": "4",
+          "e": "5",
+          "p": "6",
+          "dg": "-2",
+          "récord": "4-5-6"
+        },
+        "away": {
+          "pos": "1",
+          "pts": "43",
+          "pj": "15",
+          "g": "14",
+          "e": "1",
+          "p": "0",
+          "dg": "+26",
+          "récord": "14-1-0"
+        }
+      },
       "lineup": {
         "alineacion_publicada": false,
         "jugadores": {
