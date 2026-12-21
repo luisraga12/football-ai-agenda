@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generado_en": "2026-12-21T17:12:27Z",
-  "semana": "6",
+  "generado_en": "2026-12-21T17:28:40Z",
+  "semana": "6-entresemana",
   "fuente": "config + ev.json + verified_events.json + teams_last5.json + schedule_*.json + DETAIL embebido en partido.html (preservado) + summary ESPN por evento (estadio + alineacion oficial + standings + h2h; tabla regular MX para Liguilla; tabla UEL (apis/v2) para partidos UEL terminados)",
   "partidos_vivo": {
     "aston-villa-vs-leeds-united": {
@@ -2209,12 +2209,124 @@
       "h2h": null,
       "standings": null,
       "lineup": {
-        "alineacion_publicada": false,
+        "alineacion_publicada": true,
         "jugadores": {
-          "local": [],
-          "visita": []
+          "local": [
+            {
+              "jugador": "André Onana",
+              "pos": "G",
+              "dorsal": "24"
+            },
+            {
+              "jugador": "Stefan Savic",
+              "pos": "CD-L",
+              "dorsal": "15"
+            },
+            {
+              "jugador": "Chibuike Nwaiwu",
+              "pos": "CD-R",
+              "dorsal": "27"
+            },
+            {
+              "jugador": "Sidny Lopes Cabral",
+              "pos": "LB",
+              "dorsal": "55"
+            },
+            {
+              "jugador": "Wagner Pina",
+              "pos": "RB",
+              "dorsal": "20"
+            },
+            {
+              "jugador": "Tim Jabol-Folcarelli",
+              "pos": "CM",
+              "dorsal": "26"
+            },
+            {
+              "jugador": "Melih Kabasakal",
+              "pos": "LM",
+              "dorsal": "57"
+            },
+            {
+              "jugador": "Ozan Tufan",
+              "pos": "RM",
+              "dorsal": "11"
+            },
+            {
+              "jugador": "Ali Habesoglu",
+              "pos": "F",
+              "dorsal": "99"
+            },
+            {
+              "jugador": "Aral Simsir",
+              "pos": "LF",
+              "dorsal": "58"
+            },
+            {
+              "jugador": "Mohamed Salah",
+              "pos": "RF",
+              "dorsal": "10"
+            }
+          ],
+          "visita": [
+            {
+              "jugador": "Serhat Öztasdelen",
+              "pos": "G",
+              "dorsal": "83"
+            },
+            {
+              "jugador": "Matej Maglica",
+              "pos": "CD-L",
+              "dorsal": "6"
+            },
+            {
+              "jugador": "Anfernee Dijksteel",
+              "pos": "CD-R",
+              "dorsal": "2"
+            },
+            {
+              "jugador": "Rigoberto Rivas",
+              "pos": "LB",
+              "dorsal": "99"
+            },
+            {
+              "jugador": "Ugur Kaan Yildiz",
+              "pos": "RB",
+              "dorsal": "22"
+            },
+            {
+              "jugador": "Berkan Kutlu",
+              "pos": "CM",
+              "dorsal": "10"
+            },
+            {
+              "jugador": "Mahamadou Susoho",
+              "pos": "LM",
+              "dorsal": "20"
+            },
+            {
+              "jugador": "Tayfur Bingöl",
+              "pos": "RM",
+              "dorsal": "75"
+            },
+            {
+              "jugador": "Florian Ayé",
+              "pos": "F",
+              "dorsal": "97"
+            },
+            {
+              "jugador": "Makana Baku",
+              "pos": "LF",
+              "dorsal": "32"
+            },
+            {
+              "jugador": "Gonçalo Santos Sousa",
+              "pos": "RF",
+              "dorsal": "11"
+            }
+          ]
         },
-        "jugadores_en_roster": 0
+        "jugadores_en_roster": 42
       },
       "estadio": null,
       "sources": {
@@ -2616,10 +2728,10 @@
     "detalle": 19,
     "detalle_generado": 19,
     "detalle_preservado_embebido": 0,
-    "detalle_con_estadio": 0,
-    "detalle_con_alineacion_oficial": 0,
-    "detalle_con_standings": 0,
-    "detalle_con_h2h": 0,
+    "detalle_con_estadio": 19,
+    "detalle_con_alineacion_oficial": 1,
+    "detalle_con_standings": 19,
+    "detalle_con_h2h": 18,
     "avisos": [
       "Aston Villa vs Leeds United: sin verified_events (espn_event_id en null)",
       "Aston Villa vs Leeds United: competicion de Aston Villa vs Coventry City (2026-12-13) sin schedule",
