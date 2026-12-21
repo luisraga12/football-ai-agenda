@@ -1,6 +1,6 @@
 {
  "fecha_calculo": "2026-12-21",
- "generado_en_mx": "2026-12-21T13:59:04-06:00",
+ "generado_en_mx": "2026-12-21T15:28:32-06:00",
  "nota": "Recomendación: el pick con más probabilidad entre los de EV ≥ +5% en todos los mercados; color por la base de Luis (regla v5): verde (prob ≥ 60% y momio ≥ 2.0), amarillo (EV ≥ 0 y prob ≥ 25% y momio < 8.0) o rojo (todo lo demás: EV < 0, prob < 25% o momio ≥ 8.0). Alternativa amarilla: mayor EV entre los picks amarillos, distinto de la recomendación y con EV ≥ +50%. La columna en vivo usa el último snapshot del log (data/live-log); sin snapshots es 'sin datos', nunca inventada. La predicción en vivo invierte el xG de las probabilidades publicadas (no las ajustadas por XI).",
  "partidos": [
   {
@@ -14,9 +14,9 @@
    "recomendacion": {
     "pick": "Empate",
     "mercado": "1X2",
-    "momio": 3.45,
+    "momio": 3.4,
     "prob": 30.1,
-    "ev": 0.038995904724864694,
+    "ev": 0.023937993062185248,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": false,
@@ -24,9 +24,9 @@
     "mejor_valor": {
      "pick": "Empate",
      "mercado": "1X2",
-     "momio": 3.45,
+     "momio": 3.4,
      "prob": 30.1,
-     "ev": 0.038995904724864694,
+     "ev": 0.023937993062185248,
      "color": "amarillo"
     },
     "mejor_verde": null
@@ -158,9 +158,9 @@
     "mejor_verde": {
      "pick": "AH local +0.5",
      "mercado": "AH",
-     "momio": 2.384,
+     "momio": 2.388,
      "prob": 66.3,
-     "ev": 0.580737333079711,
+     "ev": 0.5833895769271602,
      "color": "verde"
     }
    },
@@ -185,9 +185,9 @@
    "recomendacion": {
     "pick": "BTTS No",
     "mercado": "BTTS",
-    "momio": 2.207,
+    "momio": 2.202,
     "prob": 51.1,
-    "ev": 0.12886687259903296,
+    "ev": 0.12630940347216635,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
@@ -195,9 +195,9 @@
     "mejor_valor": {
      "pick": "BTTS No",
      "mercado": "BTTS",
-     "momio": 2.207,
+     "momio": 2.202,
      "prob": 51.1,
-     "ev": 0.12886687259903296,
+     "ev": 0.12630940347216635,
      "color": "amarillo"
     },
     "mejor_verde": null
@@ -356,9 +356,9 @@
    "recomendacion": {
     "pick": "Total 1.5 más",
     "mercado": "Total 1.5",
-    "momio": 1.163,
+    "momio": 1.162,
     "prob": 94.9,
-    "ev": 0.10419635414995065,
+    "ev": 0.10324691618421533,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
@@ -380,9 +380,9 @@
     "mejor_verde": {
      "pick": "Total 3.5 más",
      "mercado": "Total 3.5",
-     "momio": 2.357,
+     "momio": 2.348,
      "prob": 69.5,
-     "ev": 0.6382639241235977,
+     "ev": 0.6320083554697524,
      "color": "verde"
     }
    },
@@ -407,9 +407,9 @@
    "recomendacion": {
     "pick": "Total 3.5 más",
     "mercado": "Total 3.5",
-    "momio": 2.693,
+    "momio": 2.657,
     "prob": 43.9,
-    "ev": 0.18097454428882775,
+    "ev": 0.1651872871056128,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
@@ -417,9 +417,9 @@
     "mejor_valor": {
      "pick": "Total 3.5 más",
      "mercado": "Total 3.5",
-     "momio": 2.693,
+     "momio": 2.657,
      "prob": 43.9,
-     "ev": 0.18097454428882775,
+     "ev": 0.1651872871056128,
      "color": "amarillo"
     },
     "mejor_verde": null
@@ -446,8 +446,8 @@
     "pick": "Spread visitante +0.5",
     "mercado": "Spread",
     "momio": 1.7407407407407407,
-    "prob": 66.8,
-    "ev": 0.16263483249713628,
+    "prob": 68.1,
+    "ev": 0.18538037255570128,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
@@ -456,8 +456,8 @@
      "pick": "Visita",
      "mercado": "1X2",
      "momio": 3.6,
-     "prob": 37.2,
-     "ev": 0.340143460959212,
+     "prob": 38.3,
+     "ev": 0.37744962434317086,
      "color": "amarillo"
     },
     "mejor_verde": null
@@ -478,10 +478,10 @@
    "liga": "Premier League",
    "home": "Chelsea",
    "away": "Aston Villa",
-   "estado": "pre",
+   "estado": "in",
    "marcador": {
     "local": 0,
-    "visita": 0
+    "visita": 1
    },
    "recomendacion": {
     "pick": "Total 1.5 más",
@@ -513,10 +513,27 @@
    "acierto": null,
    "acierto_texto": "Pendiente",
    "vivo": {
-    "tiene_datos": false,
-    "motivo": "sin snapshots en data/live-log",
-    "ultimo_snapshot": null,
-    "prediccion": null,
+    "tiene_datos": true,
+    "motivo": null,
+    "ultimo_snapshot": {
+     "cuando": "2026-12-21T20:30:08Z",
+     "minuto": "30'",
+     "marcador": [
+      0,
+      1
+     ],
+     "tda": [
+      0,
+      1
+     ],
+     "rojas": []
+    },
+    "prediccion": {
+     "favorito": "Visita",
+     "p1": 12.1,
+     "px": 21.5,
+     "p2": 66.5
+    },
     "acierto": null
    }
   },
@@ -526,10 +543,10 @@
    "liga": "LaLiga",
    "home": "Athletic Club",
    "away": "Real Betis",
-   "estado": "pre",
+   "estado": "in",
    "marcador": {
     "local": 0,
-    "visita": 0
+    "visita": 1
    },
    "recomendacion": {
     "pick": "Córners más 9.5",
@@ -554,10 +571,27 @@
    "acierto": null,
    "acierto_texto": "Pendiente",
    "vivo": {
-    "tiene_datos": false,
-    "motivo": "sin snapshots en data/live-log",
-    "ultimo_snapshot": null,
-    "prediccion": null,
+    "tiene_datos": true,
+    "motivo": null,
+    "ultimo_snapshot": {
+     "cuando": "2026-12-21T20:30:08Z",
+     "minuto": "28'",
+     "marcador": [
+      0,
+      1
+     ],
+     "tda": [
+      1,
+      1
+     ],
+     "rojas": []
+    },
+    "prediccion": {
+     "favorito": "Visita",
+     "p1": 15.3,
+     "px": 25.9,
+     "p2": 58.8
+    },
     "acierto": null
    }
   },
@@ -575,25 +609,19 @@
    "recomendacion": {
     "pick": "Total 1.5 más",
     "mercado": "Total 1.5",
-    "momio": 1.26,
+    "momio": 1.192,
     "prob": 90.1,
-    "ev": 0.1350852830010032,
+    "ev": 0.07382671217237746,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
-    "alternativa_amarilla": {
-     "pick": "Total 3.5 más",
-     "mercado": "Total 3.5",
-     "momio": 3.0,
-     "prob": 54.7,
-     "ev": 0.640614940786481
-    },
+    "alternativa_amarilla": null,
     "mejor_valor": {
      "pick": "Total 3.5 más",
      "mercado": "Total 3.5",
-     "momio": 3.0,
+     "momio": 2.618,
      "prob": 54.7,
-     "ev": 0.640614940786481,
+     "ev": 0.43170997165966885,
      "color": "amarillo"
     },
     "mejor_verde": {
@@ -623,8 +651,8 @@
    "away": "Benfica",
    "estado": "in",
    "marcador": {
-    "local": 0,
-    "visita": 0
+    "local": 2,
+    "visita": 4
    },
    "recomendacion": {
     "pick": "Menos 3.5",
@@ -637,19 +665,19 @@
     "cumple_regla": true,
     "alternativa_amarilla": null,
     "mejor_valor": {
-     "pick": "DNB local",
-     "mercado": "DNB",
-     "momio": 17.0,
-     "prob": 16.2,
-     "ev": 1.7546466371997642,
+     "pick": "Local",
+     "mercado": "1X2",
+     "momio": 19.0,
+     "prob": 12.8,
+     "ev": 1.4355849817626196,
      "color": "rojo"
     },
     "mejor_verde": {
-     "pick": "Total 3.5 menos",
-     "mercado": "Total 3.5",
-     "momio": 2.19,
+     "pick": "Menos 3.5",
+     "mercado": "Total",
+     "momio": 2.15,
      "prob": 71.8,
-     "ev": 0.5729372478939858,
+     "ev": 0.5442078004438673,
      "color": "verde"
     }
    },
@@ -659,23 +687,23 @@
     "tiene_datos": true,
     "motivo": null,
     "ultimo_snapshot": {
-     "cuando": "2026-12-21T18:58:23Z",
-     "minuto": "11'",
+     "cuando": "2026-12-21T20:30:08Z",
+     "minuto": "85'",
      "marcador": [
-      0,
-      0
+      2,
+      4
      ],
      "tda": [
-      1,
-      0
+      3,
+      8
      ],
      "rojas": []
     },
     "prediccion": {
      "favorito": "Visita",
-     "p1": 15.5,
-     "px": 24.5,
-     "p2": 60.0
+     "p1": 0.0,
+     "px": 0.0,
+     "p2": 100.0
     },
     "acierto": null
    }
@@ -797,9 +825,9 @@
     "mejor_valor": {
      "pick": "Empate",
      "mercado": "1X2",
-     "momio": 7.5,
+     "momio": 8.0,
      "prob": 16.8,
-     "ev": 0.2581739900263327,
+     "ev": 0.3420522560280881,
      "color": "rojo"
     },
     "mejor_verde": null

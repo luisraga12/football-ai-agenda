@@ -16,11 +16,11 @@
 | 2026-12-26 | 11:30 | Premier League | Hull City | Liverpool | 1.46 | 0.59 | 58.7% | 26.5% | 14.8% | 33.7% | 34.1% |
 | 2026-12-26 | 14:00 | Premier League | Newcastle United | Manchester City | 1.90 | 0.70 | 65.8% | 21.1% | 13.0% | 48.2% | 42.9% |
 | 2026-12-27 | 08:00 | Premier League | Coventry City | Chelsea | 1.19 | 3.35 | 9.6% | 12.0% | 78.3% | 83.1% | 67.2% |
-| 2026-12-27 | 09:30 | Portuguese Primeira Liga | Santa Clara | Estrela | 1.31 | 1.34 | 36.3% | 26.1% | 37.6% | 49.3% | 53.8% |
+| 2026-12-27 | 09:30 | Portuguese Primeira Liga | Santa Clara | Estrela | 1.13 | 1.30 | 32.3% | 27.3% | 40.4% | 44.0% | 49.4% |
 | 2026-12-27 | 10:30 | Premier League | Manchester United | Nottingham Forest | 1.14 | 2.25 | 18.2% | 19.4% | 62.3% | 65.8% | 60.8% |
 | 2026-12-27 | 13:00 | Premier League | Crystal Palace | Arsenal | 1.90 | 2.83 | 25.1% | 17.4% | 57.5% | 85.1% | 80.0% |
 
-Promedios de la tabla: xG local 1.19, xG visitante 1.65; P(1) media 31.2%, P(X) media 22.6%, P(2) media 46.2%.
+Promedios de la tabla: xG local 1.17, xG visitante 1.65; P(1) media 30.8%, P(X) media 22.7%, P(2) media 46.4%.
 
 ## (b) Tabla de cálculo por equipo (últimos 5 partidos de liga)
 
@@ -48,8 +48,8 @@ GF = goles a favor, GA = goles en contra en los últimos 5. Ataque = (GF/5) / pr
 | Premier League | Nottingham Forest | 8 | 6 | 1.60 | 1.20 | 1.011 | 0.758 | 12-20 H vs Everton 2-1; 12-13 A vs Sunderland 2-2; 12-05 H vs Brighton & Hove Albion 0-0; 12-02 A vs Hull City 1-1; 11-27 H vs Chelsea 3-2 |
 | Premier League | Sunderland | 6 | 8 | 1.20 | 1.60 | 0.758 | 1.011 | 12-20 H vs Crystal Palace 2-2; 12-13 H vs Nottingham Forest 2-2; 12-06 A vs Newcastle United 1-0; 12-02 A vs Liverpool 1-2; 11-29 H vs Tottenham Hotspur 0-2 |
 | Premier League | Tottenham Hotspur | 5 | 6 | 1.00 | 1.20 | 0.632 | 0.758 | 12-19 A vs Liverpool 1-2; 12-14 A vs Hull City 0-2; 12-06 H vs Arsenal 1-1; 12-03 H vs Fulham 1-1; 11-29 A vs Sunderland 2-0 |
-| Portuguese Primeira Liga | Estrela | 7 | 8 | 1.40 | 1.60 | 0.955 | 1.091 | 12-20 H vs Maritimo 1-1; 12-13 A vs FC Porto 2-3; 12-06 H vs Gil Vicente 1-0; 11-28 A vs Vitória de Guimaraes 1-1; 11-08 H vs Benfica 2-3 |
-| Portuguese Primeira Liga | Santa Clara | 6 | 7 | 1.20 | 1.40 | 0.818 | 0.955 | 12-20 H vs Vitória de Guimaraes 1-1; 12-12 A vs Estoril 0-2; 12-05 H vs FC Porto 2-2; 11-28 A vs Moreirense 2-0; 11-08 H vs Gil Vicente 1-2 |
+| Portuguese Primeira Liga | Estrela | 7 | 8 | 1.40 | 1.60 | 0.878 | 1.004 | 12-20 H vs Maritimo 1-1; 12-13 A vs FC Porto 2-3; 12-06 H vs Gil Vicente 1-0; 11-28 A vs Vitória de Guimaraes 1-1; 11-08 H vs Benfica 2-3 |
+| Portuguese Primeira Liga | Santa Clara | 6 | 7 | 1.20 | 1.40 | 0.753 | 0.878 | 12-20 H vs Vitória de Guimaraes 1-1; 12-12 A vs Estoril 0-2; 12-05 H vs FC Porto 2-2; 11-28 A vs Moreirense 2-0; 11-08 H vs Gil Vicente 1-2 |
 
 ## (c) Promedios de liga usados y cómo se calcularon
 
@@ -69,7 +69,7 @@ Los promedios se calcularon desde los scoreboards de las últimas ~3 jornadas co
 | Serie A | 20261206, 20261207, 20261211, 20261212, 20261213, 20261214, 20261218, 20261219, 20261220 | 26 | 42 | 43 | 3.269 | 1.615 | 1.654 | 1.635 |
 | Liga MX | 20261126, 20261128, 20261129, 20261202, 20261203, 20261205, 20261206, 20261210, 20261213 | 11 | 17 | 15 | 2.909 | 1.545 | 1.364 | 1.455 |
 | Eredivisie | 20261129, 20261204, 20261205, 20261206, 20261212, 20261213, 20261218, 20261219, 20261220 | 30 | 44 | 39 | 2.767 | 1.467 | 1.300 | 1.383 |
-| Portuguese Primeira Liga | 20261207, 20261211, 20261212, 20261213, 20261214, 20261219, 20261220, 20261221, 20261222 | 15 | 22 | 22 | 2.933 | 1.467 | 1.467 | 1.467 |
+| Portuguese Primeira Liga | 20261207, 20261211, 20261212, 20261213, 20261214, 20261219, 20261220, 20261221, 20261222 | 16 | 24 | 27 | 3.188 | 1.500 | 1.688 | 1.594 |
 | Turkish Super Lig | 20261207, 20261211, 20261212, 20261213, 20261214, 20261218, 20261219, 20261220, 20261221 | 19 | 25 | 23 | 2.526 | 1.316 | 1.211 | 1.263 |
 | MLS | 20261123, 20261124, 20261127, 20261128, 20261202, 20261205, 20261206, 20261212, 20261218 | 19 | 37 | 16 | 2.789 | 1.947 | 0.842 | 1.395 |
 
