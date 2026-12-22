@@ -1,6 +1,6 @@
 {
  "fecha_calculo": "2026-12-22",
- "generado_en_mx": "2026-12-22T11:32:17-06:00",
+ "generado_en_mx": "2026-12-22T12:54:53-06:00",
  "nota": "Recomendación: el pick con más probabilidad entre los de EV ≥ +5% en todos los mercados; color por la base de Luis (regla v5): verde (prob ≥ 60% y momio ≥ 2.0), amarillo (EV ≥ 0 y prob ≥ 25% y momio < 8.0) o rojo (todo lo demás: EV < 0, prob < 25% o momio ≥ 8.0). Alternativa amarilla: mayor EV entre los picks amarillos, distinto de la recomendación y con EV ≥ +50%. La columna en vivo usa el último snapshot del log (data/live-log); sin snapshots es 'sin datos', nunca inventada. La predicción en vivo invierte el xG de las probabilidades publicadas (no las ajustadas por XI).",
  "partidos": [
   {
@@ -438,9 +438,9 @@
    "recomendacion": {
     "pick": "Spread visitante +0.5",
     "mercado": "Spread",
-    "momio": 1.7407407407407407,
+    "momio": 1.6896551724137931,
     "prob": 68.4,
-    "ev": 0.1904700345930863,
+    "ev": 0.15553327642454384,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
@@ -448,9 +448,9 @@
     "mejor_valor": {
      "pick": "Visita",
      "mercado": "1X2",
-     "momio": 3.6,
+     "momio": 3.5,
      "prob": 38.2,
-     "ev": 0.3746919267536195,
+     "ev": 0.33650603989935224,
      "color": "amarillo"
     },
     "mejor_verde": null
@@ -829,9 +829,9 @@
    "recomendacion": {
     "pick": "Menos 3.5",
     "mercado": "Total",
-    "momio": 1.9090909090909092,
+    "momio": 1.9523809523809523,
     "prob": 61.7,
-    "ev": 0.1770290532493093,
+    "ev": 0.20371905445677663,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
@@ -839,9 +839,9 @@
     "mejor_valor": {
      "pick": "Empate",
      "mercado": "1X2",
-     "momio": 7.5,
+     "momio": 8.0,
      "prob": 16.8,
-     "ev": 0.2581739900263327,
+     "ev": 0.3420522560280881,
      "color": "rojo"
     },
     "mejor_verde": null
