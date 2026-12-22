@@ -1,6 +1,6 @@
 {
  "fecha_calculo": "2026-12-22",
- "generado_en_mx": "2026-12-22T13:26:40-06:00",
+ "generado_en_mx": "2026-12-22T14:20:35-06:00",
  "nota": "Recomendación: el pick con más probabilidad entre los de EV ≥ +5% en todos los mercados; color por la base de Luis (regla v5): verde (prob ≥ 60% y momio ≥ 2.0), amarillo (EV ≥ 0 y prob ≥ 25% y momio < 8.0) o rojo (todo lo demás: EV < 0, prob < 25% o momio ≥ 8.0). Alternativa amarilla: mayor EV entre los picks amarillos, distinto de la recomendación y con EV ≥ +50%. La columna en vivo usa el último snapshot del log (data/live-log); sin snapshots es 'sin datos', nunca inventada. La predicción en vivo invierte el xG de las probabilidades publicadas (no las ajustadas por XI).",
  "partidos": [
   {
@@ -780,9 +780,9 @@
    "liga": "Portuguese Primeira Liga",
    "home": "Braga",
    "away": "Académico de Viseu",
-   "estado": "pre",
+   "estado": "in",
    "marcador": {
-    "local": 0,
+    "local": 1,
     "visita": 0
    },
    "recomendacion": {
@@ -808,10 +808,27 @@
    "acierto": null,
    "acierto_texto": "Pendiente",
    "vivo": {
-    "tiene_datos": false,
-    "motivo": "sin snapshots en data/live-log",
-    "ultimo_snapshot": null,
-    "prediccion": null,
+    "tiene_datos": true,
+    "motivo": null,
+    "ultimo_snapshot": {
+     "cuando": "2026-12-22T19:41:11Z",
+     "minuto": "45'+2'",
+     "marcador": [
+      1,
+      0
+     ],
+     "tda": [
+      4,
+      0
+     ],
+     "rojas": []
+    },
+    "prediccion": {
+     "favorito": "Local",
+     "p1": 96.7,
+     "px": 3.2,
+     "p2": 0.2
+    },
     "acierto": null
    }
   },
@@ -829,9 +846,9 @@
    "recomendacion": {
     "pick": "Menos 3.5",
     "mercado": "Total",
-    "momio": 1.9523809523809523,
+    "momio": 1.7692307692307692,
     "prob": 61.7,
-    "ev": 0.20371905445677663,
+    "ev": 0.09079981857903019,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
@@ -839,9 +856,9 @@
     "mejor_valor": {
      "pick": "Empate",
      "mercado": "1X2",
-     "momio": 8.0,
+     "momio": 7.5,
      "prob": 16.8,
-     "ev": 0.3420522560280881,
+     "ev": 0.2581739900263327,
      "color": "rojo"
     },
     "mejor_verde": null
