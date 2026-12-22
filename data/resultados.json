@@ -1,6 +1,6 @@
 {
  "fecha_calculo": "2026-12-22",
- "generado_en_mx": "2026-12-22T14:29:28-06:00",
+ "generado_en_mx": "2026-12-22T15:31:14-06:00",
  "nota": "Recomendación: el pick con más probabilidad entre los de EV ≥ +5% en todos los mercados; color por la base de Luis (regla v5): verde (prob ≥ 60% y momio ≥ 2.0), amarillo (EV ≥ 0 y prob ≥ 25% y momio < 8.0) o rojo (todo lo demás: EV < 0, prob < 25% o momio ≥ 8.0). Alternativa amarilla: mayor EV entre los picks amarillos, distinto de la recomendación y con EV ≥ +50%. La columna en vivo usa el último snapshot del log (data/live-log); sin snapshots es 'sin datos', nunca inventada. La predicción en vivo invierte el xG de las probabilidades publicadas (no las ajustadas por XI).",
  "partidos": [
   {
@@ -439,8 +439,8 @@
     "pick": "Spread visitante +0.5",
     "mercado": "Spread",
     "momio": 1.6896551724137931,
-    "prob": 68.4,
-    "ev": 0.15553327642454384,
+    "prob": 68.0,
+    "ev": 0.14975569370827446,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
@@ -449,8 +449,8 @@
      "pick": "Visita",
      "mercado": "1X2",
      "momio": 3.5,
-     "prob": 38.2,
-     "ev": 0.33650603989935224,
+     "prob": 37.6,
+     "ev": 0.31629224170831605,
      "color": "amarillo"
     },
     "mejor_verde": null
@@ -780,56 +780,56 @@
    "liga": "Portuguese Primeira Liga",
    "home": "Braga",
    "away": "Académico de Viseu",
-   "estado": "in",
+   "estado": "post",
    "marcador": {
-    "local": 1,
-    "visita": 0
+    "local": 3,
+    "visita": 2
    },
    "recomendacion": {
-    "pick": "Córners más 9.5",
-    "mercado": "Córners",
-    "momio": 1.735,
-    "prob": 79.7,
-    "ev": 0.3830196391426872,
+    "pick": "Menos 3.5",
+    "mercado": "Total",
+    "momio": 1.5555555555555556,
+    "prob": 70.8,
+    "ev": 0.10166517431990796,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
     "alternativa_amarilla": null,
     "mejor_valor": {
-     "pick": "Córners más 9.5",
-     "mercado": "Córners",
-     "momio": 1.735,
-     "prob": 79.7,
-     "ev": 0.3830196391426872,
+     "pick": "Menos 3.5",
+     "mercado": "Total",
+     "momio": 1.5555555555555556,
+     "prob": 70.8,
+     "ev": 0.10166517431990796,
      "color": "amarillo"
     },
     "mejor_verde": null
    },
-   "acierto": null,
-   "acierto_texto": "Pendiente",
+   "acierto": false,
+   "acierto_texto": "Falló",
    "vivo": {
     "tiene_datos": true,
     "motivo": null,
     "ultimo_snapshot": {
-     "cuando": "2026-12-22T19:41:11Z",
-     "minuto": "45'+2'",
+     "cuando": "2026-12-22T20:08:54Z",
+     "minuto": "66'",
      "marcador": [
       1,
       0
      ],
      "tda": [
-      4,
-      0
+      5,
+      1
      ],
      "rojas": []
     },
     "prediccion": {
      "favorito": "Local",
-     "p1": 96.7,
-     "px": 3.2,
-     "p2": 0.2
+     "p1": 97.1,
+     "px": 2.8,
+     "p2": 0.1
     },
-    "acierto": null
+    "acierto": true
    }
   },
   {
@@ -846,20 +846,20 @@
    "recomendacion": {
     "pick": "Menos 3.5",
     "mercado": "Total",
-    "momio": 1.7692307692307692,
+    "momio": 1.7142857142857144,
     "prob": 61.7,
-    "ev": 0.09079981857903019,
+    "ev": 0.05692404781570648,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
     "alternativa_amarilla": null,
     "mejor_valor": {
-     "pick": "Empate",
-     "mercado": "1X2",
-     "momio": 7.5,
-     "prob": 16.8,
-     "ev": 0.2581739900263327,
-     "color": "rojo"
+     "pick": "AH visitante +1.5",
+     "mercado": "AH",
+     "momio": 2.388,
+     "prob": 52.9,
+     "ev": 0.26439091440330964,
+     "color": "amarillo"
     },
     "mejor_verde": null
    },
@@ -914,17 +914,17 @@
  ],
  "resumen": {
   "pre_partido": {
-   "con_resultado": 5,
+   "con_resultado": 6,
    "aciertos": 0,
-   "fallos": 5,
+   "fallos": 6,
    "pct_acierto": 0.0,
    "sin_datos": 0
   },
   "en_vivo": {
-   "con_resultado": 5,
-   "aciertos": 4,
+   "con_resultado": 6,
+   "aciertos": 5,
    "fallos": 1,
-   "pct_acierto": 80.0,
+   "pct_acierto": 83.3,
    "sin_datos": 0
   }
  }

@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generado_en": "2026-12-22T21:11:09Z",
-  "semana": "6",
+  "generado_en": "2026-12-22T21:31:13Z",
+  "semana": "6-entresemana",
   "fuente": "config + ev.json + verified_events.json + teams_last5.json + schedule_*.json + DETAIL embebido en partido.html (preservado) + summary ESPN por evento (estadio + alineacion oficial + standings + h2h; tabla regular MX para Liguilla; tabla UEL (apis/v2) para partidos UEL terminados)",
   "partidos_vivo": {
     "aston-villa-vs-leeds-united": {
@@ -2336,7 +2336,28 @@
         ]
       },
       "h2h": null,
-      "standings": null,
+      "standings": {
+        "home": {
+          "pos": "6",
+          "pts": "24",
+          "pj": "15",
+          "g": "7",
+          "e": "3",
+          "p": "5",
+          "dg": "+3",
+          "récord": "7-3-5"
+        },
+        "away": {
+          "pos": "8",
+          "pts": "21",
+          "pj": "15",
+          "g": "6",
+          "e": "3",
+          "p": "6",
+          "dg": "-2",
+          "récord": "6-3-6"
+        }
+      },
       "lineup": {
         "alineacion_publicada": false,
         "jugadores": {
@@ -2469,8 +2490,120 @@
       "lineup": {
         "alineacion_publicada": false,
         "jugadores": {
-          "local": [],
-          "visita": []
+          "local": [
+            {
+              "jugador": "Kaique",
+              "pos": "G",
+              "dorsal": "30"
+            },
+            {
+              "jugador": "Gonçalo Inácio",
+              "pos": "CD-L",
+              "dorsal": "25"
+            },
+            {
+              "jugador": "Eduardo Felicíssimo",
+              "pos": "CD-R",
+              "dorsal": "73"
+            },
+            {
+              "jugador": "Salvador Blopa",
+              "pos": "LB",
+              "dorsal": "70"
+            },
+            {
+              "jugador": "Iván Fresneda",
+              "pos": "RB",
+              "dorsal": "22"
+            },
+            {
+              "jugador": "Rodrigo Zalazar",
+              "pos": "AM",
+              "dorsal": "17"
+            },
+            {
+              "jugador": "Silas Andersen",
+              "pos": "LM",
+              "dorsal": "4"
+            },
+            {
+              "jugador": "Sergi Altimira",
+              "pos": "RM",
+              "dorsal": "5"
+            },
+            {
+              "jugador": "Luis Suárez",
+              "pos": "F",
+              "dorsal": "97"
+            },
+            {
+              "jugador": "Flávio Gonçalves",
+              "pos": "AM-L",
+              "dorsal": "58"
+            },
+            {
+              "jugador": "Luis Guilherme",
+              "pos": "AM-R",
+              "dorsal": "31"
+            }
+          ],
+          "visita": [
+            {
+              "jugador": "Martin Turk",
+              "pos": "G",
+              "dorsal": "16"
+            },
+            {
+              "jugador": "Ferro",
+              "pos": "CD",
+              "dorsal": "4"
+            },
+            {
+              "jugador": "Samuel Amissah",
+              "pos": "CD-L",
+              "dorsal": "35"
+            },
+            {
+              "jugador": "Stelios Andreou",
+              "pos": "CD-R",
+              "dorsal": "25"
+            },
+            {
+              "jugador": "Axel Camblan",
+              "pos": "LB",
+              "dorsal": "9"
+            },
+            {
+              "jugador": "Ricard Sánchez",
+              "pos": "RB",
+              "dorsal": "2"
+            },
+            {
+              "jugador": "Antef Tsoungui",
+              "pos": "CM-L",
+              "dorsal": "5"
+            },
+            {
+              "jugador": "Jordan Holsgrove",
+              "pos": "CM-R",
+              "dorsal": "10"
+            },
+            {
+              "jugador": "João Carvalho",
+              "pos": "LM",
+              "dorsal": "12"
+            },
+            {
+              "jugador": "Rafik Guitane",
+              "pos": "RM",
+              "dorsal": "99"
+            },
+            {
+              "jugador": "Yanis Begraoui",
+              "pos": "F",
+              "dorsal": "14"
+            }
+          ]
         },
         "jugadores_en_roster": 0
       },
