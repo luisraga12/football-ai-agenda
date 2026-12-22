@@ -11,11 +11,11 @@
 | 2026-12-21 | FC Famalicao vs FC Porto | 8.00 / 5.25 / 1.34 | +15.3% / +4.1% / -11.5% | 2.5 (1.65 / 2.15) | +5.4% / -22.7% | +1.5 (1.74 / 1.95) | -35.8% / +23.3% | 53.9% | AH visitante -1.5 | +29.1% | 🟡 Amarillo |
 | 2026-12-21 | Rio Ave vs Benfica | 19.00 / 10.50 / 1.10 | +143.6% / +119.3% / -27.1% | 3.5 (1.65 / 2.15) | -53.6% / +54.4% | +2.5 (1.95 / 1.74) | -2.2% / -13.2% | 48.4% | Local | +143.6% | 🔴 Rojo |
 | 2026-12-21 | Trabzonspor vs Kocaelispor | 1.62 / 4.00 / 5.25 | +4.5% / -1.5% / -41.9% | 2.5 (1.77 / 2.00) | -13.8% / +2.5% | -0.5 (1.57 / 2.25) | +1.0% / -19.7% | 48.5% | Local | +4.5% | 🟡 Amarillo |
-| 2026-12-22 | Braga vs Académico de Viseu | 1.39 / 4.80 / 7.50 | -2.7% / +0.3% / -30.7% | 2.5 (1.69 / 2.10) | -5.6% / -7.3% | -1.5 (2.10 / 1.67) | -16.4% / +0.3% | 51.8% | Córners más 9.5 | +41.5% | 🟡 Amarillo |
-| 2026-12-22 | Sporting CP vs Estoril | 1.18 / 8.00 / 12.00 | -9.7% / +34.2% / -18.1% | 3.5 (1.91 / 1.83) | -26.8% / +13.0% | -2.5 (2.20 / 1.61) | -11.1% / -4.3% | 46.7% | Empate | +34.2% | 🔴 Rojo |
-| 2026-12-23 | Olympiacos vs AEK Athens | 1.83 / 3.65 / 3.95 | -17.5% / +10.2% / -2.1% | 2.5 (1.83 / 1.83) | -10.6% / -6.1% | -0.5 (1.77 / 1.87) | -20.4% / +2.8% | 49.6% | Córners más 9.5 | +70.9% | 🟡 Amarillo |
+| 2026-12-22 | Braga vs Académico de Viseu | 1.47 / 4.50 / 6.50 | +2.4% / -6.0% / -39.9% | 2.5 (1.61 / 2.20) | -10.3% / -2.9% | -1.5 (2.25 / 1.57) | -10.4% / -5.4% | 51.8% | Córners más 9.5 | +41.5% | 🟡 Amarillo |
+| 2026-12-22 | Sporting CP vs Estoril | 1.18 / 7.50 / 13.00 | -9.7% / +25.8% / -11.3% | 3.5 (1.87 / 1.87) | -28.3% / +15.3% | -2.5 (2.20 / 1.59) | -11.1% / -5.4% | 46.7% | Empate | +25.8% | 🔴 Rojo |
+| 2026-12-23 | Olympiacos vs AEK Athens | 1.83 / 3.65 / 3.95 | -17.5% / +10.2% / -2.1% | 2.5 (1.83 / 1.83) | -10.6% / -6.1% | -0.5 (1.77 / 1.87) | -20.4% / +2.8% | 49.6% | Córners más 9.5 | +72.8% | 🟡 Amarillo |
 
 **Resumen:** 0 verdes, 6 amarillos, 2 rojos, 0 pendientes, 0 terminados sin momio.
-Único(s) sin valor: Rio Ave–Benfica (mejor EV +143.6%, Local), Sporting CP–Estoril (mejor EV +34.2%, Empate).
+Único(s) sin valor: Rio Ave–Benfica (mejor EV +143.6%, Local), Sporting CP–Estoril (mejor EV +25.8%, Empate).
 
 **Advertencia:** el modelo Poisson usa solo los últimos partidos por equipo y puede exagerar rachas; los EV extremos reflejan desacuerdo fuerte entre el modelo y el mercado, no una certeza.
