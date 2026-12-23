@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "generado_en": "2026-12-23T17:12:05Z",
-  "semana": "6",
+  "generado_en": "2026-12-23T17:25:11Z",
+  "semana": "6-entresemana",
   "fuente": "config + ev.json + verified_events.json + teams_last5.json + schedule_*.json + DETAIL embebido en partido.html (preservado) + summary ESPN por evento (estadio + alineacion oficial + standings + h2h; tabla regular MX para Liguilla; tabla UEL (apis/v2) para partidos UEL terminados)",
   "partidos_vivo": {
     "aston-villa-vs-leeds-united": {
@@ -2596,12 +2596,124 @@
       "h2h": null,
       "standings": null,
       "lineup": {
-        "alineacion_publicada": false,
+        "alineacion_publicada": true,
         "jugadores": {
-          "local": [],
-          "visita": []
+          "local": [
+            {
+              "jugador": "Stefan Ortega",
+              "pos": "G",
+              "dorsal": "1"
+            },
+            {
+              "jugador": "Lorenzo Pirola",
+              "pos": "CD-L",
+              "dorsal": "5"
+            },
+            {
+              "jugador": "Panagiotis Retsos",
+              "pos": "CD-R",
+              "dorsal": "45"
+            },
+            {
+              "jugador": "Nayair Tiknizyan",
+              "pos": "LB",
+              "dorsal": "71"
+            },
+            {
+              "jugador": "Manolis Saliakas",
+              "pos": "RB",
+              "dorsal": "2"
+            },
+            {
+              "jugador": "Gustavo Sá",
+              "pos": "AM",
+              "dorsal": "8"
+            },
+            {
+              "jugador": "Remo Freuler",
+              "pos": "LM",
+              "dorsal": "19"
+            },
+            {
+              "jugador": "Santiago Hezze",
+              "pos": "RM",
+              "dorsal": "32"
+            },
+            {
+              "jugador": "Roman Yaremchuk",
+              "pos": "F",
+              "dorsal": "11"
+            },
+            {
+              "jugador": "Kostas Fortounis",
+              "pos": "AM-L",
+              "dorsal": "7"
+            },
+            {
+              "jugador": "Jota Silva",
+              "pos": "AM-R",
+              "dorsal": "20"
+            }
+          ],
+          "visita": [
+            {
+              "jugador": "Thomas Strakosha",
+              "pos": "G",
+              "dorsal": "1"
+            },
+            {
+              "jugador": "Filipe Relvas",
+              "pos": "CD-L",
+              "dorsal": "44"
+            },
+            {
+              "jugador": "Harold Moukoudi",
+              "pos": "CD-R",
+              "dorsal": "2"
+            },
+            {
+              "jugador": "Stavros Pilios",
+              "pos": "LB",
+              "dorsal": "3"
+            },
+            {
+              "jugador": "Lazaros Rota",
+              "pos": "RB",
+              "dorsal": "12"
+            },
+            {
+              "jugador": "Razvan Marin",
+              "pos": "CM-L",
+              "dorsal": "18"
+            },
+            {
+              "jugador": "Milán Vitális",
+              "pos": "CM-R",
+              "dorsal": "27"
+            },
+            {
+              "jugador": "Mijat Gacinovic",
+              "pos": "LM",
+              "dorsal": "8"
+            },
+            {
+              "jugador": "Aboubakary Koita",
+              "pos": "RM",
+              "dorsal": "11"
+            },
+            {
+              "jugador": "Luka Jovic",
+              "pos": "CF-L",
+              "dorsal": "9"
+            },
+            {
+              "jugador": "Zini",
+              "pos": "CF-R",
+              "dorsal": "90"
+            }
+          ]
         },
-        "jugadores_en_roster": 0
+        "jugadores_en_roster": 46
       },
       "estadio": null,
       "sources": {
@@ -2616,10 +2728,10 @@
     "detalle": 19,
     "detalle_generado": 19,
     "detalle_preservado_embebido": 0,
-    "detalle_con_estadio": 0,
-    "detalle_con_alineacion_oficial": 0,
-    "detalle_con_standings": 0,
-    "detalle_con_h2h": 0,
+    "detalle_con_estadio": 19,
+    "detalle_con_alineacion_oficial": 8,
+    "detalle_con_standings": 19,
+    "detalle_con_h2h": 18,
     "avisos": [
       "Aston Villa vs Leeds United: sin verified_events (espn_event_id en null)",
       "Aston Villa vs Leeds United: competicion de Aston Villa vs Coventry City (2026-12-13) sin schedule",
