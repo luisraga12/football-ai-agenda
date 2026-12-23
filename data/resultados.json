@@ -1,6 +1,6 @@
 {
  "fecha_calculo": "2026-12-23",
- "generado_en_mx": "2026-12-23T13:59:56-06:00",
+ "generado_en_mx": "2026-12-23T15:29:21-06:00",
  "nota": "Recomendación: el pick con más probabilidad entre los de EV ≥ +5% en todos los mercados; color por la base de Luis (regla v5): verde (prob ≥ 60% y momio ≥ 2.0), amarillo (EV ≥ 0 y prob ≥ 25% y momio < 8.0) o rojo (todo lo demás: EV < 0, prob < 25% o momio ≥ 8.0). Alternativa amarilla: mayor EV entre los picks amarillos, distinto de la recomendación y con EV ≥ +50%. La columna en vivo usa el último snapshot del log (data/live-log); sin snapshots es 'sin datos', nunca inventada. La predicción en vivo invierte el xG de las probabilidades publicadas (no las ajustadas por XI).",
  "partidos": [
   {
@@ -54,7 +54,7 @@
     "mercado": "Córners",
     "momio": 1.843,
     "prob": 63.7,
-    "ev": 0.17464893718488228,
+    "ev": 0.1744685033443394,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
@@ -187,7 +187,7 @@
     "mercado": "Córners",
     "momio": 1.943,
     "prob": 65.1,
-    "ev": 0.2652064464932369,
+    "ev": 0.26542642980369746,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
@@ -197,7 +197,7 @@
      "mercado": "Córners",
      "momio": 1.943,
      "prob": 65.1,
-     "ev": 0.2652064464932369,
+     "ev": 0.26542642980369746,
      "color": "amarillo"
     },
     "mejor_verde": null
@@ -225,23 +225,23 @@
     "mercado": "Córners",
     "momio": 1.607,
     "prob": 85.7,
-    "ev": 0.3776979915205638,
+    "ev": 0.37761580971353825,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
     "alternativa_amarilla": {
      "pick": "Local",
      "mercado": "1X2",
-     "momio": 3.8,
+     "momio": 3.85,
      "prob": 42.8,
-     "ev": 0.6270970666222253
+     "ev": 0.648506238551465
     },
     "mejor_valor": {
      "pick": "Local",
      "mercado": "1X2",
-     "momio": 3.8,
+     "momio": 3.85,
      "prob": 42.8,
-     "ev": 0.6270970666222253,
+     "ev": 0.648506238551465,
      "color": "amarillo"
     },
     "mejor_verde": null
@@ -402,7 +402,7 @@
     "mercado": "Córners",
     "momio": 1.933,
     "prob": 68.8,
-    "ev": 0.3297735691025654,
+    "ev": 0.3299877627068619,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
@@ -412,7 +412,7 @@
      "mercado": "Córners",
      "momio": 1.933,
      "prob": 68.8,
-     "ev": 0.3297735691025654,
+     "ev": 0.3299877627068619,
      "color": "amarillo"
     },
     "mejor_verde": null
@@ -896,79 +896,72 @@
    "liga": "Greek Super League",
    "home": "Olympiacos",
    "away": "AEK Athens",
-   "estado": "in",
+   "estado": "post",
    "marcador": {
     "local": 1,
-    "visita": 0
+    "visita": 1
    },
    "recomendacion": {
-    "pick": "Córners más 9.5",
-    "mercado": "Córners",
-    "momio": 2.14,
-    "prob": 90.9,
-    "ev": 0.9458922422973797,
-    "color": "verde",
-    "semaforo": "verde",
+    "pick": "Spread visitante +0.5",
+    "mercado": "Spread",
+    "momio": 2.0,
+    "prob": 55.0,
+    "ev": 0.0997515513774554,
+    "color": "amarillo",
+    "semaforo": "amarillo",
     "cumple_regla": true,
     "alternativa_amarilla": null,
     "mejor_valor": {
-     "pick": "Córners más 9.5",
-     "mercado": "Córners",
-     "momio": 2.14,
-     "prob": 90.9,
-     "ev": 0.9458922422973797,
-     "color": "verde"
+     "pick": "Empate",
+     "mercado": "1X2",
+     "momio": 3.75,
+     "prob": 30.2,
+     "ev": 0.13252053532490593,
+     "color": "amarillo"
     },
-    "mejor_verde": {
-     "pick": "Córners más 9.5",
-     "mercado": "Córners",
-     "momio": 2.14,
-     "prob": 90.9,
-     "ev": 0.9458922422973797,
-     "color": "verde"
-    }
+    "mejor_verde": null
    },
-   "acierto": null,
-   "acierto_texto": "Pendiente",
+   "acierto": true,
+   "acierto_texto": "Acertó",
    "vivo": {
     "tiene_datos": true,
     "motivo": null,
     "ultimo_snapshot": {
-     "cuando": "2026-12-23T19:13:21Z",
-     "minuto": "54'",
+     "cuando": "2026-12-23T19:38:50Z",
+     "minuto": "79'",
      "marcador": [
       1,
       0
      ],
      "tda": [
-      3,
-      2
+      4,
+      3
      ],
      "rojas": []
     },
     "prediccion": {
      "favorito": "Local",
-     "p1": 83.7,
-     "px": 14.1,
-     "p2": 2.2
+     "p1": 92.7,
+     "px": 7.0,
+     "p2": 0.3
     },
-    "acierto": null
+    "acierto": false
    }
   }
  ],
  "resumen": {
   "pre_partido": {
-   "con_resultado": 7,
-   "aciertos": 0,
+   "con_resultado": 8,
+   "aciertos": 1,
    "fallos": 7,
-   "pct_acierto": 0.0,
+   "pct_acierto": 12.5,
    "sin_datos": 0
   },
   "en_vivo": {
-   "con_resultado": 7,
+   "con_resultado": 8,
    "aciertos": 6,
-   "fallos": 1,
-   "pct_acierto": 85.7,
+   "fallos": 2,
+   "pct_acierto": 75.0,
    "sin_datos": 0
   }
  }
