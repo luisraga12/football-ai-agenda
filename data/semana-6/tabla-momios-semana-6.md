@@ -1,6 +1,6 @@
 # Tabla de momios y valor esperado — Semana 6 (Football AI Agenda)
 
-**Partidos:** 2026-12-25 al 2026-12-27, horas de Monterrey (CST). **Fuente de momios:** ESPN (API pública sin clave), DraftKings salvo que se indique otro proveedor. **Fecha de consulta:** 2026-12-22.
+**Partidos:** 2026-12-25 al 2026-12-27, horas de Monterrey (CST). **Fuente de momios:** ESPN (API pública sin clave), DraftKings salvo que se indique otro proveedor. **Fecha de consulta:** 2026-12-23.
 
 **Método:** EV = probabilidad Poisson (tabla-poisson-semana-6.md) × momio decimal − 1. Probabilidades calibradas (28 nov 2026): se encogen hacia las tasas base reales (α=0.35) antes de calcular el EV; la probabilidad cruda queda en prob_cruda de ev.json. Semáforo (base de Luis, regla v5): verde prob ≥ 60% y momio ≥ 2.0; amarillo EV ≥ 0 y prob ≥ 25% y momio < 8.0; rojo todo lo demás (EV < 0, prob < 25% o momio ≥ 8.0). La línea del total varía por partido (la publicada por DraftKings: 2.5, 3.5 o 4.5); el P(over) se calculó para esa línea desde los xG. BTTS: probabilidad Poisson completa (ambos anotan); el EV se calcula solo con momio BSD (llave 'bsd' en momios.json); sin esa llave no lleva EV porque ESPN/DraftKings no trae momio de BTTS en esta fuente.
 
@@ -16,7 +16,7 @@
 | 2026-12-27 | Coventry City vs Chelsea | 4.70 / 4.30 / 1.62 | -8.7% / -4.7% / -5.1% | 3.5 (2.25 / 1.61) | +32.7% / -34.1% | +0.5 (2.20 / 1.57) | -8.5% / -8.2% | 57.0% | Más 3.5 | +32.7% | 🟡 Amarillo |
 | 2026-12-27 | Crystal Palace vs Arsenal | 6.50 / 4.70 / 1.44 | +81.0% / +19.9% / -32.6% | 2.5 (1.57 / 2.35) | +6.8% / -24.7% | +1.5 (1.61 / 2.10) | -14.3% / -2.1% | 64.3% | Local | +81.0% | 🟡 Amarillo |
 | 2026-12-27 | Manchester United vs Nottingham Forest | 2.10 / 3.70 / 3.20 | -18.2% / -0.8% / +9.5% | 2.5 (1.67 / 2.15) | +2.3% / -17.0% | -0.5 (2.00 / 1.69) | -22.0% / +3.1% | 57.6% | Total 3.5 más | +17.8% | 🟡 Amarillo |
-| 2026-12-27 | Santa Clara vs Estrela | 2.05 / 3.30 / 3.50 | -34.5% / +0.4% / +31.6% | 2.5 (1.95 / 1.74) | +0.1% / -15.2% | -0.5 (1.95 / 1.69) | -37.6% / +15.0% | 51.9% | Visita | +31.6% | 🟡 Amarillo |
+| 2026-12-27 | Santa Clara vs Estrela | 2.05 / 3.30 / 3.50 | -33.3% / +0.9% / +29.1% | 2.5 (1.95 / 1.74) | -0.2% / -14.9% | -0.5 (1.95 / 1.69) | -36.5% / +14.0% | 51.8% | Visita | +29.1% | 🟡 Amarillo |
 
 **Resumen:** 0 verdes, 10 amarillos, 1 rojos, 0 pendientes, 0 terminados sin momio.
 Único(s) sin valor: Ipswich Town–Brentford (mejor EV +9.9%, Local).

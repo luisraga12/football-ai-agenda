@@ -1,6 +1,6 @@
 {
  "fecha_calculo": "2026-12-22",
- "generado_en_mx": "2026-12-22T16:48:13-06:00",
+ "generado_en_mx": "2026-12-22T18:38:55-06:00",
  "nota": "Recomendación: el pick con más probabilidad entre los de EV ≥ +5% en todos los mercados; color por la base de Luis (regla v5): verde (prob ≥ 60% y momio ≥ 2.0), amarillo (EV ≥ 0 y prob ≥ 25% y momio < 8.0) o rojo (todo lo demás: EV < 0, prob < 25% o momio ≥ 8.0). Alternativa amarilla: mayor EV entre los picks amarillos, distinto de la recomendación y con EV ≥ +50%. La columna en vivo usa el último snapshot del log (data/live-log); sin snapshots es 'sin datos', nunca inventada. La predicción en vivo invierte el xG de las probabilidades publicadas (no las ajustadas por XI).",
  "partidos": [
   {
@@ -373,9 +373,9 @@
     "mejor_verde": {
      "pick": "Total 3.5 más",
      "mercado": "Total 3.5",
-     "momio": 2.368,
+     "momio": 2.367,
      "prob": 70.8,
-     "ev": 0.6770245405223763,
+     "ev": 0.6763163375914125,
      "color": "verde"
     }
    },
@@ -439,8 +439,8 @@
     "pick": "Spread visitante +0.5",
     "mercado": "Spread",
     "momio": 1.6896551724137931,
-    "prob": 68.0,
-    "ev": 0.14975569370827446,
+    "prob": 67.5,
+    "ev": 0.13996916010040517,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
@@ -449,8 +449,8 @@
      "pick": "Visita",
      "mercado": "1X2",
      "momio": 3.5,
-     "prob": 37.6,
-     "ev": 0.31629224170831605,
+     "prob": 36.9,
+     "ev": 0.2907500374934351,
      "color": "amarillo"
     },
     "mejor_verde": null
@@ -838,9 +838,9 @@
    "liga": "Portuguese Primeira Liga",
    "home": "Sporting CP",
    "away": "Estoril",
-   "estado": "in",
+   "estado": "post",
    "marcador": {
-    "local": 0,
+    "local": 3,
     "visita": 1
    },
    "recomendacion": {
@@ -854,40 +854,40 @@
     "cumple_regla": true,
     "alternativa_amarilla": null,
     "mejor_valor": {
-     "pick": "AH visitante +1.5",
-     "mercado": "AH",
-     "momio": 2.388,
-     "prob": 52.9,
-     "ev": 0.26439091440330964,
-     "color": "amarillo"
+     "pick": "Empate",
+     "mercado": "1X2",
+     "momio": 7.5,
+     "prob": 16.8,
+     "ev": 0.2581739900263327,
+     "color": "rojo"
     },
     "mejor_verde": null
    },
-   "acierto": null,
-   "acierto_texto": "Pendiente",
+   "acierto": false,
+   "acierto_texto": "Falló",
    "vivo": {
     "tiene_datos": true,
     "motivo": null,
     "ultimo_snapshot": {
-     "cuando": "2026-12-22T21:52:11Z",
-     "minuto": "45'+9'",
+     "cuando": "2026-12-22T22:24:20Z",
+     "minuto": "67'",
      "marcador": [
-      0,
+      2,
       1
      ],
      "tda": [
-      1,
+      6,
       3
      ],
      "rojas": []
     },
     "prediccion": {
-     "favorito": "Visita",
-     "p1": 21.3,
-     "px": 31.4,
-     "p2": 47.3
+     "favorito": "Local",
+     "p1": 96.6,
+     "px": 3.3,
+     "p2": 0.1
     },
-    "acierto": null
+    "acierto": true
    }
   },
   {
@@ -931,17 +931,17 @@
  ],
  "resumen": {
   "pre_partido": {
-   "con_resultado": 6,
+   "con_resultado": 7,
    "aciertos": 0,
-   "fallos": 6,
+   "fallos": 7,
    "pct_acierto": 0.0,
    "sin_datos": 0
   },
   "en_vivo": {
-   "con_resultado": 6,
-   "aciertos": 5,
+   "con_resultado": 7,
+   "aciertos": 6,
    "fallos": 1,
-   "pct_acierto": 83.3,
+   "pct_acierto": 85.7,
    "sin_datos": 0
   }
  }
