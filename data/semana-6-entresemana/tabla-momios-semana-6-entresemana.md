@@ -13,9 +13,9 @@
 | 2026-12-21 | Trabzonspor vs Kocaelispor | 1.62 / 4.00 / 5.25 | +4.5% / -1.5% / -41.9% | 2.5 (1.77 / 2.00) | -13.8% / +2.5% | -0.5 (1.57 / 2.25) | +1.0% / -19.7% | 48.5% | Local | +4.5% | 🟡 Amarillo |
 | 2026-12-22 | Braga vs Académico de Viseu | 1.43 / 4.80 / 6.50 | +0.2% / +0.3% / -39.9% | 3.5 (2.35 / 1.56) | -31.4% / +10.2% | -1.5 (2.15 / 1.61) | -14.4% / -3.3% | 51.8% | Menos 3.5 | +10.2% | 🟡 Amarillo |
 | 2026-12-22 | Sporting CP vs Estoril | 1.18 / 7.50 / 13.00 | -9.7% / +25.8% / -11.3% | 3.5 (2.05 / 1.71) | -21.4% / +5.7% | -2.5 (2.30 / 1.54) | -7.1% / -8.2% | 46.7% | Empate | +25.8% | 🔴 Rojo |
-| 2026-12-23 | Olympiacos vs AEK Athens | 1.87 / 3.70 / 3.95 | -15.8% / +11.7% / -2.1% | 2.5 (1.87 / 1.87) | -8.8% / -4.2% | -0.5 (1.80 / 1.91) | -19.0% / +5.0% | 49.6% | Córners más 9.5 | +72.8% | 🟡 Amarillo |
+| 2026-12-23 | Olympiacos vs AEK Athens | 1.87 / 3.65 / 4.00 | -15.8% / +10.2% / -0.9% | 2.5 (1.91 / 1.83) | -6.9% / -6.1% | -0.5 (1.83 / 1.87) | -17.5% / +2.8% | 49.6% | Córners más 9.5 | +86.4% | 🟢 Verde |
 
-**Resumen:** 0 verdes, 6 amarillos, 2 rojos, 0 pendientes, 0 terminados sin momio.
+**Resumen:** 1 verdes, 5 amarillos, 2 rojos, 0 pendientes, 0 terminados sin momio.
 Único(s) sin valor: Rio Ave–Benfica (mejor EV +143.6%, Local), Sporting CP–Estoril (mejor EV +25.8%, Empate).
 
 **Advertencia:** el modelo Poisson usa solo los últimos partidos por equipo y puede exagerar rachas; los EV extremos reflejan desacuerdo fuerte entre el modelo y el mercado, no una certeza.
