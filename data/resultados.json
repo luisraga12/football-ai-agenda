@@ -1,6 +1,6 @@
 {
  "fecha_calculo": "2026-12-24",
- "generado_en_mx": "2026-12-24T04:21:57-06:00",
+ "generado_en_mx": "2026-12-24T11:53:23-06:00",
  "nota": "Recomendación: el pick con más probabilidad entre los de EV ≥ +5% en todos los mercados; color por la base de Luis (regla v5): verde (prob ≥ 60% y momio ≥ 2.0), amarillo (EV ≥ 0 y prob ≥ 25% y momio < 8.0) o rojo (todo lo demás: EV < 0, prob < 25% o momio ≥ 8.0). Alternativa amarilla: mayor EV entre los picks amarillos, distinto de la recomendación y con EV ≥ +50%. La columna en vivo usa el último snapshot del log (data/live-log); sin snapshots es 'sin datos', nunca inventada. La predicción en vivo invierte el xG de las probabilidades publicadas (no las ajustadas por XI).",
  "partidos": [
   {
@@ -24,9 +24,9 @@
     "mejor_valor": {
      "pick": "Total 1.5 menos",
      "mercado": "Total 1.5",
-     "momio": 3.607,
+     "momio": 3.605,
      "prob": 31.4,
-     "ev": 0.13329733291592594,
+     "ev": 0.13266894515162542,
      "color": "amarillo"
     },
     "mejor_verde": null
@@ -52,9 +52,9 @@
    "recomendacion": {
     "pick": "Córners más 9.5",
     "mercado": "Córners",
-    "momio": 1.837,
+    "momio": 1.857,
     "prob": 63.7,
-    "ev": 0.17064494880279502,
+    "ev": 0.18339013060794263,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
@@ -134,9 +134,9 @@
    "recomendacion": {
     "pick": "Total 3.5 menos",
     "mercado": "Total 3.5",
-    "momio": 1.54,
+    "momio": 1.543,
     "prob": 84.7,
-    "ev": 0.3036198613485179,
+    "ev": 0.3061593805589371,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
@@ -185,9 +185,9 @@
    "recomendacion": {
     "pick": "Córners menos 9.5",
     "mercado": "Córners",
-    "momio": 1.957,
+    "momio": 1.97,
     "prob": 65.1,
-    "ev": 0.27454427335349263,
+    "ev": 0.2830108423640165,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
@@ -195,9 +195,9 @@
     "mejor_valor": {
      "pick": "Córners menos 9.5",
      "mercado": "Córners",
-     "momio": 1.957,
+     "momio": 1.97,
      "prob": 65.1,
-     "ev": 0.27454427335349263,
+     "ev": 0.2830108423640165,
      "color": "amarillo"
     },
     "mejor_verde": null
@@ -358,24 +358,24 @@
     "alternativa_amarilla": {
      "pick": "Local",
      "mercado": "1X2",
-     "momio": 6.5,
+     "momio": 7.0,
      "prob": 27.9,
-     "ev": 0.8103500856086272
+     "ev": 0.9496077845015984
     },
     "mejor_valor": {
      "pick": "Local",
      "mercado": "1X2",
-     "momio": 6.5,
+     "momio": 7.0,
      "prob": 27.9,
-     "ev": 0.8103500856086272,
+     "ev": 0.9496077845015984,
      "color": "amarillo"
     },
     "mejor_verde": {
      "pick": "Total 3.5 más",
      "mercado": "Total 3.5",
-     "momio": 2.443,
+     "momio": 2.45,
      "prob": 70.8,
-     "ev": 0.7301397603446644,
+     "ev": 0.7350971808614115,
      "color": "verde"
     }
    },
@@ -400,9 +400,9 @@
    "recomendacion": {
     "pick": "Córners menos 9.5",
     "mercado": "Córners",
-    "momio": 1.953,
+    "momio": 1.987,
     "prob": 68.8,
-    "ev": 0.34374862936704664,
+    "ev": 0.36714210268936087,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
@@ -410,9 +410,9 @@
     "mejor_valor": {
      "pick": "Córners menos 9.5",
      "mercado": "Córners",
-     "momio": 1.953,
+     "momio": 1.987,
      "prob": 68.8,
-     "ev": 0.34374862936704664,
+     "ev": 0.36714210268936087,
      "color": "amarillo"
     },
     "mejor_verde": null
@@ -446,14 +446,21 @@
     "cumple_regla": true,
     "alternativa_amarilla": null,
     "mejor_valor": {
-     "pick": "Visita",
-     "mercado": "1X2",
-     "momio": 3.6,
-     "prob": 36.9,
-     "ev": 0.3276286099932475,
-     "color": "amarillo"
+     "pick": "Córners más 9.5",
+     "mercado": "Córners",
+     "momio": 2.1,
+     "prob": 65.1,
+     "ev": 0.36613842338597435,
+     "color": "verde"
     },
-    "mejor_verde": null
+    "mejor_verde": {
+     "pick": "Córners más 9.5",
+     "mercado": "Córners",
+     "momio": 2.1,
+     "prob": 65.1,
+     "ev": 0.36613842338597435,
+     "color": "verde"
+    }
    },
    "acierto": null,
    "acierto_texto": "Pendiente",
