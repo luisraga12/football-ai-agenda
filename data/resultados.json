@@ -1,6 +1,6 @@
 {
  "fecha_calculo": "2026-12-25",
- "generado_en_mx": "2026-12-25T13:40:10-06:00",
+ "generado_en_mx": "2026-12-25T17:05:46-06:00",
  "nota": "Recomendación: el pick con más probabilidad entre los de EV ≥ +5% en todos los mercados; color por la base de Luis (regla v5): verde (prob ≥ 60% y momio ≥ 2.0), amarillo (EV ≥ 0 y prob ≥ 25% y momio < 8.0) o rojo (todo lo demás: EV < 0, prob < 25% o momio ≥ 8.0). Alternativa amarilla: mayor EV entre los picks amarillos, distinto de la recomendación y con EV ≥ +50%. La columna en vivo usa el último snapshot del log (data/live-log); sin snapshots es 'sin datos', nunca inventada. La predicción en vivo invierte el xG de las probabilidades publicadas (no las ajustadas por XI).",
  "partidos": [
   {
@@ -14,9 +14,9 @@
    "recomendacion": {
     "pick": "Total 3.5 menos",
     "mercado": "Total 3.5",
-    "momio": 1.347,
+    "momio": 1.35,
     "prob": 78.4,
-    "ev": 0.0562976880261552,
+    "ev": 0.05865024412420894,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
@@ -24,9 +24,9 @@
     "mejor_valor": {
      "pick": "Total 1.5 menos",
      "mercado": "Total 1.5",
-     "momio": 3.663,
+     "momio": 3.675,
      "prob": 31.4,
-     "ev": 0.1508921903163396,
+     "ev": 0.1546625169021425,
      "color": "amarillo"
     },
     "mejor_verde": null
@@ -62,9 +62,9 @@
     "mejor_valor": {
      "pick": "DNB visitante",
      "mercado": "DNB",
-     "momio": 3.089,
+     "momio": 3.091,
      "prob": 43.3,
-     "ev": 0.3383525477404965,
+     "ev": 0.33921907577399635,
      "color": "amarillo"
     },
     "mejor_verde": null
@@ -134,33 +134,33 @@
    "recomendacion": {
     "pick": "Menos 3.5",
     "mercado": "Total",
-    "momio": 1.606060606060606,
+    "momio": 1.6666666666666665,
     "prob": 84.7,
-    "ev": 0.35954058739613237,
+    "ev": 0.41084400578843927,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
     "alternativa_amarilla": {
      "pick": "DNB local",
      "mercado": "DNB",
-     "momio": 4.617,
+     "momio": 4.64,
      "prob": 50.7,
-     "ev": 1.3397283529893875
+     "ev": 1.3513839198333892
     },
     "mejor_valor": {
      "pick": "DNB local",
      "mercado": "DNB",
-     "momio": 4.617,
+     "momio": 4.64,
      "prob": 50.7,
-     "ev": 1.3397283529893875,
+     "ev": 1.3513839198333892,
      "color": "amarillo"
     },
     "mejor_verde": {
      "pick": "Doble 1X",
      "mercado": "Doble",
-     "momio": 2.584,
+     "momio": 2.619,
      "prob": 66.0,
-     "ev": 0.7055174607260644,
+     "ev": 0.7286185099232054,
      "color": "verde"
     }
    },
@@ -232,19 +232,26 @@
     "alternativa_amarilla": {
      "pick": "Local",
      "mercado": "1X2",
-     "momio": 3.75,
+     "momio": 3.65,
      "prob": 42.8,
-     "ev": 0.6056878946929856
+     "ev": 0.5628695508345058
     },
     "mejor_valor": {
-     "pick": "Local",
-     "mercado": "1X2",
-     "momio": 3.75,
-     "prob": 42.8,
-     "ev": 0.6056878946929856,
-     "color": "amarillo"
+     "pick": "DNB local",
+     "mercado": "DNB",
+     "momio": 2.82,
+     "prob": 60.3,
+     "ev": 0.7012114591759158,
+     "color": "verde"
     },
-    "mejor_verde": null
+    "mejor_verde": {
+     "pick": "DNB local",
+     "mercado": "DNB",
+     "momio": 2.82,
+     "prob": 60.3,
+     "ev": 0.7012114591759158,
+     "color": "verde"
+    }
    },
    "acierto": null,
    "acierto_texto": "Pendiente",
