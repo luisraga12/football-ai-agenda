@@ -1,6 +1,6 @@
 {
  "fecha_calculo": "2026-12-25",
- "generado_en_mx": "2026-12-25T12:07:38-06:00",
+ "generado_en_mx": "2026-12-25T13:40:10-06:00",
  "nota": "Recomendación: el pick con más probabilidad entre los de EV ≥ +5% en todos los mercados; color por la base de Luis (regla v5): verde (prob ≥ 60% y momio ≥ 2.0), amarillo (EV ≥ 0 y prob ≥ 25% y momio < 8.0) o rojo (todo lo demás: EV < 0, prob < 25% o momio ≥ 8.0). Alternativa amarilla: mayor EV entre los picks amarillos, distinto de la recomendación y con EV ≥ +50%. La columna en vivo usa el último snapshot del log (data/live-log); sin snapshots es 'sin datos', nunca inventada. La predicción en vivo invierte el xG de las probabilidades publicadas (no las ajustadas por XI).",
  "partidos": [
   {
@@ -62,9 +62,9 @@
     "mejor_valor": {
      "pick": "DNB visitante",
      "mercado": "DNB",
-     "momio": 3.161,
+     "momio": 3.089,
      "prob": 43.3,
-     "ev": 0.36954755694649055,
+     "ev": 0.3383525477404965,
      "color": "amarillo"
     },
     "mejor_verde": null
@@ -141,26 +141,26 @@
     "semaforo": "amarillo",
     "cumple_regla": true,
     "alternativa_amarilla": {
-     "pick": "Local",
-     "mercado": "1X2",
-     "momio": 6.0,
-     "prob": 34.9,
-     "ev": 1.0957644720530566
+     "pick": "DNB local",
+     "mercado": "DNB",
+     "momio": 4.617,
+     "prob": 50.7,
+     "ev": 1.3397283529893875
     },
     "mejor_valor": {
-     "pick": "Local",
-     "mercado": "1X2",
-     "momio": 6.0,
-     "prob": 34.9,
-     "ev": 1.0957644720530566,
+     "pick": "DNB local",
+     "mercado": "DNB",
+     "momio": 4.617,
+     "prob": 50.7,
+     "ev": 1.3397283529893875,
      "color": "amarillo"
     },
     "mejor_verde": {
      "pick": "Doble 1X",
      "mercado": "Doble",
-     "momio": 2.497,
+     "momio": 2.584,
      "prob": 66.0,
-     "ev": 0.6480948527217425,
+     "ev": 0.7055174607260644,
      "color": "verde"
     }
    },
