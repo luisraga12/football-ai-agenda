@@ -1,6 +1,6 @@
 {
  "fecha_calculo": "2026-12-26",
- "generado_en_mx": "2026-12-26T06:25:16-06:00",
+ "generado_en_mx": "2026-12-26T07:27:33-06:00",
  "nota": "Recomendación: el pick con más probabilidad entre los de EV ≥ +5% en todos los mercados; color por la base de Luis (regla v5): verde (prob ≥ 60% y momio ≥ 2.0), amarillo (EV ≥ 0 y prob ≥ 25% y momio < 8.0) o rojo (todo lo demás: EV < 0, prob < 25% o momio ≥ 8.0). Alternativa amarilla: mayor EV entre los picks amarillos, distinto de la recomendación y con EV ≥ +50%. La columna en vivo usa el último snapshot del log (data/live-log); sin snapshots es 'sin datos', nunca inventada. La predicción en vivo invierte el xG de las probabilidades publicadas (no las ajustadas por XI).",
  "partidos": [
   {
@@ -9,14 +9,17 @@
    "liga": "Premier League",
    "home": "Aston Villa",
    "away": "Leeds United",
-   "estado": "pre",
-   "marcador": null,
+   "estado": "in",
+   "marcador": {
+    "local": 0,
+    "visita": 0
+   },
    "recomendacion": {
     "pick": "Total 3.5 menos",
     "mercado": "Total 3.5",
-    "momio": 1.367,
+    "momio": 1.373,
     "prob": 78.4,
-    "ev": 0.07198139534651382,
+    "ev": 0.0766865075426213,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
@@ -24,9 +27,9 @@
     "mejor_valor": {
      "pick": "Total 1.5 menos",
      "mercado": "Total 1.5",
-     "momio": 3.8,
+     "momio": 3.825,
      "prob": 31.4,
-     "ev": 0.19393675217092277,
+     "ev": 0.20179159922467904,
      "color": "amarillo"
     },
     "mejor_verde": null
@@ -34,10 +37,27 @@
    "acierto": null,
    "acierto_texto": "Pendiente",
    "vivo": {
-    "tiene_datos": false,
-    "motivo": "sin snapshots en data/live-log",
-    "ultimo_snapshot": null,
-    "prediccion": null,
+    "tiene_datos": true,
+    "motivo": null,
+    "ultimo_snapshot": {
+     "cuando": "2026-12-26T12:39:32Z",
+     "minuto": "8'",
+     "marcador": [
+      0,
+      0
+     ],
+     "tda": [
+      0,
+      0
+     ],
+     "rojas": []
+    },
+    "prediccion": {
+     "favorito": "Local",
+     "p1": 42.8,
+     "px": 31.4,
+     "p2": 25.9
+    },
     "acierto": null
    }
   },
@@ -48,7 +68,10 @@
    "home": "Everton",
    "away": "Sunderland",
    "estado": "pre",
-   "marcador": null,
+   "marcador": {
+    "local": 0,
+    "visita": 0
+   },
    "recomendacion": {
     "pick": "Córners más 9.5",
     "mercado": "Córners",
@@ -62,9 +85,9 @@
     "mejor_valor": {
      "pick": "DNB visitante",
      "mercado": "DNB",
-     "momio": 3.04,
+     "momio": 3.072,
      "prob": 43.3,
-     "ev": 0.31712261091975047,
+     "ev": 0.330987059455748,
      "color": "amarillo"
     },
     "mejor_verde": null
@@ -86,7 +109,10 @@
    "home": "Fulham",
    "away": "Brighton & Hove Albion",
    "estado": "pre",
-   "marcador": null,
+   "marcador": {
+    "local": 0,
+    "visita": 0
+   },
    "recomendacion": {
     "pick": "Total 3.5 menos",
     "mercado": "Total 3.5",
@@ -130,7 +156,10 @@
    "home": "Hull City",
    "away": "Liverpool",
    "estado": "pre",
-   "marcador": null,
+   "marcador": {
+    "local": 0,
+    "visita": 0
+   },
    "recomendacion": {
     "pick": "Menos 3.5",
     "mercado": "Total",
@@ -143,24 +172,24 @@
     "alternativa_amarilla": {
      "pick": "DNB local",
      "mercado": "DNB",
-     "momio": 4.671,
+     "momio": 4.676,
      "prob": 50.7,
-     "ev": 1.3670935968840006
+     "ev": 1.3696274157631314
     },
     "mejor_valor": {
      "pick": "DNB local",
      "mercado": "DNB",
-     "momio": 4.671,
+     "momio": 4.676,
      "prob": 50.7,
-     "ev": 1.3670935968840006,
+     "ev": 1.3696274157631314,
      "color": "amarillo"
     },
     "mejor_verde": {
      "pick": "Doble 1X",
      "mercado": "Doble",
-     "momio": 2.663,
+     "momio": 2.664,
      "prob": 66.0,
-     "ev": 0.7576598289138967,
+     "ev": 0.7583198588909581,
      "color": "verde"
     }
    },
@@ -181,7 +210,10 @@
    "home": "Ipswich Town",
    "away": "Brentford",
    "estado": "pre",
-   "marcador": null,
+   "marcador": {
+    "local": 0,
+    "visita": 0
+   },
    "recomendacion": {
     "pick": "Córners menos 9.5",
     "mercado": "Córners",
@@ -219,7 +251,10 @@
    "home": "Newcastle United",
    "away": "Manchester City",
    "estado": "pre",
-   "marcador": null,
+   "marcador": {
+    "local": 0,
+    "visita": 0
+   },
    "recomendacion": {
     "pick": "Córners más 9.5",
     "mercado": "Córners",
@@ -233,17 +268,17 @@
     "mejor_valor": {
      "pick": "DNB local",
      "mercado": "DNB",
-     "momio": 2.607,
+     "momio": 2.566,
      "prob": 60.3,
-     "ev": 0.5727157000253946,
+     "ev": 0.5479817745551063,
      "color": "verde"
     },
     "mejor_verde": {
      "pick": "DNB local",
      "mercado": "DNB",
-     "momio": 2.607,
+     "momio": 2.566,
      "prob": 60.3,
-     "ev": 0.5727157000253946,
+     "ev": 0.5479817745551063,
      "color": "verde"
     }
    },
@@ -264,7 +299,10 @@
    "home": "Tottenham Hotspur",
    "away": "AFC Bournemouth",
    "estado": "pre",
-   "marcador": null,
+   "marcador": {
+    "local": 0,
+    "visita": 0
+   },
    "recomendacion": {
     "pick": "Total 3.5 menos",
     "mercado": "Total 3.5",
