@@ -1,6 +1,6 @@
 {
  "fecha_calculo": "2026-12-26",
- "generado_en_mx": "2026-12-26T07:27:33-06:00",
+ "generado_en_mx": "2026-12-26T09:02:25-06:00",
  "nota": "Recomendación: el pick con más probabilidad entre los de EV ≥ +5% en todos los mercados; color por la base de Luis (regla v5): verde (prob ≥ 60% y momio ≥ 2.0), amarillo (EV ≥ 0 y prob ≥ 25% y momio < 8.0) o rojo (todo lo demás: EV < 0, prob < 25% o momio ≥ 8.0). Alternativa amarilla: mayor EV entre los picks amarillos, distinto de la recomendación y con EV ≥ +50%. La columna en vivo usa el último snapshot del log (data/live-log); sin snapshots es 'sin datos', nunca inventada. La predicción en vivo invierte el xG de las probabilidades publicadas (no las ajustadas por XI).",
  "partidos": [
   {
@@ -11,25 +11,25 @@
    "away": "Leeds United",
    "estado": "in",
    "marcador": {
-    "local": 0,
+    "local": 2,
     "visita": 0
    },
    "recomendacion": {
-    "pick": "Total 3.5 menos",
-    "mercado": "Total 3.5",
-    "momio": 1.373,
-    "prob": 78.4,
-    "ev": 0.0766865075426213,
+    "pick": "BTTS No",
+    "mercado": "BTTS",
+    "momio": 2.225,
+    "prob": 46.9,
+    "ev": 0.04359105214152326,
     "color": "amarillo",
     "semaforo": "amarillo",
-    "cumple_regla": true,
+    "cumple_regla": false,
     "alternativa_amarilla": null,
     "mejor_valor": {
-     "pick": "Total 1.5 menos",
-     "mercado": "Total 1.5",
-     "momio": 3.825,
-     "prob": 31.4,
-     "ev": 0.20179159922467904,
+     "pick": "BTTS No",
+     "mercado": "BTTS",
+     "momio": 2.225,
+     "prob": 46.9,
+     "ev": 0.04359105214152326,
      "color": "amarillo"
     },
     "mejor_verde": null
@@ -40,23 +40,23 @@
     "tiene_datos": true,
     "motivo": null,
     "ultimo_snapshot": {
-     "cuando": "2026-12-26T12:39:32Z",
-     "minuto": "8'",
+     "cuando": "2026-12-26T13:57:02Z",
+     "minuto": "69'",
      "marcador": [
-      0,
+      2,
       0
      ],
      "tda": [
-      0,
-      0
+      3,
+      2
      ],
      "rojas": []
     },
     "prediccion": {
      "favorito": "Local",
-     "p1": 42.8,
-     "px": 31.4,
-     "p2": 25.9
+     "p1": 98.9,
+     "px": 1.1,
+     "p2": 0.1
     },
     "acierto": null
    }
@@ -83,14 +83,21 @@
     "cumple_regla": true,
     "alternativa_amarilla": null,
     "mejor_valor": {
-     "pick": "DNB visitante",
-     "mercado": "DNB",
-     "momio": 3.072,
-     "prob": 43.3,
-     "ev": 0.330987059455748,
+     "pick": "Visita",
+     "mercado": "1X2",
+     "momio": 4.7,
+     "prob": 30.5,
+     "ev": 0.43540656587988846,
      "color": "amarillo"
     },
-    "mejor_verde": null
+    "mejor_verde": {
+     "pick": "Spread visitante +0.5",
+     "mercado": "Spread",
+     "momio": 2.0,
+     "prob": 60.1,
+     "ev": 0.2010212435679577,
+     "color": "verde"
+    }
    },
    "acierto": null,
    "acierto_texto": "Pendiente",
@@ -116,25 +123,25 @@
    "recomendacion": {
     "pick": "Total 3.5 menos",
     "mercado": "Total 3.5",
-    "momio": 1.35,
+    "momio": 1.315,
     "prob": 91.1,
-    "ev": 0.23017741163508454,
+    "ev": 0.19828392318528598,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
     "alternativa_amarilla": {
      "pick": "Total 1.5 menos",
      "mercado": "Total 1.5",
-     "momio": 3.65,
+     "momio": 3.5,
      "prob": 50.3,
-     "ev": 0.8345312899830062
+     "ev": 0.7591395931343894
     },
     "mejor_valor": {
      "pick": "Total 1.5 menos",
      "mercado": "Total 1.5",
-     "momio": 3.65,
+     "momio": 3.5,
      "prob": 50.3,
-     "ev": 0.8345312899830062,
+     "ev": 0.7591395931343894,
      "color": "amarillo"
     },
     "mejor_verde": null
@@ -172,24 +179,24 @@
     "alternativa_amarilla": {
      "pick": "DNB local",
      "mercado": "DNB",
-     "momio": 4.676,
+     "momio": 4.698,
      "prob": 50.7,
-     "ev": 1.3696274157631314
+     "ev": 1.3807762188313069
     },
     "mejor_valor": {
      "pick": "DNB local",
      "mercado": "DNB",
-     "momio": 4.676,
+     "momio": 4.698,
      "prob": 50.7,
-     "ev": 1.3696274157631314,
+     "ev": 1.3807762188313069,
      "color": "amarillo"
     },
     "mejor_verde": {
      "pick": "Doble 1X",
      "mercado": "Doble",
-     "momio": 2.664,
+     "momio": 2.666,
      "prob": 66.0,
-     "ev": 0.7583198588909581,
+     "ev": 0.7596399188450802,
      "color": "verde"
     }
    },
@@ -268,17 +275,17 @@
     "mejor_valor": {
      "pick": "DNB local",
      "mercado": "DNB",
-     "momio": 2.566,
+     "momio": 2.565,
      "prob": 60.3,
-     "ev": 0.5479817745551063,
+     "ev": 0.5473785080802214,
      "color": "verde"
     },
     "mejor_verde": {
      "pick": "DNB local",
      "mercado": "DNB",
-     "momio": 2.566,
+     "momio": 2.565,
      "prob": 60.3,
-     "ev": 0.5479817745551063,
+     "ev": 0.5473785080802214,
      "color": "verde"
     }
    },
@@ -306,25 +313,25 @@
    "recomendacion": {
     "pick": "Total 3.5 menos",
     "mercado": "Total 3.5",
-    "momio": 1.427,
+    "momio": 1.41,
     "prob": 91.3,
-    "ev": 0.3029679723687009,
+    "ev": 0.2874455788646588,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
     "alternativa_amarilla": {
      "pick": "Total 1.5 menos",
      "mercado": "Total 1.5",
-     "momio": 4.2,
+     "momio": 4.083,
      "prob": 50.7,
-     "ev": 1.1277145232503591
+     "ev": 1.0684424758169562
     },
     "mejor_valor": {
      "pick": "Total 1.5 menos",
      "mercado": "Total 1.5",
-     "momio": 4.2,
+     "momio": 4.083,
      "prob": 50.7,
-     "ev": 1.1277145232503591,
+     "ev": 1.0684424758169562,
      "color": "amarillo"
     },
     "mejor_verde": null
@@ -395,19 +402,19 @@
     "semaforo": "amarillo",
     "cumple_regla": true,
     "alternativa_amarilla": {
-     "pick": "Local",
-     "mercado": "1X2",
-     "momio": 7.5,
-     "prob": 27.9,
-     "ev": 1.08886548339457
+     "pick": "Doble 1X",
+     "mercado": "Doble",
+     "momio": 2.989,
+     "prob": 53.4,
+     "ev": 0.5952962319110606
     },
     "mejor_valor": {
      "pick": "Local",
      "mercado": "1X2",
-     "momio": 7.5,
+     "momio": 8.0,
      "prob": 27.9,
-     "ev": 1.08886548339457,
-     "color": "amarillo"
+     "ev": 1.2281231822875411,
+     "color": "rojo"
     },
     "mejor_verde": {
      "pick": "Total 3.5 más",
