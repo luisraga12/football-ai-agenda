@@ -1,6 +1,6 @@
 {
  "fecha_calculo": "2026-12-26",
- "generado_en_mx": "2026-12-26T12:27:11-06:00",
+ "generado_en_mx": "2026-12-26T13:14:12-06:00",
  "nota": "Recomendación: el pick con más probabilidad entre los de EV ≥ +5% en todos los mercados; color por la base de Luis (regla v5): verde (prob ≥ 60% y momio ≥ 2.0), amarillo (EV ≥ 0 y prob ≥ 25% y momio < 8.0) o rojo (todo lo demás: EV < 0, prob < 25% o momio ≥ 8.0). Alternativa amarilla: mayor EV entre los picks amarillos, distinto de la recomendación y con EV ≥ +50%. La columna en vivo usa el último snapshot del log (data/live-log); sin snapshots es 'sin datos', nunca inventada. La predicción en vivo invierte el xG de las probabilidades publicadas (no las ajustadas por XI).",
  "partidos": [
   {
@@ -190,10 +190,10 @@
    "liga": "Premier League",
    "home": "Hull City",
    "away": "Liverpool",
-   "estado": "pre",
+   "estado": "in",
    "marcador": {
     "local": 0,
-    "visita": 0
+    "visita": 1
    },
    "recomendacion": {
     "pick": "Menos 3.5",
@@ -231,10 +231,27 @@
    "acierto": null,
    "acierto_texto": "Pendiente",
    "vivo": {
-    "tiene_datos": false,
-    "motivo": "sin snapshots en data/live-log",
-    "ultimo_snapshot": null,
-    "prediccion": null,
+    "tiene_datos": true,
+    "motivo": null,
+    "ultimo_snapshot": {
+     "cuando": "2026-12-26T18:40:12Z",
+     "minuto": "52'",
+     "marcador": [
+      0,
+      1
+     ],
+     "tda": [
+      1,
+      6
+     ],
+     "rojas": []
+    },
+    "prediccion": {
+     "favorito": "Visita",
+     "p1": 1.7,
+     "px": 12.3,
+     "p2": 86.0
+    },
     "acierto": null
    }
   },
@@ -319,24 +336,24 @@
     "alternativa_amarilla": {
      "pick": "Local",
      "mercado": "1X2",
-     "momio": 3.7,
+     "momio": 3.8,
      "prob": 42.8,
-     "ev": 0.5842787227637458
+     "ev": 0.6270970666222253
     },
     "mejor_valor": {
      "pick": "DNB local",
      "mercado": "DNB",
-     "momio": 2.721,
+     "momio": 2.763,
      "prob": 60.3,
-     "ev": 0.6414880781622934,
+     "ev": 0.6668252701074664,
      "color": "verde"
     },
     "mejor_verde": {
      "pick": "DNB local",
      "mercado": "DNB",
-     "momio": 2.721,
+     "momio": 2.763,
      "prob": 60.3,
-     "ev": 0.6414880781622934,
+     "ev": 0.6668252701074664,
      "color": "verde"
     }
    },
