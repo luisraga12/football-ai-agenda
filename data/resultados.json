@@ -1,6 +1,6 @@
 {
  "fecha_calculo": "2026-12-26",
- "generado_en_mx": "2026-12-26T10:31:51-06:00",
+ "generado_en_mx": "2026-12-26T10:44:12-06:00",
  "nota": "Recomendación: el pick con más probabilidad entre los de EV ≥ +5% en todos los mercados; color por la base de Luis (regla v5): verde (prob ≥ 60% y momio ≥ 2.0), amarillo (EV ≥ 0 y prob ≥ 25% y momio < 8.0) o rojo (todo lo demás: EV < 0, prob < 25% o momio ≥ 8.0). Alternativa amarilla: mayor EV entre los picks amarillos, distinto de la recomendación y con EV ≥ +50%. La columna en vivo usa el último snapshot del log (data/live-log); sin snapshots es 'sin datos', nunca inventada. La predicción en vivo invierte el xG de las probabilidades publicadas (no las ajustadas por XI).",
  "partidos": [
   {
@@ -70,7 +70,7 @@
    "estado": "in",
    "marcador": {
     "local": 0,
-    "visita": 0
+    "visita": 1
    },
    "recomendacion": {
     "pick": "Córners más 9.5",
@@ -105,23 +105,23 @@
     "tiene_datos": true,
     "motivo": null,
     "ultimo_snapshot": {
-     "cuando": "2026-12-26T15:38:46Z",
-     "minuto": "38'",
+     "cuando": "2026-12-26T16:07:31Z",
+     "minuto": "48'",
      "marcador": [
       0,
-      0
+      1
      ],
      "tda": [
       0,
-      3
+      4
      ],
      "rojas": []
     },
     "prediccion": {
-     "favorito": "Empate",
-     "p1": 24.6,
-     "px": 41.1,
-     "p2": 34.3
+     "favorito": "Visita",
+     "p1": 3.7,
+     "px": 16.7,
+     "p2": 79.6
     },
     "acierto": null
    }
@@ -169,8 +169,8 @@
     "tiene_datos": true,
     "motivo": null,
     "ultimo_snapshot": {
-     "cuando": "2026-12-26T15:38:46Z",
-     "minuto": "38'",
+     "cuando": "2026-12-26T16:07:31Z",
+     "minuto": "48'",
      "marcador": [
       0,
       1
@@ -183,9 +183,9 @@
     },
     "prediccion": {
      "favorito": "Visita",
-     "p1": 2.5,
-     "px": 12.5,
-     "p2": 85.0
+     "p1": 2.0,
+     "px": 12.2,
+     "p2": 85.9
     },
     "acierto": null
    }
@@ -228,9 +228,9 @@
     "mejor_verde": {
      "pick": "Doble 1X",
      "mercado": "Doble",
-     "momio": 2.605,
+     "momio": 2.595,
      "prob": 66.0,
-     "ev": 0.719378090244349,
+     "ev": 0.7127777904737373,
      "color": "verde"
     }
    },
@@ -281,23 +281,23 @@
     "tiene_datos": true,
     "motivo": null,
     "ultimo_snapshot": {
-     "cuando": "2026-12-26T15:38:46Z",
-     "minuto": "39'",
+     "cuando": "2026-12-26T16:07:31Z",
+     "minuto": "49'",
      "marcador": [
       0,
       0
      ],
      "tda": [
       1,
-      0
+      1
      ],
      "rojas": []
     },
     "prediccion": {
      "favorito": "Visita",
-     "p1": 25.3,
-     "px": 33.9,
-     "p2": 40.9
+     "p1": 21.9,
+     "px": 38.5,
+     "p2": 39.6
     },
     "acierto": null
    }
@@ -399,23 +399,23 @@
     "tiene_datos": true,
     "motivo": null,
     "ultimo_snapshot": {
-     "cuando": "2026-12-26T15:38:46Z",
-     "minuto": "38'",
+     "cuando": "2026-12-26T16:07:31Z",
+     "minuto": "50'",
      "marcador": [
       1,
       0
      ],
      "tda": [
-      3,
-      1
+      4,
+      2
      ],
      "rojas": []
     },
     "prediccion": {
      "favorito": "Local",
-     "p1": 86.2,
-     "px": 11.9,
-     "p2": 1.9
+     "p1": 87.5,
+     "px": 11.2,
+     "p2": 1.4
     },
     "acierto": null
    }
