@@ -1,6 +1,6 @@
 {
  "fecha_calculo": "2026-12-26",
- "generado_en_mx": "2026-12-26T15:40:50-06:00",
+ "generado_en_mx": "2026-12-26T16:56:13-06:00",
  "nota": "Recomendación: el pick con más probabilidad entre los de EV ≥ +5% en todos los mercados; color por la base de Luis (regla v5): verde (prob ≥ 60% y momio ≥ 2.0), amarillo (EV ≥ 0 y prob ≥ 25% y momio < 8.0) o rojo (todo lo demás: EV < 0, prob < 25% o momio ≥ 8.0). Alternativa amarilla: mayor EV entre los picks amarillos, distinto de la recomendación y con EV ≥ +50%. La columna en vivo usa el último snapshot del log (data/live-log); sin snapshots es 'sin datos', nunca inventada. La predicción en vivo invierte el xG de las probabilidades publicadas (no las ajustadas por XI).",
  "partidos": [
   {
@@ -319,17 +319,17 @@
    "liga": "Premier League",
    "home": "Newcastle United",
    "away": "Manchester City",
-   "estado": "in",
+   "estado": "post",
    "marcador": {
     "local": 1,
     "visita": 2
    },
    "recomendacion": {
-    "pick": "Córners más 9.5",
-    "mercado": "Córners",
-    "momio": 1.57,
-    "prob": 85.7,
-    "ev": 0.3458972129746454,
+    "pick": "Spread local +0.5",
+    "mercado": "Spread",
+    "momio": 1.8695652173913042,
+    "prob": 71.8,
+    "ev": 0.34311150187951944,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
@@ -341,47 +341,40 @@
      "ev": 0.6270970666222253
     },
     "mejor_valor": {
-     "pick": "DNB local",
-     "mercado": "DNB",
-     "momio": 2.747,
-     "prob": 60.3,
-     "ev": 0.6571730065093053,
-     "color": "verde"
+     "pick": "Local",
+     "mercado": "1X2",
+     "momio": 3.8,
+     "prob": 42.8,
+     "ev": 0.6270970666222253,
+     "color": "amarillo"
     },
-    "mejor_verde": {
-     "pick": "DNB local",
-     "mercado": "DNB",
-     "momio": 2.747,
-     "prob": 60.3,
-     "ev": 0.6571730065093053,
-     "color": "verde"
-    }
+    "mejor_verde": null
    },
-   "acierto": null,
-   "acierto_texto": "Pendiente",
+   "acierto": false,
+   "acierto_texto": "Falló",
    "vivo": {
     "tiene_datos": true,
     "motivo": null,
     "ultimo_snapshot": {
-     "cuando": "2026-12-26T21:02:48Z",
-     "minuto": "45'+4'",
+     "cuando": "2026-12-26T21:23:44Z",
+     "minuto": "64'",
      "marcador": [
       1,
       2
      ],
      "tda": [
       3,
-      4
+      5
      ],
      "rojas": []
     },
     "prediccion": {
      "favorito": "Visita",
-     "p1": 7.5,
-     "px": 22.5,
-     "p2": 70.0
+     "p1": 3.0,
+     "px": 17.5,
+     "p2": 79.6
     },
-    "acierto": null
+    "acierto": true
    }
   },
   {
@@ -1099,17 +1092,17 @@
  ],
  "resumen": {
   "pre_partido": {
-   "con_resultado": 14,
+   "con_resultado": 15,
    "aciertos": 7,
-   "fallos": 7,
-   "pct_acierto": 50.0,
+   "fallos": 8,
+   "pct_acierto": 46.7,
    "sin_datos": 0
   },
   "en_vivo": {
-   "con_resultado": 14,
-   "aciertos": 12,
+   "con_resultado": 15,
+   "aciertos": 13,
    "fallos": 2,
-   "pct_acierto": 85.7,
+   "pct_acierto": 86.7,
    "sin_datos": 0
   }
  }
