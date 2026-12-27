@@ -1,6 +1,6 @@
 {
  "fecha_calculo": "2026-12-27",
- "generado_en_mx": "2026-12-27T12:20:22-06:00",
+ "generado_en_mx": "2026-12-27T12:41:22-06:00",
  "nota": "Recomendación: el pick con más probabilidad entre los de EV ≥ +5% en todos los mercados; color por la base de Luis (regla v5): verde (prob ≥ 60% y momio ≥ 2.0), amarillo (EV ≥ 0 y prob ≥ 25% y momio < 8.0) o rojo (todo lo demás: EV < 0, prob < 25% o momio ≥ 8.0). Alternativa amarilla: mayor EV entre los picks amarillos, distinto de la recomendación y con EV ≥ +50%. La columna en vivo usa el último snapshot del log (data/live-log); sin snapshots es 'sin datos', nunca inventada. La predicción en vivo invierte el xG de las probabilidades publicadas (no las ajustadas por XI).",
  "partidos": [
   {
@@ -514,18 +514,18 @@
     "semaforo": "amarillo",
     "cumple_regla": true,
     "alternativa_amarilla": {
-     "pick": "DNB local",
-     "mercado": "DNB",
-     "momio": 6.076,
-     "prob": 37.4,
-     "ev": 1.272120636862741
+     "pick": "Local",
+     "mercado": "1X2",
+     "momio": 7.5,
+     "prob": 27.9,
+     "ev": 1.08886548339457
     },
     "mejor_valor": {
-     "pick": "DNB local",
-     "mercado": "DNB",
-     "momio": 6.076,
-     "prob": 37.4,
-     "ev": 1.272120636862741,
+     "pick": "Local",
+     "mercado": "1X2",
+     "momio": 7.5,
+     "prob": 27.9,
+     "ev": 1.08886548339457,
      "color": "amarillo"
     },
     "mejor_verde": {
@@ -559,21 +559,21 @@
     "visita": 0
    },
    "recomendacion": {
-    "pick": "Córners menos 9.5",
-    "mercado": "Córners",
-    "momio": 1.925,
-    "prob": 68.8,
-    "ev": 0.32448341604278785,
+    "pick": "Spread visitante +0.5",
+    "mercado": "Spread",
+    "momio": 1.8333333333333335,
+    "prob": 61.0,
+    "ev": 0.11877589141414058,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
     "alternativa_amarilla": null,
     "mejor_valor": {
-     "pick": "Córners menos 9.5",
-     "mercado": "Córners",
-     "momio": 1.925,
-     "prob": 68.8,
-     "ev": 0.32448341604278785,
+     "pick": "Visita",
+     "mercado": "1X2",
+     "momio": 3.7,
+     "prob": 34.2,
+     "ev": 0.26555943280114147,
      "color": "amarillo"
     },
     "mejor_verde": null
@@ -584,23 +584,23 @@
     "tiene_datos": true,
     "motivo": null,
     "ultimo_snapshot": {
-     "cuando": "2026-12-27T17:52:41Z",
-     "minuto": "65'",
+     "cuando": "2026-12-27T18:08:46Z",
+     "minuto": "80'",
      "marcador": [
       2,
       0
      ],
      "tda": [
       3,
-      2
+      3
      ],
      "rojas": []
     },
     "prediccion": {
      "favorito": "Local",
-     "p1": 97.1,
-     "px": 2.6,
-     "p2": 0.3
+     "p1": 99.3,
+     "px": 0.7,
+     "p2": 0.0
     },
     "acierto": null
    }
