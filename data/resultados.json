@@ -1,6 +1,6 @@
 {
  "fecha_calculo": "2026-12-27",
- "generado_en_mx": "2026-12-27T08:28:04-06:00",
+ "generado_en_mx": "2026-12-27T08:42:51-06:00",
  "nota": "Recomendación: el pick con más probabilidad entre los de EV ≥ +5% en todos los mercados; color por la base de Luis (regla v5): verde (prob ≥ 60% y momio ≥ 2.0), amarillo (EV ≥ 0 y prob ≥ 25% y momio < 8.0) o rojo (todo lo demás: EV < 0, prob < 25% o momio ≥ 8.0). Alternativa amarilla: mayor EV entre los picks amarillos, distinto de la recomendación y con EV ≥ +50%. La columna en vivo usa el último snapshot del log (data/live-log); sin snapshots es 'sin datos', nunca inventada. La predicción en vivo invierte el xG de las probabilidades publicadas (no las ajustadas por XI).",
  "partidos": [
   {
@@ -441,10 +441,10 @@
    "liga": "Premier League",
    "home": "Coventry City",
    "away": "Chelsea",
-   "estado": "pre",
+   "estado": "in",
    "marcador": {
     "local": 0,
-    "visita": 0
+    "visita": 1
    },
    "recomendacion": {
     "pick": "Total 1.5 más",
@@ -469,10 +469,27 @@
    "acierto": null,
    "acierto_texto": "Pendiente",
    "vivo": {
-    "tiene_datos": false,
-    "motivo": "sin snapshots en data/live-log",
-    "ultimo_snapshot": null,
-    "prediccion": null,
+    "tiene_datos": true,
+    "motivo": null,
+    "ultimo_snapshot": {
+     "cuando": "2026-12-27T14:12:04Z",
+     "minuto": "12'",
+     "marcador": [
+      0,
+      1
+     ],
+     "tda": [
+      1,
+      1
+     ],
+     "rojas": []
+    },
+    "prediccion": {
+     "favorito": "Visita",
+     "p1": 6.3,
+     "px": 13.4,
+     "p2": 80.4
+    },
     "acierto": null
    }
   },
@@ -499,16 +516,16 @@
     "alternativa_amarilla": {
      "pick": "DNB local",
      "mercado": "DNB",
-     "momio": 5.991,
+     "momio": 6.092,
      "prob": 37.4,
-     "ev": 1.2403348807512642
+     "ev": 1.2781038380131364
     },
     "mejor_valor": {
      "pick": "DNB local",
      "mercado": "DNB",
-     "momio": 5.991,
+     "momio": 6.092,
      "prob": 37.4,
-     "ev": 1.2403348807512642,
+     "ev": 1.2781038380131364,
      "color": "amarillo"
     },
     "mejor_verde": {
@@ -585,25 +602,25 @@
    "recomendacion": {
     "pick": "Spread visitante +0.5",
     "mercado": "Spread",
-    "momio": 1.8695652173913042,
+    "momio": 1.8,
     "prob": 67.5,
-    "ev": 0.2613500822051511,
+    "ev": 0.21441612565798263,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
     "alternativa_amarilla": {
-     "pick": "Visita",
-     "mercado": "1X2",
-     "momio": 4.2,
-     "prob": 36.9,
-     "ev": 0.548900044992122
+     "pick": "DNB visitante",
+     "mercado": "DNB",
+     "momio": 2.88,
+     "prob": 53.1,
+     "ev": 0.5301648665778147
     },
     "mejor_valor": {
-     "pick": "Visita",
-     "mercado": "1X2",
-     "momio": 4.2,
-     "prob": 36.9,
-     "ev": 0.548900044992122,
+     "pick": "DNB visitante",
+     "mercado": "DNB",
+     "momio": 2.88,
+     "prob": 53.1,
+     "ev": 0.5301648665778147,
      "color": "amarillo"
     },
     "mejor_verde": null

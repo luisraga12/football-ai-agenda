@@ -14,9 +14,9 @@
 | 2026-12-26 | Newcastle United vs Manchester City | 3.80 / 3.80 / 1.91 | +62.7% / +10.3% / -46.2% | 2.5 (1.57 / 2.40) | -13.8% / +8.4% | +0.5 (1.87 / 1.83) | +34.3% / -48.4% | 51.5% | Local | +62.7% | 🟡 Amarillo |
 | 2026-12-26 | Tottenham Hotspur vs AFC Bournemouth | 2.20 / 3.50 / 3.25 | +3.8% / +9.1% / -29.7% | 2.5 (1.67 / 2.25) | -23.3% / +21.5% | -0.5 (2.10 / 1.67) | -0.9% / -12.0% | 46.4% | Menos 2.5 | +21.5% | 🟡 Amarillo |
 | 2026-12-27 | Coventry City vs Chelsea | 5.50 / 4.30 / 1.57 | +6.8% / -4.7% / -8.2% | 2.5 (1.65 / 2.25) | +7.2% / -21.6% | +0.5 (2.35 / 1.51) | -2.3% / -11.6% | 57.0% | Total 3.5 más | +38.6% | 🟡 Amarillo |
-| 2026-12-27 | Crystal Palace vs Arsenal | 8.00 / 4.90 / 1.39 | +122.8% / +25.1% / -35.1% | 2.5 (1.61 / 2.35) | +9.1% / -24.7% | +1.5 (1.71 / 2.00) | -8.5% / -6.7% | 64.3% | DNB local | +124.0% | 🟡 Amarillo |
+| 2026-12-27 | Crystal Palace vs Arsenal | 8.00 / 4.90 / 1.39 | +122.8% / +25.1% / -35.1% | 2.5 (1.61 / 2.35) | +9.1% / -24.7% | +1.5 (1.71 / 2.00) | -8.5% / -6.7% | 64.3% | DNB local | +127.8% | 🟡 Amarillo |
 | 2026-12-27 | Manchester United vs Nottingham Forest | 2.05 / 3.65 / 3.45 | -20.1% / -2.1% / +18.0% | 2.5 (1.65 / 2.25) | +1.0% / -13.1% | -0.5 (1.95 / 1.74) | -23.9% / +6.2% | 57.6% | Córners menos 9.5 | +36.2% | 🟡 Amarillo |
-| 2026-12-27 | Santa Clara vs Estrela | 1.91 / 3.40 / 4.20 | -37.9% / +4.0% / +54.9% | 2.5 (2.05 / 1.71) | +4.8% / -16.2% | -0.5 (1.83 / 1.87) | -40.4% / +26.1% | 51.8% | Visita | +54.9% | 🟡 Amarillo |
+| 2026-12-27 | Santa Clara vs Estrela | 2.00 / 3.30 / 3.90 | -34.9% / +0.9% / +43.8% | 2.5 (2.05 / 1.71) | +4.8% / -16.2% | -0.5 (1.91 / 1.80) | -37.9% / +21.4% | 51.8% | DNB visitante | +53.0% | 🟡 Amarillo |
 
 **Resumen:** 0 verdes, 9 amarillos, 2 rojos, 0 pendientes, 0 terminados sin momio.
 Único(s) sin valor: Fulham–Brighton & Hove Albion (mejor EV +22.3%, Local), Ipswich Town–Brentford (mejor EV +12.4%, Local).

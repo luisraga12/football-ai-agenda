@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generado_en": "2026-12-27T14:28:00Z",
+  "generado_en": "2026-12-27T14:42:48Z",
   "semana": "6-entresemana",
   "fuente": "config + ev.json + verified_events.json + teams_last5.json + schedule_*.json + DETAIL embebido en partido.html (preservado) + summary ESPN por evento (estadio + alineacion oficial + standings + h2h; tabla regular MX para Liguilla; tabla UEL (apis/v2) para partidos UEL terminados)",
   "partidos_vivo": {
@@ -5544,12 +5544,124 @@
         }
       },
       "lineup": {
-        "alineacion_publicada": false,
+        "alineacion_publicada": true,
         "jugadores": {
-          "local": [],
-          "visita": []
+          "local": [
+            {
+              "jugador": "Lucas França",
+              "pos": "G",
+              "dorsal": "1"
+            },
+            {
+              "jugador": "Emanuel Moreira",
+              "pos": "CD-L",
+              "dorsal": "21"
+            },
+            {
+              "jugador": "Pedro Pacheco",
+              "pos": "CD-R",
+              "dorsal": "4"
+            },
+            {
+              "jugador": "Guilherme Romão",
+              "pos": "LB",
+              "dorsal": "5"
+            },
+            {
+              "jugador": "Edgar Antunes",
+              "pos": "RB",
+              "dorsal": "98"
+            },
+            {
+              "jugador": "João Gonçalves",
+              "pos": "AM",
+              "dorsal": "17"
+            },
+            {
+              "jugador": "Djé",
+              "pos": "LM",
+              "dorsal": "8"
+            },
+            {
+              "jugador": "Pedro Ferreira",
+              "pos": "RM",
+              "dorsal": "6"
+            },
+            {
+              "jugador": "Fernando",
+              "pos": "F",
+              "dorsal": "7"
+            },
+            {
+              "jugador": "Sorriso",
+              "pos": "AM-L",
+              "dorsal": "99"
+            },
+            {
+              "jugador": "Brenner",
+              "pos": "AM-R",
+              "dorsal": "10"
+            }
+          ],
+          "visita": [
+            {
+              "jugador": "Leo Linck",
+              "pos": "G",
+              "dorsal": "24"
+            },
+            {
+              "jugador": "Bernardo Schappo",
+              "pos": "CD-L",
+              "dorsal": "4"
+            },
+            {
+              "jugador": "Stefan Lekovic",
+              "pos": "CD-R",
+              "dorsal": "5"
+            },
+            {
+              "jugador": "Rafa Soares",
+              "pos": "LB",
+              "dorsal": "55"
+            },
+            {
+              "jugador": "Luan Patrick",
+              "pos": "RB",
+              "dorsal": "30"
+            },
+            {
+              "jugador": "Lovro Zvonarek",
+              "pos": "AM",
+              "dorsal": "14"
+            },
+            {
+              "jugador": "Kevin Höög Jansson",
+              "pos": "LM",
+              "dorsal": "6"
+            },
+            {
+              "jugador": "Joan Jordán",
+              "pos": "RM",
+              "dorsal": "19"
+            },
+            {
+              "jugador": "Leandro Antonetti",
+              "pos": "F",
+              "dorsal": "37"
+            },
+            {
+              "jugador": "Ianis Stoica",
+              "pos": "AM-L",
+              "dorsal": "10"
+            },
+            {
+              "jugador": "Tom Moustier",
+              "pos": "AM-R",
+              "dorsal": "28"
+            }
+          ]
         },
-        "jugadores_en_roster": 0
+        "jugadores_en_roster": 45
       },
       "estadio": {
         "nombre": "Estádio de São Miguel",
@@ -5569,7 +5681,7 @@
     "detalle_generado": 19,
     "detalle_preservado_embebido": 0,
     "detalle_con_estadio": 19,
-    "detalle_con_alineacion_oficial": 16,
+    "detalle_con_alineacion_oficial": 17,
     "detalle_con_standings": 19,
     "detalle_con_h2h": 18,
     "avisos": [
