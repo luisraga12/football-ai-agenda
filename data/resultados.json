@@ -1,6 +1,6 @@
 {
  "fecha_calculo": "2026-12-27",
- "generado_en_mx": "2026-12-27T14:53:25-06:00",
+ "generado_en_mx": "2026-12-27T17:54:08-06:00",
  "nota": "Recomendación: el pick con más probabilidad entre los de EV ≥ +5% en todos los mercados; color por la base de Luis (regla v5): verde (prob ≥ 60% y momio ≥ 2.0), amarillo (EV ≥ 0 y prob ≥ 25% y momio < 8.0) o rojo (todo lo demás: EV < 0, prob < 25% o momio ≥ 8.0). Alternativa amarilla: mayor EV entre los picks amarillos, distinto de la recomendación y con EV ≥ +50%. La columna en vivo usa el último snapshot del log (data/live-log); sin snapshots es 'sin datos', nunca inventada. La predicción en vivo invierte el xG de las probabilidades publicadas (no las ajustadas por XI).",
  "partidos": [
   {
@@ -499,17 +499,17 @@
    "liga": "Premier League",
    "home": "Crystal Palace",
    "away": "Arsenal",
-   "estado": "in",
+   "estado": "post",
    "marcador": {
-    "local": 0,
-    "visita": 0
+    "local": 1,
+    "visita": 1
    },
    "recomendacion": {
-    "pick": "Total 1.5 más",
-    "mercado": "Total 1.5",
-    "momio": 1.16,
-    "prob": 95.3,
-    "ev": 0.10536273219491643,
+    "pick": "Más 2.5",
+    "mercado": "Total",
+    "momio": 1.625,
+    "prob": 68.0,
+    "ev": 0.10433792603877845,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
@@ -528,40 +528,33 @@
      "ev": 1.08886548339457,
      "color": "amarillo"
     },
-    "mejor_verde": {
-     "pick": "Total 3.5 más",
-     "mercado": "Total 3.5",
-     "momio": 2.45,
-     "prob": 70.8,
-     "ev": 0.7350971808614115,
-     "color": "verde"
-    }
+    "mejor_verde": null
    },
-   "acierto": null,
-   "acierto_texto": "Pendiente",
+   "acierto": false,
+   "acierto_texto": "Falló",
    "vivo": {
     "tiene_datos": true,
     "motivo": null,
     "ultimo_snapshot": {
-     "cuando": "2026-12-27T20:08:45Z",
-     "minuto": "52'",
+     "cuando": "2026-12-27T20:38:53Z",
+     "minuto": "81'",
      "marcador": [
-      0,
-      0
+      1,
+      1
      ],
      "tda": [
-      0,
-      4
+      1,
+      6
      ],
      "rojas": []
     },
     "prediccion": {
-     "favorito": "Visita",
-     "p1": 15.3,
-     "px": 42.1,
-     "p2": 42.6
+     "favorito": "Empate",
+     "p1": 6.0,
+     "px": 77.9,
+     "p2": 16.2
     },
-    "acierto": null
+    "acierto": true
    }
   },
   {
@@ -1166,17 +1159,17 @@
  ],
  "resumen": {
   "pre_partido": {
-   "con_resultado": 18,
+   "con_resultado": 19,
    "aciertos": 8,
-   "fallos": 10,
-   "pct_acierto": 44.4,
+   "fallos": 11,
+   "pct_acierto": 42.1,
    "sin_datos": 0
   },
   "en_vivo": {
-   "con_resultado": 18,
-   "aciertos": 16,
+   "con_resultado": 19,
+   "aciertos": 17,
    "fallos": 2,
-   "pct_acierto": 88.9,
+   "pct_acierto": 89.5,
    "sin_datos": 0
   }
  }
