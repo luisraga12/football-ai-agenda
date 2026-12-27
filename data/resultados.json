@@ -1,6 +1,6 @@
 {
  "fecha_calculo": "2026-12-27",
- "generado_en_mx": "2026-12-27T10:53:59-06:00",
+ "generado_en_mx": "2026-12-27T12:20:22-06:00",
  "nota": "Recomendación: el pick con más probabilidad entre los de EV ≥ +5% en todos los mercados; color por la base de Luis (regla v5): verde (prob ≥ 60% y momio ≥ 2.0), amarillo (EV ≥ 0 y prob ≥ 25% y momio < 8.0) o rojo (todo lo demás: EV < 0, prob < 25% o momio ≥ 8.0). Alternativa amarilla: mayor EV entre los picks amarillos, distinto de la recomendación y con EV ≥ +50%. La columna en vivo usa el último snapshot del log (data/live-log); sin snapshots es 'sin datos', nunca inventada. La predicción en vivo invierte el xG de las probabilidades publicadas (no las ajustadas por XI).",
  "partidos": [
   {
@@ -516,17 +516,17 @@
     "alternativa_amarilla": {
      "pick": "DNB local",
      "mercado": "DNB",
-     "momio": 6.196,
+     "momio": 6.076,
      "prob": 37.4,
-     "ev": 1.3169946454907082
+     "ev": 1.272120636862741
     },
     "mejor_valor": {
-     "pick": "Local",
-     "mercado": "1X2",
-     "momio": 8.5,
-     "prob": 27.9,
-     "ev": 1.3673808811805124,
-     "color": "rojo"
+     "pick": "DNB local",
+     "mercado": "DNB",
+     "momio": 6.076,
+     "prob": 37.4,
+     "ev": 1.272120636862741,
+     "color": "amarillo"
     },
     "mejor_verde": {
      "pick": "Total 3.5 más",
@@ -553,9 +553,9 @@
    "liga": "Premier League",
    "home": "Manchester United",
    "away": "Nottingham Forest",
-   "estado": "pre",
+   "estado": "in",
    "marcador": {
-    "local": 0,
+    "local": 2,
     "visita": 0
    },
    "recomendacion": {
@@ -581,10 +581,27 @@
    "acierto": null,
    "acierto_texto": "Pendiente",
    "vivo": {
-    "tiene_datos": false,
-    "motivo": "sin snapshots en data/live-log",
-    "ultimo_snapshot": null,
-    "prediccion": null,
+    "tiene_datos": true,
+    "motivo": null,
+    "ultimo_snapshot": {
+     "cuando": "2026-12-27T17:52:41Z",
+     "minuto": "65'",
+     "marcador": [
+      2,
+      0
+     ],
+     "tda": [
+      3,
+      2
+     ],
+     "rojas": []
+    },
+    "prediccion": {
+     "favorito": "Local",
+     "p1": 97.1,
+     "px": 2.6,
+     "p2": 0.3
+    },
     "acierto": null
    }
   },
@@ -594,9 +611,9 @@
    "liga": "Portuguese Primeira Liga",
    "home": "Santa Clara",
    "away": "Estrela",
-   "estado": "in",
+   "estado": "post",
    "marcador": {
-    "local": 0,
+    "local": 4,
     "visita": 0
    },
    "recomendacion": {
@@ -610,40 +627,40 @@
     "cumple_regla": true,
     "alternativa_amarilla": null,
     "mejor_valor": {
-     "pick": "DNB visitante",
-     "mercado": "DNB",
-     "momio": 2.79,
-     "prob": 53.1,
-     "ev": 0.48234721449725804,
+     "pick": "Visita",
+     "mercado": "1X2",
+     "momio": 4.0,
+     "prob": 36.9,
+     "ev": 0.47514289999249715,
      "color": "amarillo"
     },
     "mejor_verde": null
    },
-   "acierto": null,
-   "acierto_texto": "Pendiente",
+   "acierto": false,
+   "acierto_texto": "Falló",
    "vivo": {
     "tiene_datos": true,
     "motivo": null,
     "ultimo_snapshot": {
-     "cuando": "2026-12-27T16:07:36Z",
-     "minuto": "33'",
+     "cuando": "2026-12-27T17:12:35Z",
+     "minuto": "82'",
      "marcador": [
-      0,
+      3,
       0
      ],
      "tda": [
-      0,
+      7,
       0
      ],
      "rojas": []
     },
     "prediccion": {
-     "favorito": "Empate",
-     "p1": 28.2,
-     "px": 40.4,
-     "p2": 31.5
+     "favorito": "Local",
+     "p1": 100.0,
+     "px": 0.0,
+     "p2": 0.0
     },
-    "acierto": null
+    "acierto": true
    }
   },
   {
@@ -1132,17 +1149,17 @@
  ],
  "resumen": {
   "pre_partido": {
-   "con_resultado": 16,
+   "con_resultado": 17,
    "aciertos": 8,
-   "fallos": 8,
-   "pct_acierto": 50.0,
+   "fallos": 9,
+   "pct_acierto": 47.1,
    "sin_datos": 0
   },
   "en_vivo": {
-   "con_resultado": 16,
-   "aciertos": 14,
+   "con_resultado": 17,
+   "aciertos": 15,
    "fallos": 2,
-   "pct_acierto": 87.5,
+   "pct_acierto": 88.2,
    "sin_datos": 0
   }
  }
