@@ -13,12 +13,12 @@
 | 2026-12-26 | Ipswich Town vs Brentford | 4.60 / 4.20 / 1.69 | +12.4% / -2.8% / -11.4% | 3.5 (2.35 / 1.61) | -0.3% / -7.5% | +0.5 (2.15 / 1.62) | +2.3% / -14.8% | 48.8% | Local | +12.4% | 🔴 Rojo |
 | 2026-12-26 | Newcastle United vs Manchester City | 3.80 / 3.80 / 1.91 | +62.7% / +10.3% / -46.2% | 2.5 (1.57 / 2.40) | -13.8% / +8.4% | +0.5 (1.87 / 1.83) | +34.3% / -48.4% | 51.5% | Local | +62.7% | 🟡 Amarillo |
 | 2026-12-26 | Tottenham Hotspur vs AFC Bournemouth | 2.20 / 3.50 / 3.25 | +3.8% / +9.1% / -29.7% | 2.5 (1.67 / 2.25) | -23.3% / +21.5% | -0.5 (2.10 / 1.67) | -0.9% / -12.0% | 46.4% | Menos 2.5 | +21.5% | 🟡 Amarillo |
-| 2026-12-27 | Coventry City vs Chelsea | 5.50 / 4.30 / 1.57 | +6.8% / -4.7% / -8.2% | 2.5 (1.65 / 2.25) | +7.2% / -21.6% | +0.5 (2.35 / 1.51) | -2.3% / -11.6% | 57.0% | Total 3.5 más | +38.6% | 🟡 Amarillo |
-| 2026-12-27 | Crystal Palace vs Arsenal | 8.00 / 4.90 / 1.39 | +122.8% / +25.1% / -35.1% | 2.5 (1.61 / 2.35) | +9.1% / -24.7% | +1.5 (1.71 / 2.00) | -8.5% / -6.7% | 64.3% | DNB local | +128.4% | 🟡 Amarillo |
-| 2026-12-27 | Manchester United vs Nottingham Forest | 2.00 / 3.70 / 3.55 | -22.0% / -0.8% / +21.4% | 2.5 (1.59 / 2.35) | -2.5% / -9.3% | -0.5 (1.91 / 1.80) | -25.6% / +9.8% | 57.6% | Córners menos 9.5 | +35.3% | 🟡 Amarillo |
+| 2026-12-27 | Coventry City vs Chelsea | 5.50 / 4.30 / 1.57 | +6.8% / -4.7% / -8.2% | 2.5 (1.65 / 2.25) | +7.2% / -21.6% | +0.5 (2.35 / 1.51) | -2.3% / -11.6% | 57.0% | Más 2.5 | +7.2% | 🟡 Amarillo |
+| 2026-12-27 | Crystal Palace vs Arsenal | 8.50 / 5.00 / 1.38 | +136.7% / +27.6% / -35.8% | 2.5 (1.57 / 2.40) | +6.8% / -23.1% | +1.5 (1.74 / 1.95) | -7.1% / -9.0% | 64.3% | Local | +136.7% | 🔴 Rojo |
+| 2026-12-27 | Manchester United vs Nottingham Forest | 1.95 / 3.75 / 3.70 | -23.9% / +0.6% / +26.6% | 2.5 (1.59 / 2.35) | -2.5% / -9.3% | -0.5 (1.87 / 1.83) | -27.1% / +11.9% | 57.6% | Córners menos 9.5 | +32.4% | 🟡 Amarillo |
 | 2026-12-27 | Santa Clara vs Estrela | 1.95 / 3.40 / 4.00 | -36.5% / +4.0% / +47.5% | 2.5 (2.05 / 1.71) | +4.8% / -16.2% | -0.5 (1.87 / 1.83) | -39.2% / +23.7% | 51.8% | DNB visitante | +48.2% | 🟡 Amarillo |
 
-**Resumen:** 0 verdes, 9 amarillos, 2 rojos, 0 pendientes, 0 terminados sin momio.
-Único(s) sin valor: Fulham–Brighton & Hove Albion (mejor EV +22.3%, Local), Ipswich Town–Brentford (mejor EV +12.4%, Local).
+**Resumen:** 0 verdes, 8 amarillos, 3 rojos, 0 pendientes, 0 terminados sin momio.
+Único(s) sin valor: Fulham–Brighton & Hove Albion (mejor EV +22.3%, Local), Ipswich Town–Brentford (mejor EV +12.4%, Local), Crystal Palace–Arsenal (mejor EV +136.7%, Local).
 
 **Advertencia:** el modelo Poisson usa solo los últimos partidos por equipo y puede exagerar rachas; los EV extremos reflejan desacuerdo fuerte entre el modelo y el mercado, no una certeza.
