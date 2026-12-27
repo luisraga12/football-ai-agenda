@@ -1,6 +1,6 @@
 {
  "fecha_calculo": "2026-12-27",
- "generado_en_mx": "2026-12-27T01:16:33-06:00",
+ "generado_en_mx": "2026-12-27T06:22:53-06:00",
  "nota": "Recomendación: el pick con más probabilidad entre los de EV ≥ +5% en todos los mercados; color por la base de Luis (regla v5): verde (prob ≥ 60% y momio ≥ 2.0), amarillo (EV ≥ 0 y prob ≥ 25% y momio < 8.0) o rojo (todo lo demás: EV < 0, prob < 25% o momio ≥ 8.0). Alternativa amarilla: mayor EV entre los picks amarillos, distinto de la recomendación y con EV ≥ +50%. La columna en vivo usa el último snapshot del log (data/live-log); sin snapshots es 'sin datos', nunca inventada. La predicción en vivo invierte el xG de las probabilidades publicadas (no las ajustadas por XI).",
  "partidos": [
   {
@@ -456,9 +456,9 @@
     "mejor_valor": {
      "pick": "Total 3.5 más",
      "mercado": "Total 3.5",
-     "momio": 2.4,
+     "momio": 2.45,
      "prob": 59.0,
-     "ev": 0.41518747550305446,
+     "ev": 0.44467054790936844,
      "color": "amarillo"
     },
     "mejor_verde": null
@@ -493,16 +493,16 @@
     "alternativa_amarilla": {
      "pick": "DNB local",
      "mercado": "DNB",
-     "momio": 5.963,
+     "momio": 6.024,
      "prob": 37.4,
-     "ev": 1.2298642787380718
+     "ev": 1.2526752331239552
     },
     "mejor_valor": {
      "pick": "DNB local",
      "mercado": "DNB",
-     "momio": 5.963,
+     "momio": 6.024,
      "prob": 37.4,
-     "ev": 1.2298642787380718,
+     "ev": 1.2526752331239552,
      "color": "amarillo"
     },
     "mejor_verde": {
@@ -573,25 +573,19 @@
    "recomendacion": {
     "pick": "Spread visitante +0.5",
     "mercado": "Spread",
-    "momio": 1.9090909090909092,
+    "momio": 1.8333333333333335,
     "prob": 67.5,
-    "ev": 0.2880171029705878,
+    "ev": 0.23690531317016772,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
-    "alternativa_amarilla": {
-     "pick": "Visita",
-     "mercado": "1X2",
-     "momio": 4.2,
-     "prob": 36.9,
-     "ev": 0.548900044992122
-    },
+    "alternativa_amarilla": null,
     "mejor_valor": {
-     "pick": "Visita",
-     "mercado": "1X2",
-     "momio": 4.2,
-     "prob": 36.9,
-     "ev": 0.548900044992122,
+     "pick": "DNB visitante",
+     "mercado": "DNB",
+     "momio": 2.82,
+     "prob": 53.1,
+     "ev": 0.4982864318574436,
      "color": "amarillo"
     },
     "mejor_verde": null
