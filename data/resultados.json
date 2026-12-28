@@ -1,457 +1,1063 @@
 {
  "fecha_calculo": "2026-12-28",
- "generado_en_mx": "2026-12-28T00:10:03-06:00",
+ "generado_en_mx": "2026-12-28T10:36:19-06:00",
  "nota": "Recomendación: el pick con más probabilidad entre los de EV ≥ +5% en todos los mercados; color por la base de Luis (regla v5): verde (prob ≥ 60% y momio ≥ 2.0), amarillo (EV ≥ 0 y prob ≥ 25% y momio < 8.0) o rojo (todo lo demás: EV < 0, prob < 25% o momio ≥ 8.0). Alternativa amarilla: mayor EV entre los picks amarillos, distinto de la recomendación y con EV ≥ +50%. La columna en vivo usa el último snapshot del log (data/live-log); sin snapshots es 'sin datos', nunca inventada. La predicción en vivo invierte el xG de las probabilidades publicadas (no las ajustadas por XI).",
  "partidos": [
   {
-   "config": "semana-6",
-   "fecha": "2026-12-26",
+   "config": "semana-7",
+   "fecha": "2027-01-01",
    "liga": "Premier League",
-   "home": "Aston Villa",
-   "away": "Leeds United",
-   "estado": "post",
-   "marcador": {
-    "local": 2,
-    "visita": 0
-   },
+   "home": "Leeds United",
+   "away": "Everton",
+   "estado": "pre",
+   "marcador": null,
    "recomendacion": {
-    "pick": "BTTS No",
-    "mercado": "BTTS",
-    "momio": 2.225,
-    "prob": 46.9,
-    "ev": 0.04359105214152326,
+    "pick": "Total 3.5 menos",
+    "mercado": "Total 3.5",
+    "momio": 1.283,
+    "prob": 85.7,
+    "ev": 0.09976358504895222,
     "color": "amarillo",
     "semaforo": "amarillo",
-    "cumple_regla": false,
+    "cumple_regla": true,
     "alternativa_amarilla": null,
     "mejor_valor": {
-     "pick": "BTTS No",
-     "mercado": "BTTS",
-     "momio": 2.225,
-     "prob": 46.9,
-     "ev": 0.04359105214152326,
+     "pick": "Total 1.5 menos",
+     "mercado": "Total 1.5",
+     "momio": 3.097,
+     "prob": 40.6,
+     "ev": 0.2576687702614846,
      "color": "amarillo"
     },
     "mejor_verde": null
    },
-   "acierto": true,
-   "acierto_texto": "Acertó",
+   "acierto": null,
+   "acierto_texto": "Pendiente",
    "vivo": {
-    "tiene_datos": true,
-    "motivo": null,
-    "ultimo_snapshot": {
-     "cuando": "2026-12-26T13:57:02Z",
-     "minuto": "69'",
-     "marcador": [
-      2,
-      0
-     ],
-     "tda": [
-      3,
-      2
-     ],
-     "rojas": []
-    },
-    "prediccion": {
-     "favorito": "Local",
-     "p1": 98.9,
-     "px": 1.1,
-     "p2": 0.1
-    },
-    "acierto": true
+    "tiene_datos": false,
+    "motivo": "sin snapshots en data/live-log",
+    "ultimo_snapshot": null,
+    "prediccion": null,
+    "acierto": null
    }
   },
   {
-   "config": "semana-6",
-   "fecha": "2026-12-26",
+   "config": "semana-7",
+   "fecha": "2027-01-02",
    "liga": "Premier League",
-   "home": "Everton",
-   "away": "Sunderland",
-   "estado": "post",
-   "marcador": {
-    "local": 0,
-    "visita": 2
-   },
+   "home": "AFC Bournemouth",
+   "away": "Aston Villa",
+   "estado": "pre",
+   "marcador": null,
    "recomendacion": {
     "pick": "Spread visitante +0.5",
     "mercado": "Spread",
-    "momio": 2.0,
-    "prob": 60.1,
-    "ev": 0.2010212435679577,
-    "color": "verde",
-    "semaforo": "verde",
+    "momio": 1.6451612903225805,
+    "prob": 72.0,
+    "ev": 0.18434015826612216,
+    "color": "amarillo",
+    "semaforo": "amarillo",
+    "cumple_regla": true,
+    "alternativa_amarilla": {
+     "pick": "Visita",
+     "mercado": "1X2",
+     "momio": 3.05,
+     "prob": 49.4,
+     "ev": 0.5060664489370099
+    },
+    "mejor_valor": {
+     "pick": "Visita",
+     "mercado": "1X2",
+     "momio": 3.05,
+     "prob": 49.4,
+     "ev": 0.5060664489370099,
+     "color": "amarillo"
+    },
+    "mejor_verde": null
+   },
+   "acierto": null,
+   "acierto_texto": "Pendiente",
+   "vivo": {
+    "tiene_datos": false,
+    "motivo": "sin snapshots en data/live-log",
+    "ultimo_snapshot": null,
+    "prediccion": null,
+    "acierto": null
+   }
+  },
+  {
+   "config": "semana-7",
+   "fecha": "2027-01-02",
+   "liga": "Premier League",
+   "home": "Arsenal",
+   "away": "Ipswich Town",
+   "estado": "pre",
+   "marcador": null,
+   "recomendacion": {
+    "pick": "Total 3.5 menos",
+    "mercado": "Total 3.5",
+    "momio": 1.722,
+    "prob": 61.2,
+    "ev": 0.0535975037177947,
+    "color": "amarillo",
+    "semaforo": "amarillo",
+    "cumple_regla": true,
+    "alternativa_amarilla": null,
+    "mejor_valor": {
+     "pick": "Empate",
+     "mercado": "1X2",
+     "momio": 7.0,
+     "prob": 18.6,
+     "ev": 0.3024159539218265,
+     "color": "rojo"
+    },
+    "mejor_verde": null
+   },
+   "acierto": null,
+   "acierto_texto": "Pendiente",
+   "vivo": {
+    "tiene_datos": false,
+    "motivo": "sin snapshots en data/live-log",
+    "ultimo_snapshot": null,
+    "prediccion": null,
+    "acierto": null
+   }
+  },
+  {
+   "config": "semana-7",
+   "fecha": "2027-01-02",
+   "liga": "Premier League",
+   "home": "Brentford",
+   "away": "Crystal Palace",
+   "estado": "pre",
+   "marcador": null,
+   "recomendacion": {
+    "pick": "Menos 3.5",
+    "mercado": "Total",
+    "momio": 1.5714285714285714,
+    "prob": 73.7,
+    "ev": 0.1573999821577594,
+    "color": "amarillo",
+    "semaforo": "amarillo",
     "cumple_regla": true,
     "alternativa_amarilla": null,
     "mejor_valor": {
      "pick": "Visita",
      "mercado": "1X2",
-     "momio": 4.7,
-     "prob": 30.5,
-     "ev": 0.43540656587988846,
+     "momio": 4.9,
+     "prob": 30.6,
+     "ev": 0.499790640752682,
      "color": "amarillo"
     },
     "mejor_verde": {
      "pick": "Spread visitante +0.5",
      "mercado": "Spread",
-     "momio": 2.0,
-     "prob": 60.1,
-     "ev": 0.2010212435679577,
+     "momio": 2.2,
+     "prob": 60.0,
+     "ev": 0.3204762859116448,
      "color": "verde"
     }
    },
-   "acierto": true,
-   "acierto_texto": "Acertó",
+   "acierto": null,
+   "acierto_texto": "Pendiente",
    "vivo": {
-    "tiene_datos": true,
-    "motivo": null,
-    "ultimo_snapshot": {
-     "cuando": "2026-12-26T16:53:12Z",
-     "minuto": "90'+3'",
-     "marcador": [
-      0,
-      2
-     ],
-     "tda": [
-      2,
-      5
-     ],
-     "rojas": []
-    },
-    "prediccion": {
-     "favorito": "Visita",
-     "p1": 0.0,
-     "px": 0.0,
-     "p2": 100.0
-    },
-    "acierto": true
+    "tiene_datos": false,
+    "motivo": "sin snapshots en data/live-log",
+    "ultimo_snapshot": null,
+    "prediccion": null,
+    "acierto": null
    }
   },
   {
-   "config": "semana-6",
-   "fecha": "2026-12-26",
+   "config": "semana-7",
+   "fecha": "2027-01-02",
    "liga": "Premier League",
-   "home": "Fulham",
-   "away": "Brighton & Hove Albion",
-   "estado": "post",
-   "marcador": {
-    "local": 0,
-    "visita": 4
-   },
-   "recomendacion": {
-    "pick": "BTTS No",
-    "mercado": "BTTS",
-    "momio": 2.0,
-    "prob": 58.6,
-    "ev": 0.17205371232100242,
-    "color": "amarillo",
-    "semaforo": "amarillo",
-    "cumple_regla": true,
-    "alternativa_amarilla": null,
-    "mejor_valor": {
-     "pick": "Local",
-     "mercado": "1X2",
-     "momio": 4.9,
-     "prob": 25.0,
-     "ev": 0.2234474966249076,
-     "color": "rojo"
-    },
-    "mejor_verde": null
-   },
-   "acierto": true,
-   "acierto_texto": "Acertó",
-   "vivo": {
-    "tiene_datos": true,
-    "motivo": null,
-    "ultimo_snapshot": {
-     "cuando": "2026-12-26T16:53:12Z",
-     "minuto": "90'+4'",
-     "marcador": [
-      0,
-      4
-     ],
-     "tda": [
-      3,
-      8
-     ],
-     "rojas": []
-    },
-    "prediccion": {
-     "favorito": "Visita",
-     "p1": 0.0,
-     "px": 0.0,
-     "p2": 100.0
-    },
-    "acierto": true
-   }
-  },
-  {
-   "config": "semana-6",
-   "fecha": "2026-12-26",
-   "liga": "Premier League",
-   "home": "Hull City",
-   "away": "Liverpool",
-   "estado": "post",
-   "marcador": {
-    "local": 1,
-    "visita": 1
-   },
+   "home": "Brighton & Hove Albion",
+   "away": "Manchester United",
+   "estado": "pre",
+   "marcador": null,
    "recomendacion": {
     "pick": "Menos 3.5",
     "mercado": "Total",
-    "momio": 1.625,
-    "prob": 84.7,
-    "ev": 0.37557290564372847,
+    "momio": 1.606060606060606,
+    "prob": 77.6,
+    "ev": 0.24587414346492897,
+    "color": "amarillo",
+    "semaforo": "amarillo",
+    "cumple_regla": true,
+    "alternativa_amarilla": null,
+    "mejor_valor": {
+     "pick": "Total 1.5 menos",
+     "mercado": "Total 1.5",
+     "momio": 4.871,
+     "prob": 30.5,
+     "ev": 0.4873351945961717,
+     "color": "amarillo"
+    },
+    "mejor_verde": null
+   },
+   "acierto": null,
+   "acierto_texto": "Pendiente",
+   "vivo": {
+    "tiene_datos": false,
+    "motivo": "sin snapshots en data/live-log",
+    "ultimo_snapshot": null,
+    "prediccion": null,
+    "acierto": null
+   }
+  },
+  {
+   "config": "semana-7",
+   "fecha": "2027-01-02",
+   "liga": "Premier League",
+   "home": "Liverpool",
+   "away": "Coventry City",
+   "estado": "pre",
+   "marcador": null,
+   "recomendacion": {
+    "pick": "Menos 3.5",
+    "mercado": "Total",
+    "momio": 1.8695652173913042,
+    "prob": 75.0,
+    "ev": 0.4017956631791382,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
     "alternativa_amarilla": {
-     "pick": "Local",
-     "mercado": "1X2",
-     "momio": 5.25,
-     "prob": 34.9,
-     "ev": 0.8337939130464245
+     "pick": "Total 1.5 menos",
+     "mercado": "Total 1.5",
+     "momio": 5.954,
+     "prob": 28.0,
+     "ev": 0.6667452623845884
     },
     "mejor_valor": {
-     "pick": "Local",
-     "mercado": "1X2",
-     "momio": 5.25,
-     "prob": 34.9,
-     "ev": 0.8337939130464245,
+     "pick": "Total 1.5 menos",
+     "mercado": "Total 1.5",
+     "momio": 5.954,
+     "prob": 28.0,
+     "ev": 0.6667452623845884,
      "color": "amarillo"
     },
     "mejor_verde": {
-     "pick": "Spread local +0.5",
-     "mercado": "Spread",
-     "momio": 2.3,
-     "prob": 66.0,
-     "ev": 0.5180689472406919,
+     "pick": "AH visitante +1.5",
+     "mercado": "AH",
+     "momio": 2.133,
+     "prob": 63.8,
+     "ev": 0.3619180612451587,
      "color": "verde"
     }
    },
-   "acierto": true,
-   "acierto_texto": "Acertó",
+   "acierto": null,
+   "acierto_texto": "Pendiente",
    "vivo": {
-    "tiene_datos": true,
-    "motivo": null,
-    "ultimo_snapshot": {
-     "cuando": "2026-12-26T18:57:02Z",
-     "minuto": "69'",
-     "marcador": [
-      1,
-      1
-     ],
-     "tda": [
-      3,
-      6
-     ],
-     "rojas": []
-    },
-    "prediccion": {
-     "favorito": "Empate",
-     "p1": 12.8,
-     "px": 66.3,
-     "p2": 21.0
-    },
-    "acierto": true
+    "tiene_datos": false,
+    "motivo": "sin snapshots en data/live-log",
+    "ultimo_snapshot": null,
+    "prediccion": null,
+    "acierto": null
    }
   },
   {
-   "config": "semana-6",
-   "fecha": "2026-12-26",
+   "config": "semana-7",
+   "fecha": "2027-01-02",
    "liga": "Premier League",
-   "home": "Ipswich Town",
-   "away": "Brentford",
-   "estado": "post",
-   "marcador": {
-    "local": 0,
-    "visita": 0
-   },
+   "home": "Nottingham Forest",
+   "away": "Fulham",
+   "estado": "pre",
+   "marcador": null,
    "recomendacion": {
-    "pick": "BTTS No",
-    "mercado": "BTTS",
-    "momio": 2.45,
-    "prob": 51.2,
-    "ev": 0.25327944165078353,
+    "pick": "Total 3.5 menos",
+    "mercado": "Total 3.5",
+    "momio": 1.275,
+    "prob": 83.9,
+    "ev": 0.07031355336270706,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
     "alternativa_amarilla": null,
     "mejor_valor": {
-     "pick": "BTTS No",
-     "mercado": "BTTS",
-     "momio": 2.45,
-     "prob": 51.2,
-     "ev": 0.25327944165078353,
+     "pick": "Total 1.5 menos",
+     "mercado": "Total 1.5",
+     "momio": 3.194,
+     "prob": 38.1,
+     "ev": 0.21605543029754903,
      "color": "amarillo"
     },
     "mejor_verde": null
    },
-   "acierto": true,
-   "acierto_texto": "Acertó",
+   "acierto": null,
+   "acierto_texto": "Pendiente",
    "vivo": {
-    "tiene_datos": true,
-    "motivo": null,
-    "ultimo_snapshot": {
-     "cuando": "2026-12-26T16:53:12Z",
-     "minuto": "90'+5'",
-     "marcador": [
-      0,
-      0
-     ],
-     "tda": [
-      1,
-      1
-     ],
-     "rojas": []
-    },
-    "prediccion": {
-     "favorito": "Empate",
-     "p1": 0.0,
-     "px": 100.0,
-     "p2": 0.0
-    },
-    "acierto": true
+    "tiene_datos": false,
+    "motivo": "sin snapshots en data/live-log",
+    "ultimo_snapshot": null,
+    "prediccion": null,
+    "acierto": null
    }
   },
   {
-   "config": "semana-6",
-   "fecha": "2026-12-26",
+   "config": "semana-7",
+   "fecha": "2027-01-02",
    "liga": "Premier League",
-   "home": "Newcastle United",
-   "away": "Manchester City",
-   "estado": "post",
-   "marcador": {
-    "local": 1,
-    "visita": 2
-   },
+   "home": "Sunderland",
+   "away": "Hull City",
+   "estado": "pre",
+   "marcador": null,
    "recomendacion": {
-    "pick": "Spread local +0.5",
+    "pick": "Más 2.5",
+    "mercado": "Total",
+    "momio": 2.2,
+    "prob": 48.6,
+    "ev": 0.06980568079242744,
+    "color": "amarillo",
+    "semaforo": "amarillo",
+    "cumple_regla": true,
+    "alternativa_amarilla": null,
+    "mejor_valor": {
+     "pick": "Total 1.5 menos",
+     "mercado": "Total 1.5",
+     "momio": 2.749,
+     "prob": 42.3,
+     "ev": 0.1626843527253088,
+     "color": "amarillo"
+    },
+    "mejor_verde": null
+   },
+   "acierto": null,
+   "acierto_texto": "Pendiente",
+   "vivo": {
+    "tiene_datos": false,
+    "motivo": "sin snapshots en data/live-log",
+    "ultimo_snapshot": null,
+    "prediccion": null,
+    "acierto": null
+   }
+  },
+  {
+   "config": "semana-7",
+   "fecha": "2027-01-02",
+   "liga": "LaLiga",
+   "home": "Espanyol",
+   "away": "Barcelona",
+   "estado": "pre",
+   "marcador": null,
+   "recomendacion": {
+    "pick": "Menos 3.5",
+    "mercado": "Total",
+    "momio": 2.05,
+    "prob": 88.8,
+    "ev": 0.8201456461441461,
+    "color": "verde",
+    "semaforo": "verde",
+    "cumple_regla": true,
+    "alternativa_amarilla": {
+     "pick": "Total 1.5 menos",
+     "mercado": "Total 1.5",
+     "momio": 7.264,
+     "prob": 45.7,
+     "ev": 2.316633785614752
+    },
+    "mejor_valor": {
+     "pick": "Total 1.5 menos",
+     "mercado": "Total 1.5",
+     "momio": 7.264,
+     "prob": 45.7,
+     "ev": 2.316633785614752,
+     "color": "amarillo"
+    },
+    "mejor_verde": {
+     "pick": "Menos 3.5",
+     "mercado": "Total",
+     "momio": 2.05,
+     "prob": 88.8,
+     "ev": 0.8201456461441461,
+     "color": "verde"
+    }
+   },
+   "acierto": null,
+   "acierto_texto": "Pendiente",
+   "vivo": {
+    "tiene_datos": false,
+    "motivo": "sin snapshots en data/live-log",
+    "ultimo_snapshot": null,
+    "prediccion": null,
+    "acierto": null
+   }
+  },
+  {
+   "config": "semana-7",
+   "fecha": "2027-01-02",
+   "liga": "LaLiga",
+   "home": "Levante",
+   "away": "Valencia",
+   "estado": "pre",
+   "marcador": null,
+   "recomendacion": {
+    "pick": "Spread visitante +0.5",
     "mercado": "Spread",
-    "momio": 1.8695652173913042,
-    "prob": 71.8,
-    "ev": 0.34311150187951944,
+    "momio": 1.4878048780487805,
+    "prob": 70.8,
+    "ev": 0.053169492946878005,
+    "color": "amarillo",
+    "semaforo": "amarillo",
+    "cumple_regla": true,
+    "alternativa_amarilla": null,
+    "mejor_valor": {
+     "pick": "Visita",
+     "mercado": "1X2",
+     "momio": 2.75,
+     "prob": 42.0,
+     "ev": 0.15524024395953662,
+     "color": "amarillo"
+    },
+    "mejor_verde": null
+   },
+   "acierto": null,
+   "acierto_texto": "Pendiente",
+   "vivo": {
+    "tiene_datos": false,
+    "motivo": "sin snapshots en data/live-log",
+    "ultimo_snapshot": null,
+    "prediccion": null,
+    "acierto": null
+   }
+  },
+  {
+   "config": "semana-7",
+   "fecha": "2027-01-02",
+   "liga": "LaLiga",
+   "home": "Rayo Vallecano",
+   "away": "Atlético Madrid",
+   "estado": "pre",
+   "marcador": null,
+   "recomendacion": {
+    "pick": "Total 1.5 más",
+    "mercado": "Total 1.5",
+    "momio": 1.201,
+    "prob": 95.3,
+    "ev": 0.1445973121211388,
+    "color": "amarillo",
+    "semaforo": "amarillo",
+    "cumple_regla": true,
+    "alternativa_amarilla": null,
+    "mejor_valor": {
+     "pick": "Total 3.5 más",
+     "mercado": "Total 3.5",
+     "momio": 2.676,
+     "prob": 70.9,
+     "ev": 0.8965795657414295,
+     "color": "verde"
+    },
+    "mejor_verde": {
+     "pick": "Total 3.5 más",
+     "mercado": "Total 3.5",
+     "momio": 2.676,
+     "prob": 70.9,
+     "ev": 0.8965795657414295,
+     "color": "verde"
+    }
+   },
+   "acierto": null,
+   "acierto_texto": "Pendiente",
+   "vivo": {
+    "tiene_datos": false,
+    "motivo": "sin snapshots en data/live-log",
+    "ultimo_snapshot": null,
+    "prediccion": null,
+    "acierto": null
+   }
+  },
+  {
+   "config": "semana-7",
+   "fecha": "2027-01-02",
+   "liga": "LaLiga",
+   "home": "Real Sociedad",
+   "away": "Osasuna",
+   "estado": "pre",
+   "marcador": null,
+   "recomendacion": {
+    "pick": "Spread visitante +0.5",
+    "mercado": "Spread",
+    "momio": 2.15,
+    "prob": 49.2,
+    "ev": 0.05699317315287322,
+    "color": "amarillo",
+    "semaforo": "amarillo",
+    "cumple_regla": true,
+    "alternativa_amarilla": null,
+    "mejor_valor": {
+     "pick": "Empate",
+     "mercado": "1X2",
+     "momio": 4.1,
+     "prob": 27.3,
+     "ev": 0.11830339136477619,
+     "color": "amarillo"
+    },
+    "mejor_verde": null
+   },
+   "acierto": null,
+   "acierto_texto": "Pendiente",
+   "vivo": {
+    "tiene_datos": false,
+    "motivo": "sin snapshots en data/live-log",
+    "ultimo_snapshot": null,
+    "prediccion": null,
+    "acierto": null
+   }
+  },
+  {
+   "config": "semana-7",
+   "fecha": "2027-01-02",
+   "liga": "Ligue 1",
+   "home": "AS Monaco",
+   "away": "Nice",
+   "estado": "pre",
+   "marcador": null,
+   "recomendacion": {
+    "pick": "Total 1.5 más",
+    "mercado": "Total 1.5",
+    "momio": 1.19,
+    "prob": 89.5,
+    "ev": 0.06523060533181768,
+    "color": "amarillo",
+    "semaforo": "amarillo",
+    "cumple_regla": true,
+    "alternativa_amarilla": null,
+    "mejor_valor": {
+     "pick": "Total 3.5 más",
+     "mercado": "Total 3.5",
+     "momio": 2.578,
+     "prob": 53.3,
+     "ev": 0.37318663888686476,
+     "color": "amarillo"
+    },
+    "mejor_verde": null
+   },
+   "acierto": null,
+   "acierto_texto": "Pendiente",
+   "vivo": {
+    "tiene_datos": false,
+    "motivo": "sin snapshots en data/live-log",
+    "ultimo_snapshot": null,
+    "prediccion": null,
+    "acierto": null
+   }
+  },
+  {
+   "config": "semana-7",
+   "fecha": "2027-01-02",
+   "liga": "Ligue 1",
+   "home": "Brest",
+   "away": "Marseille",
+   "estado": "pre",
+   "marcador": null,
+   "recomendacion": {
+    "pick": "Total 3.5 menos",
+    "mercado": "Total 3.5",
+    "momio": 1.423,
+    "prob": 80.6,
+    "ev": 0.1471968441515059,
+    "color": "amarillo",
+    "semaforo": "amarillo",
+    "cumple_regla": true,
+    "alternativa_amarilla": null,
+    "mejor_valor": {
+     "pick": "Total 1.5 menos",
+     "mercado": "Total 1.5",
+     "momio": 4.065,
+     "prob": 33.9,
+     "ev": 0.37690401729301404,
+     "color": "amarillo"
+    },
+    "mejor_verde": null
+   },
+   "acierto": null,
+   "acierto_texto": "Pendiente",
+   "vivo": {
+    "tiene_datos": false,
+    "motivo": "sin snapshots en data/live-log",
+    "ultimo_snapshot": null,
+    "prediccion": null,
+    "acierto": null
+   }
+  },
+  {
+   "config": "semana-7",
+   "fecha": "2027-01-02",
+   "liga": "Ligue 1",
+   "home": "Lorient",
+   "away": "AJ Auxerre",
+   "estado": "pre",
+   "marcador": null,
+   "recomendacion": {
+    "pick": "Total 3.5 menos",
+    "mercado": "Total 3.5",
+    "momio": 1.283,
+    "prob": 93.8,
+    "ev": 0.20288860626609795,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
     "alternativa_amarilla": {
-     "pick": "Local",
-     "mercado": "1X2",
-     "momio": 3.8,
-     "prob": 42.8,
-     "ev": 0.6270970666222253
+     "pick": "Total 1.5 menos",
+     "mercado": "Total 1.5",
+     "momio": 3.223,
+     "prob": 56.7,
+     "ev": 0.825869756016445
     },
     "mejor_valor": {
-     "pick": "Local",
-     "mercado": "1X2",
-     "momio": 3.8,
-     "prob": 42.8,
-     "ev": 0.6270970666222253,
+     "pick": "Total 1.5 menos",
+     "mercado": "Total 1.5",
+     "momio": 3.223,
+     "prob": 56.7,
+     "ev": 0.825869756016445,
      "color": "amarillo"
     },
     "mejor_verde": null
    },
-   "acierto": false,
-   "acierto_texto": "Falló",
+   "acierto": null,
+   "acierto_texto": "Pendiente",
    "vivo": {
-    "tiene_datos": true,
-    "motivo": null,
-    "ultimo_snapshot": {
-     "cuando": "2026-12-26T21:23:44Z",
-     "minuto": "64'",
-     "marcador": [
-      1,
-      2
-     ],
-     "tda": [
-      3,
-      5
-     ],
-     "rojas": []
-    },
-    "prediccion": {
-     "favorito": "Visita",
-     "p1": 3.0,
-     "px": 17.5,
-     "p2": 79.6
-    },
-    "acierto": true
+    "tiene_datos": false,
+    "motivo": "sin snapshots en data/live-log",
+    "ultimo_snapshot": null,
+    "prediccion": null,
+    "acierto": null
    }
   },
   {
-   "config": "semana-6",
-   "fecha": "2026-12-26",
-   "liga": "Premier League",
-   "home": "Tottenham Hotspur",
-   "away": "AFC Bournemouth",
-   "estado": "post",
-   "marcador": {
-    "local": 1,
-    "visita": 0
-   },
+   "config": "semana-7",
+   "fecha": "2027-01-02",
+   "liga": "Ligue 1",
+   "home": "Toulouse",
+   "away": "Angers",
+   "estado": "pre",
+   "marcador": null,
    "recomendacion": {
-    "pick": "Menos 2.5",
-    "mercado": "Total",
-    "momio": 2.25,
-    "prob": 54.0,
-    "ev": 0.215001681852117,
+    "pick": "Total 3.5 más",
+    "mercado": "Total 3.5",
+    "momio": 2.412,
+    "prob": 52.8,
+    "ev": 0.27410637514259273,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
     "alternativa_amarilla": null,
     "mejor_valor": {
-     "pick": "BTTS No",
-     "mercado": "BTTS",
-     "momio": 2.35,
-     "prob": 53.6,
-     "ev": 0.2600943609349604,
+     "pick": "Total 3.5 más",
+     "mercado": "Total 3.5",
+     "momio": 2.412,
+     "prob": 52.8,
+     "ev": 0.27410637514259273,
      "color": "amarillo"
     },
     "mejor_verde": null
    },
-   "acierto": true,
-   "acierto_texto": "Acertó",
+   "acierto": null,
+   "acierto_texto": "Pendiente",
    "vivo": {
-    "tiene_datos": true,
-    "motivo": null,
-    "ultimo_snapshot": {
-     "cuando": "2026-12-26T16:53:12Z",
-     "minuto": "90'+6'",
-     "marcador": [
-      1,
-      0
-     ],
-     "tda": [
-      4,
-      3
-     ],
-     "rojas": []
-    },
-    "prediccion": {
-     "favorito": "Local",
-     "p1": 100.0,
-     "px": 0.0,
-     "p2": 0.0
-    },
-    "acierto": true
+    "tiene_datos": false,
+    "motivo": "sin snapshots en data/live-log",
+    "ultimo_snapshot": null,
+    "prediccion": null,
+    "acierto": null
    }
   },
   {
-   "config": "semana-6",
-   "fecha": "2026-12-27",
-   "liga": "Premier League",
-   "home": "Coventry City",
-   "away": "Chelsea",
-   "estado": "post",
-   "marcador": {
-    "local": 1,
-    "visita": 3
+   "config": "semana-7",
+   "fecha": "2027-01-02",
+   "liga": "Ligue 1",
+   "home": "Troyes",
+   "away": "Stade Rennais",
+   "estado": "pre",
+   "marcador": null,
+   "recomendacion": {
+    "pick": "Total 1.5 más",
+    "mercado": "Total 1.5",
+    "momio": 1.158,
+    "prob": 94.3,
+    "ev": 0.09183290754499862,
+    "color": "amarillo",
+    "semaforo": "amarillo",
+    "cumple_regla": true,
+    "alternativa_amarilla": null,
+    "mejor_valor": {
+     "pick": "Total 3.5 más",
+     "mercado": "Total 3.5",
+     "momio": 2.355,
+     "prob": 67.1,
+     "ev": 0.5809398587231762,
+     "color": "verde"
+    },
+    "mejor_verde": {
+     "pick": "Total 3.5 más",
+     "mercado": "Total 3.5",
+     "momio": 2.355,
+     "prob": 67.1,
+     "ev": 0.5809398587231762,
+     "color": "verde"
+    }
    },
+   "acierto": null,
+   "acierto_texto": "Pendiente",
+   "vivo": {
+    "tiene_datos": false,
+    "motivo": "sin snapshots en data/live-log",
+    "ultimo_snapshot": null,
+    "prediccion": null,
+    "acierto": null
+   }
+  },
+  {
+   "config": "semana-7",
+   "fecha": "2027-01-02",
+   "liga": "Serie A",
+   "home": "AS Roma",
+   "away": "Frosinone",
+   "estado": "pre",
+   "marcador": null,
+   "recomendacion": {
+    "pick": "Total 3.5 más",
+    "mercado": "Total 3.5",
+    "momio": 1.537,
+    "prob": 87.8,
+    "ev": 0.35017559448155344,
+    "color": "amarillo",
+    "semaforo": "amarillo",
+    "cumple_regla": true,
+    "alternativa_amarilla": null,
+    "mejor_valor": {
+     "pick": "Más 4.5",
+     "mercado": "Total",
+     "momio": 2.25,
+     "prob": 76.1,
+     "ev": 0.7116418358648162,
+     "color": "verde"
+    },
+    "mejor_verde": {
+     "pick": "Más 4.5",
+     "mercado": "Total",
+     "momio": 2.25,
+     "prob": 76.1,
+     "ev": 0.7116418358648162,
+     "color": "verde"
+    }
+   },
+   "acierto": null,
+   "acierto_texto": "Pendiente",
+   "vivo": {
+    "tiene_datos": false,
+    "motivo": "sin snapshots en data/live-log",
+    "ultimo_snapshot": null,
+    "prediccion": null,
+    "acierto": null
+   }
+  },
+  {
+   "config": "semana-7",
+   "fecha": "2027-01-02",
+   "liga": "Serie A",
+   "home": "Cagliari",
+   "away": "Genoa",
+   "estado": "pre",
+   "marcador": null,
+   "recomendacion": {
+    "pick": "Total 3.5 menos",
+    "mercado": "Total 3.5",
+    "momio": 1.16,
+    "prob": 98.3,
+    "ev": 0.1407549373008654,
+    "color": "amarillo",
+    "semaforo": "amarillo",
+    "cumple_regla": true,
+    "alternativa_amarilla": null,
+    "mejor_valor": {
+     "pick": "Total 1.5 menos",
+     "mercado": "Total 1.5",
+     "momio": 2.513,
+     "prob": 75.1,
+     "ev": 0.8866267489314497,
+     "color": "verde"
+    },
+    "mejor_verde": {
+     "pick": "Total 1.5 menos",
+     "mercado": "Total 1.5",
+     "momio": 2.513,
+     "prob": 75.1,
+     "ev": 0.8866267489314497,
+     "color": "verde"
+    }
+   },
+   "acierto": null,
+   "acierto_texto": "Pendiente",
+   "vivo": {
+    "tiene_datos": false,
+    "motivo": "sin snapshots en data/live-log",
+    "ultimo_snapshot": null,
+    "prediccion": null,
+    "acierto": null
+   }
+  },
+  {
+   "config": "semana-7",
+   "fecha": "2027-01-02",
+   "liga": "Serie A",
+   "home": "Fiorentina",
+   "away": "Lazio",
+   "estado": "pre",
+   "marcador": null,
+   "recomendacion": {
+    "pick": "Total 1.5 más",
+    "mercado": "Total 1.5",
+    "momio": 1.17,
+    "prob": 90.3,
+    "ev": 0.0560393689793619,
+    "color": "amarillo",
+    "semaforo": "amarillo",
+    "cumple_regla": true,
+    "alternativa_amarilla": null,
+    "mejor_valor": {
+     "pick": "Total 3.5 más",
+     "mercado": "Total 3.5",
+     "momio": 2.426,
+     "prob": 55.1,
+     "ev": 0.33745336521556824,
+     "color": "amarillo"
+    },
+    "mejor_verde": null
+   },
+   "acierto": null,
+   "acierto_texto": "Pendiente",
+   "vivo": {
+    "tiene_datos": false,
+    "motivo": "sin snapshots en data/live-log",
+    "ultimo_snapshot": null,
+    "prediccion": null,
+    "acierto": null
+   }
+  },
+  {
+   "config": "semana-7",
+   "fecha": "2027-01-02",
+   "liga": "Serie A",
+   "home": "Monza",
+   "away": "AC Milan",
+   "estado": "pre",
+   "marcador": null,
+   "recomendacion": {
+    "pick": "Total 3.5 menos",
+    "mercado": "Total 3.5",
+    "momio": 1.375,
+    "prob": 85.9,
+    "ev": 0.1810466739489942,
+    "color": "amarillo",
+    "semaforo": "amarillo",
+    "cumple_regla": true,
+    "alternativa_amarilla": {
+     "pick": "Total 1.5 menos",
+     "mercado": "Total 1.5",
+     "momio": 3.793,
+     "prob": 40.9,
+     "ev": 0.5503852099190811
+    },
+    "mejor_valor": {
+     "pick": "Total 1.5 menos",
+     "mercado": "Total 1.5",
+     "momio": 3.793,
+     "prob": 40.9,
+     "ev": 0.5503852099190811,
+     "color": "amarillo"
+    },
+    "mejor_verde": null
+   },
+   "acierto": null,
+   "acierto_texto": "Pendiente",
+   "vivo": {
+    "tiene_datos": false,
+    "motivo": "sin snapshots en data/live-log",
+    "ultimo_snapshot": null,
+    "prediccion": null,
+    "acierto": null
+   }
+  },
+  {
+   "config": "semana-7",
+   "fecha": "2027-01-02",
+   "liga": "Serie A",
+   "home": "Torino",
+   "away": "Venezia",
+   "estado": "pre",
+   "marcador": null,
+   "recomendacion": {
+    "pick": "Total 3.5 menos",
+    "mercado": "Total 3.5",
+    "momio": 1.286,
+    "prob": 89.5,
+    "ev": 0.15047782540580545,
+    "color": "amarillo",
+    "semaforo": "amarillo",
+    "cumple_regla": true,
+    "alternativa_amarilla": {
+     "pick": "Total 1.5 menos",
+     "mercado": "Total 1.5",
+     "momio": 3.237,
+     "prob": 46.9,
+     "ev": 0.5183716010663468
+    },
+    "mejor_valor": {
+     "pick": "Total 1.5 menos",
+     "mercado": "Total 1.5",
+     "momio": 3.237,
+     "prob": 46.9,
+     "ev": 0.5183716010663468,
+     "color": "amarillo"
+    },
+    "mejor_verde": null
+   },
+   "acierto": null,
+   "acierto_texto": "Pendiente",
+   "vivo": {
+    "tiene_datos": false,
+    "motivo": "sin snapshots en data/live-log",
+    "ultimo_snapshot": null,
+    "prediccion": null,
+    "acierto": null
+   }
+  },
+  {
+   "config": "semana-7",
+   "fecha": "2027-01-02",
+   "liga": "Portuguese Primeira Liga",
+   "home": "Sporting CP",
+   "away": "Santa Clara",
+   "estado": "pre",
+   "marcador": null,
+   "recomendacion": {
+    "pick": "Total 3.5 menos",
+    "mercado": "Total 3.5",
+    "momio": 1.434,
+    "prob": 82.7,
+    "ev": 0.18557842012753034,
+    "color": "amarillo",
+    "semaforo": "amarillo",
+    "cumple_regla": true,
+    "alternativa_amarilla": null,
+    "mejor_valor": {
+     "pick": "Total 1.5 menos",
+     "mercado": "Total 1.5",
+     "momio": 3.925,
+     "prob": 36.4,
+     "ev": 0.42837775538837497,
+     "color": "amarillo"
+    },
+    "mejor_verde": null
+   },
+   "acierto": null,
+   "acierto_texto": "Pendiente",
+   "vivo": {
+    "tiene_datos": false,
+    "motivo": "sin snapshots en data/live-log",
+    "ultimo_snapshot": null,
+    "prediccion": null,
+    "acierto": null
+   }
+  },
+  {
+   "config": "semana-7",
+   "fecha": "2027-01-03",
+   "liga": "Premier League",
+   "home": "Chelsea",
+   "away": "Newcastle United",
+   "estado": "pre",
+   "marcador": null,
+   "recomendacion": {
+    "pick": "Spread visitante +0.5",
+    "mercado": "Spread",
+    "momio": 1.9090909090909092,
+    "prob": 55.8,
+    "ev": 0.06565828140105201,
+    "color": "amarillo",
+    "semaforo": "amarillo",
+    "cumple_regla": true,
+    "alternativa_amarilla": null,
+    "mejor_valor": {
+     "pick": "AH visitante +0.5",
+     "mercado": "AH",
+     "momio": 1.946,
+     "prob": 55.8,
+     "ev": 0.08626100817480564,
+     "color": "amarillo"
+    },
+    "mejor_verde": null
+   },
+   "acierto": null,
+   "acierto_texto": "Pendiente",
+   "vivo": {
+    "tiene_datos": false,
+    "motivo": "sin snapshots en data/live-log",
+    "ultimo_snapshot": null,
+    "prediccion": null,
+    "acierto": null
+   }
+  },
+  {
+   "config": "semana-7",
+   "fecha": "2027-01-03",
+   "liga": "Premier League",
+   "home": "Manchester City",
+   "away": "Tottenham Hotspur",
+   "estado": "pre",
+   "marcador": null,
+   "recomendacion": {
+    "pick": "Menos 3.5",
+    "mercado": "Total",
+    "momio": 1.6666666666666665,
+    "prob": 81.0,
+    "ev": 0.349841971022973,
+    "color": "amarillo",
+    "semaforo": "amarillo",
+    "cumple_regla": true,
+    "alternativa_amarilla": {
+     "pick": "Total 1.5 menos",
+     "mercado": "Total 1.5",
+     "momio": 5.233,
+     "prob": 34.3,
+     "ev": 0.7954818815781965
+    },
+    "mejor_valor": {
+     "pick": "Total 1.5 menos",
+     "mercado": "Total 1.5",
+     "momio": 5.233,
+     "prob": 34.3,
+     "ev": 0.7954818815781965,
+     "color": "amarillo"
+    },
+    "mejor_verde": null
+   },
+   "acierto": null,
+   "acierto_texto": "Pendiente",
+   "vivo": {
+    "tiene_datos": false,
+    "motivo": "sin snapshots en data/live-log",
+    "ultimo_snapshot": null,
+    "prediccion": null,
+    "acierto": null
+   }
+  },
+  {
+   "config": "semana-7",
+   "fecha": "2027-01-03",
+   "liga": "LaLiga",
+   "home": "Celta Vigo",
+   "away": "Deportivo",
+   "estado": "pre",
+   "marcador": null,
    "recomendacion": {
     "pick": "Más 2.5",
     "mercado": "Total",
-    "momio": 1.6451612903225805,
-    "prob": 65.2,
-    "ev": 0.07198194325029528,
+    "momio": 2.0,
+    "prob": 54.8,
+    "ev": 0.09665716662127455,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
@@ -459,717 +1065,1330 @@
     "mejor_valor": {
      "pick": "Más 2.5",
      "mercado": "Total",
-     "momio": 1.6451612903225805,
-     "prob": 65.2,
-     "ev": 0.07198194325029528,
+     "momio": 2.0,
+     "prob": 54.8,
+     "ev": 0.09665716662127455,
      "color": "amarillo"
     },
     "mejor_verde": null
    },
-   "acierto": true,
-   "acierto_texto": "Acertó",
+   "acierto": null,
+   "acierto_texto": "Pendiente",
    "vivo": {
-    "tiene_datos": true,
-    "motivo": null,
-    "ultimo_snapshot": {
-     "cuando": "2026-12-27T15:38:50Z",
-     "minuto": "81'",
-     "marcador": [
-      1,
-      3
-     ],
-     "tda": [
-      4,
-      4
-     ],
-     "rojas": []
-    },
-    "prediccion": {
-     "favorito": "Visita",
-     "p1": 0.0,
-     "px": 0.4,
-     "p2": 99.6
-    },
-    "acierto": true
+    "tiene_datos": false,
+    "motivo": "sin snapshots en data/live-log",
+    "ultimo_snapshot": null,
+    "prediccion": null,
+    "acierto": null
    }
   },
   {
-   "config": "semana-6",
-   "fecha": "2026-12-27",
+   "config": "semana-7",
+   "fecha": "2027-01-03",
+   "liga": "LaLiga",
+   "home": "Málaga",
+   "away": "Elche",
+   "estado": "pre",
+   "marcador": null,
+   "recomendacion": {
+    "pick": "Total 1.5 menos",
+    "mercado": "Total 1.5",
+    "momio": 4.025,
+    "prob": 26.4,
+    "ev": 0.06419099327667355,
+    "color": "amarillo",
+    "semaforo": "amarillo",
+    "cumple_regla": true,
+    "alternativa_amarilla": null,
+    "mejor_valor": {
+     "pick": "Total 1.5 menos",
+     "mercado": "Total 1.5",
+     "momio": 4.025,
+     "prob": 26.4,
+     "ev": 0.06419099327667355,
+     "color": "amarillo"
+    },
+    "mejor_verde": null
+   },
+   "acierto": null,
+   "acierto_texto": "Pendiente",
+   "vivo": {
+    "tiene_datos": false,
+    "motivo": "sin snapshots en data/live-log",
+    "ultimo_snapshot": null,
+    "prediccion": null,
+    "acierto": null
+   }
+  },
+  {
+   "config": "semana-7",
+   "fecha": "2027-01-03",
+   "liga": "LaLiga",
+   "home": "Racing Santander",
+   "away": "Athletic Club",
+   "estado": "pre",
+   "marcador": null,
+   "recomendacion": {
+    "pick": "Más 3.5",
+    "mercado": "Total",
+    "momio": 2.15,
+    "prob": 60.2,
+    "ev": 0.29352815460738646,
+    "color": "verde",
+    "semaforo": "verde",
+    "cumple_regla": true,
+    "alternativa_amarilla": null,
+    "mejor_valor": {
+     "pick": "Más 3.5",
+     "mercado": "Total",
+     "momio": 2.15,
+     "prob": 60.2,
+     "ev": 0.29352815460738646,
+     "color": "verde"
+    },
+    "mejor_verde": {
+     "pick": "Más 3.5",
+     "mercado": "Total",
+     "momio": 2.15,
+     "prob": 60.2,
+     "ev": 0.29352815460738646,
+     "color": "verde"
+    }
+   },
+   "acierto": null,
+   "acierto_texto": "Pendiente",
+   "vivo": {
+    "tiene_datos": false,
+    "motivo": "sin snapshots en data/live-log",
+    "ultimo_snapshot": null,
+    "prediccion": null,
+    "acierto": null
+   }
+  },
+  {
+   "config": "semana-7",
+   "fecha": "2027-01-03",
+   "liga": "LaLiga",
+   "home": "Real Madrid",
+   "away": "Getafe",
+   "estado": "pre",
+   "marcador": null,
+   "recomendacion": {
+    "pick": "Menos 3.5",
+    "mercado": "Total",
+    "momio": 1.9090909090909092,
+    "prob": 64.0,
+    "ev": 0.22144737641497136,
+    "color": "amarillo",
+    "semaforo": "amarillo",
+    "cumple_regla": true,
+    "alternativa_amarilla": null,
+    "mejor_valor": {
+     "pick": "Empate",
+     "mercado": "1X2",
+     "momio": 11.0,
+     "prob": 13.9,
+     "ev": 0.5324326578912326,
+     "color": "rojo"
+    },
+    "mejor_verde": null
+   },
+   "acierto": null,
+   "acierto_texto": "Pendiente",
+   "vivo": {
+    "tiene_datos": false,
+    "motivo": "sin snapshots en data/live-log",
+    "ultimo_snapshot": null,
+    "prediccion": null,
+    "acierto": null
+   }
+  },
+  {
+   "config": "semana-7",
+   "fecha": "2027-01-03",
+   "liga": "LaLiga",
+   "home": "Villarreal",
+   "away": "Sevilla",
+   "estado": "pre",
+   "marcador": null,
+   "recomendacion": {
+    "pick": "Empate",
+    "mercado": "1X2",
+    "momio": 3.8,
+    "prob": 27.3,
+    "ev": 0.03915726812116893,
+    "color": "amarillo",
+    "semaforo": "amarillo",
+    "cumple_regla": false,
+    "alternativa_amarilla": null,
+    "mejor_valor": {
+     "pick": "Empate",
+     "mercado": "1X2",
+     "momio": 3.8,
+     "prob": 27.3,
+     "ev": 0.03915726812116893,
+     "color": "amarillo"
+    },
+    "mejor_verde": null
+   },
+   "acierto": null,
+   "acierto_texto": "Pendiente",
+   "vivo": {
+    "tiene_datos": false,
+    "motivo": "sin snapshots en data/live-log",
+    "ultimo_snapshot": null,
+    "prediccion": null,
+    "acierto": null
+   }
+  },
+  {
+   "config": "semana-7",
+   "fecha": "2027-01-03",
+   "liga": "Ligue 1",
+   "home": "Le Mans",
+   "away": "Lyon",
+   "estado": "pre",
+   "marcador": null,
+   "recomendacion": {
+    "pick": "Total 3.5 menos",
+    "mercado": "Total 3.5",
+    "momio": 1.323,
+    "prob": 81.3,
+    "ev": 0.07607654334975389,
+    "color": "amarillo",
+    "semaforo": "amarillo",
+    "cumple_regla": true,
+    "alternativa_amarilla": null,
+    "mejor_valor": {
+     "pick": "Total 1.5 menos",
+     "mercado": "Total 1.5",
+     "momio": 3.478,
+     "prob": 34.7,
+     "ev": 0.20771383122982834,
+     "color": "amarillo"
+    },
+    "mejor_verde": null
+   },
+   "acierto": null,
+   "acierto_texto": "Pendiente",
+   "vivo": {
+    "tiene_datos": false,
+    "motivo": "sin snapshots en data/live-log",
+    "ultimo_snapshot": null,
+    "prediccion": null,
+    "acierto": null
+   }
+  },
+  {
+   "config": "semana-7",
+   "fecha": "2027-01-03",
+   "liga": "Ligue 1",
+   "home": "Lens",
+   "away": "Paris Saint-Germain",
+   "estado": "pre",
+   "marcador": null,
+   "recomendacion": {
+    "pick": "Menos 3.5",
+    "mercado": "Total",
+    "momio": 1.7142857142857144,
+    "prob": 76.6,
+    "ev": 0.3125142723370655,
+    "color": "amarillo",
+    "semaforo": "amarillo",
+    "cumple_regla": true,
+    "alternativa_amarilla": {
+     "pick": "Total 1.5 menos",
+     "mercado": "Total 1.5",
+     "momio": 5.294,
+     "prob": 29.5,
+     "ev": 0.5625300004869451
+    },
+    "mejor_valor": {
+     "pick": "Total 1.5 menos",
+     "mercado": "Total 1.5",
+     "momio": 5.294,
+     "prob": 29.5,
+     "ev": 0.5625300004869451,
+     "color": "amarillo"
+    },
+    "mejor_verde": null
+   },
+   "acierto": null,
+   "acierto_texto": "Pendiente",
+   "vivo": {
+    "tiene_datos": false,
+    "motivo": "sin snapshots en data/live-log",
+    "ultimo_snapshot": null,
+    "prediccion": null,
+    "acierto": null
+   }
+  },
+  {
+   "config": "semana-7",
+   "fecha": "2027-01-03",
+   "liga": "Ligue 1",
+   "home": "Lille",
+   "away": "Strasbourg",
+   "estado": "pre",
+   "marcador": null,
+   "recomendacion": {
+    "pick": "Total 3.5 menos",
+    "mercado": "Total 3.5",
+    "momio": 1.327,
+    "prob": 90.6,
+    "ev": 0.20169385057812916,
+    "color": "amarillo",
+    "semaforo": "amarillo",
+    "cumple_regla": true,
+    "alternativa_amarilla": {
+     "pick": "Total 1.5 menos",
+     "mercado": "Total 1.5",
+     "momio": 3.502,
+     "prob": 49.1,
+     "ev": 0.7183831953032991
+    },
+    "mejor_valor": {
+     "pick": "Total 1.5 menos",
+     "mercado": "Total 1.5",
+     "momio": 3.502,
+     "prob": 49.1,
+     "ev": 0.7183831953032991,
+     "color": "amarillo"
+    },
+    "mejor_verde": null
+   },
+   "acierto": null,
+   "acierto_texto": "Pendiente",
+   "vivo": {
+    "tiene_datos": false,
+    "motivo": "sin snapshots en data/live-log",
+    "ultimo_snapshot": null,
+    "prediccion": null,
+    "acierto": null
+   }
+  },
+  {
+   "config": "semana-7",
+   "fecha": "2027-01-03",
+   "liga": "Ligue 1",
+   "home": "Paris FC",
+   "away": "Le Havre AC",
+   "estado": "pre",
+   "marcador": null,
+   "recomendacion": {
+    "pick": "Menos 3.5",
+    "mercado": "Total",
+    "momio": 1.5555555555555556,
+    "prob": 92.4,
+    "ev": 0.436815900040433,
+    "color": "amarillo",
+    "semaforo": "amarillo",
+    "cumple_regla": true,
+    "alternativa_amarilla": {
+     "pick": "Total 1.5 menos",
+     "mercado": "Total 1.5",
+     "momio": 4.795,
+     "prob": 53.1,
+     "ev": 1.5452433279767726
+    },
+    "mejor_valor": {
+     "pick": "Total 1.5 menos",
+     "mercado": "Total 1.5",
+     "momio": 4.795,
+     "prob": 53.1,
+     "ev": 1.5452433279767726,
+     "color": "amarillo"
+    },
+    "mejor_verde": null
+   },
+   "acierto": null,
+   "acierto_texto": "Pendiente",
+   "vivo": {
+    "tiene_datos": false,
+    "motivo": "sin snapshots en data/live-log",
+    "ultimo_snapshot": null,
+    "prediccion": null,
+    "acierto": null
+   }
+  },
+  {
+   "config": "semana-7",
+   "fecha": "2027-01-03",
+   "liga": "Serie A",
+   "home": "Bologna",
+   "away": "Juventus",
+   "estado": "pre",
+   "marcador": null,
+   "recomendacion": {
+    "pick": "Total 3.5 menos",
+    "mercado": "Total 3.5",
+    "momio": 1.224,
+    "prob": 87.2,
+    "ev": 0.0677173885531599,
+    "color": "amarillo",
+    "semaforo": "amarillo",
+    "cumple_regla": true,
+    "alternativa_amarilla": null,
+    "mejor_valor": {
+     "pick": "Total 1.5 menos",
+     "mercado": "Total 1.5",
+     "momio": 2.934,
+     "prob": 43.0,
+     "ev": 0.2610781432604501,
+     "color": "amarillo"
+    },
+    "mejor_verde": null
+   },
+   "acierto": null,
+   "acierto_texto": "Pendiente",
+   "vivo": {
+    "tiene_datos": false,
+    "motivo": "sin snapshots en data/live-log",
+    "ultimo_snapshot": null,
+    "prediccion": null,
+    "acierto": null
+   }
+  },
+  {
+   "config": "semana-7",
+   "fecha": "2027-01-03",
+   "liga": "Serie A",
+   "home": "Como",
+   "away": "Lecce",
+   "estado": "pre",
+   "marcador": null,
+   "recomendacion": {
+    "pick": "Menos 3.5",
+    "mercado": "Total",
+    "momio": 1.606060606060606,
+    "prob": 77.3,
+    "ev": 0.24219759237905158,
+    "color": "amarillo",
+    "semaforo": "amarillo",
+    "cumple_regla": true,
+    "alternativa_amarilla": null,
+    "mejor_valor": {
+     "pick": "Total 1.5 menos",
+     "mercado": "Total 1.5",
+     "momio": 4.817,
+     "prob": 30.3,
+     "ev": 0.45954667615431233,
+     "color": "amarillo"
+    },
+    "mejor_verde": null
+   },
+   "acierto": null,
+   "acierto_texto": "Pendiente",
+   "vivo": {
+    "tiene_datos": false,
+    "motivo": "sin snapshots en data/live-log",
+    "ultimo_snapshot": null,
+    "prediccion": null,
+    "acierto": null
+   }
+  },
+  {
+   "config": "semana-7",
+   "fecha": "2027-01-03",
+   "liga": "Serie A",
+   "home": "Internazionale",
+   "away": "Sassuolo",
+   "estado": "pre",
+   "marcador": null,
+   "recomendacion": {
+    "pick": "AH visitante +1.5",
+    "mercado": "AH",
+    "momio": 2.255,
+    "prob": 64.9,
+    "ev": 0.4640840524498653,
+    "color": "verde",
+    "semaforo": "verde",
+    "cumple_regla": true,
+    "alternativa_amarilla": null,
+    "mejor_valor": {
+     "pick": "Empate",
+     "mercado": "1X2",
+     "momio": 6.5,
+     "prob": 24.4,
+     "ev": 0.583175287228874,
+     "color": "rojo"
+    },
+    "mejor_verde": {
+     "pick": "AH visitante +1.5",
+     "mercado": "AH",
+     "momio": 2.255,
+     "prob": 64.9,
+     "ev": 0.4640840524498653,
+     "color": "verde"
+    }
+   },
+   "acierto": null,
+   "acierto_texto": "Pendiente",
+   "vivo": {
+    "tiene_datos": false,
+    "motivo": "sin snapshots en data/live-log",
+    "ultimo_snapshot": null,
+    "prediccion": null,
+    "acierto": null
+   }
+  },
+  {
+   "config": "semana-7",
+   "fecha": "2027-01-03",
+   "liga": "Serie A",
+   "home": "Parma",
+   "away": "Napoli",
+   "estado": "pre",
+   "marcador": null,
+   "recomendacion": {
+    "pick": "Total 3.5 menos",
+    "mercado": "Total 3.5",
+    "momio": 1.474,
+    "prob": 92.4,
+    "ev": 0.36232830474700695,
+    "color": "amarillo",
+    "semaforo": "amarillo",
+    "cumple_regla": true,
+    "alternativa_amarilla": {
+     "pick": "Total 1.5 menos",
+     "mercado": "Total 1.5",
+     "momio": 4.316,
+     "prob": 53.2,
+     "ev": 1.296916221284087
+    },
+    "mejor_valor": {
+     "pick": "Total 1.5 menos",
+     "mercado": "Total 1.5",
+     "momio": 4.316,
+     "prob": 53.2,
+     "ev": 1.296916221284087,
+     "color": "amarillo"
+    },
+    "mejor_verde": null
+   },
+   "acierto": null,
+   "acierto_texto": "Pendiente",
+   "vivo": {
+    "tiene_datos": false,
+    "motivo": "sin snapshots en data/live-log",
+    "ultimo_snapshot": null,
+    "prediccion": null,
+    "acierto": null
+   }
+  },
+  {
+   "config": "semana-7",
+   "fecha": "2027-01-03",
+   "liga": "Serie A",
+   "home": "Udinese",
+   "away": "Atalanta",
+   "estado": "pre",
+   "marcador": null,
+   "recomendacion": {
+    "pick": "Total 1.5 más",
+    "mercado": "Total 1.5",
+    "momio": 1.169,
+    "prob": 89.9,
+    "ev": 0.05126281184453729,
+    "color": "amarillo",
+    "semaforo": "amarillo",
+    "cumple_regla": true,
+    "alternativa_amarilla": null,
+    "mejor_valor": {
+     "pick": "Total 3.5 más",
+     "mercado": "Total 3.5",
+     "momio": 2.444,
+     "prob": 54.3,
+     "ev": 0.326827691628123,
+     "color": "amarillo"
+    },
+    "mejor_verde": null
+   },
+   "acierto": null,
+   "acierto_texto": "Pendiente",
+   "vivo": {
+    "tiene_datos": false,
+    "motivo": "sin snapshots en data/live-log",
+    "ultimo_snapshot": null,
+    "prediccion": null,
+    "acierto": null
+   }
+  },
+  {
+   "config": "semana-7",
+   "fecha": "2027-01-03",
+   "liga": "Portuguese Primeira Liga",
+   "home": "Moreirense",
+   "away": "Académico de Viseu",
+   "estado": "pre",
+   "marcador": null,
+   "recomendacion": {
+    "pick": "Local",
+    "mercado": "1X2",
+    "momio": 2.5,
+    "prob": 44.8,
+    "ev": 0.11912228651690815,
+    "color": "amarillo",
+    "semaforo": "amarillo",
+    "cumple_regla": true,
+    "alternativa_amarilla": null,
+    "mejor_valor": {
+     "pick": "Total 1.5 menos",
+     "mercado": "Total 1.5",
+     "momio": 3.081,
+     "prob": 36.8,
+     "ev": 0.13332194441424816,
+     "color": "amarillo"
+    },
+    "mejor_verde": null
+   },
+   "acierto": null,
+   "acierto_texto": "Pendiente",
+   "vivo": {
+    "tiene_datos": false,
+    "motivo": "sin snapshots en data/live-log",
+    "ultimo_snapshot": null,
+    "prediccion": null,
+    "acierto": null
+   }
+  },
+  {
+   "config": "semana-7",
+   "fecha": "2027-01-03",
+   "liga": "Portuguese Primeira Liga",
+   "home": "Vitória de Guimaraes",
+   "away": "Rio Ave",
+   "estado": "pre",
+   "marcador": null,
+   "recomendacion": {
+    "pick": "Total 3.5 menos",
+    "mercado": "Total 3.5",
+    "momio": 1.369,
+    "prob": 91.7,
+    "ev": 0.2547273932179366,
+    "color": "amarillo",
+    "semaforo": "amarillo",
+    "cumple_regla": true,
+    "alternativa_amarilla": {
+     "pick": "Total 1.5 menos",
+     "mercado": "Total 1.5",
+     "momio": 3.733,
+     "prob": 51.4,
+     "ev": 0.9196476175414317
+    },
+    "mejor_valor": {
+     "pick": "Total 1.5 menos",
+     "mercado": "Total 1.5",
+     "momio": 3.733,
+     "prob": 51.4,
+     "ev": 0.9196476175414317,
+     "color": "amarillo"
+    },
+    "mejor_verde": null
+   },
+   "acierto": null,
+   "acierto_texto": "Pendiente",
+   "vivo": {
+    "tiene_datos": false,
+    "motivo": "sin snapshots en data/live-log",
+    "ultimo_snapshot": null,
+    "prediccion": null,
+    "acierto": null
+   }
+  },
+  {
+   "config": "entresemana",
+   "fecha": "2026-12-28",
+   "liga": "Portuguese Primeira Liga",
+   "home": "FC Porto",
+   "away": "C.D. Nacional",
+   "estado": "pre",
+   "marcador": null,
+   "recomendacion": {
+    "pick": "Menos 3.5",
+    "mercado": "Total",
+    "momio": 1.7692307692307692,
+    "prob": 72.2,
+    "ev": 0.27734919423267024,
+    "color": "amarillo",
+    "semaforo": "amarillo",
+    "cumple_regla": true,
+    "alternativa_amarilla": {
+     "pick": "Doble X2",
+     "mercado": "Doble",
+     "momio": 7.25,
+     "prob": 25.5,
+     "ev": 0.8501911490252252
+    },
+    "mejor_valor": {
+     "pick": "Doble X2",
+     "mercado": "Doble",
+     "momio": 7.25,
+     "prob": 25.5,
+     "ev": 0.8501911490252252,
+     "color": "amarillo"
+    },
+    "mejor_verde": null
+   },
+   "acierto": null,
+   "acierto_texto": "Pendiente",
+   "vivo": {
+    "tiene_datos": false,
+    "motivo": "sin snapshots en data/live-log",
+    "ultimo_snapshot": null,
+    "prediccion": null,
+    "acierto": null
+   }
+  },
+  {
+   "config": "entresemana",
+   "fecha": "2026-12-28",
+   "liga": "Portuguese Primeira Liga",
+   "home": "Gil Vicente",
+   "away": "Arouca",
+   "estado": "pre",
+   "marcador": null,
+   "recomendacion": {
+    "pick": "Total 3.5 menos",
+    "mercado": "Total 3.5",
+    "momio": 1.225,
+    "prob": 92.3,
+    "ev": 0.13124924306005492,
+    "color": "amarillo",
+    "semaforo": "amarillo",
+    "cumple_regla": true,
+    "alternativa_amarilla": {
+     "pick": "Total 1.5 menos",
+     "mercado": "Total 1.5",
+     "momio": 3.05,
+     "prob": 53.0,
+     "ev": 0.6175254139686335
+    },
+    "mejor_valor": {
+     "pick": "Total 1.5 menos",
+     "mercado": "Total 1.5",
+     "momio": 3.05,
+     "prob": 53.0,
+     "ev": 0.6175254139686335,
+     "color": "amarillo"
+    },
+    "mejor_verde": null
+   },
+   "acierto": null,
+   "acierto_texto": "Pendiente",
+   "vivo": {
+    "tiene_datos": false,
+    "motivo": "sin snapshots en data/live-log",
+    "ultimo_snapshot": null,
+    "prediccion": null,
+    "acierto": null
+   }
+  },
+  {
+   "config": "entresemana",
+   "fecha": "2026-12-28",
+   "liga": "Portuguese Primeira Liga",
+   "home": "Maritimo",
+   "away": "Braga",
+   "estado": "pre",
+   "marcador": null,
+   "recomendacion": {
+    "pick": "Córners más 9.5",
+    "mercado": "Córners",
+    "momio": 2.14,
+    "prob": 79.6,
+    "ev": 0.7039349897626312,
+    "color": "verde",
+    "semaforo": "verde",
+    "cumple_regla": true,
+    "alternativa_amarilla": {
+     "pick": "AH visitante -1.5",
+     "mercado": "AH",
+     "momio": 2.694,
+     "prob": 57.4,
+     "ev": 0.5467013523452049
+    },
+    "mejor_valor": {
+     "pick": "Córners más 9.5",
+     "mercado": "Córners",
+     "momio": 2.14,
+     "prob": 79.6,
+     "ev": 0.7039349897626312,
+     "color": "verde"
+    },
+    "mejor_verde": {
+     "pick": "Córners más 9.5",
+     "mercado": "Córners",
+     "momio": 2.14,
+     "prob": 79.6,
+     "ev": 0.7039349897626312,
+     "color": "verde"
+    }
+   },
+   "acierto": null,
+   "acierto_texto": "Pendiente",
+   "vivo": {
+    "tiene_datos": false,
+    "motivo": "sin snapshots en data/live-log",
+    "ultimo_snapshot": null,
+    "prediccion": null,
+    "acierto": null
+   }
+  },
+  {
+   "config": "entresemana",
+   "fecha": "2026-12-29",
+   "liga": "Premier League",
+   "home": "Everton",
+   "away": "Manchester City",
+   "estado": "pre",
+   "marcador": null,
+   "recomendacion": {
+    "pick": "Córners más 9.5",
+    "mercado": "Córners",
+    "momio": 1.553,
+    "prob": 76.5,
+    "ev": 0.18735248874041632,
+    "color": "amarillo",
+    "semaforo": "amarillo",
+    "cumple_regla": true,
+    "alternativa_amarilla": null,
+    "mejor_valor": {
+     "pick": "Córners más 9.5",
+     "mercado": "Córners",
+     "momio": 1.553,
+     "prob": 76.5,
+     "ev": 0.18735248874041632,
+     "color": "amarillo"
+    },
+    "mejor_verde": null
+   },
+   "acierto": null,
+   "acierto_texto": "Pendiente",
+   "vivo": {
+    "tiene_datos": false,
+    "motivo": "sin snapshots en data/live-log",
+    "ultimo_snapshot": null,
+    "prediccion": null,
+    "acierto": null
+   }
+  },
+  {
+   "config": "entresemana",
+   "fecha": "2026-12-29",
+   "liga": "Premier League",
+   "home": "Hull City",
+   "away": "Leeds United",
+   "estado": "pre",
+   "marcador": null,
+   "recomendacion": {
+    "pick": "Total 3.5 menos",
+    "mercado": "Total 3.5",
+    "momio": 1.247,
+    "prob": 93.5,
+    "ev": 0.1655635230343706,
+    "color": "amarillo",
+    "semaforo": "amarillo",
+    "cumple_regla": true,
+    "alternativa_amarilla": {
+     "pick": "Total 1.5 menos",
+     "mercado": "Total 1.5",
+     "momio": 3.075,
+     "prob": 55.9,
+     "ev": 0.718077669003345
+    },
+    "mejor_valor": {
+     "pick": "Total 1.5 menos",
+     "mercado": "Total 1.5",
+     "momio": 3.075,
+     "prob": 55.9,
+     "ev": 0.718077669003345,
+     "color": "amarillo"
+    },
+    "mejor_verde": {
+     "pick": "AH local +0.5",
+     "mercado": "AH",
+     "momio": 2.009,
+     "prob": 72.4,
+     "ev": 0.45395743849134984,
+     "color": "verde"
+    }
+   },
+   "acierto": null,
+   "acierto_texto": "Pendiente",
+   "vivo": {
+    "tiene_datos": false,
+    "motivo": "sin snapshots en data/live-log",
+    "ultimo_snapshot": null,
+    "prediccion": null,
+    "acierto": null
+   }
+  },
+  {
+   "config": "entresemana",
+   "fecha": "2026-12-29",
+   "liga": "Premier League",
+   "home": "Tottenham Hotspur",
+   "away": "Brighton & Hove Albion",
+   "estado": "pre",
+   "marcador": null,
+   "recomendacion": {
+    "pick": "Total 3.5 menos",
+    "mercado": "Total 3.5",
+    "momio": 1.355,
+    "prob": 90.3,
+    "ev": 0.22381312607004378,
+    "color": "amarillo",
+    "semaforo": "amarillo",
+    "cumple_regla": true,
+    "alternativa_amarilla": {
+     "pick": "Total 1.5 menos",
+     "mercado": "Total 1.5",
+     "momio": 3.775,
+     "prob": 48.6,
+     "ev": 0.8339696167682624
+    },
+    "mejor_valor": {
+     "pick": "Total 1.5 menos",
+     "mercado": "Total 1.5",
+     "momio": 3.775,
+     "prob": 48.6,
+     "ev": 0.8339696167682624,
+     "color": "amarillo"
+    },
+    "mejor_verde": {
+     "pick": "BTTS No",
+     "mercado": "BTTS",
+     "momio": 2.2,
+     "prob": 60.9,
+     "ev": 0.3394540467075029,
+     "color": "verde"
+    }
+   },
+   "acierto": null,
+   "acierto_texto": "Pendiente",
+   "vivo": {
+    "tiene_datos": false,
+    "motivo": "sin snapshots en data/live-log",
+    "ultimo_snapshot": null,
+    "prediccion": null,
+    "acierto": null
+   }
+  },
+  {
+   "config": "entresemana",
+   "fecha": "2026-12-29",
+   "liga": "Portuguese Primeira Liga",
+   "home": "Benfica",
+   "away": "Sporting CP",
+   "estado": "pre",
+   "marcador": null,
+   "recomendacion": {
+    "pick": "Córners más 9.5",
+    "mercado": "Córners",
+    "momio": 1.815,
+    "prob": 69.8,
+    "ev": 0.2666256017654285,
+    "color": "amarillo",
+    "semaforo": "amarillo",
+    "cumple_regla": true,
+    "alternativa_amarilla": null,
+    "mejor_valor": {
+     "pick": "Córners más 9.5",
+     "mercado": "Córners",
+     "momio": 1.815,
+     "prob": 69.8,
+     "ev": 0.2666256017654285,
+     "color": "amarillo"
+    },
+    "mejor_verde": null
+   },
+   "acierto": null,
+   "acierto_texto": "Pendiente",
+   "vivo": {
+    "tiene_datos": false,
+    "motivo": "sin snapshots en data/live-log",
+    "ultimo_snapshot": null,
+    "prediccion": null,
+    "acierto": null
+   }
+  },
+  {
+   "config": "entresemana",
+   "fecha": "2026-12-29",
+   "liga": "Portuguese Primeira Liga",
+   "home": "Casa Pia",
+   "away": "FC Famalicao",
+   "estado": "pre",
+   "marcador": null,
+   "recomendacion": {
+    "pick": "Córners menos 9.5",
+    "mercado": "Córners",
+    "momio": 1.92,
+    "prob": 70.5,
+    "ev": 0.3534407551048797,
+    "color": "amarillo",
+    "semaforo": "amarillo",
+    "cumple_regla": true,
+    "alternativa_amarilla": null,
+    "mejor_valor": {
+     "pick": "Córners menos 9.5",
+     "mercado": "Córners",
+     "momio": 1.92,
+     "prob": 70.5,
+     "ev": 0.3534407551048797,
+     "color": "amarillo"
+    },
+    "mejor_verde": null
+   },
+   "acierto": null,
+   "acierto_texto": "Pendiente",
+   "vivo": {
+    "tiene_datos": false,
+    "motivo": "sin snapshots en data/live-log",
+    "ultimo_snapshot": null,
+    "prediccion": null,
+    "acierto": null
+   }
+  },
+  {
+   "config": "entresemana",
+   "fecha": "2026-12-30",
+   "liga": "Premier League",
+   "home": "Aston Villa",
+   "away": "Liverpool",
+   "estado": "pre",
+   "marcador": null,
+   "recomendacion": {
+    "pick": "Spread local +0.5",
+    "mercado": "Spread",
+    "momio": 1.526315789473684,
+    "prob": 76.6,
+    "ev": 0.1684609358101128,
+    "color": "amarillo",
+    "semaforo": "amarillo",
+    "cumple_regla": true,
+    "alternativa_amarilla": null,
+    "mejor_valor": {
+     "pick": "BTTS No",
+     "mercado": "BTTS",
+     "momio": 2.912,
+     "prob": 50.5,
+     "ev": 0.4695596086881346,
+     "color": "amarillo"
+    },
+    "mejor_verde": null
+   },
+   "acierto": null,
+   "acierto_texto": "Pendiente",
+   "vivo": {
+    "tiene_datos": false,
+    "motivo": "sin snapshots en data/live-log",
+    "ultimo_snapshot": null,
+    "prediccion": null,
+    "acierto": null
+   }
+  },
+  {
+   "config": "entresemana",
+   "fecha": "2026-12-30",
+   "liga": "Premier League",
+   "home": "Coventry City",
+   "away": "Brentford",
+   "estado": "pre",
+   "marcador": null,
+   "recomendacion": {
+    "pick": "Total 3.5 menos",
+    "mercado": "Total 3.5",
+    "momio": 1.523,
+    "prob": 74.2,
+    "ev": 0.1304861088081637,
+    "color": "amarillo",
+    "semaforo": "amarillo",
+    "cumple_regla": true,
+    "alternativa_amarilla": null,
+    "mejor_valor": {
+     "pick": "Córners menos 9.5",
+     "mercado": "Córners",
+     "momio": 2.003,
+     "prob": 65.2,
+     "ev": 0.3055671471615695,
+     "color": "verde"
+    },
+    "mejor_verde": {
+     "pick": "Córners menos 9.5",
+     "mercado": "Córners",
+     "momio": 2.003,
+     "prob": 65.2,
+     "ev": 0.3055671471615695,
+     "color": "verde"
+    }
+   },
+   "acierto": null,
+   "acierto_texto": "Pendiente",
+   "vivo": {
+    "tiene_datos": false,
+    "motivo": "sin snapshots en data/live-log",
+    "ultimo_snapshot": null,
+    "prediccion": null,
+    "acierto": null
+   }
+  },
+  {
+   "config": "entresemana",
+   "fecha": "2026-12-30",
    "liga": "Premier League",
    "home": "Crystal Palace",
-   "away": "Arsenal",
-   "estado": "post",
-   "marcador": {
-    "local": 1,
-    "visita": 1
-   },
+   "away": "AFC Bournemouth",
+   "estado": "pre",
+   "marcador": null,
    "recomendacion": {
-    "pick": "Más 2.5",
-    "mercado": "Total",
-    "momio": 1.625,
-    "prob": 68.0,
-    "ev": 0.10433792603877845,
+    "pick": "Spread local +0.5",
+    "mercado": "Spread",
+    "momio": 1.7407407407407407,
+    "prob": 79.9,
+    "ev": 0.39046950093869426,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
     "alternativa_amarilla": {
      "pick": "Local",
      "mercado": "1X2",
-     "momio": 7.5,
-     "prob": 27.9,
-     "ev": 1.08886548339457
+     "momio": 3.35,
+     "prob": 52.9,
+     "ev": 0.7733588328927392
     },
     "mejor_valor": {
      "pick": "Local",
      "mercado": "1X2",
-     "momio": 7.5,
-     "prob": 27.9,
-     "ev": 1.08886548339457,
+     "momio": 3.35,
+     "prob": 52.9,
+     "ev": 0.7733588328927392,
      "color": "amarillo"
     },
     "mejor_verde": null
    },
-   "acierto": false,
-   "acierto_texto": "Falló",
+   "acierto": null,
+   "acierto_texto": "Pendiente",
    "vivo": {
-    "tiene_datos": true,
-    "motivo": null,
-    "ultimo_snapshot": {
-     "cuando": "2026-12-27T20:38:53Z",
-     "minuto": "81'",
-     "marcador": [
-      1,
-      1
-     ],
-     "tda": [
-      1,
-      6
-     ],
-     "rojas": []
-    },
-    "prediccion": {
-     "favorito": "Empate",
-     "p1": 6.0,
-     "px": 77.9,
-     "p2": 16.2
-    },
-    "acierto": true
+    "tiene_datos": false,
+    "motivo": "sin snapshots en data/live-log",
+    "ultimo_snapshot": null,
+    "prediccion": null,
+    "acierto": null
    }
   },
   {
-   "config": "semana-6",
-   "fecha": "2026-12-27",
+   "config": "entresemana",
+   "fecha": "2026-12-30",
    "liga": "Premier League",
-   "home": "Manchester United",
-   "away": "Nottingham Forest",
-   "estado": "post",
-   "marcador": {
-    "local": 2,
-    "visita": 0
-   },
+   "home": "Fulham",
+   "away": "Arsenal",
+   "estado": "pre",
+   "marcador": null,
    "recomendacion": {
-    "pick": "Spread visitante +0.5",
-    "mercado": "Spread",
-    "momio": 1.8333333333333335,
-    "prob": 61.0,
-    "ev": 0.11877589141414058,
+    "pick": "Total 1.5 más",
+    "mercado": "Total 1.5",
+    "momio": 1.227,
+    "prob": 88.6,
+    "ev": 0.08688374891309913,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
     "alternativa_amarilla": null,
     "mejor_valor": {
-     "pick": "Visita",
-     "mercado": "1X2",
-     "momio": 3.7,
-     "prob": 34.2,
-     "ev": 0.26555943280114147,
+     "pick": "Total 3.5 más",
+     "mercado": "Total 3.5",
+     "momio": 2.808,
+     "prob": 51.0,
+     "ev": 0.43334930490201984,
      "color": "amarillo"
-    },
-    "mejor_verde": null
-   },
-   "acierto": false,
-   "acierto_texto": "Falló",
-   "vivo": {
-    "tiene_datos": true,
-    "motivo": null,
-    "ultimo_snapshot": {
-     "cuando": "2026-12-27T18:08:46Z",
-     "minuto": "80'",
-     "marcador": [
-      2,
-      0
-     ],
-     "tda": [
-      3,
-      3
-     ],
-     "rojas": []
-    },
-    "prediccion": {
-     "favorito": "Local",
-     "p1": 99.3,
-     "px": 0.7,
-     "p2": 0.0
-    },
-    "acierto": true
-   }
-  },
-  {
-   "config": "semana-6",
-   "fecha": "2026-12-27",
-   "liga": "Portuguese Primeira Liga",
-   "home": "Santa Clara",
-   "away": "Estrela",
-   "estado": "post",
-   "marcador": {
-    "local": 4,
-    "visita": 0
-   },
-   "recomendacion": {
-    "pick": "Spread visitante +0.5",
-    "mercado": "Spread",
-    "momio": 1.8333333333333335,
-    "prob": 67.5,
-    "ev": 0.23690531317016772,
-    "color": "amarillo",
-    "semaforo": "amarillo",
-    "cumple_regla": true,
-    "alternativa_amarilla": null,
-    "mejor_valor": {
-     "pick": "Visita",
-     "mercado": "1X2",
-     "momio": 4.0,
-     "prob": 36.9,
-     "ev": 0.47514289999249715,
-     "color": "amarillo"
-    },
-    "mejor_verde": null
-   },
-   "acierto": false,
-   "acierto_texto": "Falló",
-   "vivo": {
-    "tiene_datos": true,
-    "motivo": null,
-    "ultimo_snapshot": {
-     "cuando": "2026-12-27T17:12:35Z",
-     "minuto": "82'",
-     "marcador": [
-      3,
-      0
-     ],
-     "tda": [
-      7,
-      0
-     ],
-     "rojas": []
-    },
-    "prediccion": {
-     "favorito": "Local",
-     "p1": 100.0,
-     "px": 0.0,
-     "p2": 0.0
-    },
-    "acierto": true
-   }
-  },
-  {
-   "config": "entresemana",
-   "fecha": "2026-12-21",
-   "liga": "Premier League",
-   "home": "Chelsea",
-   "away": "Aston Villa",
-   "estado": "post",
-   "marcador": {
-    "local": 0,
-    "visita": 2
-   },
-   "recomendacion": {
-    "pick": "Más 2.5",
-    "mercado": "Total",
-    "momio": 1.5714285714285714,
-    "prob": 70.2,
-    "ev": 0.1036585056865067,
-    "color": "amarillo",
-    "semaforo": "amarillo",
-    "cumple_regla": true,
-    "alternativa_amarilla": null,
-    "mejor_valor": {
-     "pick": "Visita",
-     "mercado": "1X2",
-     "momio": 3.5,
-     "prob": 34.7,
-     "ev": 0.21326487808924344,
-     "color": "amarillo"
-    },
-    "mejor_verde": null
-   },
-   "acierto": false,
-   "acierto_texto": "Falló",
-   "vivo": {
-    "tiene_datos": true,
-    "motivo": null,
-    "ultimo_snapshot": {
-     "cuando": "2026-12-21T21:39:43Z",
-     "minuto": "81'",
-     "marcador": [
-      0,
-      2
-     ],
-     "tda": [
-      2,
-      3
-     ],
-     "rojas": [
-      {
-       "equipo": "A",
-       "minuto": "55'",
-       "jugador": "João Gomes"
-      }
-     ]
-    },
-    "prediccion": {
-     "favorito": "Visita",
-     "p1": 0.0,
-     "px": 0.7,
-     "p2": 99.2
-    },
-    "acierto": true
-   }
-  },
-  {
-   "config": "entresemana",
-   "fecha": "2026-12-21",
-   "liga": "LaLiga",
-   "home": "Athletic Club",
-   "away": "Real Betis",
-   "estado": "post",
-   "marcador": {
-    "local": 2,
-    "visita": 1
-   },
-   "recomendacion": {
-    "pick": "BTTS No",
-    "mercado": "BTTS",
-    "momio": 2.515,
-    "prob": 42.7,
-    "ev": 0.07401258847344105,
-    "color": "amarillo",
-    "semaforo": "amarillo",
-    "cumple_regla": true,
-    "alternativa_amarilla": null,
-    "mejor_valor": {
-     "pick": "Empate",
-     "mercado": "1X2",
-     "momio": 3.9,
-     "prob": 27.7,
-     "ev": 0.08062549915076578,
-     "color": "amarillo"
-    },
-    "mejor_verde": null
-   },
-   "acierto": false,
-   "acierto_texto": "Falló",
-   "vivo": {
-    "tiene_datos": true,
-    "motivo": null,
-    "ultimo_snapshot": {
-     "cuando": "2026-12-21T21:39:43Z",
-     "minuto": "76'",
-     "marcador": [
-      2,
-      1
-     ],
-     "tda": [
-      4,
-      2
-     ],
-     "rojas": [
-      {
-       "equipo": "H",
-       "minuto": "44'",
-       "jugador": "Iñaki Williams"
-      }
-     ]
-    },
-    "prediccion": {
-     "favorito": "Local",
-     "p1": 91.0,
-     "px": 8.5,
-     "p2": 0.5
-    },
-    "acierto": true
-   }
-  },
-  {
-   "config": "entresemana",
-   "fecha": "2026-12-21",
-   "liga": "Portuguese Primeira Liga",
-   "home": "FC Famalicao",
-   "away": "FC Porto",
-   "estado": "post",
-   "marcador": {
-    "local": 3,
-    "visita": 4
-   },
-   "recomendacion": {
-    "pick": "AH visitante -1.5",
-    "mercado": "AH",
-    "momio": 1.999,
-    "prob": 64.6,
-    "ev": 0.29058184081784555,
-    "color": "amarillo",
-    "semaforo": "amarillo",
-    "cumple_regla": true,
-    "alternativa_amarilla": null,
-    "mejor_valor": {
-     "pick": "AH visitante -1.5",
-     "mercado": "AH",
-     "momio": 1.999,
-     "prob": 64.6,
-     "ev": 0.29058184081784555,
-     "color": "amarillo"
-    },
-    "mejor_verde": null
-   },
-   "acierto": false,
-   "acierto_texto": "Falló",
-   "vivo": {
-    "tiene_datos": true,
-    "motivo": null,
-    "ultimo_snapshot": {
-     "cuando": "2026-12-21T22:38:55Z",
-     "minuto": "90'",
-     "marcador": [
-      3,
-      4
-     ],
-     "tda": [
-      4,
-      8
-     ],
-     "rojas": []
-    },
-    "prediccion": {
-     "favorito": "Visita",
-     "p1": 0.0,
-     "px": 0.0,
-     "p2": 100.0
-    },
-    "acierto": true
-   }
-  },
-  {
-   "config": "entresemana",
-   "fecha": "2026-12-21",
-   "liga": "Portuguese Primeira Liga",
-   "home": "Rio Ave",
-   "away": "Benfica",
-   "estado": "post",
-   "marcador": {
-    "local": 2,
-    "visita": 5
-   },
-   "recomendacion": {
-    "pick": "Menos 3.5",
-    "mercado": "Total",
-    "momio": 2.15,
-    "prob": 71.8,
-    "ev": 0.5442078004438673,
-    "color": "verde",
-    "semaforo": "verde",
-    "cumple_regla": true,
-    "alternativa_amarilla": null,
-    "mejor_valor": {
-     "pick": "Local",
-     "mercado": "1X2",
-     "momio": 19.0,
-     "prob": 12.8,
-     "ev": 1.4355849817626196,
-     "color": "rojo"
     },
     "mejor_verde": {
-     "pick": "Menos 3.5",
-     "mercado": "Total",
-     "momio": 2.15,
-     "prob": 71.8,
-     "ev": 0.5442078004438673,
+     "pick": "AH visitante -1.5",
+     "mercado": "AH",
+     "momio": 2.307,
+     "prob": 60.6,
+     "ev": 0.39846819753490115,
      "color": "verde"
     }
    },
-   "acierto": false,
-   "acierto_texto": "Falló",
+   "acierto": null,
+   "acierto_texto": "Pendiente",
    "vivo": {
-    "tiene_datos": true,
-    "motivo": null,
-    "ultimo_snapshot": {
-     "cuando": "2026-12-21T20:30:08Z",
-     "minuto": "85'",
-     "marcador": [
-      2,
-      4
-     ],
-     "tda": [
-      3,
-      8
-     ],
-     "rojas": []
-    },
-    "prediccion": {
-     "favorito": "Visita",
-     "p1": 0.0,
-     "px": 0.0,
-     "p2": 100.0
-    },
-    "acierto": true
+    "tiene_datos": false,
+    "motivo": "sin snapshots en data/live-log",
+    "ultimo_snapshot": null,
+    "prediccion": null,
+    "acierto": null
    }
   },
   {
    "config": "entresemana",
-   "fecha": "2026-12-21",
-   "liga": "Turkish Super Lig",
-   "home": "Trabzonspor",
-   "away": "Kocaelispor",
-   "estado": "post",
-   "marcador": {
-    "local": 0,
-    "visita": 1
-   },
+   "fecha": "2026-12-30",
+   "liga": "Premier League",
+   "home": "Ipswich Town",
+   "away": "Chelsea",
+   "estado": "pre",
+   "marcador": null,
    "recomendacion": {
-    "pick": "Local",
-    "mercado": "1X2",
-    "momio": 1.625,
-    "prob": 64.3,
-    "ev": 0.04493956304472402,
-    "color": "amarillo",
-    "semaforo": "amarillo",
-    "cumple_regla": false,
-    "alternativa_amarilla": null,
-    "mejor_valor": {
-     "pick": "Local",
-     "mercado": "1X2",
-     "momio": 1.625,
-     "prob": 64.3,
-     "ev": 0.04493956304472402,
-     "color": "amarillo"
-    },
-    "mejor_verde": null
-   },
-   "acierto": false,
-   "acierto_texto": "Falló",
-   "vivo": {
-    "tiene_datos": true,
-    "motivo": null,
-    "ultimo_snapshot": {
-     "cuando": "2026-12-21T18:38:56Z",
-     "minuto": "82'",
-     "marcador": [
-      0,
-      0
-     ],
-     "tda": [
-      4,
-      2
-     ],
-     "rojas": []
-    },
-    "prediccion": {
-     "favorito": "Empate",
-     "p1": 13.8,
-     "px": 83.8,
-     "p2": 2.5
-    },
-    "acierto": false
-   }
-  },
-  {
-   "config": "entresemana",
-   "fecha": "2026-12-22",
-   "liga": "Portuguese Primeira Liga",
-   "home": "Braga",
-   "away": "Académico de Viseu",
-   "estado": "post",
-   "marcador": {
-    "local": 3,
-    "visita": 2
-   },
-   "recomendacion": {
-    "pick": "Menos 3.5",
-    "mercado": "Total",
-    "momio": 1.5555555555555556,
-    "prob": 70.8,
-    "ev": 0.10166517431990796,
+    "pick": "BTTS No",
+    "mercado": "BTTS",
+    "momio": 2.28,
+    "prob": 57.9,
+    "ev": 0.32059938337672,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
     "alternativa_amarilla": null,
     "mejor_valor": {
-     "pick": "Menos 3.5",
-     "mercado": "Total",
-     "momio": 1.5555555555555556,
-     "prob": 70.8,
-     "ev": 0.10166517431990796,
+     "pick": "BTTS No",
+     "mercado": "BTTS",
+     "momio": 2.28,
+     "prob": 57.9,
+     "ev": 0.32059938337672,
      "color": "amarillo"
     },
     "mejor_verde": null
    },
-   "acierto": false,
-   "acierto_texto": "Falló",
+   "acierto": null,
+   "acierto_texto": "Pendiente",
    "vivo": {
-    "tiene_datos": true,
-    "motivo": null,
-    "ultimo_snapshot": {
-     "cuando": "2026-12-22T20:08:54Z",
-     "minuto": "66'",
-     "marcador": [
-      1,
-      0
-     ],
-     "tda": [
-      5,
-      1
-     ],
-     "rojas": []
-    },
-    "prediccion": {
-     "favorito": "Local",
-     "p1": 97.1,
-     "px": 2.8,
-     "p2": 0.1
-    },
-    "acierto": true
+    "tiene_datos": false,
+    "motivo": "sin snapshots en data/live-log",
+    "ultimo_snapshot": null,
+    "prediccion": null,
+    "acierto": null
    }
   },
   {
    "config": "entresemana",
-   "fecha": "2026-12-22",
-   "liga": "Portuguese Primeira Liga",
-   "home": "Sporting CP",
-   "away": "Estoril",
-   "estado": "post",
-   "marcador": {
-    "local": 3,
-    "visita": 1
-   },
-   "recomendacion": {
-    "pick": "Menos 3.5",
-    "mercado": "Total",
-    "momio": 1.7142857142857144,
-    "prob": 61.7,
-    "ev": 0.05692404781570648,
-    "color": "amarillo",
-    "semaforo": "amarillo",
-    "cumple_regla": true,
-    "alternativa_amarilla": null,
-    "mejor_valor": {
-     "pick": "Empate",
-     "mercado": "1X2",
-     "momio": 7.5,
-     "prob": 16.8,
-     "ev": 0.2581739900263327,
-     "color": "rojo"
-    },
-    "mejor_verde": null
-   },
-   "acierto": false,
-   "acierto_texto": "Falló",
-   "vivo": {
-    "tiene_datos": true,
-    "motivo": null,
-    "ultimo_snapshot": {
-     "cuando": "2026-12-22T22:24:20Z",
-     "minuto": "67'",
-     "marcador": [
-      2,
-      1
-     ],
-     "tda": [
-      6,
-      3
-     ],
-     "rojas": []
-    },
-    "prediccion": {
-     "favorito": "Local",
-     "p1": 96.6,
-     "px": 3.3,
-     "p2": 0.1
-    },
-    "acierto": true
-   }
-  },
-  {
-   "config": "entresemana",
-   "fecha": "2026-12-23",
-   "liga": "Greek Super League",
-   "home": "Olympiacos",
-   "away": "AEK Athens",
-   "estado": "post",
-   "marcador": {
-    "local": 1,
-    "visita": 1
-   },
+   "fecha": "2026-12-30",
+   "liga": "Premier League",
+   "home": "Manchester United",
+   "away": "Sunderland",
+   "estado": "pre",
+   "marcador": null,
    "recomendacion": {
     "pick": "Spread visitante +0.5",
     "mercado": "Spread",
-    "momio": 2.0,
-    "prob": 55.0,
-    "ev": 0.0997515513774554,
+    "momio": 2.35,
+    "prob": 53.4,
+    "ev": 0.2542068291462689,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
     "alternativa_amarilla": null,
     "mejor_valor": {
-     "pick": "Empate",
+     "pick": "Visita",
      "mercado": "1X2",
-     "momio": 3.75,
-     "prob": 30.2,
-     "ev": 0.13252053532490593,
+     "momio": 5.25,
+     "prob": 25.8,
+     "ev": 0.3532594375399596,
      "color": "amarillo"
     },
     "mejor_verde": null
    },
-   "acierto": true,
-   "acierto_texto": "Acertó",
+   "acierto": null,
+   "acierto_texto": "Pendiente",
    "vivo": {
-    "tiene_datos": true,
-    "motivo": null,
-    "ultimo_snapshot": {
-     "cuando": "2026-12-23T19:38:50Z",
-     "minuto": "79'",
-     "marcador": [
-      1,
-      0
-     ],
-     "tda": [
-      4,
-      3
-     ],
-     "rojas": []
+    "tiene_datos": false,
+    "motivo": "sin snapshots en data/live-log",
+    "ultimo_snapshot": null,
+    "prediccion": null,
+    "acierto": null
+   }
+  },
+  {
+   "config": "entresemana",
+   "fecha": "2026-12-30",
+   "liga": "Premier League",
+   "home": "Newcastle United",
+   "away": "Nottingham Forest",
+   "estado": "pre",
+   "marcador": null,
+   "recomendacion": {
+    "pick": "Total 3.5 menos",
+    "mercado": "Total 3.5",
+    "momio": 1.373,
+    "prob": 79.6,
+    "ev": 0.09275245753728734,
+    "color": "amarillo",
+    "semaforo": "amarillo",
+    "cumple_regla": true,
+    "alternativa_amarilla": null,
+    "mejor_valor": {
+     "pick": "Total 1.5 menos",
+     "mercado": "Total 1.5",
+     "momio": 3.775,
+     "prob": 32.7,
+     "ev": 0.23426719349169645,
+     "color": "amarillo"
     },
-    "prediccion": {
-     "favorito": "Local",
-     "p1": 92.7,
-     "px": 7.0,
-     "p2": 0.3
+    "mejor_verde": null
+   },
+   "acierto": null,
+   "acierto_texto": "Pendiente",
+   "vivo": {
+    "tiene_datos": false,
+    "motivo": "sin snapshots en data/live-log",
+    "ultimo_snapshot": null,
+    "prediccion": null,
+    "acierto": null
+   }
+  },
+  {
+   "config": "entresemana",
+   "fecha": "2026-12-30",
+   "liga": "Portuguese Primeira Liga",
+   "home": "Estoril",
+   "away": "Alverca",
+   "estado": "pre",
+   "marcador": null,
+   "recomendacion": {
+    "pick": "BTTS No",
+    "mercado": "BTTS",
+    "momio": 2.183,
+    "prob": 49.7,
+    "ev": 0.08410958186783435,
+    "color": "amarillo",
+    "semaforo": "amarillo",
+    "cumple_regla": true,
+    "alternativa_amarilla": null,
+    "mejor_valor": {
+     "pick": "Visita",
+     "mercado": "1X2",
+     "momio": 2.65,
+     "prob": 42.9,
+     "ev": 0.13622196154367305,
+     "color": "amarillo"
     },
-    "acierto": false
+    "mejor_verde": null
+   },
+   "acierto": null,
+   "acierto_texto": "Pendiente",
+   "vivo": {
+    "tiene_datos": false,
+    "motivo": "sin snapshots en data/live-log",
+    "ultimo_snapshot": null,
+    "prediccion": null,
+    "acierto": null
    }
   }
  ],
  "resumen": {
   "pre_partido": {
-   "con_resultado": 19,
-   "aciertos": 8,
-   "fallos": 11,
-   "pct_acierto": 42.1,
+   "con_resultado": 0,
+   "aciertos": 0,
+   "fallos": 0,
+   "pct_acierto": null,
    "sin_datos": 0
   },
   "en_vivo": {
-   "con_resultado": 19,
-   "aciertos": 17,
-   "fallos": 2,
-   "pct_acierto": 89.5,
+   "con_resultado": 0,
+   "aciertos": 0,
+   "fallos": 0,
+   "pct_acierto": null,
    "sin_datos": 0
   }
  }
