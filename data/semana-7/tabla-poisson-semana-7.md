@@ -30,7 +30,7 @@
 | 2027-01-02 | 14:00 | Ligue 1 | Lorient | AJ Auxerre | 1.23 | 0.25 | 62.1% | 30.4% | 7.5% | 18.5% | 15.6% |
 | 2027-01-02 | 14:00 | Ligue 1 | Toulouse | Angers | 3.03 | 0.77 | 82.1% | 11.4% | 6.4% | 73.2% | 51.3% |
 | 2027-01-02 | 14:00 | Ligue 1 | Troyes | Stade Rennais | 1.93 | 2.66 | 27.8% | 18.3% | 53.9% | 83.5% | 79.4% |
-| 2027-01-02 | 14:30 | Portuguese Primeira Liga | Sporting CP | Santa Clara | 1.27 | 0.90 | 45.0% | 28.8% | 26.3% | 36.7% | 42.5% |
+| 2027-01-02 | 14:30 | Portuguese Primeira Liga | Sporting CP | Santa Clara | 1.30 | 1.02 | 43.0% | 27.9% | 29.1% | 40.8% | 46.4% |
 | 2027-01-03 | 05:30 | Serie A | Internazionale | Sassuolo | 2.42 | 1.78 | 52.2% | 19.3% | 28.5% | 79.0% | 75.8% |
 | 2027-01-03 | 07:00 | LaLiga | Villarreal | Sevilla | 1.27 | 2.02 | 23.8% | 21.5% | 54.7% | 63.8% | 62.4% |
 | 2027-01-03 | 08:00 | Premier League | Chelsea | Newcastle United | 1.50 | 1.77 | 32.9% | 22.9% | 44.2% | 63.6% | 64.6% |
@@ -38,7 +38,7 @@
 | 2027-01-03 | 08:00 | Serie A | Como | Lecce | 2.13 | 0.30 | 80.5% | 15.4% | 4.1% | 43.7% | 22.6% |
 | 2027-01-03 | 08:00 | Serie A | Udinese | Atalanta | 1.31 | 2.57 | 17.7% | 17.5% | 64.8% | 74.4% | 67.4% |
 | 2027-01-03 | 09:15 | LaLiga | Real Madrid | Getafe | 2.97 | 0.07 | 93.8% | 5.8% | 0.4% | 58.4% | 6.2% |
-| 2027-01-03 | 09:30 | Portuguese Primeira Liga | Moreirense | Académico de Viseu | 1.15 | 0.99 | 39.3% | 29.4% | 31.3% | 36.3% | 43.1% |
+| 2027-01-03 | 09:30 | Portuguese Primeira Liga | Moreirense | Académico de Viseu | 1.18 | 1.13 | 37.1% | 28.3% | 34.6% | 40.7% | 46.9% |
 | 2027-01-03 | 10:15 | Ligue 1 | Lille | Strasbourg | 0.93 | 0.77 | 37.5% | 33.8% | 28.7% | 24.5% | 32.7% |
 | 2027-01-03 | 10:15 | Ligue 1 | Paris FC | Le Havre AC | 1.17 | 0.42 | 55.1% | 31.8% | 13.2% | 21.2% | 23.4% |
 | 2027-01-03 | 10:30 | Premier League | Manchester City | Tottenham Hotspur | 1.64 | 0.61 | 62.5% | 24.0% | 13.5% | 39.0% | 36.7% |
@@ -48,9 +48,9 @@
 | 2027-01-03 | 13:45 | Ligue 1 | Lens | Paris Saint-Germain | 0.53 | 1.94 | 9.1% | 19.7% | 71.2% | 44.6% | 35.0% |
 | 2027-01-03 | 13:45 | Serie A | Bologna | Juventus | 0.73 | 1.19 | 22.5% | 30.5% | 47.0% | 30.0% | 35.9% |
 | 2027-01-03 | 14:00 | LaLiga | Celta Vigo | Deportivo | 1.38 | 1.23 | 40.3% | 26.3% | 33.5% | 48.4% | 53.0% |
-| 2027-01-03 | 14:30 | Portuguese Primeira Liga | Vitória de Guimaraes | Rio Ave | 1.04 | 0.60 | 45.6% | 33.6% | 20.8% | 22.5% | 29.0% |
+| 2027-01-03 | 14:30 | Portuguese Primeira Liga | Vitória de Guimaraes | Rio Ave | 1.06 | 0.68 | 44.3% | 32.6% | 23.1% | 25.4% | 32.2% |
 
-Promedios de la tabla: xG local 1.42, xG visitante 1.31; P(1) media 40.7%, P(X) media 23.1%, P(2) media 36.2%.
+Promedios de la tabla: xG local 1.42, xG visitante 1.32; P(1) media 40.5%, P(X) media 23.1%, P(2) media 36.4%.
 
 ## (b) Tabla de cálculo por equipo (últimos 5 partidos de liga)
 
@@ -134,12 +134,12 @@ GF = goles a favor, GA = goles en contra en los últimos 5. Ataque = (GF/5) / pr
 | Serie A | Torino | 7 | 8 | 1.40 | 1.60 | 0.856 | 0.979 | 12-20 H vs Cagliari 1-0; 12-13 A vs Internazionale 3-3; 12-06 A vs Genoa 2-2; 11-28 H vs Lazio 1-2; 11-21 A vs Napoli 0-1 |
 | Serie A | Udinese | 6 | 8 | 1.20 | 1.60 | 0.734 | 0.979 | 12-20 A vs Genoa 2-0; 12-11 H vs Frosinone 2-3; 12-06 A vs Juventus 0-4; 11-29 H vs Fiorentina 1-0; 11-22 A vs Bologna 1-1 |
 | Serie A | Venezia | 3 | 7 | 0.60 | 1.40 | 0.367 | 0.856 | 12-20 H vs Monza 1-2; 12-12 A vs Cagliari 0-0; 12-07 H vs Sassuolo 2-1; 11-27 H vs Bologna 0-0; 11-22 A vs Juventus 0-4 |
-| Portuguese Primeira Liga | Académico de Viseu | 5 | 10 | 1.00 | 2.00 | 0.537 | 1.073 | 12-22 A vs Braga 2-3; 12-11 H vs Arouca 1-1; 12-06 A vs FC Famalicao 1-3; 11-28 H vs Alverca 1-2; 11-08 A vs C.D. Nacional 0-1 |
-| Portuguese Primeira Liga | Moreirense | 5 | 10 | 1.00 | 2.00 | 0.537 | 1.073 | 12-20 A vs C.D. Nacional 1-1; 12-13 H vs FC Famalicao 2-2; 12-07 A vs Alverca 2-4; 11-28 H vs Santa Clara 0-2; 11-07 A vs Sporting CP 0-1 |
-| Portuguese Primeira Liga | Rio Ave | 6 | 9 | 1.20 | 1.80 | 0.644 | 0.966 | 12-21 H vs Benfica 2-5; 12-12 A vs Maritimo 2-1; 12-06 H vs Casa Pia 2-2; 11-28 A vs Arouca 0-0; 11-08 H vs Braga 0-1 |
-| Portuguese Primeira Liga | Santa Clara | 9 | 5 | 1.80 | 1.00 | 0.966 | 0.537 | 12-27 H vs Estrela 4-0; 12-20 H vs Vitória de Guimaraes 1-1; 12-12 A vs Estoril 0-2; 12-05 H vs FC Porto 2-2; 11-28 A vs Moreirense 2-0 |
-| Portuguese Primeira Liga | Sporting CP | 11 | 5 | 2.20 | 1.00 | 1.180 | 0.537 | 12-22 H vs Estoril 3-1; 12-12 A vs Gil Vicente 4-0; 12-04 H vs Maritimo 3-2; 11-29 A vs FC Porto 0-2; 11-07 H vs Moreirense 1-0 |
-| Portuguese Primeira Liga | Vitória de Guimaraes | 5 | 5 | 1.00 | 1.00 | 0.537 | 0.537 | 12-20 A vs Santa Clara 1-1; 12-13 H vs Alverca 2-1; 12-06 A vs Estoril 0-0; 11-28 H vs Estrela 1-1; 11-08 H vs FC Porto 1-2 |
+| Portuguese Primeira Liga | Académico de Viseu | 5 | 10 | 1.00 | 2.00 | 0.578 | 1.156 | 12-22 A vs Braga 2-3; 12-11 H vs Arouca 1-1; 12-06 A vs FC Famalicao 1-3; 11-28 H vs Alverca 1-2; 11-08 A vs C.D. Nacional 0-1 |
+| Portuguese Primeira Liga | Moreirense | 5 | 10 | 1.00 | 2.00 | 0.578 | 1.156 | 12-20 A vs C.D. Nacional 1-1; 12-13 H vs FC Famalicao 2-2; 12-07 A vs Alverca 2-4; 11-28 H vs Santa Clara 0-2; 11-07 A vs Sporting CP 0-1 |
+| Portuguese Primeira Liga | Rio Ave | 6 | 9 | 1.20 | 1.80 | 0.693 | 1.040 | 12-21 H vs Benfica 2-5; 12-12 A vs Maritimo 2-1; 12-06 H vs Casa Pia 2-2; 11-28 A vs Arouca 0-0; 11-08 H vs Braga 0-1 |
+| Portuguese Primeira Liga | Santa Clara | 9 | 5 | 1.80 | 1.00 | 1.040 | 0.578 | 12-27 H vs Estrela 4-0; 12-20 H vs Vitória de Guimaraes 1-1; 12-12 A vs Estoril 0-2; 12-05 H vs FC Porto 2-2; 11-28 A vs Moreirense 2-0 |
+| Portuguese Primeira Liga | Sporting CP | 11 | 5 | 2.20 | 1.00 | 1.271 | 0.578 | 12-22 H vs Estoril 3-1; 12-12 A vs Gil Vicente 4-0; 12-04 H vs Maritimo 3-2; 11-29 A vs FC Porto 0-2; 11-07 H vs Moreirense 1-0 |
+| Portuguese Primeira Liga | Vitória de Guimaraes | 5 | 5 | 1.00 | 1.00 | 0.578 | 0.578 | 12-20 A vs Santa Clara 1-1; 12-13 H vs Alverca 2-1; 12-06 A vs Estoril 0-0; 11-28 H vs Estrela 1-1; 11-08 H vs FC Porto 1-2 |
 
 ## (c) Promedios de liga usados y cómo se calcularon
 
@@ -147,9 +147,9 @@ Los promedios se calcularon desde los scoreboards de las últimas ~3 jornadas co
 
 | Liga | Jornadas usadas (fechas) | Partidos | Goles local | Goles visitante | Prom. goles/partido | Prom. local | Prom. visitante | Prom. por equipo |
 |---|---|---|---|---|---|---|---|---|
-| Argentine Liga Profesional de Fútbol |  | 0 | 0 | 0 | 3.046 | 1.623 | 1.423 | 1.523 |
-| Brazilian Serie A |  | 0 | 0 | 0 | 3.046 | 1.623 | 1.423 | 1.523 |
-| Colombian Primera A |  | 0 | 0 | 0 | 3.046 | 1.623 | 1.423 | 1.523 |
+| Argentine Liga Profesional de Fútbol |  | 0 | 0 | 0 | 3.037 | 1.614 | 1.423 | 1.519 |
+| Brazilian Serie A |  | 0 | 0 | 0 | 3.037 | 1.614 | 1.423 | 1.519 |
+| Colombian Primera A |  | 0 | 0 | 0 | 3.037 | 1.614 | 1.423 | 1.519 |
 | Danish Superliga | 20261120, 20261122, 20261123, 20261127, 20261129, 20261130, 20261205, 20261206, 20261207 | 18 | 28 | 22 | 2.778 | 1.556 | 1.222 | 1.389 |
 | Premier League | 20261213, 20261214, 20261219, 20261220, 20261221, 20261226, 20261227, 20261229, 20261230 | 26 | 41 | 38 | 3.038 | 1.577 | 1.462 | 1.519 |
 | LaLiga | 20261207, 20261209, 20261211, 20261212, 20261213, 20261214, 20261219, 20261220, 20261221 | 22 | 39 | 33 | 3.273 | 1.773 | 1.500 | 1.636 |
@@ -159,9 +159,9 @@ Los promedios se calcularon desde los scoreboards de las últimas ~3 jornadas co
 | Serie A | 20261206, 20261207, 20261211, 20261212, 20261213, 20261214, 20261218, 20261219, 20261220 | 26 | 42 | 43 | 3.269 | 1.615 | 1.654 | 1.635 |
 | Liga MX | 20261126, 20261128, 20261129, 20261202, 20261203, 20261205, 20261206, 20261210, 20261213 | 11 | 17 | 15 | 2.909 | 1.545 | 1.364 | 1.455 |
 | Eredivisie | 20261129, 20261204, 20261205, 20261206, 20261212, 20261213, 20261218, 20261219, 20261220 | 30 | 44 | 39 | 2.767 | 1.467 | 1.300 | 1.383 |
-| Portuguese Primeira Liga | 20261214, 20261219, 20261220, 20261221, 20261222, 20261227, 20261228, 20261229, 20261230 | 11 | 22 | 19 | 3.727 | 2.000 | 1.727 | 1.864 |
+| Portuguese Primeira Liga | 20261214, 20261219, 20261220, 20261221, 20261222, 20261227, 20261228, 20261229, 20261230 | 13 | 23 | 22 | 3.462 | 1.769 | 1.692 | 1.731 |
 | Turkish Super Lig | 20261207, 20261211, 20261212, 20261213, 20261214, 20261218, 20261219, 20261220, 20261221 | 19 | 25 | 23 | 2.526 | 1.316 | 1.211 | 1.263 |
-| MLS |  | 0 | 0 | 0 | 3.046 | 1.623 | 1.423 | 1.523 |
+| MLS |  | 0 | 0 | 0 | 3.037 | 1.614 | 1.423 | 1.519 |
 
 **Fórmulas aplicadas:**
 
