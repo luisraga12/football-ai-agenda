@@ -6,13 +6,13 @@
 
 | Fecha | Partido | 1X2 (decimal) | EV 1 / X / 2 | Total (línea) | EV Más / Menos | Spread (línea local) | EV Spread local / visitante | P(BTTS) | Mejor pick | EV | Semáforo |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2026-12-28 | FC Porto vs C.D. Nacional | 1.11 / 9.50 / 19.00 | -17.2% / +78.9% / +27.2% | 3.5 (2.00 / 1.77) | -44.4% / +27.7% | -2.5 (1.95 / 1.77) | -41.2% / +23.6% | 53.6% | Doble X2 | +85.0% | 🟡 Amarillo |
+| 2026-12-28 | FC Porto vs C.D. Nacional | 1.11 / 9.50 / 19.00 | -17.2% / +78.9% / +27.2% | 3.5 (2.00 / 1.74) | -44.4% / +25.7% | -2.5 (1.95 / 1.77) | -41.2% / +23.6% | 53.6% | Doble X2 | +85.0% | 🟡 Amarillo |
 | 2026-12-28 | Gil Vicente vs Arouca | 2.15 / 3.15 / 3.60 | -12.8% / +2.9% / -3.7% | 2.5 (2.05 / 1.71) | -7.1% / -6.3% | -0.5 (2.10 / 1.67) | -14.8% / -1.0% | 46.3% | Total 1.5 menos | +67.1% | 🟡 Amarillo |
-| 2026-12-28 | Maritimo vs Braga | 5.25 / 3.90 / 1.65 | -24.7% / -14.3% / +4.8% | 2.5 (1.77 / 1.95) | +5.4% / -21.1% | +0.5 (2.20 / 1.59) | -20.1% / +1.1% | 54.8% | Córners más 9.5 | +70.4% | 🟢 Verde |
+| 2026-12-28 | Maritimo vs Braga | 5.25 / 3.90 / 1.65 | -24.7% / -14.3% / +4.8% | 2.5 (1.77 / 1.95) | +5.4% / -21.1% | +0.5 (2.20 / 1.59) | -20.1% / +1.1% | 54.8% | AH visitante -1.5 | +54.0% | 🟡 Amarillo |
 | 2026-12-29 | Everton vs Manchester City | 5.00 / 4.30 / 1.62 | +0.1% / -0.6% / -7.6% | 2.5 (1.61 / 2.30) | -0.8% / -12.0% | +0.5 (2.25 / 1.56) | -3.0% / -11.5% | 54.5% | Córners más 9.5 | +18.7% | 🟡 Amarillo |
-| 2026-12-29 | Hull City vs Leeds United | 4.30 / 3.55 / 1.87 | +68.1% / +18.1% / -48.3% | 2.5 (2.05 / 1.77) | -8.6% / -1.9% | +0.5 (1.91 / 1.80) | +38.2% / -50.3% | 45.2% | Total 1.5 menos | +71.8% | 🟡 Amarillo |
+| 2026-12-29 | Hull City vs Leeds United | 4.30 / 3.55 / 1.87 | +68.1% / +18.1% / -48.3% | 2.5 (2.05 / 1.77) | -8.6% / -1.9% | +0.5 (1.91 / 1.80) | +38.2% / -50.3% | 45.2% | Total 1.5 menos | +70.4% | 🟡 Amarillo |
 | 2026-12-29 | Tottenham Hotspur vs Brighton & Hove Albion | 2.90 / 3.40 / 2.45 | -12.4% / -5.4% / +2.9% | 2.5 (1.83 / 2.00) | -14.5% / +6.8% | +0.5 (1.53 / 2.35) | -11.4% / -1.3% | 39.1% | Total 1.5 menos | +83.4% | 🟡 Amarillo |
-| 2026-12-29 | Benfica vs Sporting CP | 1.65 / 4.10 / 4.60 | -24.4% / +12.8% / +22.0% | 3.5 (2.15 / 1.62) | +6.2% / -17.7% | -0.5 (1.59 / 2.15) | -27.0% / +16.2% | 60.3% | Córners más 9.5 | +26.7% | 🟡 Amarillo |
+| 2026-12-29 | Benfica vs Sporting CP | 1.62 / 4.10 / 4.70 | -25.3% / +12.8% / +24.6% | 3.5 (2.20 / 1.59) | +8.6% / -19.6% | -0.5 (1.57 / 2.20) | -27.8% / +18.9% | 60.3% | Córners más 9.5 | +26.7% | 🟡 Amarillo |
 | 2026-12-29 | Casa Pia vs FC Famalicao | 2.85 / 3.25 / 2.50 | -10.4% / -2.9% / -3.3% | 2.5 (2.05 / 1.74) | +9.9% / -19.3% | +0.5 (1.53 / 2.35) | -6.4% / -9.1% | 53.8% | Córners menos 9.5 | +38.2% | 🟡 Amarillo |
 | 2026-12-30 | Aston Villa vs Liverpool | 2.55 / 3.90 / 2.50 | +27.9% / +2.9% / -41.4% | 3.5 (2.05 / 1.74) | -27.5% / +12.5% | +0.5 (1.53 / 2.35) | +16.8% / -44.9% | 49.5% | Local | +27.9% | 🟡 Amarillo |
 | 2026-12-30 | Coventry City vs Brentford | 4.10 / 4.10 / 1.77 | +12.3% / +14.0% / -20.7% | 2.5 (1.61 / 2.35) | -12.5% / +6.9% | +0.5 (2.00 / 1.71) | +10.4% / -23.2% | 52.4% | Córners menos 9.5 | +30.6% | 🟢 Verde |
@@ -23,6 +23,6 @@
 | 2026-12-30 | Newcastle United vs Nottingham Forest | 2.10 / 3.60 / 3.45 | +8.2% / +1.2% / -29.8% | 2.5 (1.83 / 1.95) | -4.3% / -6.7% | -0.5 (2.00 / 1.71) | +3.1% / -16.9% | 50.0% | Total 1.5 menos | +23.4% | 🟡 Amarillo |
 | 2026-12-30 | Estoril vs Alverca | 2.55 / 3.35 / 2.65 | -22.9% / -10.0% / +13.6% | 2.5 (1.80 / 1.91) | -0.6% / -14.5% | -0.5 (2.40 / 1.49) | -27.4% / +3.8% | 50.3% | Visita | +13.6% | 🟡 Amarillo |
 
-**Resumen:** 2 verdes, 14 amarillos, 0 rojos, 0 pendientes, 0 terminados sin momio.
+**Resumen:** 1 verdes, 15 amarillos, 0 rojos, 0 pendientes, 0 terminados sin momio.
 
 **Advertencia:** el modelo Poisson usa solo los últimos partidos por equipo y puede exagerar rachas; los EV extremos reflejan desacuerdo fuerte entre el modelo y el mercado, no una certeza.

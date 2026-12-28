@@ -1,6 +1,6 @@
 {
  "fecha_calculo": "2026-12-28",
- "generado_en_mx": "2026-12-28T12:51:48-06:00",
+ "generado_en_mx": "2026-12-28T13:57:41-06:00",
  "nota": "Recomendación: el pick con más probabilidad entre los de EV ≥ +5% en todos los mercados; color por la base de Luis (regla v5): verde (prob ≥ 60% y momio ≥ 2.0), amarillo (EV ≥ 0 y prob ≥ 25% y momio < 8.0) o rojo (todo lo demás: EV < 0, prob < 25% o momio ≥ 8.0). Alternativa amarilla: mayor EV entre los picks amarillos, distinto de la recomendación y con EV ≥ +50%. La columna en vivo usa el último snapshot del log (data/live-log); sin snapshots es 'sin datos', nunca inventada. La predicción en vivo invierte el xG de las probabilidades publicadas (no las ajustadas por XI).",
  "partidos": [
   {
@@ -96,9 +96,9 @@
    "recomendacion": {
     "pick": "Total 3.5 menos",
     "mercado": "Total 3.5",
-    "momio": 1.722,
+    "momio": 1.72,
     "prob": 61.2,
-    "ev": 0.0535975037177947,
+    "ev": 0.05237381323728618,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
@@ -241,9 +241,9 @@
     "mejor_verde": {
      "pick": "AH visitante +1.5",
      "mercado": "AH",
-     "momio": 2.133,
+     "momio": 2.14,
      "prob": 63.8,
-     "ev": 0.3619180612451587,
+     "ev": 0.366387553241744,
      "color": "verde"
     }
    },
@@ -516,9 +516,9 @@
    "recomendacion": {
     "pick": "Total 1.5 más",
     "mercado": "Total 1.5",
-    "momio": 1.19,
+    "momio": 1.185,
     "prob": 89.5,
-    "ev": 0.06523060533181768,
+    "ev": 0.06075484648588558,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
@@ -526,9 +526,9 @@
     "mejor_valor": {
      "pick": "Total 3.5 más",
      "mercado": "Total 3.5",
-     "momio": 2.578,
+     "momio": 2.55,
      "prob": 53.3,
-     "ev": 0.37318663888686476,
+     "ev": 0.3582722766336328,
      "color": "amarillo"
     },
     "mejor_verde": null
@@ -719,9 +719,9 @@
    "recomendacion": {
     "pick": "Total 3.5 más",
     "mercado": "Total 3.5",
-    "momio": 1.537,
+    "momio": 1.542,
     "prob": 87.8,
-    "ev": 0.35017559448155344,
+    "ev": 0.3545678377947661,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
@@ -1498,9 +1498,9 @@
    "recomendacion": {
     "pick": "AH visitante +1.5",
     "mercado": "AH",
-    "momio": 2.255,
+    "momio": 2.248,
     "prob": 64.9,
-    "ev": 0.4640840524498653,
+    "ev": 0.45953922390567525,
     "color": "verde",
     "semaforo": "verde",
     "cumple_regla": true,
@@ -1516,9 +1516,9 @@
     "mejor_verde": {
      "pick": "AH visitante +1.5",
      "mercado": "AH",
-     "momio": 2.255,
+     "momio": 2.248,
      "prob": 64.9,
-     "ev": 0.4640840524498653,
+     "ev": 0.45953922390567525,
      "color": "verde"
     }
    },
@@ -1749,10 +1749,10 @@
    "liga": "Portuguese Primeira Liga",
    "home": "Gil Vicente",
    "away": "Arouca",
-   "estado": "pre",
+   "estado": "in",
    "marcador": {
-    "local": 0,
-    "visita": 0
+    "local": 1,
+    "visita": 1
    },
    "recomendacion": {
     "pick": "Total 3.5 menos",
@@ -1783,10 +1783,27 @@
    "acierto": null,
    "acierto_texto": "Pendiente",
    "vivo": {
-    "tiene_datos": false,
-    "motivo": "sin snapshots en data/live-log",
-    "ultimo_snapshot": null,
-    "prediccion": null,
+    "tiene_datos": true,
+    "motivo": null,
+    "ultimo_snapshot": {
+     "cuando": "2026-12-28T19:24:33Z",
+     "minuto": "38'",
+     "marcador": [
+      1,
+      1
+     ],
+     "tda": [
+      1,
+      3
+     ],
+     "rojas": []
+    },
+    "prediccion": {
+     "favorito": "Empate",
+     "p1": 26.2,
+     "px": 45.8,
+     "p2": 28.0
+    },
     "acierto": null
    }
   },
@@ -1799,16 +1816,16 @@
    "estado": "in",
    "marcador": {
     "local": 0,
-    "visita": 0
+    "visita": 2
    },
    "recomendacion": {
-    "pick": "Córners más 9.5",
-    "mercado": "Córners",
-    "momio": 2.14,
-    "prob": 79.6,
-    "ev": 0.7039349897626312,
-    "color": "verde",
-    "semaforo": "verde",
+    "pick": "Más 2.5",
+    "mercado": "Total",
+    "momio": 1.7692307692307692,
+    "prob": 59.6,
+    "ev": 0.05397174742268862,
+    "color": "amarillo",
+    "semaforo": "amarillo",
     "cumple_regla": true,
     "alternativa_amarilla": {
      "pick": "AH visitante -1.5",
@@ -1818,21 +1835,14 @@
      "ev": 0.5403859422205586
     },
     "mejor_valor": {
-     "pick": "Córners más 9.5",
-     "mercado": "Córners",
-     "momio": 2.14,
-     "prob": 79.6,
-     "ev": 0.7039349897626312,
-     "color": "verde"
+     "pick": "AH visitante -1.5",
+     "mercado": "AH",
+     "momio": 2.683,
+     "prob": 57.4,
+     "ev": 0.5403859422205586,
+     "color": "amarillo"
     },
-    "mejor_verde": {
-     "pick": "Córners más 9.5",
-     "mercado": "Córners",
-     "momio": 2.14,
-     "prob": 79.6,
-     "ev": 0.7039349897626312,
-     "color": "verde"
-    }
+    "mejor_verde": null
    },
    "acierto": null,
    "acierto_texto": "Pendiente",
@@ -1840,23 +1850,23 @@
     "tiene_datos": true,
     "motivo": null,
     "ultimo_snapshot": {
-     "cuando": "2026-12-28T18:09:10Z",
-     "minuto": "10'",
+     "cuando": "2026-12-28T19:24:33Z",
+     "minuto": "68'",
      "marcador": [
       0,
-      0
+      2
      ],
      "tda": [
-      0,
-      0
+      1,
+      5
      ],
      "rojas": []
     },
     "prediccion": {
      "favorito": "Visita",
-     "p1": 14.6,
-     "px": 24.2,
-     "p2": 61.1
+     "p1": 0.0,
+     "px": 0.3,
+     "p2": 99.7
     },
     "acierto": null
    }
@@ -1910,25 +1920,25 @@
    "recomendacion": {
     "pick": "Total 3.5 menos",
     "mercado": "Total 3.5",
-    "momio": 1.247,
+    "momio": 1.24,
     "prob": 93.5,
-    "ev": 0.1655635230343706,
+    "ev": 0.15902066444476293,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
     "alternativa_amarilla": {
      "pick": "Total 1.5 menos",
      "mercado": "Total 1.5",
-     "momio": 3.075,
+     "momio": 3.05,
      "prob": 55.9,
-     "ev": 0.718077669003345
+     "ev": 0.7041095578732364
     },
     "mejor_valor": {
      "pick": "Total 1.5 menos",
      "mercado": "Total 1.5",
-     "momio": 3.075,
+     "momio": 3.05,
      "prob": 55.9,
-     "ev": 0.718077669003345,
+     "ev": 0.7041095578732364,
      "color": "amarillo"
     },
     "mejor_verde": {
