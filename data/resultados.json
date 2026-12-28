@@ -1,6 +1,6 @@
 {
  "fecha_calculo": "2026-12-28",
- "generado_en_mx": "2026-12-28T17:00:20-06:00",
+ "generado_en_mx": "2026-12-28T17:40:23-06:00",
  "nota": "Recomendación: el pick con más probabilidad entre los de EV ≥ +5% en todos los mercados; color por la base de Luis (regla v5): verde (prob ≥ 60% y momio ≥ 2.0), amarillo (EV ≥ 0 y prob ≥ 25% y momio < 8.0) o rojo (todo lo demás: EV < 0, prob < 25% o momio ≥ 8.0). Alternativa amarilla: mayor EV entre los picks amarillos, distinto de la recomendación y con EV ≥ +50%. La columna en vivo usa el último snapshot del log (data/live-log); sin snapshots es 'sin datos', nunca inventada. La predicción en vivo invierte el xG de las probabilidades publicadas (no las ajustadas por XI).",
  "partidos": [
   {
@@ -90,9 +90,9 @@
    "recomendacion": {
     "pick": "Total 3.5 menos",
     "mercado": "Total 3.5",
-    "momio": 1.72,
+    "momio": 1.719,
     "prob": 61.2,
-    "ev": 0.05237381323728618,
+    "ev": 0.05176196799703203,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
@@ -510,9 +510,9 @@
    "recomendacion": {
     "pick": "Total 1.5 más",
     "mercado": "Total 1.5",
-    "momio": 1.185,
+    "momio": 1.187,
     "prob": 89.5,
-    "ev": 0.06075484648588558,
+    "ev": 0.06254515002425842,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
@@ -520,9 +520,9 @@
     "mejor_valor": {
      "pick": "Total 3.5 más",
      "mercado": "Total 3.5",
-     "momio": 2.55,
+     "momio": 2.562,
      "prob": 53.3,
-     "ev": 0.3582722766336328,
+     "ev": 0.3646641461707323,
      "color": "amarillo"
     },
     "mejor_verde": null
@@ -548,9 +548,9 @@
    "recomendacion": {
     "pick": "Total 3.5 menos",
     "mercado": "Total 3.5",
-    "momio": 1.423,
+    "momio": 1.425,
     "prob": 80.6,
-    "ev": 0.1471968441515059,
+    "ev": 0.14880920795214037,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
@@ -558,9 +558,9 @@
     "mejor_valor": {
      "pick": "Total 1.5 menos",
      "mercado": "Total 1.5",
-     "momio": 4.062,
+     "momio": 4.08,
      "prob": 33.9,
-     "ev": 0.37588785196659846,
+     "ev": 0.38198484392509147,
      "color": "amarillo"
     },
     "mejor_verde": null
@@ -630,9 +630,9 @@
    "recomendacion": {
     "pick": "Total 3.5 más",
     "mercado": "Total 3.5",
-    "momio": 2.415,
+    "momio": 2.414,
     "prob": 52.8,
-    "ev": 0.2756910845644118,
+    "ev": 0.2751628480904722,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
@@ -640,9 +640,9 @@
     "mejor_valor": {
      "pick": "Total 3.5 más",
      "mercado": "Total 3.5",
-     "momio": 2.415,
+     "momio": 2.414,
      "prob": 52.8,
-     "ev": 0.2756910845644118,
+     "ev": 0.2751628480904722,
      "color": "amarillo"
     },
     "mejor_verde": null
@@ -713,9 +713,9 @@
    "recomendacion": {
     "pick": "Total 3.5 más",
     "mercado": "Total 3.5",
-    "momio": 1.541,
+    "momio": 1.543,
     "prob": 87.8,
-    "ev": 0.35368938913212356,
+    "ev": 0.3554462864574086,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
@@ -929,9 +929,9 @@
    "recomendacion": {
     "pick": "Total 3.5 menos",
     "mercado": "Total 3.5",
-    "momio": 1.434,
+    "momio": 1.433,
     "prob": 79.9,
-    "ev": 0.14634866589080642,
+    "ev": 0.14554925956870712,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
@@ -1696,7 +1696,7 @@
    "liga": "Portuguese Primeira Liga",
    "home": "FC Porto",
    "away": "C.D. Nacional",
-   "estado": "in",
+   "estado": "post",
    "marcador": {
     "local": 3,
     "visita": 1
@@ -1721,8 +1721,8 @@
     },
     "mejor_verde": null
    },
-   "acierto": null,
-   "acierto_texto": "Pendiente",
+   "acierto": false,
+   "acierto_texto": "Falló",
    "vivo": {
     "tiene_datos": true,
     "motivo": null,
@@ -1745,7 +1745,7 @@
      "px": 0.1,
      "p2": 0.0
     },
-    "acierto": null
+    "acierto": true
    }
   },
   {
@@ -2400,15 +2400,15 @@
  ],
  "resumen": {
   "pre_partido": {
-   "con_resultado": 2,
+   "con_resultado": 3,
    "aciertos": 0,
-   "fallos": 2,
+   "fallos": 3,
    "pct_acierto": 0.0,
    "sin_datos": 0
   },
   "en_vivo": {
-   "con_resultado": 2,
-   "aciertos": 2,
+   "con_resultado": 3,
+   "aciertos": 3,
    "fallos": 0,
    "pct_acierto": 100.0,
    "sin_datos": 0
