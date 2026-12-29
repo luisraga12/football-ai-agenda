@@ -8,7 +8,7 @@
 
 | Fecha | Hora (CST) | Liga | Local | Visitante | xG local | xG visit. | P(1) | P(X) | P(2) | P(+2.5) | P(ambos anotan) |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 2027-01-01 | 14:00 | Premier League | Leeds United | Everton | 2.63 | 0.41 | 84.6% | 11.5% | 3.9% | 58.8% | 31.5% |
+| 2027-01-01 | 14:00 | Premier League | Leeds United | Everton | 2.11 | 0.33 | 79.3% | 16.0% | 4.7% | 44.0% | 24.8% |
 | 2027-01-02 | 05:30 | Serie A | Cagliari | Genoa | 0.27 | 0.69 | 12.7% | 45.7% | 41.5% | 7.3% | 11.7% |
 | 2027-01-02 | 06:30 | Premier League | Brighton & Hove Albion | Manchester United | 2.32 | 0.50 | 78.6% | 15.1% | 6.3% | 53.4% | 35.3% |
 | 2027-01-02 | 07:00 | LaLiga | Rayo Vallecano | Atlético Madrid | 1.91 | 2.91 | 24.2% | 17.0% | 58.8% | 85.9% | 80.5% |
@@ -30,7 +30,7 @@
 | 2027-01-02 | 14:00 | Ligue 1 | Lorient | AJ Auxerre | 1.23 | 0.25 | 62.1% | 30.4% | 7.5% | 18.5% | 15.6% |
 | 2027-01-02 | 14:00 | Ligue 1 | Toulouse | Angers | 3.03 | 0.77 | 82.1% | 11.4% | 6.4% | 73.2% | 51.3% |
 | 2027-01-02 | 14:00 | Ligue 1 | Troyes | Stade Rennais | 1.93 | 2.66 | 27.8% | 18.3% | 53.9% | 83.5% | 79.4% |
-| 2027-01-02 | 14:30 | Portuguese Primeira Liga | Sporting CP | Santa Clara | 1.32 | 0.96 | 44.8% | 28.0% | 27.3% | 39.8% | 45.2% |
+| 2027-01-02 | 14:30 | Portuguese Primeira Liga | Sporting CP | Santa Clara | 1.34 | 1.48 | 34.5% | 25.1% | 40.4% | 53.5% | 57.0% |
 | 2027-01-03 | 05:30 | Serie A | Internazionale | Sassuolo | 2.42 | 1.78 | 52.2% | 19.3% | 28.5% | 79.0% | 75.8% |
 | 2027-01-03 | 07:00 | LaLiga | Villarreal | Sevilla | 1.27 | 2.02 | 23.8% | 21.5% | 54.7% | 63.8% | 62.4% |
 | 2027-01-03 | 08:00 | Premier League | Chelsea | Newcastle United | 1.45 | 1.93 | 29.0% | 22.1% | 48.9% | 65.7% | 65.4% |
@@ -38,19 +38,19 @@
 | 2027-01-03 | 08:00 | Serie A | Como | Lecce | 2.13 | 0.30 | 80.5% | 15.4% | 4.1% | 43.7% | 22.6% |
 | 2027-01-03 | 08:00 | Serie A | Udinese | Atalanta | 1.31 | 2.57 | 17.7% | 17.5% | 64.8% | 74.4% | 67.4% |
 | 2027-01-03 | 09:15 | LaLiga | Real Madrid | Getafe | 2.97 | 0.07 | 93.8% | 5.8% | 0.4% | 58.4% | 6.2% |
-| 2027-01-03 | 09:30 | Portuguese Primeira Liga | Moreirense | Académico de Viseu | 1.20 | 1.07 | 38.9% | 28.6% | 32.5% | 39.4% | 45.8% |
+| 2027-01-03 | 09:30 | Portuguese Primeira Liga | Moreirense | Académico de Viseu | 1.22 | 1.02 | 40.6% | 28.6% | 30.8% | 38.9% | 45.2% |
 | 2027-01-03 | 10:15 | Ligue 1 | Lille | Strasbourg | 0.93 | 0.77 | 37.5% | 33.8% | 28.7% | 24.5% | 32.7% |
 | 2027-01-03 | 10:15 | Ligue 1 | Paris FC | Le Havre AC | 1.17 | 0.42 | 55.1% | 31.8% | 13.2% | 21.2% | 23.4% |
-| 2027-01-03 | 10:30 | Premier League | Manchester City | Tottenham Hotspur | 1.58 | 0.66 | 59.6% | 25.0% | 15.4% | 38.9% | 38.5% |
+| 2027-01-03 | 10:30 | Premier League | Manchester City | Tottenham Hotspur | 1.26 | 0.66 | 50.9% | 29.6% | 19.5% | 30.4% | 34.8% |
 | 2027-01-03 | 11:00 | Serie A | Parma | Napoli | 0.29 | 1.29 | 8.3% | 29.1% | 62.6% | 21.1% | 18.2% |
 | 2027-01-03 | 11:30 | LaLiga | Málaga | Elche | 1.27 | 1.34 | 35.1% | 26.3% | 38.6% | 48.5% | 53.2% |
 | 2027-01-03 | 11:30 | LaLiga | Racing Santander | Athletic Club | 1.27 | 2.91 | 13.9% | 15.1% | 71.0% | 78.8% | 68.0% |
 | 2027-01-03 | 13:45 | Ligue 1 | Lens | Paris Saint-Germain | 0.53 | 1.94 | 9.1% | 19.7% | 71.2% | 44.6% | 35.0% |
 | 2027-01-03 | 13:45 | Serie A | Bologna | Juventus | 0.73 | 1.19 | 22.5% | 30.5% | 47.0% | 30.0% | 35.9% |
 | 2027-01-03 | 14:00 | LaLiga | Celta Vigo | Deportivo | 1.38 | 1.23 | 40.3% | 26.3% | 33.5% | 48.4% | 53.0% |
-| 2027-01-03 | 14:30 | Portuguese Primeira Liga | Vitória de Guimaraes | Rio Ave | 1.08 | 0.64 | 45.7% | 32.6% | 21.7% | 24.7% | 31.2% |
+| 2027-01-03 | 14:30 | Portuguese Primeira Liga | Vitória de Guimaraes | Rio Ave | 1.10 | 0.61 | 47.1% | 32.4% | 20.5% | 24.6% | 30.6% |
 
-Promedios de la tabla: xG local 1.47, xG visitante 1.33; P(1) media 41.4%, P(X) media 22.5%, P(2) media 36.0%.
+Promedios de la tabla: xG local 1.45, xG visitante 1.34; P(1) media 40.9%, P(X) media 22.7%, P(2) media 36.4%.
 
 ## (b) Tabla de cálculo por equipo (últimos 5 partidos de liga)
 
@@ -66,13 +66,13 @@ GF = goles a favor, GA = goles en contra en los últimos 5. Ataque = (GF/5) / pr
 | Premier League | Chelsea | 11 | 7 | 2.20 | 1.40 | 1.484 | 0.944 | 12-27 A vs Coventry City 3-1; 12-21 H vs Aston Villa 0-2; 12-12 A vs Manchester City 3-3; 12-05 H vs Liverpool 3-0; 12-02 H vs Crystal Palace 2-1 |
 | Premier League | Coventry City | 5 | 13 | 1.00 | 2.60 | 0.674 | 1.753 | 12-27 H vs Chelsea 1-3; 12-19 A vs AFC Bournemouth 1-1; 12-13 H vs Aston Villa 0-6; 12-05 A vs Manchester United 1-3; 12-01 H vs Ipswich Town 2-0 |
 | Premier League | Crystal Palace | 9 | 9 | 1.80 | 1.80 | 1.214 | 1.214 | 12-27 H vs Arsenal 1-1; 12-20 A vs Sunderland 2-2; 12-13 H vs Manchester United 2-1; 12-05 A vs Aston Villa 3-3; 12-02 A vs Chelsea 1-2 |
-| Premier League | Everton | 5 | 10 | 1.00 | 2.00 | 0.674 | 1.349 | 12-26 H vs Sunderland 0-2; 12-20 A vs Nottingham Forest 1-2; 12-13 A vs Brighton & Hove Albion 1-2; 12-06 H vs Fulham 2-2; 12-02 A vs Aston Villa 1-2 |
+| Premier League | Everton | 4 | 8 | 0.80 | 1.60 | 0.540 | 1.079 | 12-29 H vs Manchester City 0-0; 12-26 H vs Sunderland 0-2; 12-20 A vs Nottingham Forest 1-2; 12-13 A vs Brighton & Hove Albion 1-2; 12-06 H vs Fulham 2-2 |
 | Premier League | Fulham | 3 | 12 | 0.60 | 2.40 | 0.405 | 1.619 | 12-26 H vs Brighton & Hove Albion 0-4; 12-19 A vs Leeds United 0-3; 12-12 H vs Brentford 0-2; 12-06 A vs Everton 2-2; 12-03 A vs Tottenham Hotspur 1-1 |
 | Premier League | Hull City | 6 | 8 | 1.20 | 1.60 | 0.809 | 1.079 | 12-29 H vs Leeds United 0-5; 12-26 H vs Liverpool 1-1; 12-19 A vs Manchester City 1-2; 12-14 H vs Tottenham Hotspur 2-0; 12-05 A vs AFC Bournemouth 2-0 |
 | Premier League | Ipswich Town | 1 | 11 | 0.20 | 2.20 | 0.135 | 1.484 | 12-26 H vs Brentford 0-0; 12-20 A vs Brighton & Hove Albion 0-4; 12-12 H vs Newcastle United 0-3; 12-05 A vs Leeds United 1-2; 12-01 A vs Coventry City 0-2 |
 | Premier League | Leeds United | 10 | 3 | 2.00 | 0.60 | 1.349 | 0.405 | 12-29 A vs Hull City 5-0; 12-26 A vs Aston Villa 0-2; 12-19 H vs Fulham 3-0; 12-12 A vs Liverpool 0-0; 12-05 H vs Ipswich Town 2-1 |
 | Premier League | Liverpool | 5 | 6 | 1.00 | 1.20 | 0.674 | 0.809 | 12-26 A vs Hull City 1-1; 12-19 H vs Tottenham Hotspur 2-1; 12-12 H vs Leeds United 0-0; 12-05 A vs Chelsea 0-3; 12-02 H vs Sunderland 2-1 |
-| Premier League | Manchester City | 10 | 6 | 2.00 | 1.20 | 1.349 | 0.809 | 12-26 A vs Newcastle United 2-1; 12-19 H vs Hull City 2-1; 12-12 H vs Chelsea 3-3; 12-05 A vs Brentford 1-1; 12-02 H vs Leeds United 2-0 |
+| Premier League | Manchester City | 8 | 6 | 1.60 | 1.20 | 1.079 | 0.809 | 12-29 A vs Everton 0-0; 12-26 A vs Newcastle United 2-1; 12-19 H vs Hull City 2-1; 12-12 H vs Chelsea 3-3; 12-05 A vs Brentford 1-1 |
 | Premier League | Manchester United | 9 | 8 | 1.80 | 1.60 | 1.214 | 1.079 | 12-27 H vs Nottingham Forest 2-0; 12-20 A vs Arsenal 2-3; 12-13 A vs Crystal Palace 1-2; 12-05 H vs Coventry City 3-1; 12-02 A vs Newcastle United 1-2 |
 | Premier League | Newcastle United | 10 | 5 | 2.00 | 1.00 | 1.349 | 0.674 | 12-26 H vs Manchester City 1-2; 12-19 A vs Brentford 4-1; 12-12 A vs Ipswich Town 3-0; 12-06 H vs Sunderland 0-1; 12-02 H vs Manchester United 2-1 |
 | Premier League | Nottingham Forest | 5 | 6 | 1.00 | 1.20 | 0.674 | 0.809 | 12-27 A vs Manchester United 0-2; 12-20 H vs Everton 2-1; 12-13 A vs Sunderland 2-2; 12-05 H vs Brighton & Hove Albion 0-0; 12-02 A vs Hull City 1-1 |
@@ -134,12 +134,12 @@ GF = goles a favor, GA = goles en contra en los últimos 5. Ataque = (GF/5) / pr
 | Serie A | Torino | 7 | 8 | 1.40 | 1.60 | 0.856 | 0.979 | 12-20 H vs Cagliari 1-0; 12-13 A vs Internazionale 3-3; 12-06 A vs Genoa 2-2; 11-28 H vs Lazio 1-2; 11-21 A vs Napoli 0-1 |
 | Serie A | Udinese | 6 | 8 | 1.20 | 1.60 | 0.734 | 0.979 | 12-20 A vs Genoa 2-0; 12-11 H vs Frosinone 2-3; 12-06 A vs Juventus 0-4; 11-29 H vs Fiorentina 1-0; 11-22 A vs Bologna 1-1 |
 | Serie A | Venezia | 3 | 7 | 0.60 | 1.40 | 0.367 | 0.856 | 12-20 H vs Monza 1-2; 12-12 A vs Cagliari 0-0; 12-07 H vs Sassuolo 2-1; 11-27 H vs Bologna 0-0; 11-22 A vs Juventus 0-4 |
-| Portuguese Primeira Liga | Académico de Viseu | 5 | 10 | 1.00 | 2.00 | 0.566 | 1.132 | 12-22 A vs Braga 2-3; 12-11 H vs Arouca 1-1; 12-06 A vs FC Famalicao 1-3; 11-28 H vs Alverca 1-2; 11-08 A vs C.D. Nacional 0-1 |
-| Portuguese Primeira Liga | Moreirense | 5 | 10 | 1.00 | 2.00 | 0.566 | 1.132 | 12-20 A vs C.D. Nacional 1-1; 12-13 H vs FC Famalicao 2-2; 12-07 A vs Alverca 2-4; 11-28 H vs Santa Clara 0-2; 11-07 A vs Sporting CP 0-1 |
-| Portuguese Primeira Liga | Rio Ave | 6 | 9 | 1.20 | 1.80 | 0.679 | 1.019 | 12-21 H vs Benfica 2-5; 12-12 A vs Maritimo 2-1; 12-06 H vs Casa Pia 2-2; 11-28 A vs Arouca 0-0; 11-08 H vs Braga 0-1 |
-| Portuguese Primeira Liga | Santa Clara | 9 | 5 | 1.80 | 1.00 | 1.019 | 0.566 | 12-27 H vs Estrela 4-0; 12-20 H vs Vitória de Guimaraes 1-1; 12-12 A vs Estoril 0-2; 12-05 H vs FC Porto 2-2; 11-28 A vs Moreirense 2-0 |
-| Portuguese Primeira Liga | Sporting CP | 11 | 5 | 2.20 | 1.00 | 1.245 | 0.566 | 12-22 H vs Estoril 3-1; 12-12 A vs Gil Vicente 4-0; 12-04 H vs Maritimo 3-2; 11-29 A vs FC Porto 0-2; 11-07 H vs Moreirense 1-0 |
-| Portuguese Primeira Liga | Vitória de Guimaraes | 5 | 5 | 1.00 | 1.00 | 0.566 | 0.566 | 12-20 A vs Santa Clara 1-1; 12-13 H vs Alverca 2-1; 12-06 A vs Estoril 0-0; 11-28 H vs Estrela 1-1; 11-08 H vs FC Porto 1-2 |
+| Portuguese Primeira Liga | Académico de Viseu | 5 | 10 | 1.00 | 2.00 | 0.561 | 1.123 | 12-22 A vs Braga 2-3; 12-11 H vs Arouca 1-1; 12-06 A vs FC Famalicao 1-3; 11-28 H vs Alverca 1-2; 11-08 A vs C.D. Nacional 0-1 |
+| Portuguese Primeira Liga | Moreirense | 5 | 10 | 1.00 | 2.00 | 0.561 | 1.123 | 12-20 A vs C.D. Nacional 1-1; 12-13 H vs FC Famalicao 2-2; 12-07 A vs Alverca 2-4; 11-28 H vs Santa Clara 0-2; 11-07 A vs Sporting CP 0-1 |
+| Portuguese Primeira Liga | Rio Ave | 6 | 9 | 1.20 | 1.80 | 0.674 | 1.011 | 12-21 H vs Benfica 2-5; 12-12 A vs Maritimo 2-1; 12-06 H vs Casa Pia 2-2; 11-28 A vs Arouca 0-0; 11-08 H vs Braga 0-1 |
+| Portuguese Primeira Liga | Santa Clara | 9 | 5 | 1.80 | 1.00 | 1.011 | 0.561 | 12-27 H vs Estrela 4-0; 12-20 H vs Vitória de Guimaraes 1-1; 12-12 A vs Estoril 0-2; 12-05 H vs FC Porto 2-2; 11-28 A vs Moreirense 2-0 |
+| Portuguese Primeira Liga | Sporting CP | 11 | 8 | 2.20 | 1.60 | 1.235 | 0.898 | 12-29 A vs Benfica 1-3; 12-22 H vs Estoril 3-1; 12-12 A vs Gil Vicente 4-0; 12-04 H vs Maritimo 3-2; 11-29 A vs FC Porto 0-2 |
+| Portuguese Primeira Liga | Vitória de Guimaraes | 5 | 5 | 1.00 | 1.00 | 0.561 | 0.561 | 12-20 A vs Santa Clara 1-1; 12-13 H vs Alverca 2-1; 12-06 A vs Estoril 0-0; 11-28 H vs Estrela 1-1; 11-08 H vs FC Porto 1-2 |
 
 ## (c) Promedios de liga usados y cómo se calcularon
 
@@ -147,9 +147,9 @@ Los promedios se calcularon desde los scoreboards de las últimas ~3 jornadas co
 
 | Liga | Jornadas usadas (fechas) | Partidos | Goles local | Goles visitante | Prom. goles/partido | Prom. local | Prom. visitante | Prom. por equipo |
 |---|---|---|---|---|---|---|---|---|
-| Argentine Liga Profesional de Fútbol |  | 0 | 0 | 0 | 3.037 | 1.606 | 1.431 | 1.518 |
-| Brazilian Serie A |  | 0 | 0 | 0 | 3.037 | 1.606 | 1.431 | 1.518 |
-| Colombian Primera A |  | 0 | 0 | 0 | 3.037 | 1.606 | 1.431 | 1.518 |
+| Argentine Liga Profesional de Fútbol |  | 0 | 0 | 0 | 3.040 | 1.611 | 1.429 | 1.520 |
+| Brazilian Serie A |  | 0 | 0 | 0 | 3.040 | 1.611 | 1.429 | 1.520 |
+| Colombian Primera A |  | 0 | 0 | 0 | 3.040 | 1.611 | 1.429 | 1.520 |
 | Danish Superliga | 20261120, 20261122, 20261123, 20261127, 20261129, 20261130, 20261205, 20261206, 20261207 | 18 | 28 | 22 | 2.778 | 1.556 | 1.222 | 1.389 |
 | Premier League | 20261213, 20261214, 20261219, 20261220, 20261221, 20261226, 20261227, 20261229, 20261230 | 29 | 42 | 44 | 2.966 | 1.448 | 1.517 | 1.483 |
 | LaLiga | 20261207, 20261209, 20261211, 20261212, 20261213, 20261214, 20261219, 20261220, 20261221 | 22 | 39 | 33 | 3.273 | 1.773 | 1.500 | 1.636 |
@@ -159,9 +159,9 @@ Los promedios se calcularon desde los scoreboards de las últimas ~3 jornadas co
 | Serie A | 20261206, 20261207, 20261211, 20261212, 20261213, 20261214, 20261218, 20261219, 20261220 | 26 | 42 | 43 | 3.269 | 1.615 | 1.654 | 1.635 |
 | Liga MX | 20261126, 20261128, 20261129, 20261202, 20261203, 20261205, 20261206, 20261210, 20261213 | 11 | 17 | 15 | 2.909 | 1.545 | 1.364 | 1.455 |
 | Eredivisie | 20261129, 20261204, 20261205, 20261206, 20261212, 20261213, 20261218, 20261219, 20261220 | 30 | 44 | 39 | 2.767 | 1.467 | 1.300 | 1.383 |
-| Portuguese Primeira Liga | 20261214, 20261219, 20261220, 20261221, 20261222, 20261227, 20261228, 20261229, 20261230 | 15 | 28 | 25 | 3.533 | 1.867 | 1.667 | 1.767 |
+| Portuguese Primeira Liga | 20261214, 20261219, 20261220, 20261221, 20261222, 20261227, 20261228, 20261229, 20261230 | 16 | 31 | 26 | 3.562 | 1.938 | 1.625 | 1.781 |
 | Turkish Super Lig | 20261207, 20261211, 20261212, 20261213, 20261214, 20261218, 20261219, 20261220, 20261221 | 19 | 25 | 23 | 2.526 | 1.316 | 1.211 | 1.263 |
-| MLS |  | 0 | 0 | 0 | 3.037 | 1.606 | 1.431 | 1.518 |
+| MLS |  | 0 | 0 | 0 | 3.040 | 1.611 | 1.429 | 1.520 |
 
 **Fórmulas aplicadas:**
 
