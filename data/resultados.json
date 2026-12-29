@@ -1,6 +1,6 @@
 {
  "fecha_calculo": "2026-12-29",
- "generado_en_mx": "2026-12-29T12:54:02-06:00",
+ "generado_en_mx": "2026-12-29T13:55:59-06:00",
  "nota": "Recomendación: el pick con más probabilidad entre los de EV ≥ +5% en todos los mercados; color por la base de Luis (regla v5): verde (prob ≥ 60% y momio ≥ 2.0), amarillo (EV ≥ 0 y prob ≥ 25% y momio < 8.0) o rojo (todo lo demás: EV < 0, prob < 25% o momio ≥ 8.0). Alternativa amarilla: mayor EV entre los picks amarillos, distinto de la recomendación y con EV ≥ +50%. La columna en vivo usa el último snapshot del log (data/live-log); sin snapshots es 'sin datos', nunca inventada. La predicción en vivo invierte el xG de las probabilidades publicadas (no las ajustadas por XI).",
  "partidos": [
   {
@@ -1328,9 +1328,9 @@
    "recomendacion": {
     "pick": "Total 3.5 menos",
     "mercado": "Total 3.5",
-    "momio": 1.325,
+    "momio": 1.324,
     "prob": 90.6,
-    "ev": 0.1998827068696467,
+    "ev": 0.1989771350154057,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
@@ -1919,33 +1919,33 @@
    "recomendacion": {
     "pick": "Total 3.5 menos",
     "mercado": "Total 3.5",
-    "momio": 1.25,
+    "momio": 1.28,
     "prob": 93.5,
-    "ev": 0.16836760528705952,
+    "ev": 0.19640842781394907,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
     "alternativa_amarilla": {
      "pick": "DNB local",
      "mercado": "DNB",
-     "momio": 3.398,
+     "momio": 3.422,
      "prob": 58.6,
-     "ev": 0.9911468742413554
+     "ev": 1.0052103012518887
     },
     "mejor_valor": {
      "pick": "DNB local",
      "mercado": "DNB",
-     "momio": 3.398,
+     "momio": 3.422,
      "prob": 58.6,
-     "ev": 0.9911468742413554,
+     "ev": 1.0052103012518887,
      "color": "amarillo"
     },
     "mejor_verde": {
-     "pick": "Doble 1X",
-     "mercado": "Doble",
-     "momio": 2.019,
+     "pick": "Spread local +0.5",
+     "mercado": "Spread",
+     "momio": 2.05,
      "prob": 72.4,
-     "ev": 0.4611946581951396,
+     "ev": 0.4836300392768875,
      "color": "verde"
     }
    },
@@ -1973,33 +1973,33 @@
    "recomendacion": {
     "pick": "Total 3.5 menos",
     "mercado": "Total 3.5",
-    "momio": 1.42,
+    "momio": 1.33,
     "prob": 90.3,
-    "ev": 0.28252002879665095,
+    "ev": 0.20123354809827187,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
     "alternativa_amarilla": {
      "pick": "Total 1.5 menos",
      "mercado": "Total 1.5",
-     "momio": 4.1,
+     "momio": 3.6,
      "prob": 48.6,
-     "ev": 0.9918610407284438
+     "ev": 0.7489511577127801
     },
     "mejor_valor": {
      "pick": "Total 1.5 menos",
      "mercado": "Total 1.5",
-     "momio": 4.1,
+     "momio": 3.6,
      "prob": 48.6,
-     "ev": 0.9918610407284438,
+     "ev": 0.7489511577127801,
      "color": "amarillo"
     },
     "mejor_verde": {
      "pick": "BTTS No",
      "mercado": "BTTS",
-     "momio": 2.3,
+     "momio": 2.15,
      "prob": 60.9,
-     "ev": 0.40033832155784377,
+     "ev": 0.30901190928233224,
      "color": "verde"
     }
    },
@@ -2060,10 +2060,10 @@
    "liga": "Portuguese Primeira Liga",
    "home": "Casa Pia",
    "away": "FC Famalicao",
-   "estado": "pre",
+   "estado": "in",
    "marcador": {
     "local": 0,
-    "visita": 0
+    "visita": 1
    },
    "recomendacion": {
     "pick": "Córners menos 9.5",
@@ -2088,10 +2088,27 @@
    "acierto": null,
    "acierto_texto": "Pendiente",
    "vivo": {
-    "tiene_datos": false,
-    "motivo": "sin snapshots en data/live-log",
-    "ultimo_snapshot": null,
-    "prediccion": null,
+    "tiene_datos": true,
+    "motivo": null,
+    "ultimo_snapshot": {
+     "cuando": "2026-12-29T19:09:57Z",
+     "minuto": "25'",
+     "marcador": [
+      0,
+      1
+     ],
+     "tda": [
+      0,
+      1
+     ],
+     "rojas": []
+    },
+    "prediccion": {
+     "favorito": "Visita",
+     "p1": 7.0,
+     "px": 18.7,
+     "p2": 74.3
+    },
     "acierto": null
    }
   },
@@ -2104,11 +2121,11 @@
    "estado": "pre",
    "marcador": null,
    "recomendacion": {
-    "pick": "Spread local +0.5",
-    "mercado": "Spread",
-    "momio": 1.526315789473684,
+    "pick": "Doble 1X",
+    "mercado": "Doble",
+    "momio": 1.518,
     "prob": 76.6,
-    "ev": 0.1684609358101128,
+    "ev": 0.16209483829776827,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
@@ -2233,9 +2250,9 @@
    "recomendacion": {
     "pick": "Total 1.5 más",
     "mercado": "Total 1.5",
-    "momio": 1.215,
+    "momio": 1.22,
     "prob": 88.6,
-    "ev": 0.07625407899707848,
+    "ev": 0.08068310812875357,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
@@ -2243,9 +2260,9 @@
     "mejor_valor": {
      "pick": "Total 3.5 más",
      "mercado": "Total 3.5",
-     "momio": 2.75,
+     "momio": 2.788,
      "prob": 51.0,
-     "ev": 0.4037430870657248,
+     "ev": 0.4231402642688147,
      "color": "amarillo"
     },
     "mejor_verde": {
@@ -2364,9 +2381,9 @@
     "mejor_valor": {
      "pick": "Total 1.5 menos",
      "mercado": "Total 1.5",
-     "momio": 3.683,
+     "momio": 3.7,
      "prob": 32.7,
-     "ev": 0.20418703937216365,
+     "ev": 0.20974532872033835,
      "color": "amarillo"
     },
     "mejor_verde": null
