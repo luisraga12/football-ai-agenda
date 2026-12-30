@@ -14,16 +14,16 @@
 | 2026-12-29 | Tottenham Hotspur vs Brighton & Hove Albion | 3.35 / 3.45 / 2.15 | +1.2% / -4.0% / -9.7% | 2.5 (1.83 / 1.95) | -14.5% / +4.2% | +0.5 (1.67 / 2.05) | -3.3% / -13.9% | 39.1% | Menos 2.5 | +4.2% | 🟡 Amarillo |
 | 2026-12-29 | Benfica vs Sporting CP | 1.62 / 4.10 / 5.00 | -25.3% / +12.8% / +32.6% | 3.5 (2.25 / 1.61) | +11.1% / -18.7% | -0.5 (1.59 / 2.20) | -27.0% / +18.9% | 60.3% | Visita | +32.6% | 🟡 Amarillo |
 | 2026-12-29 | Casa Pia vs FC Famalicao | 3.00 / 3.15 / 2.45 | -5.6% / -5.9% / -5.2% | 2.5 (2.15 / 1.65) | +15.3% / -23.7% | +0.5 (1.54 / 2.30) | -5.5% / -11.0% | 53.8% | Más 2.5 | +15.3% | 🟡 Amarillo |
-| 2026-12-30 | Aston Villa vs Liverpool | 2.50 / 3.85 / 2.55 | +25.4% / +1.6% / -40.2% | 3.5 (2.00 / 1.83) | -29.2% / +18.5% | -0.5 (2.35 / 1.53) | +17.9% / -23.9% | 49.5% | Local | +25.4% | 🟡 Amarillo |
-| 2026-12-30 | Coventry City vs Brentford | 4.50 / 4.10 / 1.71 | +23.3% / +14.0% / -23.2% | 2.5 (1.62 / 2.30) | -11.4% / +4.7% | +0.5 (2.10 / 1.65) | +15.9% / -26.3% | 52.4% | Córners menos 9.5 | +34.6% | 🟢 Verde |
-| 2026-12-30 | Crystal Palace vs AFC Bournemouth | 3.70 / 3.50 / 2.00 | +95.9% / -5.7% / -59.8% | 2.5 (1.83 / 1.95) | -2.0% / -9.2% | +0.5 (1.77 / 1.95) | +41.3% / -60.7% | 47.8% | Local | +95.9% | 🟡 Amarillo |
-| 2026-12-30 | Fulham vs Arsenal | 7.00 / 4.10 / 1.53 | +30.1% / -14.7% / -7.5% | 2.5 (2.00 / 1.80) | +26.1% / -33.5% | +1.5 (1.49 / 2.45) | -41.4% / +48.5% | 49.3% | Total 3.5 más | +55.7% | 🟡 Amarillo |
+| 2026-12-30 | Aston Villa vs Liverpool | 2.50 / 3.75 / 2.65 | +25.4% / -1.0% / -37.9% | 3.5 (2.00 / 1.83) | -29.2% / +18.5% | -0.5 (2.35 / 1.53) | +17.9% / -23.9% | 49.5% | Local | +25.4% | 🟡 Amarillo |
+| 2026-12-30 | Coventry City vs Brentford | 4.40 / 4.00 / 1.74 | +20.5% / +11.2% / -22.0% | 2.5 (1.61 / 2.30) | -12.5% / +4.7% | +0.5 (2.05 / 1.69) | +13.2% / -24.3% | 52.4% | Córners menos 9.5 | +34.6% | 🟢 Verde |
+| 2026-12-30 | Crystal Palace vs AFC Bournemouth | 3.60 / 3.60 / 2.05 | +90.6% / -3.0% / -58.7% | 2.5 (1.77 / 2.05) | -5.4% / -4.6% | +0.5 (1.74 / 1.95) | +39.0% / -60.7% | 47.8% | DNB local | +91.1% | 🟢 Verde |
+| 2026-12-30 | Fulham vs Arsenal | 6.00 / 4.10 / 1.56 | +11.5% / -14.7% / -5.7% | 2.5 (1.95 / 1.83) | +23.1% / -32.2% | +0.5 (2.40 / 1.50) | -5.5% / -9.1% | 49.3% | Total 3.5 más | +65.9% | 🟡 Amarillo |
 | 2026-12-30 | Ipswich Town vs Chelsea | 5.00 / 3.95 / 1.69 | -7.1% / -20.9% / +3.7% | 2.5 (1.77 / 2.05) | +8.5% / -20.7% | +0.5 (2.15 / 1.62) | -17.0% / -0.2% | 42.1% | Total 3.5 más | +26.6% | 🟡 Amarillo |
-| 2026-12-30 | Manchester United vs Sunderland | 1.54 / 4.40 / 6.00 | -28.2% / +21.4% / +54.7% | 2.5 (1.71 / 2.15) | +2.2% / -13.2% | -1.5 (2.40 / 1.51) | -26.8% / +5.1% | 58.4% | DNB visitante | +56.3% | 🟡 Amarillo |
-| 2026-12-30 | Newcastle United vs Nottingham Forest | 1.95 / 3.65 / 3.80 | +0.6% / +2.6% / -22.6% | 2.5 (1.77 / 2.05) | -7.7% / -2.0% | -0.5 (1.87 / 1.83) | -3.7% / -11.1% | 50.0% | Total 1.5 menos | +26.7% | 🟡 Amarillo |
+| 2026-12-30 | Manchester United vs Sunderland | 1.51 / 4.40 / 6.50 | -29.5% / +21.4% / +67.5% | 2.5 (1.65 / 2.25) | -1.9% / -9.1% | -1.5 (2.30 / 1.56) | -29.8% / +8.1% | 58.4% | Visita | +67.5% | 🟡 Amarillo |
+| 2026-12-30 | Newcastle United vs Nottingham Forest | 1.91 / 3.65 / 3.90 | -1.6% / +2.6% / -20.6% | 2.5 (1.77 / 2.05) | -7.7% / -2.0% | -0.5 (1.83 / 1.87) | -5.5% / -9.4% | 50.0% | Total 1.5 menos | +28.3% | 🟡 Amarillo |
 | 2026-12-30 | Estoril vs Alverca | 2.65 / 3.40 / 2.60 | -19.8% / -8.6% / +11.5% | 2.5 (1.83 / 1.91) | +1.2% / -14.5% | +0.5 (1.48 / 2.45) | -15.7% / +5.0% | 50.3% | Visita | +11.5% | 🟡 Amarillo |
 
-**Resumen:** 1 verdes, 14 amarillos, 1 rojos, 0 pendientes, 0 terminados sin momio.
+**Resumen:** 2 verdes, 13 amarillos, 1 rojos, 0 pendientes, 0 terminados sin momio.
 Único(s) sin valor: FC Porto–C.D. Nacional (mejor EV +88.3%, Empate).
 
 **Advertencia:** el modelo Poisson usa solo los últimos partidos por equipo y puede exagerar rachas; los EV extremos reflejan desacuerdo fuerte entre el modelo y el mercado, no una certeza.

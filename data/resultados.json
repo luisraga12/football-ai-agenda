@@ -1,6 +1,6 @@
 {
  "fecha_calculo": "2026-12-30",
- "generado_en_mx": "2026-12-30T11:54:06-06:00",
+ "generado_en_mx": "2026-12-30T12:56:40-06:00",
  "nota": "Recomendación: el pick con más probabilidad entre los de EV ≥ +5% en todos los mercados; color por la base de Luis (regla v5): verde (prob ≥ 60% y momio ≥ 2.0), amarillo (EV ≥ 0 y prob ≥ 25% y momio < 8.0) o rojo (todo lo demás: EV < 0, prob < 25% o momio ≥ 8.0). Alternativa amarilla: mayor EV entre los picks amarillos, distinto de la recomendación y con EV ≥ +50%. La columna en vivo usa el último snapshot del log (data/live-log); sin snapshots es 'sin datos', nunca inventada. La predicción en vivo invierte el xG de las probabilidades publicadas (no las ajustadas por XI).",
  "partidos": [
   {
@@ -2207,13 +2207,16 @@
    "home": "Aston Villa",
    "away": "Liverpool",
    "estado": "pre",
-   "marcador": null,
+   "marcador": {
+    "local": 0,
+    "visita": 0
+   },
    "recomendacion": {
     "pick": "Doble 1X",
     "mercado": "Doble",
-    "momio": 1.49,
+    "momio": 1.485,
     "prob": 76.6,
-    "ev": 0.14065962388911357,
+    "ev": 0.13683190703042536,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
@@ -2251,7 +2254,10 @@
    "home": "Coventry City",
    "away": "Brentford",
    "estado": "pre",
-   "marcador": null,
+   "marcador": {
+    "local": 0,
+    "visita": 0
+   },
    "recomendacion": {
     "pick": "Total 3.5 menos",
     "mercado": "Total 3.5",
@@ -2296,37 +2302,40 @@
    "home": "Crystal Palace",
    "away": "AFC Bournemouth",
    "estado": "pre",
-   "marcador": null,
+   "marcador": {
+    "local": 0,
+    "visita": 0
+   },
    "recomendacion": {
     "pick": "Spread local +0.5",
     "mercado": "Spread",
-    "momio": 1.7692307692307692,
+    "momio": 1.7407407407407407,
     "prob": 79.9,
-    "ev": 0.41322677591314094,
+    "ev": 0.39046950093869426,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
     "alternativa_amarilla": {
      "pick": "Local",
      "mercado": "1X2",
-     "momio": 3.7,
+     "momio": 3.6,
      "prob": 52.9,
-     "ev": 0.9586351288666075
+     "ev": 0.9056990443026449
     },
     "mejor_valor": {
-     "pick": "Local",
-     "mercado": "1X2",
-     "momio": 3.7,
-     "prob": 52.9,
-     "ev": 0.9586351288666075,
-     "color": "amarillo"
+     "pick": "DNB local",
+     "mercado": "DNB",
+     "momio": 2.637,
+     "prob": 72.5,
+     "ev": 0.9107060226027095,
+     "color": "verde"
     },
     "mejor_verde": {
      "pick": "DNB local",
      "mercado": "DNB",
-     "momio": 2.586,
+     "momio": 2.637,
      "prob": 72.5,
-     "ev": 0.8737526638037947,
+     "ev": 0.9107060226027095,
      "color": "verde"
     }
    },
@@ -2347,37 +2356,40 @@
    "home": "Fulham",
    "away": "Arsenal",
    "estado": "pre",
-   "marcador": null,
+   "marcador": {
+    "local": 0,
+    "visita": 0
+   },
    "recomendacion": {
     "pick": "Total 1.5 más",
     "mercado": "Total 1.5",
-    "momio": 1.25,
+    "momio": 1.28,
     "prob": 88.6,
-    "ev": 0.10725728291880499,
+    "ev": 0.1338314577088564,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
     "alternativa_amarilla": {
      "pick": "Total 3.5 más",
      "mercado": "Total 3.5",
-     "momio": 3.05,
+     "momio": 3.25,
      "prob": 51.0,
-     "ev": 0.5568786965638037
+     "ev": 0.6589691028958564
     },
     "mejor_valor": {
      "pick": "Total 3.5 más",
      "mercado": "Total 3.5",
-     "momio": 3.05,
+     "momio": 3.25,
      "prob": 51.0,
-     "ev": 0.5568786965638037,
+     "ev": 0.6589691028958564,
      "color": "amarillo"
     },
     "mejor_verde": {
-     "pick": "Spread visitante -1.5",
-     "mercado": "Spread",
-     "momio": 2.45,
+     "pick": "AH visitante -1.5",
+     "mercado": "AH",
+     "momio": 2.419,
      "prob": 60.6,
-     "ev": 0.4851526155008703,
+     "ev": 0.4663608885292265,
      "color": "verde"
     }
    },
@@ -2398,7 +2410,10 @@
    "home": "Ipswich Town",
    "away": "Chelsea",
    "estado": "pre",
-   "marcador": null,
+   "marcador": {
+    "local": 0,
+    "visita": 0
+   },
    "recomendacion": {
     "pick": "Total 1.5 más",
     "mercado": "Total 1.5",
@@ -2436,29 +2451,32 @@
    "home": "Manchester United",
    "away": "Sunderland",
    "estado": "pre",
-   "marcador": null,
+   "marcador": {
+    "local": 0,
+    "visita": 0
+   },
    "recomendacion": {
     "pick": "AH visitante +1.5",
     "mercado": "AH",
-    "momio": 1.505,
+    "momio": 1.503,
     "prob": 70.9,
-    "ev": 0.06738030081013724,
+    "ev": 0.06596185522766529,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
     "alternativa_amarilla": {
-     "pick": "DNB visitante",
-     "mercado": "DNB",
-     "momio": 4.391,
-     "prob": 35.6,
-     "ev": 0.5631888217094214
+     "pick": "Visita",
+     "mercado": "1X2",
+     "momio": 6.5,
+     "prob": 25.8,
+     "ev": 0.6754640655256643
     },
     "mejor_valor": {
-     "pick": "DNB visitante",
-     "mercado": "DNB",
-     "momio": 4.391,
-     "prob": 35.6,
-     "ev": 0.5631888217094214,
+     "pick": "Visita",
+     "mercado": "1X2",
+     "momio": 6.5,
+     "prob": 25.8,
+     "ev": 0.6754640655256643,
      "color": "amarillo"
     },
     "mejor_verde": null
@@ -2480,13 +2498,16 @@
    "home": "Newcastle United",
    "away": "Nottingham Forest",
    "estado": "pre",
-   "marcador": null,
+   "marcador": {
+    "local": 0,
+    "visita": 0
+   },
    "recomendacion": {
     "pick": "Total 3.5 menos",
     "mercado": "Total 3.5",
-    "momio": 1.35,
+    "momio": 1.37,
     "prob": 79.6,
-    "ev": 0.07444706312843263,
+    "ev": 0.09036479739700187,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
@@ -2494,9 +2515,9 @@
     "mejor_valor": {
      "pick": "Total 1.5 menos",
      "mercado": "Total 1.5",
-     "momio": 3.875,
+     "momio": 3.925,
      "prob": 32.7,
-     "ev": 0.2669630131868408,
+     "ev": 0.28331092303441285,
      "color": "amarillo"
     },
     "mejor_verde": null
@@ -2518,7 +2539,10 @@
    "home": "Estoril",
    "away": "Alverca",
    "estado": "pre",
-   "marcador": null,
+   "marcador": {
+    "local": 0,
+    "visita": 0
+   },
    "recomendacion": {
     "pick": "DNB visitante",
     "mercado": "DNB",
