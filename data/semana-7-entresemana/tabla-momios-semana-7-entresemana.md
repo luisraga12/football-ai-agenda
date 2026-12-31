@@ -1,6 +1,6 @@
 # Tabla de momios y valor esperado — Semana 7 entre semana (Football AI Agenda)
 
-**Partidos:** 2026-12-28 al 2026-12-31, horas de Monterrey (CST). **Fuente de momios:** ESPN (API pública sin clave), DraftKings salvo que se indique otro proveedor. **Fecha de consulta:** 2026-12-30.
+**Partidos:** 2026-12-28 al 2026-12-31, horas de Monterrey (CST). **Fuente de momios:** ESPN (API pública sin clave), DraftKings salvo que se indique otro proveedor. **Fecha de consulta:** 2026-12-31.
 
 **Método:** EV = probabilidad Poisson (tabla-poisson-semana-7-entresemana.md) × momio decimal − 1. Probabilidades calibradas (28 nov 2026): se encogen hacia las tasas base reales (α=0.35) antes de calcular el EV; la probabilidad cruda queda en prob_cruda de ev.json. Semáforo (base de Luis, regla v5): verde prob ≥ 60% y momio ≥ 2.0; amarillo EV ≥ 0 y prob ≥ 25% y momio < 8.0; rojo todo lo demás (EV < 0, prob < 25% o momio ≥ 8.0). La línea del total varía por partido (la publicada por DraftKings: 2.5, 3.5 o 4.5); el P(over) se calculó para esa línea desde los xG. BTTS: probabilidad Poisson completa (ambos anotan); el EV se calcula solo con momio BSD (llave 'bsd' en momios.json); sin esa llave no lleva EV porque ESPN/DraftKings no trae momio de BTTS en esta fuente.
 
@@ -18,12 +18,12 @@
 | 2026-12-30 | Coventry City vs Brentford | 4.20 / 3.90 / 1.80 | +15.1% / +8.5% / -19.4% | 2.5 (1.65 / 2.25) | -10.3% / +2.4% | +0.5 (2.00 / 1.74) | +10.4% / -22.0% | 52.4% | Local | +15.1% | 🟡 Amarillo |
 | 2026-12-30 | Crystal Palace vs AFC Bournemouth | 3.40 / 3.55 / 2.10 | +80.0% / -4.4% / -57.7% | 2.5 (1.80 / 2.00) | -3.7% / -7.0% | +0.5 (1.71 / 2.00) | +36.9% / -59.8% | 47.8% | Local | +80.0% | 🟡 Amarillo |
 | 2026-12-30 | Fulham vs Arsenal | 6.50 / 4.10 / 1.54 | +20.8% / -14.7% / -6.6% | 2.5 (1.91 / 1.87) | +20.3% / -30.9% | +0.5 (2.45 / 1.50) | -3.5% / -9.1% | 49.3% | AH visitante -1.5 | +50.0% | 🟢 Verde |
-| 2026-12-30 | Ipswich Town vs Chelsea | 5.00 / 3.95 / 1.69 | -7.1% / -20.9% / +3.7% | 2.5 (1.80 / 2.00) | +10.4% / -22.6% | +0.5 (2.15 / 1.62) | -17.0% / -0.2% | 42.1% | Más 2.5 | +10.4% | 🟡 Amarillo |
+| 2026-12-30 | Ipswich Town vs Chelsea | 5.00 / 3.95 / 1.69 | -7.1% / -20.9% / +3.7% | 2.5 (1.80 / 2.00) | +10.4% / -22.6% | +0.5 (2.15 / 1.62) | -17.0% / -0.2% | 42.1% | AH visitante -1.5 | +69.6% | 🟢 Verde |
 | 2026-12-30 | Manchester United vs Sunderland | 1.51 / 4.40 / 6.50 | -29.5% / +21.4% / +67.5% | 2.5 (1.65 / 2.25) | -1.9% / -9.1% | -1.5 (2.25 / 1.57) | -31.4% / +9.2% | 58.4% | Visita | +67.5% | 🟡 Amarillo |
 | 2026-12-30 | Newcastle United vs Nottingham Forest | 1.91 / 3.65 / 3.90 | -1.6% / +2.6% / -20.6% | 2.5 (1.77 / 2.05) | -7.7% / -2.0% | -0.5 (1.83 / 1.87) | -5.5% / -9.4% | 50.0% | Empate | +2.6% | 🟡 Amarillo |
 | 2026-12-30 | Estoril vs Alverca | 2.85 / 3.35 / 2.45 | -13.8% / -10.0% / +5.0% | 2.5 (1.77 / 1.95) | -2.3% / -12.5% | +0.5 (1.54 / 2.30) | -12.0% / -1.4% | 50.3% | Visita | +5.0% | 🟡 Amarillo |
 
-**Resumen:** 1 verdes, 14 amarillos, 1 rojos, 0 pendientes, 0 terminados sin momio.
+**Resumen:** 2 verdes, 13 amarillos, 1 rojos, 0 pendientes, 0 terminados sin momio.
 Único(s) sin valor: FC Porto–C.D. Nacional (mejor EV +88.3%, Empate).
 
 **Advertencia:** el modelo Poisson usa solo los últimos partidos por equipo y puede exagerar rachas; los EV extremos reflejan desacuerdo fuerte entre el modelo y el mercado, no una certeza.
