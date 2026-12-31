@@ -21,7 +21,7 @@
 | 2026-12-30 | Ipswich Town vs Chelsea | 5.00 / 3.95 / 1.69 | -7.1% / -20.9% / +3.7% | 2.5 (1.80 / 2.00) | +10.4% / -22.6% | +0.5 (2.15 / 1.62) | -17.0% / -0.2% | 42.1% | AH visitante -1.5 | +69.6% | 🟢 Verde |
 | 2026-12-30 | Manchester United vs Sunderland | 1.51 / 4.40 / 6.50 | -29.5% / +21.4% / +67.5% | 2.5 (1.65 / 2.25) | -1.9% / -9.1% | -1.5 (2.25 / 1.57) | -31.4% / +9.2% | 58.4% | Visita | +67.5% | 🟡 Amarillo |
 | 2026-12-30 | Newcastle United vs Nottingham Forest | 1.91 / 3.65 / 3.90 | -1.6% / +2.6% / -20.6% | 2.5 (1.77 / 2.05) | -7.7% / -2.0% | -0.5 (1.83 / 1.87) | -5.5% / -9.4% | 50.0% | Empate | +2.6% | 🟡 Amarillo |
-| 2026-12-30 | Estoril vs Alverca | 2.85 / 3.35 / 2.45 | -13.8% / -10.0% / +5.0% | 2.5 (1.77 / 1.95) | -2.3% / -12.5% | +0.5 (1.54 / 2.30) | -12.0% / -1.4% | 50.3% | Visita | +5.0% | 🟡 Amarillo |
+| 2026-12-30 | Estoril vs Alverca | 2.85 / 3.35 / 2.45 | -13.8% / -10.0% / +5.0% | 2.5 (1.77 / 1.95) | -2.3% / -12.5% | +0.5 (1.54 / 2.30) | -12.0% / -1.4% | 50.3% | AH visitante -0.5 | +6.5% | 🟡 Amarillo |
 
 **Resumen:** 2 verdes, 13 amarillos, 1 rojos, 0 pendientes, 0 terminados sin momio.
 Único(s) sin valor: FC Porto–C.D. Nacional (mejor EV +88.3%, Empate).
