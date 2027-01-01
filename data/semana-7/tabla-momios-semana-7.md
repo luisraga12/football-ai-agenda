@@ -1,18 +1,18 @@
 # Tabla de momios y valor esperado — Semana 7 (Football AI Agenda)
 
-**Partidos:** 2027-01-01 al 2027-01-03, horas de Monterrey (CST). **Fuente de momios:** ESPN (API pública sin clave), DraftKings salvo que se indique otro proveedor. **Fecha de consulta:** 2026-12-31.
+**Partidos:** 2027-01-01 al 2027-01-03, horas de Monterrey (CST). **Fuente de momios:** ESPN (API pública sin clave), DraftKings salvo que se indique otro proveedor. **Fecha de consulta:** 2027-01-01.
 
 **Método:** EV = probabilidad Poisson (tabla-poisson-semana-7.md) × momio decimal − 1. Probabilidades calibradas (28 nov 2026): se encogen hacia las tasas base reales (α=0.35) antes de calcular el EV; la probabilidad cruda queda en prob_cruda de ev.json. Semáforo (base de Luis, regla v5): verde prob ≥ 60% y momio ≥ 2.0; amarillo EV ≥ 0 y prob ≥ 25% y momio < 8.0; rojo todo lo demás (EV < 0, prob < 25% o momio ≥ 8.0). La línea del total varía por partido (la publicada por DraftKings: 2.5, 3.5 o 4.5); el P(over) se calculó para esa línea desde los xG. BTTS: probabilidad Poisson completa (ambos anotan); el EV se calcula solo con momio BSD (llave 'bsd' en momios.json); sin esa llave no lleva EV porque ESPN/DraftKings no trae momio de BTTS en esta fuente.
 
 | Fecha | Partido | 1X2 (decimal) | EV 1 / X / 2 | Total (línea) | EV Más / Menos | Spread (línea local) | EV Spread local / visitante | P(BTTS) | Mejor pick | EV | Semáforo |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 2027-01-01 | Leeds United vs Everton | 1.83 / 3.55 / 4.60 | -0.8% / -4.1% / -13.0% | 2.5 (2.05 / 1.74) | +4.3% / -14.5% | -0.5 (1.77 / 1.95) | -4.3% / -10.4% | 44.7% | Córners más 9.5 | +14.0% | 🟡 Amarillo |
-| 2027-01-02 | AFC Bournemouth vs Aston Villa | 2.30 / 3.70 / 2.90 | -33.0% / -13.8% / +37.9% | 2.5 (1.59 / 2.35) | +3.7% / -18.5% | -0.5 (2.20 / 1.61) | -35.9% / +13.8% | 53.8% | Total 3.5 más | +47.8% | 🟡 Amarillo |
-| 2027-01-02 | Arsenal vs Ipswich Town | 1.17 / 8.00 / 14.00 | -15.7% / +45.7% / +39.7% | 3.5 (2.10 / 1.74) | -4.8% / -4.9% | -2.5 (2.15 / 1.61) | -0.9% / -13.4% | 41.5% | Empate | +45.7% | 🔴 Rojo |
+| 2027-01-01 | Leeds United vs Everton | 1.83 / 3.55 / 4.60 | -0.8% / -4.1% / -13.0% | 2.5 (2.05 / 1.77) | +4.3% / -13.1% | -0.5 (1.74 / 1.95) | -5.9% / -10.4% | 44.7% | Córners más 9.5 | +14.0% | 🟡 Amarillo |
+| 2027-01-02 | AFC Bournemouth vs Aston Villa | 2.30 / 3.70 / 2.90 | -33.0% / -13.8% / +37.9% | 2.5 (1.59 / 2.35) | +3.7% / -18.5% | -0.5 (2.15 / 1.61) | -37.4% / +13.8% | 53.8% | Total 3.5 más | +47.8% | 🟡 Amarillo |
+| 2027-01-02 | Arsenal vs Ipswich Town | 1.17 / 8.00 / 14.00 | -15.7% / +45.7% / +39.7% | 3.5 (2.10 / 1.74) | -4.8% / -4.9% | -2.5 (2.20 / 1.61) | +1.4% / -13.4% | 41.5% | Empate | +45.7% | 🔴 Rojo |
 | 2027-01-02 | Brentford vs Crystal Palace | 1.61 / 4.40 / 5.00 | -32.6% / +27.6% / +45.3% | 3.5 (2.40 / 1.57) | -25.4% / +8.3% | -0.5 (1.56 / 2.30) | -34.7% / +33.5% | 56.1% | Córners menos 9.5 | +75.4% | 🟢 Verde |
 | 2027-01-02 | Brighton & Hove Albion vs Manchester United | 1.80 / 4.20 / 3.90 | -17.1% / +25.2% / -5.8% | 3.5 (2.30 / 1.62) | -63.6% / +36.7% | -0.5 (1.74 / 1.95) | -19.8% / +5.3% | 48.1% | Total 1.5 menos | +91.8% | 🟡 Amarillo |
-| 2027-01-02 | Liverpool vs Coventry City | 1.24 / 7.00 / 10.50 | -17.0% / +46.6% / +24.7% | 3.5 (1.87 / 1.95) | -4.0% / -5.0% | -1.5 (1.62 / 2.15) | -24.3% / +14.8% | 54.4% | Empate | +46.6% | 🔴 Rojo |
-| 2027-01-02 | Nottingham Forest vs Fulham | 1.87 / 3.60 / 4.20 | +0.4% / -2.0% / -19.8% | 2.5 (1.95 / 1.83) | +3.2% / -13.6% | -0.5 (1.80 / 1.91) | -3.4% / -11.6% | 49.3% | Córners menos 9.5 | +29.3% | 🟡 Amarillo |
+| 2027-01-02 | Liverpool vs Coventry City | 1.24 / 7.00 / 10.50 | -17.0% / +46.6% / +24.7% | 3.5 (1.87 / 1.91) | -4.0% / -7.1% | -1.5 (1.62 / 2.15) | -24.3% / +14.8% | 54.4% | Empate | +46.6% | 🔴 Rojo |
+| 2027-01-02 | Nottingham Forest vs Fulham | 1.87 / 3.60 / 4.20 | +0.4% / -2.0% / -19.8% | 2.5 (2.00 / 1.83) | +5.7% / -13.6% | -0.5 (1.80 / 1.87) | -3.4% / -13.4% | 49.3% | Córners menos 9.5 | +29.3% | 🟡 Amarillo |
 | 2027-01-02 | Sunderland vs Hull City | 2.05 / 3.30 / 3.95 | -3.6% / -3.2% / -6.5% | 2.5 (2.25 / 1.67) | +17.3% / -20.2% | -0.5 (1.91 / 1.77) | -10.2% / -6.3% | 52.4% | Más 2.5 | +17.3% | 🟡 Amarillo |
 | 2027-01-02 | Espanyol vs Barcelona | 14.00 / 8.00 / 1.17 | +107.4% / +105.6% / -30.6% | 3.5 (1.71 / 2.15) | -80.8% / +90.9% | +2.5 (1.67 / 2.05) | -6.3% / -10.3% | 46.0% | Total 1.5 menos | +260.2% | 🟡 Amarillo |
 | 2027-01-02 | Levante vs Valencia | 2.65 / 3.30 / 2.70 | -22.6% / -5.0% / +13.4% | 2.5 (2.00 / 1.80) | +5.2% / -14.7% | -0.5 (2.45 / 1.48) | -28.4% / +4.5% | 51.4% | Visita | +13.4% | 🟡 Amarillo |
@@ -20,14 +20,14 @@
 | 2027-01-02 | Real Sociedad vs Osasuna | 1.65 / 4.20 / 4.90 | -16.4% / +14.6% / +7.2% | 2.5 (1.62 / 2.30) | -8.8% / +0.9% | -0.5 (1.59 / 2.25) | -19.3% / +10.6% | 55.5% | Empate | +14.6% | 🟡 Amarillo |
 | 2027-01-02 | AS Monaco vs Nice | 1.95 / 3.80 / 3.65 | -2.3% / +0.3% / -14.0% | 2.5 (1.65 / 2.25) | +4.7% / -18.2% | -0.5 (1.87 / 1.83) | -6.5% / -8.4% | 61.6% | Total 3.5 más | +37.6% | 🟡 Amarillo |
 | 2027-01-02 | Brest vs Marseille | 2.75 / 3.60 / 2.45 | +5.3% / +8.6% / -22.8% | 2.5 (1.67 / 2.20) | -13.8% / +6.2% | +0.5 (1.54 / 2.30) | +5.5% / -27.5% | 52.2% | Total 1.5 menos | +36.3% | 🟡 Amarillo |
-| 2027-01-02 | Lorient vs AJ Auxerre | 1.71 / 3.75 / 5.00 | -14.7% / +15.5% / -2.8% | 2.5 (2.00 / 1.77) | -11.3% / -1.6% | -0.5 (1.67 / 2.10) | -17.1% / +5.5% | 41.7% | Total 1.5 menos | +80.7% | 🟡 Amarillo |
+| 2027-01-02 | Lorient vs AJ Auxerre | 1.71 / 3.75 / 5.00 | -14.7% / +15.5% / -2.8% | 2.5 (2.05 / 1.77) | -9.1% / -1.6% | -0.5 (1.67 / 2.10) | -17.1% / +5.5% | 41.7% | Total 1.5 menos | +80.7% | 🟡 Amarillo |
 | 2027-01-02 | Toulouse vs Angers | 1.50 / 4.60 / 6.00 | -6.2% / +3.4% / -10.1% | 2.5 (1.62 / 2.25) | +3.2% / -17.9% | -1.5 (2.20 / 1.59) | +4.3% / -16.4% | 54.2% | Total 3.5 más | +31.8% | 🟡 Amarillo |
 | 2027-01-02 | Troyes vs Stade Rennais | 3.45 / 3.90 / 2.00 | -26.6% / -4.0% / +8.2% | 2.5 (1.59 / 2.35) | +6.6% / -22.8% | +0.5 (1.80 / 1.91) | -17.4% / +3.3% | 64.0% | Total 3.5 más | +66.0% | 🟢 Verde |
 | 2027-01-02 | AS Roma vs Frosinone | 1.43 / 5.25 / 5.25 | -4.5% / +8.5% / -33.0% | 4.5 (2.25 / 1.65) | +71.2% / -60.6% | -1.5 (1.95 / 1.77) | -13.5% / -1.5% | 67.0% | Más 4.5 | +71.2% | 🟢 Verde |
 | 2027-01-02 | Cagliari vs Genoa | 2.60 / 2.90 / 2.85 | -20.0% / +5.1% / -6.0% | 2.5 (2.45 / 1.54) | -0.9% / -8.3% | -0.5 (2.55 / 1.47) | -21.5% / +1.4% | 40.3% | Total 1.5 menos | +93.7% | 🟢 Verde |
 | 2027-01-02 | Fiorentina vs Lazio | 3.45 / 3.75 / 1.91 | +9.9% / -12.3% / -14.5% | 2.5 (1.59 / 2.35) | +1.9% / -15.8% | +0.5 (1.83 / 1.87) | +1.3% / -16.3% | 51.1% | Total 3.5 más | +34.4% | 🟡 Amarillo |
-| 2027-01-02 | Monza vs AC Milan | 4.40 / 3.65 / 1.74 | -7.8% / +3.1% / -11.6% | 2.5 (1.77 / 2.05) | -13.1% / +4.3% | +0.5 (2.05 / 1.69) | +0.9% / -14.2% | 48.6% | Total 1.5 menos | +54.3% | 🟡 Amarillo |
-| 2027-01-02 | Torino vs Venezia | 2.20 / 3.15 / 3.20 | +7.5% / -4.4% / -33.4% | 2.5 (2.00 / 1.80) | -5.7% / -4.8% | -0.5 (2.15 / 1.62) | +5.0% / -16.9% | 47.1% | Total 1.5 menos | +54.3% | 🟡 Amarillo |
+| 2027-01-02 | Monza vs AC Milan | 4.20 / 3.70 / 1.74 | -12.0% / +4.5% / -11.6% | 2.5 (1.74 / 2.05) | -14.5% / +4.3% | +0.5 (2.00 / 1.71) | -1.6% / -12.9% | 48.6% | Total 1.5 menos | +54.3% | 🟡 Amarillo |
+| 2027-01-02 | Torino vs Venezia | 2.20 / 3.15 / 3.20 | +7.5% / -4.4% / -33.4% | 2.5 (2.00 / 1.80) | -5.7% / -4.8% | -0.5 (2.15 / 1.61) | +5.0% / -17.9% | 47.1% | Total 1.5 menos | +54.3% | 🟡 Amarillo |
 | 2027-01-02 | Sporting CP vs Santa Clara | 1.32 / 5.25 / 8.50 | -10.1% / +14.0% / -12.0% | 2.5 (1.62 / 2.15) | -7.0% / -8.1% | -1.5 (1.87 / 1.77) | -42.9% / +22.9% | 56.6% | AH visitante +1.5 | +30.7% | 🟡 Amarillo |
 | 2027-01-03 | Chelsea vs Newcastle United | 1.77 / 4.10 / 4.20 | -17.0% / +12.4% / +7.9% | 3.5 (2.40 / 1.59) | +11.2% / -14.7% | -0.5 (1.71 / 2.00) | -19.6% / +6.2% | 60.1% | Córners más 9.5 | +24.0% | 🟡 Amarillo |
 | 2027-01-03 | Manchester City vs Tottenham Hotspur | 1.69 / 4.30 / 4.50 | -16.6% / +30.0% / -8.1% | 2.5 (1.57 / 2.40) | -25.9% / +26.8% | -0.5 (1.62 / 2.15) | -19.8% / +8.9% | 47.8% | Total 1.5 menos | +107.7% | 🟡 Amarillo |
