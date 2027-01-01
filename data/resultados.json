@@ -1,6 +1,6 @@
 {
  "fecha_calculo": "2027-01-01",
- "generado_en_mx": "2027-01-01T15:58:15-06:00",
+ "generado_en_mx": "2027-01-01T17:48:45-06:00",
  "nota": "Recomendación: el pick con más probabilidad entre los de EV ≥ +5% en todos los mercados; color por la base de Luis (regla v5): verde (prob ≥ 60% y momio ≥ 2.0), amarillo (EV ≥ 0 y prob ≥ 25% y momio < 8.0) o rojo (todo lo demás: EV < 0, prob < 25% o momio ≥ 8.0). Alternativa amarilla: mayor EV entre los picks amarillos, distinto de la recomendación y con EV ≥ +50%. La columna en vivo usa el último snapshot del log (data/live-log); sin snapshots es 'sin datos', nunca inventada. La predicción en vivo invierte el xG de las probabilidades publicadas (no las ajustadas por XI).",
  "partidos": [
   {
@@ -9,17 +9,17 @@
    "liga": "Premier League",
    "home": "Leeds United",
    "away": "Everton",
-   "estado": "in",
+   "estado": "post",
    "marcador": {
     "local": 3,
-    "visita": 0
+    "visita": 1
    },
    "recomendacion": {
-    "pick": "Córners más 9.5",
-    "mercado": "Córners",
-    "momio": 1.8,
-    "prob": 63.7,
-    "ev": 0.14591977170421133,
+    "pick": "Más 2.5",
+    "mercado": "Total",
+    "momio": 2.35,
+    "prob": 50.9,
+    "ev": 0.19607485938884328,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
@@ -34,21 +34,21 @@
     },
     "mejor_verde": null
    },
-   "acierto": null,
-   "acierto_texto": "Pendiente",
+   "acierto": true,
+   "acierto_texto": "Acertó",
    "vivo": {
     "tiene_datos": true,
     "motivo": null,
     "ultimo_snapshot": {
-     "cuando": "2027-01-01T21:11:53Z",
-     "minuto": "51'",
+     "cuando": "2027-01-01T21:39:10Z",
+     "minuto": "78'",
      "marcador": [
       3,
       0
      ],
      "tda": [
       5,
-      0
+      1
      ],
      "rojas": []
     },
@@ -58,7 +58,7 @@
      "px": 0.0,
      "p2": 0.0
     },
-    "acierto": null
+    "acierto": true
    }
   },
   {
@@ -117,9 +117,9 @@
    "recomendacion": {
     "pick": "Doble X2",
     "mercado": "Doble",
-    "momio": 5.618,
+    "momio": 5.498,
     "prob": 28.2,
-    "ev": 0.5842412273598039,
+    "ev": 0.5504019701004275,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
@@ -164,9 +164,9 @@
     "alternativa_amarilla": {
      "pick": "DNB visitante",
      "mercado": "DNB",
-     "momio": 4.175,
+     "momio": 4.218,
      "prob": 40.9,
-     "ev": 0.708360300913421
+     "ev": 0.7259553890425892
     },
     "mejor_valor": {
      "pick": "Córners menos 9.5",
@@ -250,9 +250,9 @@
    "recomendacion": {
     "pick": "AH visitante +1.5",
     "mercado": "AH",
-    "momio": 2.273,
+    "momio": 2.283,
     "prob": 54.8,
-    "ev": 0.24618624858267713,
+    "ev": 0.2516688101690505,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
@@ -364,9 +364,9 @@
    "recomendacion": {
     "pick": "Menos 3.5",
     "mercado": "Total",
-    "momio": 2.3,
+    "momio": 2.25,
     "prob": 88.8,
-    "ev": 1.042114627381237,
+    "ev": 0.997720831133819,
     "color": "verde",
     "semaforo": "verde",
     "cumple_regla": true,
@@ -388,9 +388,9 @@
     "mejor_verde": {
      "pick": "Menos 3.5",
      "mercado": "Total",
-     "momio": 2.3,
+     "momio": 2.25,
      "prob": 88.8,
-     "ev": 1.042114627381237,
+     "ev": 0.997720831133819,
      "color": "verde"
     }
    },
@@ -1540,16 +1540,16 @@
     "alternativa_amarilla": {
      "pick": "Doble X2",
      "mercado": "Doble",
-     "momio": 4.231,
+     "momio": 4.112,
      "prob": 41.7,
-     "ev": 0.7646397050811455
+     "ev": 0.7150079100197757
     },
     "mejor_valor": {
      "pick": "Doble X2",
      "mercado": "Doble",
-     "momio": 4.231,
+     "momio": 4.112,
      "prob": 41.7,
-     "ev": 0.7646397050811455,
+     "ev": 0.7150079100197757,
      "color": "amarillo"
     },
     "mejor_verde": {
@@ -2731,17 +2731,17 @@
  ],
  "resumen": {
   "pre_partido": {
-   "con_resultado": 16,
-   "aciertos": 3,
+   "con_resultado": 17,
+   "aciertos": 4,
    "fallos": 13,
-   "pct_acierto": 18.8,
+   "pct_acierto": 23.5,
    "sin_datos": 0
   },
   "en_vivo": {
-   "con_resultado": 16,
-   "aciertos": 12,
+   "con_resultado": 17,
+   "aciertos": 13,
    "fallos": 4,
-   "pct_acierto": 75.0,
+   "pct_acierto": 76.5,
    "sin_datos": 0
   }
  }
