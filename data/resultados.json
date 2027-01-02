@@ -1,6 +1,6 @@
 {
  "fecha_calculo": "2027-01-02",
- "generado_en_mx": "2027-01-02T12:57:48-06:00",
+ "generado_en_mx": "2027-01-02T13:16:45-06:00",
  "nota": "Recomendación: el pick con más probabilidad entre los de EV ≥ +5% en todos los mercados; color por la base de Luis (regla v5): verde (prob ≥ 60% y momio ≥ 2.0), amarillo (EV ≥ 0 y prob ≥ 25% y momio < 8.0) o rojo (todo lo demás: EV < 0, prob < 25% o momio ≥ 8.0). Alternativa amarilla: mayor EV entre los picks amarillos, distinto de la recomendación y con EV ≥ +50%. La columna en vivo usa el último snapshot del log (data/live-log); sin snapshots es 'sin datos', nunca inventada. La predicción en vivo invierte el xG de las probabilidades publicadas (no las ajustadas por XI).",
  "partidos": [
   {
@@ -105,23 +105,23 @@
     "tiene_datos": true,
     "motivo": null,
     "ultimo_snapshot": {
-     "cuando": "2027-01-02T17:59:38Z",
-     "minuto": "30'",
+     "cuando": "2027-01-02T18:38:48Z",
+     "minuto": "52'",
      "marcador": [
       1,
       0
      ],
      "tda": [
-      1,
+      4,
       0
      ],
      "rojas": []
     },
     "prediccion": {
      "favorito": "Local",
-     "p1": 60.3,
-     "px": 23.2,
-     "p2": 16.4
+     "p1": 72.3,
+     "px": 20.5,
+     "p2": 7.3
     },
     "acierto": null
    }
@@ -498,20 +498,20 @@
     "visita": 0
    },
    "recomendacion": {
-    "pick": "Menos 4.5",
+    "pick": "Menos 3.5",
     "mercado": "Total",
-    "momio": 1.606060606060606,
-    "prob": 96.2,
-    "ev": 0.5451061868387892,
-    "color": "amarillo",
-    "semaforo": "amarillo",
+    "momio": 2.3,
+    "prob": 88.8,
+    "ev": 1.042114627381237,
+    "color": "verde",
+    "semaforo": "verde",
     "cumple_regla": true,
     "alternativa_amarilla": {
      "pick": "Doble 1X",
      "mercado": "Doble",
-     "momio": 4.978,
+     "momio": 4.956,
      "prob": 40.5,
-     "ev": 1.0168924708775937
+     "ev": 1.007978924401237
     },
     "mejor_valor": {
      "pick": "Total 1.5 menos",
@@ -522,11 +522,11 @@
      "color": "rojo"
     },
     "mejor_verde": {
-     "pick": "Total 3.5 menos",
-     "mercado": "Total 3.5",
-     "momio": 2.15,
+     "pick": "Menos 3.5",
+     "mercado": "Total",
+     "momio": 2.3,
      "prob": 88.8,
-     "ev": 0.9089332386389826,
+     "ev": 1.042114627381237,
      "color": "verde"
     }
    },
@@ -693,8 +693,8 @@
     "tiene_datos": true,
     "motivo": null,
     "ultimo_snapshot": {
-     "cuando": "2027-01-02T17:59:38Z",
-     "minuto": "28'",
+     "cuando": "2027-01-02T18:38:48Z",
+     "minuto": "48'",
      "marcador": [
       0,
       1
@@ -707,9 +707,9 @@
     },
     "prediccion": {
      "favorito": "Visita",
-     "p1": 15.0,
-     "px": 26.0,
-     "p2": 59.0
+     "p1": 9.3,
+     "px": 25.0,
+     "p2": 65.7
     },
     "acierto": null
    }
@@ -957,7 +957,7 @@
    "away": "Frosinone",
    "estado": "in",
    "marcador": {
-    "local": 0,
+    "local": 2,
     "visita": 1
    },
    "recomendacion": {
@@ -986,23 +986,23 @@
     "tiene_datos": true,
     "motivo": null,
     "ultimo_snapshot": {
-     "cuando": "2027-01-02T17:59:38Z",
-     "minuto": "45'+2'",
+     "cuando": "2027-01-02T18:38:48Z",
+     "minuto": "78'",
      "marcador": [
-      0,
+      2,
       1
      ],
      "tda": [
-      2,
+      6,
       3
      ],
      "rojas": []
     },
     "prediccion": {
-     "favorito": "Visita",
-     "p1": 18.1,
-     "px": 29.6,
-     "p2": 52.4
+     "favorito": "Local",
+     "p1": 95.3,
+     "px": 4.5,
+     "p2": 0.1
     },
     "acierto": null
    }
