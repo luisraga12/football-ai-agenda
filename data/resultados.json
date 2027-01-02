@@ -1,6 +1,6 @@
 {
  "fecha_calculo": "2027-01-02",
- "generado_en_mx": "2027-01-02T09:58:40-06:00",
+ "generado_en_mx": "2027-01-02T11:17:28-06:00",
  "nota": "Recomendación: el pick con más probabilidad entre los de EV ≥ +5% en todos los mercados; color por la base de Luis (regla v5): verde (prob ≥ 60% y momio ≥ 2.0), amarillo (EV ≥ 0 y prob ≥ 25% y momio < 8.0) o rojo (todo lo demás: EV < 0, prob < 25% o momio ≥ 8.0). Alternativa amarilla: mayor EV entre los picks amarillos, distinto de la recomendación y con EV ≥ +50%. La columna en vivo usa el último snapshot del log (data/live-log); sin snapshots es 'sin datos', nunca inventada. La predicción en vivo invierte el xG de las probabilidades publicadas (no las ajustadas por XI).",
  "partidos": [
   {
@@ -81,27 +81,21 @@
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
-    "alternativa_amarilla": {
-     "pick": "Visita",
-     "mercado": "1X2",
-     "momio": 3.2,
-     "prob": 47.6,
-     "ev": 0.5220392935711067
-    },
+    "alternativa_amarilla": null,
     "mejor_valor": {
-     "pick": "Visita",
-     "mercado": "1X2",
-     "momio": 3.2,
-     "prob": 47.6,
-     "ev": 0.5220392935711067,
+     "pick": "Total 3.5 más",
+     "mercado": "Total 3.5",
+     "momio": 2.433,
+     "prob": 59.5,
+     "ev": 0.4487643410887934,
      "color": "amarillo"
     },
     "mejor_verde": {
      "pick": "DNB visitante",
      "mercado": "DNB",
-     "momio": 2.336,
+     "momio": 2.271,
      "prob": 62.0,
-     "ev": 0.44859900480413395,
+     "ev": 0.40829124139990935,
      "color": "verde"
     }
    },
@@ -123,7 +117,7 @@
    "away": "Ipswich Town",
    "estado": "in",
    "marcador": {
-    "local": 0,
+    "local": 1,
     "visita": 0
    },
    "recomendacion": {
@@ -152,23 +146,23 @@
     "tiene_datos": true,
     "motivo": null,
     "ultimo_snapshot": {
-     "cuando": "2027-01-02T15:08:46Z",
-     "minuto": "8'",
+     "cuando": "2027-01-02T16:25:55Z",
+     "minuto": "68'",
      "marcador": [
-      0,
+      1,
       0
      ],
      "tda": [
-      0,
-      1
+      7,
+      5
      ],
      "rojas": []
     },
     "prediccion": {
      "favorito": "Local",
-     "p1": 66.4,
-     "px": 21.2,
-     "p2": 12.3
+     "p1": 93.2,
+     "px": 6.4,
+     "p2": 0.4
     },
     "acierto": null
    }
@@ -181,8 +175,8 @@
    "away": "Crystal Palace",
    "estado": "in",
    "marcador": {
-    "local": 0,
-    "visita": 1
+    "local": 3,
+    "visita": 2
    },
    "recomendacion": {
     "pick": "Córners menos 9.5",
@@ -223,23 +217,23 @@
     "tiene_datos": true,
     "motivo": null,
     "ultimo_snapshot": {
-     "cuando": "2027-01-02T15:08:46Z",
-     "minuto": "8'",
+     "cuando": "2027-01-02T16:25:55Z",
+     "minuto": "68'",
      "marcador": [
-      0,
-      1
+      3,
+      2
      ],
      "tda": [
-      0,
-      1
+      5,
+      5
      ],
      "rojas": []
     },
     "prediccion": {
-     "favorito": "Visita",
-     "p1": 14.5,
-     "px": 22.6,
-     "p2": 62.9
+     "favorito": "Local",
+     "p1": 83.9,
+     "px": 14.3,
+     "p2": 1.8
     },
     "acierto": null
    }
@@ -311,7 +305,7 @@
    "estado": "in",
    "marcador": {
     "local": 0,
-    "visita": 0
+    "visita": 1
    },
    "recomendacion": {
     "pick": "AH visitante +1.5",
@@ -339,23 +333,23 @@
     "tiene_datos": true,
     "motivo": null,
     "ultimo_snapshot": {
-     "cuando": "2027-01-02T15:08:46Z",
-     "minuto": "9'",
+     "cuando": "2027-01-02T16:25:55Z",
+     "minuto": "70'",
      "marcador": [
       0,
-      0
+      1
      ],
      "tda": [
-      1,
-      0
+      5,
+      3
      ],
      "rojas": []
     },
     "prediccion": {
-     "favorito": "Local",
-     "p1": 68.1,
-     "px": 21.8,
-     "p2": 10.1
+     "favorito": "Visita",
+     "p1": 7.0,
+     "px": 26.5,
+     "p2": 66.5
     },
     "acierto": null
    }
@@ -372,21 +366,21 @@
     "visita": 0
    },
    "recomendacion": {
-    "pick": "Córners menos 9.5",
-    "mercado": "Córners",
-    "momio": 1.75,
-    "prob": 74.2,
-    "ev": 0.29839158561145296,
+    "pick": "Más 2.5",
+    "mercado": "Total",
+    "momio": 2.2,
+    "prob": 52.9,
+    "ev": 0.16273350232389228,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
     "alternativa_amarilla": null,
     "mejor_valor": {
-     "pick": "Córners menos 9.5",
-     "mercado": "Córners",
-     "momio": 1.75,
-     "prob": 74.2,
-     "ev": 0.29839158561145296,
+     "pick": "Más 2.5",
+     "mercado": "Total",
+     "momio": 2.2,
+     "prob": 52.9,
+     "ev": 0.16273350232389228,
      "color": "amarillo"
     },
     "mejor_verde": null
@@ -397,23 +391,23 @@
     "tiene_datos": true,
     "motivo": null,
     "ultimo_snapshot": {
-     "cuando": "2027-01-02T15:08:46Z",
-     "minuto": "8'",
+     "cuando": "2027-01-02T16:25:55Z",
+     "minuto": "68'",
      "marcador": [
       0,
       0
      ],
      "tda": [
-      2,
-      0
+      3,
+      1
      ],
      "rojas": []
     },
     "prediccion": {
-     "favorito": "Local",
-     "p1": 59.6,
-     "px": 26.9,
-     "p2": 13.5
+     "favorito": "Empate",
+     "p1": 28.4,
+     "px": 62.4,
+     "p2": 9.2
     },
     "acierto": null
    }
@@ -427,7 +421,7 @@
    "estado": "in",
    "marcador": {
     "local": 0,
-    "visita": 0
+    "visita": 1
    },
    "recomendacion": {
     "pick": "BTTS Sí",
@@ -455,23 +449,23 @@
     "tiene_datos": true,
     "motivo": null,
     "ultimo_snapshot": {
-     "cuando": "2027-01-02T15:08:46Z",
-     "minuto": "7'",
+     "cuando": "2027-01-02T16:25:55Z",
+     "minuto": "66'",
      "marcador": [
       0,
-      0
+      1
      ],
      "tda": [
-      0,
-      0
+      3,
+      3
      ],
      "rojas": []
     },
     "prediccion": {
-     "favorito": "Local",
-     "p1": 45.7,
-     "px": 30.9,
-     "p2": 23.4
+     "favorito": "Visita",
+     "p1": 3.7,
+     "px": 20.1,
+     "p2": 76.2
     },
     "acierto": null
    }
@@ -499,9 +493,9 @@
     "alternativa_amarilla": {
      "pick": "Doble 1X",
      "mercado": "Doble",
-     "momio": 4.754,
+     "momio": 4.73,
      "prob": 40.5,
-     "ev": 0.9261363613001368
+     "ev": 0.9164124924168382
     },
     "mejor_valor": {
      "pick": "Total 1.5 menos",
@@ -536,7 +530,7 @@
    "liga": "LaLiga",
    "home": "Levante",
    "away": "Valencia",
-   "estado": "pre",
+   "estado": "in",
    "marcador": {
     "local": 0,
     "visita": 0
@@ -564,10 +558,27 @@
    "acierto": null,
    "acierto_texto": "Pendiente",
    "vivo": {
-    "tiene_datos": false,
-    "motivo": "sin snapshots en data/live-log",
-    "ultimo_snapshot": null,
-    "prediccion": null,
+    "tiene_datos": true,
+    "motivo": null,
+    "ultimo_snapshot": {
+     "cuando": "2027-01-02T16:25:55Z",
+     "minuto": "51'",
+     "marcador": [
+      0,
+      0
+     ],
+     "tda": [
+      1,
+      2
+     ],
+     "rojas": []
+    },
+    "prediccion": {
+     "favorito": "Empate",
+     "p1": 20.3,
+     "px": 47.4,
+     "p2": 32.3
+    },
     "acierto": null
    }
   },
@@ -643,9 +654,9 @@
    "recomendacion": {
     "pick": "Total 3.5 menos",
     "mercado": "Total 3.5",
-    "momio": 1.505,
+    "momio": 1.5,
     "prob": 70.1,
-    "ev": 0.05467705737166173,
+    "ev": 0.051173146882054876,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
@@ -653,9 +664,9 @@
     "mejor_valor": {
      "pick": "Empate",
      "mercado": "1X2",
-     "momio": 4.2,
+     "momio": 4.1,
      "prob": 27.3,
-     "ev": 0.14557908383708806,
+     "ev": 0.11830339136477619,
      "color": "amarillo"
     },
     "mejor_verde": null
@@ -717,7 +728,7 @@
    "liga": "Ligue 1",
    "home": "Brest",
    "away": "Marseille",
-   "estado": "pre",
+   "estado": "in",
    "marcador": {
     "local": 0,
     "visita": 0
@@ -745,10 +756,27 @@
    "acierto": null,
    "acierto_texto": "Pendiente",
    "vivo": {
-    "tiene_datos": false,
-    "motivo": "sin snapshots en data/live-log",
-    "ultimo_snapshot": null,
-    "prediccion": null,
+    "tiene_datos": true,
+    "motivo": null,
+    "ultimo_snapshot": {
+     "cuando": "2027-01-02T16:25:55Z",
+     "minuto": "25'",
+     "marcador": [
+      0,
+      0
+     ],
+     "tda": [
+      1,
+      0
+     ],
+     "rojas": []
+    },
+    "prediccion": {
+     "favorito": "Local",
+     "p1": 37.7,
+     "px": 36.6,
+     "p2": 25.8
+    },
     "acierto": null
    }
   },
@@ -775,16 +803,16 @@
     "alternativa_amarilla": {
      "pick": "Total 1.5 menos",
      "mercado": "Total 1.5",
-     "momio": 3.1,
+     "momio": 3.15,
      "prob": 56.7,
-     "ev": 0.7561887197179584
+     "ev": 0.7845143442295381
     },
     "mejor_valor": {
      "pick": "Total 1.5 menos",
      "mercado": "Total 1.5",
-     "momio": 3.1,
+     "momio": 3.15,
      "prob": 56.7,
-     "ev": 0.7561887197179584,
+     "ev": 0.7845143442295381,
      "color": "amarillo"
     },
     "mejor_verde": null
@@ -811,11 +839,11 @@
     "visita": 0
    },
    "recomendacion": {
-    "pick": "Total 3.5 más",
-    "mercado": "Total 3.5",
-    "momio": 2.345,
-    "prob": 52.8,
-    "ev": 0.23871453138863186,
+    "pick": "Córners menos 9.5",
+    "mercado": "Córners",
+    "momio": 1.94,
+    "prob": 57.1,
+    "ev": 0.10784203693601202,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
@@ -854,9 +882,9 @@
    "recomendacion": {
     "pick": "Córners más 9.5",
     "mercado": "Córners",
-    "momio": 1.84,
+    "momio": 1.77,
     "prob": 79.6,
-    "ev": 0.46447048681971426,
+    "ev": 0.4087569356907035,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
@@ -900,31 +928,24 @@
     "visita": 0
    },
    "recomendacion": {
-    "pick": "Total 3.5 más",
-    "mercado": "Total 3.5",
-    "momio": 1.45,
+    "pick": "Más 3.5",
+    "mercado": "Total",
+    "momio": 1.606060606060606,
     "prob": 87.8,
-    "ev": 0.27375056083165417,
+    "ev": 0.4108417915167748,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
     "alternativa_amarilla": null,
     "mejor_valor": {
-     "pick": "Más 4.5",
+     "pick": "Más 3.5",
      "mercado": "Total",
-     "momio": 2.1,
-     "prob": 76.1,
-     "ev": 0.5975323801404953,
-     "color": "verde"
+     "momio": 1.606060606060606,
+     "prob": 87.8,
+     "ev": 0.4108417915167748,
+     "color": "amarillo"
     },
-    "mejor_verde": {
-     "pick": "Más 4.5",
-     "mercado": "Total",
-     "momio": 2.1,
-     "prob": 76.1,
-     "ev": 0.5975323801404953,
-     "color": "verde"
-    }
+    "mejor_verde": null
    },
    "acierto": null,
    "acierto_texto": "Pendiente",
@@ -1000,10 +1021,10 @@
    "liga": "Serie A",
    "home": "Fiorentina",
    "away": "Lazio",
-   "estado": "in",
+   "estado": "post",
    "marcador": {
-    "local": 2,
-    "visita": 1
+    "local": 5,
+    "visita": 2
    },
    "recomendacion": {
     "pick": "Más 3.5",
@@ -1025,31 +1046,31 @@
     },
     "mejor_verde": null
    },
-   "acierto": null,
-   "acierto_texto": "Pendiente",
+   "acierto": true,
+   "acierto_texto": "Acertó",
    "vivo": {
     "tiene_datos": true,
     "motivo": null,
     "ultimo_snapshot": {
-     "cuando": "2027-01-02T15:08:46Z",
-     "minuto": "46'",
+     "cuando": "2027-01-02T15:38:48Z",
+     "minuto": "76'",
      "marcador": [
-      2,
+      5,
       1
      ],
      "tda": [
-      4,
-      1
+      7,
+      2
      ],
      "rojas": []
     },
     "prediccion": {
      "favorito": "Local",
-     "p1": 70.3,
-     "px": 20.8,
-     "p2": 8.9
+     "p1": 100.0,
+     "px": 0.0,
+     "p2": 0.0
     },
-    "acierto": null
+    "acierto": true
    }
   },
   {
@@ -1099,62 +1120,56 @@
    "liga": "Serie A",
    "home": "Torino",
    "away": "Venezia",
-   "estado": "in",
+   "estado": "post",
    "marcador": {
-    "local": 1,
+    "local": 2,
     "visita": 1
    },
    "recomendacion": {
-    "pick": "Total 3.5 menos",
-    "mercado": "Total 3.5",
-    "momio": 1.28,
-    "prob": 89.5,
-    "ev": 0.1451101217102886,
+    "pick": "BTTS No",
+    "mercado": "BTTS",
+    "momio": 2.025,
+    "prob": 52.9,
+    "ev": 0.07141493734368676,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
-    "alternativa_amarilla": {
-     "pick": "Total 1.5 menos",
-     "mercado": "Total 1.5",
-     "momio": 3.45,
-     "prob": 46.9,
-     "ev": 0.6182829853811853
-    },
+    "alternativa_amarilla": null,
     "mejor_valor": {
-     "pick": "Total 1.5 menos",
-     "mercado": "Total 1.5",
-     "momio": 3.45,
-     "prob": 46.9,
-     "ev": 0.6182829853811853,
+     "pick": "Local",
+     "mercado": "1X2",
+     "momio": 2.35,
+     "prob": 48.9,
+     "ev": 0.1480924642333592,
      "color": "amarillo"
     },
     "mejor_verde": null
    },
-   "acierto": null,
-   "acierto_texto": "Pendiente",
+   "acierto": false,
+   "acierto_texto": "Falló",
    "vivo": {
     "tiene_datos": true,
     "motivo": null,
     "ultimo_snapshot": {
-     "cuando": "2027-01-02T15:08:46Z",
-     "minuto": "47'",
+     "cuando": "2027-01-02T15:38:48Z",
+     "minuto": "77'",
      "marcador": [
       1,
       1
      ],
      "tda": [
-      2,
-      4
+      3,
+      5
      ],
      "rojas": []
     },
     "prediccion": {
      "favorito": "Empate",
-     "p1": 29.3,
-     "px": 49.1,
-     "p2": 21.6
+     "p1": 12.7,
+     "px": 77.5,
+     "p2": 9.8
     },
-    "acierto": null
+    "acierto": false
    }
   },
   {
@@ -1209,9 +1224,9 @@
    "recomendacion": {
     "pick": "Córners más 9.5",
     "mercado": "Córners",
-    "momio": 1.557,
+    "momio": 1.547,
     "prob": 78.8,
-    "ev": 0.226921048133776,
+    "ev": 0.21904101571159384,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
@@ -1219,9 +1234,9 @@
     "mejor_valor": {
      "pick": "Córners más 9.5",
      "mercado": "Córners",
-     "momio": 1.557,
+     "momio": 1.547,
      "prob": 78.8,
-     "ev": 0.226921048133776,
+     "ev": 0.21904101571159384,
      "color": "amarillo"
     },
     "mejor_verde": null
@@ -1291,9 +1306,9 @@
    "recomendacion": {
     "pick": "Córners más 9.5",
     "mercado": "Córners",
-    "momio": 1.963,
+    "momio": 1.98,
     "prob": 57.3,
-    "ev": 0.1251602080553902,
+    "ev": 0.13490433619443332,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
@@ -1301,9 +1316,9 @@
     "mejor_valor": {
      "pick": "Córners más 9.5",
      "mercado": "Córners",
-     "momio": 1.963,
+     "momio": 1.98,
      "prob": 57.3,
-     "ev": 0.1251602080553902,
+     "ev": 0.13490433619443332,
      "color": "amarillo"
     },
     "mejor_verde": null
@@ -1703,9 +1718,9 @@
    "recomendacion": {
     "pick": "Córners más 9.5",
     "mercado": "Córners",
-    "momio": 1.675,
+    "momio": 1.67,
     "prob": 77.7,
-    "ev": 0.3014375682472801,
+    "ev": 0.29755267998385526,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
@@ -1763,9 +1778,9 @@
     "mejor_valor": {
      "pick": "DNB visitante",
      "mercado": "DNB",
-     "momio": 8.208,
+     "momio": 8.196,
      "prob": 22.9,
-     "ev": 0.882724100820147,
+     "ev": 0.8799715802049128,
      "color": "rojo"
     },
     "mejor_verde": {
@@ -1887,9 +1902,9 @@
    "recomendacion": {
     "pick": "Doble 1X",
     "mercado": "Doble",
-    "momio": 1.402,
+    "momio": 1.404,
     "prob": 74.9,
-    "ev": 0.05030081585665025,
+    "ev": 0.05179910518026887,
     "color": "amarillo",
     "semaforo": "amarillo",
     "cumple_regla": true,
@@ -2947,17 +2962,17 @@
  ],
  "resumen": {
   "pre_partido": {
-   "con_resultado": 20,
-   "aciertos": 5,
-   "fallos": 15,
-   "pct_acierto": 25.0,
+   "con_resultado": 22,
+   "aciertos": 6,
+   "fallos": 16,
+   "pct_acierto": 27.3,
    "sin_datos": 0
   },
   "en_vivo": {
-   "con_resultado": 20,
-   "aciertos": 16,
-   "fallos": 4,
-   "pct_acierto": 80.0,
+   "con_resultado": 22,
+   "aciertos": 17,
+   "fallos": 5,
+   "pct_acierto": 77.3,
    "sin_datos": 0
   }
  }
